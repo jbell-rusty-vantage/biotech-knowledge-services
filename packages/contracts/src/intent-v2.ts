@@ -447,6 +447,20 @@ export const ProjectionWriteProposal = z.strictObject({
   kind: z.literal("projection.write"),
   projection: z.discriminatedUnion("target", [
     z.strictObject({
+      target: z.literal("document-chunk"),
+      snapshotRef: Ref,
+      snapshotHash: Digest,
+      textVersionHash: Digest,
+      textBasis: Screaming,
+      extractorVersion: z.string().min(1).max(200),
+      normalizationVersion: z.string().min(1).max(200),
+      chunkerVersion: z.string().min(1).max(200),
+      chunkIndex: z.number().int().nonnegative(),
+      startOffset: z.number().int().nonnegative(),
+      endOffset: z.number().int().positive(),
+      text: z.string().min(1).max(24000),
+    }),
+    z.strictObject({
       target: z.literal("derived-edge"),
       relationshipType: RelationshipType,
       fromRef: Ref,

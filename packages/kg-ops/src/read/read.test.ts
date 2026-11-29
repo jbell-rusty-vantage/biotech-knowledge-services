@@ -266,6 +266,26 @@ describe("contracts and catalog", () => {
     expect(assoc.refused?.reasons[0]?.code).toBe("ONTOLOGY_ARTIFACT_ABSENT");
   });
 
+  it("typed compile: documentEvidence joins mention chunk, covered locator and the adjudication of the bound assertion (v2 only)", () => {
+    const base = { schemaVersion: "biotech-knowledge-read-intent.v2", intentId: "t", pins: { schemaReleaseDigest: model.schemaReleaseDigest }, purpose: "p" };
+    const op = { opId: "d", op: "documentEvidence", entityUid: "hu:substance:berberine", assertionUid: "hu:assertion:a1", snapshotHash: `sha256:${"a".repeat(64)}` };
+    const parsed = ReadIntentV2.parse({ ...base, operations: [op] });
+    expect(parsed.operations[0]).toMatchObject({ op: "documentEvidence", limit: 10 });
+    expect(() => ReadIntentV2.parse({ ...base, operations: [{ ...op, limit: 21 }] })).toThrow();
+    const lim = parsed.limits;
+    const pub = new TypedCompiler(model, "public", lim).compile(parsed.operations[0]!);
+    expect(pub.refused).toBeUndefined();
+    const st = pub.steps[0]!.statement;
+    expect(st).toContain("<-[:MENTIONS]-(chunk:Chunk)-[:CHUNK_OF]->(s:SourceSnapshot {contentHash: $snapshotHash})");
+    expect(st).toContain("<-[:COVERS_LOCATOR]-(chunk)");
+    expect(st).toContain("(j)-[:ASSESSES]->(a:Assertion {uid: $assertionUid})");
+    expect(st).toContain("privacyClass = 'PUBLIC'");
+    expect(st).not.toContain(".exact");
+    expect(new TypedCompiler(model, "internal", lim).compile(parsed.operations[0]!).steps[0]!.statement).toContain(".exact");
+    expect(pub.steps[0]!.params).toMatchObject({ entityUid: op.entityUid, assertionUid: op.assertionUid, snapshotHash: op.snapshotHash });
+    expect(new TypedCompiler(model, "public", lim).compile({ ...parsed.operations[0]!, entityUid: "hu:not-a-token:x" } as never).refused?.reasons[0]?.code).toBe("UNKNOWN_TYPE");
+  });
+
   it("RBAC statements: public role is property-gated, span text denied, operational labels denied, no write grants", () => {
     const s = readerRoleStatements(model, "public").join("\n");
     expect(s).toContain("FOR (n) WHERE n.privacyClass = 'PUBLIC'");

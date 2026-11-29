@@ -832,7 +832,7 @@ export function target(ctx: Ctx, plan: ProposalPlanV2, ref: string, role: string
     if (p && p.proposalId !== plan.proposalId) {
       if (p.disposition === "held") hold(plan, `DEPENDS_ON_HELD: ${role} ${ref}`);
       if (p.disposition === "rejected") reject(plan, `DEPENDS_ON_REJECTED: ${role} ${ref}`);
-      const uid = p.mints.assertion ?? p.mints.assessment ?? p.mints.report ?? p.mints.association;
+      const uid = p.mints.assertion ?? p.mints.assessment ?? p.mints.report ?? p.mints.association ?? p.mints.chunk;
       if (!uid) reject(plan, `REF_NOT_A_RECORD: proposal ${ref} mints no record usable as ${role}`);
       if (!plan.dependsOn.includes(ref)) plan.dependsOn.push(ref);
       const spec = ctx.schema.nodeForUid(uid);

@@ -1027,6 +1027,7 @@ RETURN i.uid AS uid`,
 function projectionWrite(ctx: Ctx, p: P<"projection.write">, plan: ProposalPlanV2): void {
   requireGrant(ctx, plan, "projection.write", "a projection write (derived edges and Associations)");
   const pr = p.projection;
+  if (pr.target === "document-chunk") return documentChunk(ctx, pr, plan);
   if (pr.target === "derived-edge") {
     const from = target(ctx, plan, pr.fromRef, "from");
     const to = target(ctx, plan, pr.toRef, "to");
@@ -1091,6 +1092,53 @@ RETURN x.uid AS uid`,
     ctx.stmt({ group: "proposal", purpose: `ASSOCIATES ${l}`, cypher: `MATCH (x:Association {uid: $uid}) UNWIND $members AS m MATCH (y:${q(l)} {uid: m}) CREATE (x)-[r:ASSOCIATES]->(y) SET r.derivationRule = $rule, r.derivedFromAssertionUids = $fa, r.derivedAt = ${TX_NOW}, r.lastWriterRunId = $runId RETURN y.uid AS uid`, params: { uid, members: uids.sort(), rule: pr.methodVersion, fa: inputs.assertionUids.length ? inputs.assertionUids : null }, rows: uids.length, nodes: 0, rels: uids.length, uses: [uid, ...uids] });
   }
   if (inputs.assertionUids.length || inputs.assessmentUids.length) linkRecord(ctx, "Association", uid, [], inputs, []);
+}
+
+type ChunkProjection = Extract<P<"projection.write">["projection"], { target: "document-chunk" }>;
+
+/**
+ * Chunk projection (D9 Chunk; identity (snapshot, textVersionHash, chunkerVersion, chunkIndex)): one text span of a
+ * captured SourceSnapshot, CHUNK_OF that snapshot. Chunks are projection output, never evidence; COVERS_LOCATOR and
+ * MENTIONS from a chunk are separate derived-edge projections that reference the chunk proposal.
+ */
+function documentChunk(ctx: Ctx, pr: ChunkProjection, plan: ProposalPlanV2): void {
+  requireGrant(ctx, plan, "projection.chunk.local", "a document-chunk projection");
+  const snap = target(ctx, plan, pr.snapshotRef, "snapshot");
+  if (snap.nodeType !== "SourceSnapshot") reject(plan, `INVALID_PROJECTION: snapshotRef ${pr.snapshotRef} is a ${snap.nodeType}, not a SourceSnapshot`);
+  const errs = [ctx.schema.enumCheck("TextBasis", pr.textBasis, "textBasis")].filter(Boolean);
+  const length = Array.from(pr.text).length;
+  if (pr.endOffset <= pr.startOffset) errs.push(`[startOffset, endOffset) is empty or reversed (${pr.startOffset}, ${pr.endOffset})`);
+  else if (length !== pr.endOffset - pr.startOffset) errs.push(`text has ${length} code points; the offsets span ${pr.endOffset - pr.startOffset}`);
+  if (errs.length) reject(plan, `INVALID_PROJECTION: ${errs.join("; ")}`);
+  if (!snap.creating) {
+    const observed = ctx.o<{ props?: { contentHash?: string } }>(`node:${snap.uid}`);
+    if (observed === null) hold(plan, `DEPENDENCY_MISSING: snapshot ${snap.uid}`);
+    const hash = observed?.props?.contentHash;
+    if (hash && hash !== pr.snapshotHash) reject(plan, `SNAPSHOT_HASH_MISMATCH: ${snap.uid} has contentHash ${hash}; the chunk declares ${pr.snapshotHash}`);
+  }
+  const uid = `hu:chunk:${hc([snap.uid, pr.textVersionHash, pr.chunkerVersion, pr.chunkIndex], 24)}`;
+  plan.mints.chunk = uid;
+  if (ctx.creators.has(uid) || ctx.o(`node:${uid}`)) noop(plan, `chunk ${uid} already projected`, { chunk: uid });
+  const props: Record<string, unknown> = {
+    name: `chunk ${pr.chunkIndex} of ${snap.uid}`.slice(0, 200), text: pr.text, chunkIndex: pr.chunkIndex, startOffset: pr.startOffset, endOffset: pr.endOffset,
+    textBasis: pr.textBasis, textVersionHash: pr.textVersionHash, extractorVersion: pr.extractorVersion, normalizationVersion: pr.normalizationVersion, chunkerVersion: pr.chunkerVersion,
+  };
+  const pp = propertyParams(ctx.schema.node("Chunk")!, props, "x", "p");
+  const id = ctx.stmt({
+    group: "proposal",
+    purpose: `Chunk ${pr.chunkIndex} (${pr.chunkerVersion})`,
+    cypher: `MATCH (act:Activity {uid: $activityUid}) MATCH (s:SourceSnapshot {uid: $snapshotUid}) WHERE s.contentHash = $snapshotHash
+CREATE (x:${labelsOfName(ctx, "Chunk")} {uid: $uid})
+SET x += $pProps, x.id = $id, x.privacyClass = $privacyClass, x.lastWriterRunId = $runId, x.createdAt = ${TX_NOW}, x.updatedAt = ${TX_NOW}${pp.clause}
+CREATE (x)-[c:CHUNK_OF]->(s) SET c.lastWriterRunId = $runId
+CREATE (x)-[:WAS_GENERATED_BY]->(act)
+RETURN x.uid AS uid`,
+    params: { uid, id: uid.slice("hu:chunk:".length), pProps: pp.plain, pDt: pp.dt, pD: pp.d, privacyClass: ctx.privacyClass, activityUid: ctx.activityUid, snapshotUid: snap.uid, snapshotHash: pr.snapshotHash },
+    rows: 1, nodes: 1, rels: 2, uses: [ctx.activityUid, snap.uid], creates: [uid],
+  });
+  ctx.nodeEffect({ uid, label: "Chunk", op: "create", statementId: id, properties: Object.keys(props).sort() });
+  ctx.relEffect({ key: `CHUNK_OF|${uid}|${snap.uid}`, type: "CHUNK_OF", fromUid: uid, toUid: snap.uid, relationshipUid: null, op: "create", statementId: id });
+  ctx.invariant("uid-absent", "BKS_IDENTITY_CONFLICT", { uid, label: "Chunk" });
 }
 
 function labelsOfName(ctx: Ctx, name: string): string {

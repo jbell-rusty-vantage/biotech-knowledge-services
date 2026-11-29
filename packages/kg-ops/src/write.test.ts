@@ -3,6 +3,7 @@
  * plan custody / forgery refusal, partial-policy closure, witness verification, canonical URI identity, qualifier
  * grammar, KN-15 / OD-08 adjudication mapping, OD-17 contact stripping and the FU-03 fixture migration matrix.
  */
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -466,5 +467,45 @@ describe("WR-19 temporal precondition: a cited snapshot cannot be retrieved afte
     await expect(applyV2(null as never, deps, req, { principal: PRINCIPALS.writer, now: () => new Date(Date.parse(T0) - 1000) })).rejects.toMatchObject({ code: "BKS_STALE_PRECONDITION" });
     // At the instant itself the temporal rule passes; the request then fails later on the (deliberately invalid) witness.
     await expect(applyV2(null as never, deps, req, { principal: PRINCIPALS.writer, now: () => new Date(T0) })).rejects.not.toMatchObject({ code: "BKS_STALE_PRECONDITION" });
+  });
+});
+
+describe("document-chunk projection", () => {
+  const snapshotUid = "hu:snapshot:927668e3413d62e4471f";
+  const snapshotHash = `sha256:${"3".repeat(64)}`;
+  const textVersionHash = `sha256:${"b".repeat(64)}`;
+  const seed = {
+    [`node:${snapshotUid}`]: { labels: ["SourceSnapshot"], updatedAt: null, props: { contentHash: snapshotHash } },
+    "node:hu:locator:6288e7588f9cac5b10fb": { labels: ["SourceLocator"], updatedAt: null, props: {} },
+  };
+  const intent = (chunkHash = snapshotHash, text = "berberine HbA1c") => ({
+    schemaVersion: "biotech-knowledge-intent.v2",
+    intentId: "chunk-projection-test",
+    pins: { schemaReleaseDigest: R, policyVersion: "bks-admission-policy/v1" },
+    context: { actor: { kind: "agent", id: "chunk-test" }, activityKind: "PROJECTION", run: { system: "projection", runId: "chunk-test-1" } },
+    basis: { creationOnly: { reason: "chunk projection test" } },
+    subjects: [
+      { ref: "snapshot", uid: snapshotUid, nodeType: "SourceSnapshot", mode: "resolved" },
+      { ref: "locator", uid: "hu:locator:6288e7588f9cac5b10fb", nodeType: "SourceLocator", mode: "resolved" },
+    ],
+    proposals: [
+      { proposalId: "chunk-0", kind: "projection.write", projection: { target: "document-chunk", snapshotRef: "snapshot", snapshotHash: chunkHash, textVersionHash, textBasis: "PDF_TEXT_LAYER", extractorVersion: "x/1", normalizationVersion: "NFC/v1", chunkerVersion: "newline-window-1200-codepoints/v1", chunkIndex: 14, startOffset: 100, endOffset: 100 + Array.from(text).length, text } },
+    ],
+  });
+  const chunker = { ...PRINCIPALS.projector, grants: ["projection.write", "projection.chunk.local"] };
+  it("mints the chunk identity (snapshot, textVersionHash, chunkerVersion, chunkIndex) and writes CHUNK_OF", () => {
+    const { plan } = offline(intent(), chunker, T0, seed);
+    const p = plan.proposals.find((x) => x.proposalId === "chunk-0")!;
+    expect(p.disposition, JSON.stringify(p.reasons)).toBe("admitted");
+    expect(plan.outcome).toBe("applicable");
+    expect(p.mints.chunk).toBe(`hu:chunk:${createHash("sha256").update(canonicalize([snapshotUid, textVersionHash, "newline-window-1200-codepoints/v1", 14])).digest("hex").slice(0, 24)}`);
+    expect(plan.effects.relationships.some((r) => r.type === "CHUNK_OF" && r.toUid === snapshotUid)).toBe(true);
+  });
+  it("requires projection.chunk.local, matching offsets and the snapshot's content hash", () => {
+    expect(offline(intent(), PRINCIPALS.projector, T0, seed).plan.proposals[0]!.reasons.join(" ")).toMatch(/projection\.chunk\.local/);
+    expect(offline(intent(`sha256:${"4".repeat(64)}`), chunker, T0, seed).plan.proposals[0]!.reasons.join(" ")).toMatch(/SNAPSHOT_HASH_MISMATCH/);
+    const bad = intent();
+    (bad.proposals[0]!.projection as { endOffset: number }).endOffset += 1;
+    expect(offline(bad, chunker, T0, seed).plan.proposals[0]!.reasons.join(" ")).toMatch(/code points/);
   });
 });
