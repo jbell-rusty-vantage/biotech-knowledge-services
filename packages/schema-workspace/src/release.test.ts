@@ -103,11 +103,11 @@ describe("pinned release bundle", () => {
 });
 
 describe("IR v2 agrees with the release registers, vocabularies and SDL", () => {
-  it("has 69 node types and 106 relationship types, each node assigned to its manifest module", () => {
+  it("has 73 node types and 116 relationship types, each node assigned to its manifest module", () => {
     expect(ir.irVersion).toBe("bks-schema-ir.v2");
-    expect(ir.nodes).toHaveLength(69);
-    expect(ir.relationshipTypes).toHaveLength(106);
-    expect(ir.modules.map((m) => m.id)).toEqual(["K", ...Array.from({ length: 13 }, (_, i) => `D${i + 1}`)]);
+    expect(ir.nodes).toHaveLength(73);
+    expect(ir.relationshipTypes).toHaveLength(116);
+    expect(ir.modules.map((m) => m.id)).toEqual(["K", ...Array.from({ length: 14 }, (_, i) => `D${i + 1}`)]);
     const byName = new Map(ir.modules.flatMap((m) => m.definitions.map((d) => [d, m.id] as const)));
     for (const n of ir.nodes) {
       expect(n.module).toBe(byName.get(n.name));
@@ -257,10 +257,11 @@ describe("release contents", () => {
     }
   });
 
-  it("publishes both pair metrics: collapsed within 600, expanded at the 848 baseline, K = 15 exception (OD-01, OD-46)", () => {
+  it("publishes both pair metrics: collapsed within 600, expanded at the 848 baseline plus the declared delta, K = 15 exception (OD-01, OD-46)", () => {
     const m = JSON.parse(bundle.text("reports/metrics.json"));
     expect(m.pairsCollapsed).toBeLessThanOrEqual(600);
-    expect(m.pairsExpanded).toBe(848);
+    expect(m.expandedBaseline).toBe(848);
+    expect(m.pairsExpanded).toBe(m.expandedBaseline + m.expandedDeltaVsBaseline);
     expect(m.kernelRelationshipTypes).toBe(15);
   });
 

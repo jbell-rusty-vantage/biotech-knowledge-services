@@ -42,7 +42,7 @@ validObservedAt, statedAsOf}`.
 - Unknown stays unknown: omit the field, use the release's explicit unknown member only where the source says nothing
   and the field is a required kind (recorded as not stated), or hold the proposal.
 
-<!-- generated from release biotech-schema-v2.2.0 (sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74) by WriteSchema; node and relationship tables re-checked equal to the v2.2.0 WriteSchema on 2026-10-25 (69 node types, 106 relationship types, identical executor ops); do not edit by hand -->
+<!-- generated from release biotech-schema-v2.2.0 (sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1) by WriteSchema; node and relationship tables re-checked equal to the v2.2.0 WriteSchema on 2026-10-25 (69 node types, 106 relationship types, identical executor ops); do not edit by hand -->
 
 ### Node types
 

@@ -352,7 +352,7 @@ describe("structured find", () => {
       expect(x.relClass).toBe("asserted");
       expect(x.module).toBe("D6");
     }
-    const upsert = findCards(ws, { kind: "node", executorOp: "node.upsert", property: "uid" });
+    const upsert = findCards(ws, { kind: "node", executorOp: "node.upsert", property: "uid", limit: 200 });
     expect(upsert.results.map((x) => x.id)).toContain("node:Product");
     for (const x of upsert.results) expect(x.properties).toContain("uid");
     expect(findCards(ws, { kind: "node", name: "Mention" }).total).toBe(0);
