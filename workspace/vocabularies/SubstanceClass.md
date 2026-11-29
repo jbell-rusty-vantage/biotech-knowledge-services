@@ -2,11 +2,11 @@
 id: "enum:SubstanceClass"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D1.graphql#L72-L81"]
 aliases: ["substance class"]
 capabilities: ["get"]
-cardDigest: "sha256:efe63f548351839a713aa0db7838941b2d069f80d88e396f44a6d5aea4f2e0cc"
+cardDigest: "sha256:514f00f88233874f884f87f9697259bd6c375025291292c6ac124990bbf93d47"
 ---
 # Enum SubstanceClass
 

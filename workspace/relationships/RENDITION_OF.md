@@ -2,11 +2,11 @@
 id: "rel:RENDITION_OF"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#RENDITION_OF","release:rules/temporal-rules.yaml#RENDITION_OF","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)","release:sdl/modules/D3.graphql#L831-L868 (Publication)"]
 aliases: ["rendition of","rel:HAS_MEDIA_VARIANT","rel:IN_RENDITION","HAS_MEDIA_VARIANT","IN_RENDITION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:aadab1d371fa15636ab233430d90293f88c511d0dbad805882631a9a62c3570c"
+cardDigest: "sha256:7f96a2b4a965019d2a9f1ca82f0057d4655860ac00de1fae801221b893150d9e"
 ---
 # Relationship RENDITION_OF
 

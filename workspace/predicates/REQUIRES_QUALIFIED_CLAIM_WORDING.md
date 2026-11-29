@@ -2,11 +2,11 @@
 id: "pred:REQUIRES_QUALIFIED_CLAIM_WORDING"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REQUIRES_QUALIFIED_CLAIM_WORDING"]
 aliases: ["requires qualified claim wording"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:8080de837d7abc6cff815b21f0062132f906a99d642414bf608616acee215bed"
+cardDigest: "sha256:5fd506621e97704b8ffd6e08a10b8c3dad17a747f197fcbb284b9fb901fe2a59"
 ---
 # Predicate REQUIRES_QUALIFIED_CLAIM_WORDING
 

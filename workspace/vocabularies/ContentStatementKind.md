@@ -2,11 +2,11 @@
 id: "enum:ContentStatementKind"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D1.graphql#L215-L222"]
 aliases: ["content statement kind"]
 capabilities: ["get"]
-cardDigest: "sha256:03c011a63968e29392c3b29749eef8c6e38c9ae5f12690e74514df559b2c73b5"
+cardDigest: "sha256:1e6fdb8228fbcef15377bc834afe41d08580209117eca985138111370472680f"
 ---
 # Enum ContentStatementKind
 

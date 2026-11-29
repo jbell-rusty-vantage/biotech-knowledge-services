@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_TRACKER_HIGH"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_TRACKER_HIGH"]
 aliases: ["offer price tracker high"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:45b852c2ce0f2f35d7d97807a7885673b6faeed3a5756670cef5c2e45d96f6d0"
+cardDigest: "sha256:d515fcf7c79ead78c0c09ead9b048ad1ed810f5780a910351e3cff0dd3144723"
 ---
 # Predicate OFFER_PRICE_TRACKER_HIGH
 

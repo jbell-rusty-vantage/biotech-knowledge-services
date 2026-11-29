@@ -2,11 +2,11 @@
 id: "pred:USED_COMPOSITION_DATABASE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#USED_COMPOSITION_DATABASE"]
 aliases: ["used composition database"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:767fe0fab0656651b73916fe2debbb70a43603be04d42aade3313bfb5dc511e0"
+cardDigest: "sha256:e18e5276386d9fbac6e97b54140ac28d1fa35a693f8e27d253e0b3c6e6ed9887"
 ---
 # Predicate USED_COMPOSITION_DATABASE
 

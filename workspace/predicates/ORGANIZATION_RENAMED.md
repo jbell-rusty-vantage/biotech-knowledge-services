@@ -2,11 +2,11 @@
 id: "pred:ORGANIZATION_RENAMED"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ORGANIZATION_RENAMED"]
 aliases: ["organization renamed"]
 capabilities: ["get"]
-cardDigest: "sha256:e548728f17f27e987f08591ddfca48f0cc751769460d3af01cb66c940b1f8d4a"
+cardDigest: "sha256:15254b3b31a676e0a1ac546ae4bdd8eb561c3da2d9cfc90ad1832cbb60939c06"
 ---
 # Predicate ORGANIZATION_RENAMED
 

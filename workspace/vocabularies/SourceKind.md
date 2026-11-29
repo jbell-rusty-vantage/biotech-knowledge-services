@@ -2,11 +2,11 @@
 id: "enum:SourceKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L404-L418"]
 aliases: ["source kind"]
 capabilities: ["get"]
-cardDigest: "sha256:8d0e8140a1fbb5c1cd584bd06e2b7cda644470c737d04f2942ce29ec11cdaa7b"
+cardDigest: "sha256:0fa0e179418d3fecfd01f3494e218e561baeef52d37f0539775ed6bc3898eaf9"
 ---
 # Enum SourceKind
 

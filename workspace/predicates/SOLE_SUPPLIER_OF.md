@@ -2,11 +2,11 @@
 id: "pred:SOLE_SUPPLIER_OF"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SOLE_SUPPLIER_OF"]
 aliases: ["sole supplier of"]
 capabilities: ["get"]
-cardDigest: "sha256:3225b6da455a64d690f5969dd8919de8ced4b16001de9deab8578513134678b8"
+cardDigest: "sha256:a09a3e636c1bca689b13a2c215298635e5462412fd18caa8c549f88e69a0f315"
 ---
 # Predicate SOLE_SUPPLIER_OF
 

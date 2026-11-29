@@ -2,11 +2,11 @@
 id: "rel:HAS_SUBJECT"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_SUBJECT","release:rules/temporal-rules.yaml#HAS_SUBJECT","release:sdl/modules/kernel.graphql#L708-L803 (Assertion)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_SUBJECT","release:rules/temporal-rules.yaml#HAS_SUBJECT","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)"]
 aliases: ["has subject"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:4dabdbe192c2d7809d05ce80ac97b181cac785d680af0e97e9f65801ad219e19"
+cardDigest: "sha256:c79649ece81a210a0dd8754ad0aea9ebfd4812bc8fee9f8d3d4b3041307ef039"
 ---
 # Relationship HAS_SUBJECT
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:4dabdbe192c2d7809d05ce80ac97b181cac785d680af0e97e9f65801ad21
 | cardinality | exactly_one per Assertion (the most specific record the source speaks about, R-18) |
 | temporal | **recorded-only** |
 | projection gate | (none) |
-| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (56 members, kernel-traversal) |
+| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (60 members, kernel-traversal) |
 | registered | yes (relationship register) |
 | required indexes | (none) |
 | write with | planner-emitted (kernel plumbing) — emitted by the planner as part of other proposals |
@@ -33,13 +33,13 @@ cardDigest: "sha256:4dabdbe192c2d7809d05ce80ac97b181cac785d680af0e97e9f65801ad21
 - Fields in the stored direction (OUT): `Assertion.subject (OUT)`
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): (none)
 
-## Endpoints (1 declared, 56 concrete pairs)
+## Endpoints (1 declared, 60 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:HAS_SUBJECT --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [Assertion](../nodes/Assertion.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [Assertion](../nodes/Assertion.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 
 ## Authorization and evidence
 
@@ -92,4 +92,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_SUBJECT`
 - `release:rules/temporal-rules.yaml#HAS_SUBJECT`
-- `release:sdl/modules/kernel.graphql#L708-L803 (Assertion)`
+- `release:sdl/modules/kernel.graphql#L710-L805 (Assertion)`

@@ -2,11 +2,11 @@
 id: "node:ProtocolStep"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L398-L473","release:registers/node-register.yaml#ProtocolStep","release:workspace-inputs/identity-rules.yaml#ProtocolStep"]
 aliases: ["protocol step","protocol-step","protocolstep","node:MeasurementPlan","node:ProtocolAdjustmentRule","MeasurementPlan","ProtocolAdjustmentRule"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:ac7bbfc0d370c37f04dc1e0ee05c821fa6cfdb1ed24e468cda610c0bb0107294"
+cardDigest: "sha256:e40af89b3e528231807afbd472bc8b0c09cbacdf209e23c49391baf07f1a81bc"
 ---
 # ProtocolStep
 
@@ -102,7 +102,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 | --- | --- | --- | --- | --- | --- | --- |
 | [HAS_IDENTIFIER](../relationships/HAS_IDENTIFIER.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Identifier](Identifier.md) | asserted | episode | [IdentifierLinkProperties](../edge-properties/IdentifierLinkProperties.md) | Identifier.identifies (IN) | `identifier.attach` |
 | [STATES_CONSTRAINT](../relationships/STATES_CONSTRAINT.md) | [UseConstraint](UseConstraint.md) | derived | recorded-only (derivedAt) | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | ProtocolStep.statesConstraints (OUT) | read-only |
-| [STEP_USES](../relationships/STEP_USES.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
+| [STEP_USES](../relationships/STEP_USES.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 
 ## Incoming relationships (10)

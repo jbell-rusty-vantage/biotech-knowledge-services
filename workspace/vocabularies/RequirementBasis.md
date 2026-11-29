@@ -2,11 +2,11 @@
 id: "enum:RequirementBasis"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L101-L105"]
 aliases: ["requirement basis"]
 capabilities: ["get"]
-cardDigest: "sha256:1f41bb74226567be7b250782bd5f1fa66793797b83dcf57345aca43adab1c46d"
+cardDigest: "sha256:2b02dcefd3e2aa750563293005403f23efba0465e85bef24b77ed0098ca0b916"
 ---
 # Enum RequirementBasis
 

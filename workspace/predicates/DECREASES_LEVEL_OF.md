@@ -2,11 +2,11 @@
 id: "pred:DECREASES_LEVEL_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECREASES_LEVEL_OF"]
 aliases: ["decreases level of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c45e17b51397403cd66d954ff448fc65c8aa7ca38ed20532deab5add835d07f3"
+cardDigest: "sha256:6c9b56674732efd343b206d02844629506f9b29968addad64a694e9e905fe10a"
 ---
 # Predicate DECREASES_LEVEL_OF
 

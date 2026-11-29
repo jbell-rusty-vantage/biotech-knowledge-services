@@ -2,11 +2,11 @@
 id: "rel:OBSERVED_IN_CONTEXT"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#OBSERVED_IN_CONTEXT","release:rules/temporal-rules.yaml#OBSERVED_IN_CONTEXT","release:sdl/modules/D2.graphql#L343-L396 (MechanismEvidenceContext)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#OBSERVED_IN_CONTEXT","release:rules/temporal-rules.yaml#OBSERVED_IN_CONTEXT","release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)"]
 aliases: ["observed in context"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:26d304a66fb99284cd1639ed6a9101a7b807d72d8ef151c04bc89fbe3348f2f0"
+cardDigest: "sha256:60bd376036d4f50486221d319b4d4ebcf6edd9dd2a7ab879d008f48270168ea0"
 ---
 # Relationship OBSERVED_IN_CONTEXT
 
@@ -73,4 +73,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#OBSERVED_IN_CONTEXT`
 - `release:rules/temporal-rules.yaml#OBSERVED_IN_CONTEXT`
-- `release:sdl/modules/D2.graphql#L343-L396 (MechanismEvidenceContext)`
+- `release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)`

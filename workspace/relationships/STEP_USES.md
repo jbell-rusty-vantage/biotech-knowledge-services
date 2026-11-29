@@ -2,11 +2,11 @@
 id: "rel:STEP_USES"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#STEP_USES","release:rules/temporal-rules.yaml#STEP_USES","release:sdl/modules/D5.graphql#L398-L473 (ProtocolStep)"]
 aliases: ["step uses","rel:EMPLOYS","rel:USES","EMPLOYS","USES"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:2b338b1772b7ad60a8541b2f9cd0af1876fbe98f8c6e9d5f1777d9341c44f213"
+cardDigest: "sha256:6ffa2132660f6207ca4ec0977493d9db3e5ef4059717f2854cbd94472b9f137d"
 ---
 # Relationship STEP_USES
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:2b338b1772b7ad60a8541b2f9cd0af1876fbe98f8c6e9d5f1777d9341c44
 | cardinality | zero_or_more per step (one primary means; alternatives are sibling steps sharing alternativeGroup; informational OTHER and CONSULT steps may have none, as fixtures sleep-toolkit-unstructured s09/s12 and pregnancy-magnesium-upper-limit preg-01 show) |
 | temporal | **recorded-only** |
 | projection gate | (none) |
-| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (56 members, registered-exception) |
+| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (60 members, registered-exception) |
 | registered | yes (relationship register) |
 | required indexes | `rel_STEP_USES_writer` |
 | write with | `edge.structural` |
@@ -33,13 +33,13 @@ cardDigest: "sha256:2b338b1772b7ad60a8541b2f9cd0af1876fbe98f8c6e9d5f1777d9341c44
 - Fields in the stored direction (OUT): `ProtocolStep.uses (OUT)`
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): (none)
 
-## Endpoints (1 declared, 56 concrete pairs)
+## Endpoints (1 declared, 60 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:STEP_USES --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [ProtocolStep](../nodes/ProtocolStep.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [ProtocolStep](../nodes/ProtocolStep.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 
 ## Authorization and evidence
 

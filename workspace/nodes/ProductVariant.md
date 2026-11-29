@@ -2,11 +2,11 @@
 id: "node:ProductVariant"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L307-L328","release:registers/node-register.yaml#ProductVariant","release:workspace-inputs/identity-rules.yaml#ProductVariant"]
 aliases: ["product variant","product-variant","productvariant"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:f61a7b39a97c3e02284bb42763d2b31af6bdfb5b7b804dbefb317555192ea857"
+cardDigest: "sha256:fa30f4376bf08970c6e9bb51f3154f81b8a527078e18bd1d819539cfa93046d4"
 ---
 # ProductVariant
 

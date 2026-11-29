@@ -1,8 +1,8 @@
 # INDEX — every node type and relationship type
 
-One line each. Node: **Type** · uid token · module · summary. Relationship: **TYPE** · class · temporal · endpoints. Release biotech-schema-v2.2.0.
+One line each. Node: **Type** · uid token · module · summary. Relationship: **TYPE** · class · temporal · endpoints. Release biotech-schema-v2.3.0.
 
-## Modules (14)
+## Modules (15)
 
 | module | title | owner | nodes |
 | --- | --- | --- | --- |
@@ -20,8 +20,9 @@ One line each. Node: **Type** · uid token · module · summary. Relationship: *
 | [D11](modules/D11.md) | bio-medical tooling action space | D11 | 1 |
 | [D12](modules/D12.md) | food and nutrition | D12 | 3 |
 | [D13](modules/D13.md) | frontiers, breakthroughs and events | D13 | 2 |
+| [D14](modules/D14.md) | computational biology: models, data assets and evaluations | D14 | 4 |
 
-## Node types (69)
+## Node types (73)
 
 ### Kernel, identity, time and provenance (`dom:kernel-and-provenance`, 11)
 
@@ -125,7 +126,14 @@ One line each. Node: **Type** · uid token · module · summary. Relationship: *
 - **[Event](nodes/Event.md)** · `hu:event:` · D13 · Purpose: one dated public occurrence in biotech that investors, researchers and agents order into timelines and chains: a trial start, a readout, a regulatory…
 - **[Frontier](nodes/Frontier.md)** · `hu:frontier:` · D13 · Purpose: one curated research or therapeutic frontier — a field-level goal the community and investors track and that is not yet reliably achieved in humans ("…
 
-## Relationship types (106)
+### Computational biology, AI models and evaluations (`dom:computational-biology`, 4)
+
+- **[BenchmarkVersion](nodes/BenchmarkVersion.md)** · `hu:benchmark-version:` · D14 · Purpose: one edition of an evaluation with its split and metric definitions: PoseBusters v2, Runs N' Poses, ProteinGym substitutions, the CASP16 ligand categor…
+- **[DataAssetVersion](nodes/DataAssetVersion.md)** · `hu:data-asset-version:` · D14 · Purpose: one release or dated snapshot of a dataset or database used as a model input or benchmark source: OpenGenome2, Tahoe-100M, a PDB snapshot, OpenProtein…
+- **[EvaluationResult](nodes/EvaluationResult.md)** · `hu:evaluation-result:` · D14 · Purpose: one reported score of one ModelVersion on one BenchmarkVersion under one metric and subset.
+- **[ModelVersion](nodes/ModelVersion.md)** · `hu:model-version:` · D14 · Purpose: one fixed realization of a computational model used in biology or drug discovery: a released checkpoint (Boltz-2, Evo 2 40B), a reimplementation (Open…
+
+## Relationship types (116)
 
 ### Kernel, identity, time and provenance (15)
 
@@ -266,13 +274,26 @@ One line each. Node: **Type** · uid token · module · summary. Relationship: *
 - **[ON_FRONTIER](relationships/ON_FRONTIER.md)** · asserted · recorded-only · Event|Study → Frontier
 - **[RESPONDS_TO](relationships/RESPONDS_TO.md)** · asserted · recorded-only · Event → Event
 
+### Computational biology, AI models and evaluations (10)
+
+- **[BUILT_ON_MODEL](relationships/BUILT_ON_MODEL.md)** · asserted · episode · ModelVersion → ModelVersion
+- **[DATA_PROVIDED_BY](relationships/DATA_PROVIDED_BY.md)** · asserted · recorded-only · DataAssetVersion → Organization
+- **[DERIVED_FROM_MODEL](relationships/DERIVED_FROM_MODEL.md)** · asserted · recorded-only · ModelVersion → ModelVersion
+- **[DESIGNED_WITH_MODEL](relationships/DESIGNED_WITH_MODEL.md)** · asserted · recorded-only · ChemicalSubstance|MolecularEntity|Intervention → ModelVersion
+- **[DEVELOPED_BY](relationships/DEVELOPED_BY.md)** · asserted · recorded-only · ModelVersion → Organization|Person
+- **[EVALUATES_ON](relationships/EVALUATES_ON.md)** · structural · recorded-only · BenchmarkVersion → DataAssetVersion
+- **[MODEL_DISTRIBUTED_BY](relationships/MODEL_DISTRIBUTED_BY.md)** · asserted · episode · ModelVersion → Organization
+- **[RESULT_OF_MODEL](relationships/RESULT_OF_MODEL.md)** · asserted · recorded-only · EvaluationResult → ModelVersion
+- **[RESULT_ON_BENCHMARK](relationships/RESULT_ON_BENCHMARK.md)** · asserted · recorded-only · EvaluationResult → BenchmarkVersion
+- **[TRAINED_ON](relationships/TRAINED_ON.md)** · asserted · recorded-only · ModelVersion → DataAssetVersion
+
 ## Predicates
 
-374 entries by route: alias 39, assertion-only 98, computation 4, field 14, literal 120, retired 34, typed-edge 65. One card each in `predicates/`; filter with `bks-schema find --kind predicate`.
+395 entries by route: alias 39, assertion-only 101, computation 4, field 14, literal 129, retired 34, typed-edge 74. One card each in `predicates/`; filter with `bks-schema find --kind predicate`.
 
 ## Assessments
 
-[APPLICABILITY](assessments/APPLICABILITY.md), [BREAKTHROUGH_JUDGMENT](assessments/BREAKTHROUGH_JUDGMENT.md), [COMPARABILITY](assessments/COMPARABILITY.md), [CONFLICT_RELEVANCE](assessments/CONFLICT_RELEVANCE.md), [EQUIVALENCE](assessments/EQUIVALENCE.md), [EVENT_IMPACT](assessments/EVENT_IMPACT.md), [EVIDENCE_SYNTHESIS](assessments/EVIDENCE_SYNTHESIS.md), [INSIGHT](assessments/INSIGHT.md), [OTHER](assessments/OTHER.md), [QUALITY](assessments/QUALITY.md), [RESOLUTION](assessments/RESOLUTION.md), [RETELLING_FIDELITY](assessments/RETELLING_FIDELITY.md), [SAFETY_SIGNAL](assessments/SAFETY_SIGNAL.md), [SOURCE_AUTHORITY](assessments/SOURCE_AUTHORITY.md), [VETTING](assessments/VETTING.md)
+[AI_CONTRIBUTION](assessments/AI_CONTRIBUTION.md), [APPLICABILITY](assessments/APPLICABILITY.md), [BREAKTHROUGH_JUDGMENT](assessments/BREAKTHROUGH_JUDGMENT.md), [COMPARABILITY](assessments/COMPARABILITY.md), [CONFLICT_RELEVANCE](assessments/CONFLICT_RELEVANCE.md), [EQUIVALENCE](assessments/EQUIVALENCE.md), [EVENT_IMPACT](assessments/EVENT_IMPACT.md), [EVIDENCE_SYNTHESIS](assessments/EVIDENCE_SYNTHESIS.md), [INSIGHT](assessments/INSIGHT.md), [OTHER](assessments/OTHER.md), [QUALITY](assessments/QUALITY.md), [RESOLUTION](assessments/RESOLUTION.md), [RETELLING_FIDELITY](assessments/RETELLING_FIDELITY.md), [SAFETY_SIGNAL](assessments/SAFETY_SIGNAL.md), [SOURCE_AUTHORITY](assessments/SOURCE_AUTHORITY.md), [VETTING](assessments/VETTING.md)
 
 ## Rules, patterns, migrations
 

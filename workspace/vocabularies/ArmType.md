@@ -2,11 +2,11 @@
 id: "enum:ArmType"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L138-L145"]
 aliases: ["arm type"]
 capabilities: ["get"]
-cardDigest: "sha256:2ff5525efc6ba275fd7656ceb945c1feaa572b2853c1874a7dea58e9c4587005"
+cardDigest: "sha256:9f0fcdf2ca7147579995971be408fa3e623a357ef004663817b85bfa583b5d35"
 ---
 # Enum ArmType
 

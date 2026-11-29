@@ -2,11 +2,11 @@
 id: "rel:HAS_VARIANT"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_VARIANT","release:rules/temporal-rules.yaml#HAS_VARIANT","release:sdl/modules/D6.graphql#L272-L297 (Product)"]
 aliases: ["has variant"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:9787caccf677b4351bd0b0fdbaeeb4f29f69e8aa9583be84522054b834ebffbb"
+cardDigest: "sha256:70923f90f3d1661610c7e84839cc00493aeecd30ae1baaa5d75463174a2b5363"
 ---
 # Relationship HAS_VARIANT
 

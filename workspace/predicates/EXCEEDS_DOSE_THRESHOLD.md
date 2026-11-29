@@ -2,11 +2,11 @@
 id: "pred:EXCEEDS_DOSE_THRESHOLD"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#EXCEEDS_DOSE_THRESHOLD"]
 aliases: ["exceeds dose threshold"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:50058305d05a0bffe4257856a9f14735ea28cfa5262c3f3a83c6485299e4a718"
+cardDigest: "sha256:44f3d2a05b4f47d2d13d46185bce08e87bd575b5523c0cd3325f6e81f1e5b9a3"
 ---
 # Predicate EXCEEDS_DOSE_THRESHOLD
 

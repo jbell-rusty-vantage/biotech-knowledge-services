@@ -2,11 +2,11 @@
 id: "rel:HAS_ARM"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_ARM","release:rules/temporal-rules.yaml#HAS_ARM","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
 aliases: ["has arm","rel:LEGACY_EVALUATES","LEGACY_EVALUATES"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:6b63c3b6d4cbf65b5ac52d507148671bd7c197741b11ab64e0cb26290dd23b1d"
+cardDigest: "sha256:0537cdab95e6b3b6878ead5f449d54634d74269e1389edf10514b6c3bbfc83d7"
 ---
 # Relationship HAS_ARM
 

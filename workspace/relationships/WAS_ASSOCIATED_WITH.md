@@ -2,11 +2,11 @@
 id: "rel:WAS_ASSOCIATED_WITH"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#WAS_ASSOCIATED_WITH","release:rules/temporal-rules.yaml#WAS_ASSOCIATED_WITH","release:sdl/modules/kernel.graphql#L1145-L1215 (Activity)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#WAS_ASSOCIATED_WITH","release:rules/temporal-rules.yaml#WAS_ASSOCIATED_WITH","release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)"]
 aliases: ["was associated with","rel:ASSESSED_BY","ASSESSED_BY"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:a6c7687adde4a645107c998b3fb781393e0ef6212f12bbedf21ded07cd9ef701"
+cardDigest: "sha256:6ccc3a289af6e218ccb8807fec02f0df6121d18d6057fbc3d2f0cb9cd60700a2"
 ---
 # Relationship WAS_ASSOCIATED_WITH
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#WAS_ASSOCIATED_WITH`
 - `release:rules/temporal-rules.yaml#WAS_ASSOCIATED_WITH`
-- `release:sdl/modules/kernel.graphql#L1145-L1215 (Activity)`
+- `release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)`

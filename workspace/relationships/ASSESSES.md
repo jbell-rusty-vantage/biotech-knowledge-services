@@ -2,11 +2,11 @@
 id: "rel:ASSESSES"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#ASSESSES","release:rules/temporal-rules.yaml#ASSESSES","release:sdl/modules/kernel.graphql#L1145-L1215 (Activity)","release:sdl/modules/kernel.graphql#L815-L865 (Adjudication)","release:sdl/modules/kernel.graphql#L708-L803 (Assertion)","release:sdl/modules/kernel.graphql#L953-L1030 (Assessment)","release:sdl/modules/kernel.graphql#L885-L933 (Claim)","release:sdl/modules/kernel.graphql#L1048-L1124 (Report)","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#ASSESSES","release:rules/temporal-rules.yaml#ASSESSES","release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)","release:sdl/modules/kernel.graphql#L817-L867 (Adjudication)","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)","release:sdl/modules/kernel.graphql#L887-L935 (Claim)","release:sdl/modules/kernel.graphql#L1050-L1126 (Report)","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
 aliases: ["assesses","rel:ABOUT","rel:ASSESSES_EVENT","rel:ASSESSES_SOURCE_AUTHORITY","rel:COMPARES_IDENTITIES","rel:EVALUATES","rel:PROPOSES_MATCH","ABOUT","ASSESSES_EVENT","ASSESSES_SOURCE_AUTHORITY","COMPARES_IDENTITIES","EVALUATES","PROPOSES_MATCH"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:1a4a4fbec9e760e776b39838d965aa518eb5f4437046cd688654f1d3187a9caf"
+cardDigest: "sha256:7d9b4c4226efabf3a01204a213b18321bee2acb3693532ee7d8ee793280edddd"
 ---
 # Relationship ASSESSES
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:1a4a4fbec9e760e776b39838d965aa518eb5f4437046cd688654f1d3187a
 | cardinality | Adjudication one_or_more Assertions; Assessment and Report one_or_more; Activity zero_or_more (EVIDENCE_MISSION exactly one Claim) | ROW → exactly_one (its option); SECTION → one_or_more (what the section is about, including target or population context) |
 | temporal | **recorded-only** |
 | projection gate | (none) |
-| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (57 members, kernel-traversal) |
+| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (61 members, kernel-traversal) |
 | registered | yes (relationship register) |
 | required indexes | (none) |
 | write with | planner-emitted (kernel plumbing) — emitted by the planner as part of other proposals |
@@ -33,17 +33,17 @@ cardDigest: "sha256:1a4a4fbec9e760e776b39838d965aa518eb5f4437046cd688654f1d3187a
 - Fields in the stored direction (OUT): `Activity.about (OUT)`, `Adjudication.evaluates (OUT)`, `Assessment.about (OUT)`, `Report.about (OUT)`, `ReportItem.about (OUT)`
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): `Assertion.adjudications (IN)`, `Claim.assessments (IN)`, `Claim.reports (IN)`
 
-## Endpoints (5 declared, 225 concrete pairs)
+## Endpoints (5 declared, 241 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:ASSESSES --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [Activity](../nodes/Activity.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [Activity](../nodes/Activity.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 | [Adjudication](../nodes/Adjudication.md) | [Assertion](../nodes/Assertion.md) | 1 |
-| [Assessment](../nodes/Assessment.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
-| [Report](../nodes/Report.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
-| [ReportItem](../nodes/ReportItem.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [Assessment](../nodes/Assessment.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
+| [Report](../nodes/Report.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
+| [ReportItem](../nodes/ReportItem.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 
 ## Authorization and evidence
 
@@ -104,10 +104,10 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#ASSESSES`
 - `release:rules/temporal-rules.yaml#ASSESSES`
-- `release:sdl/modules/kernel.graphql#L1145-L1215 (Activity)`
-- `release:sdl/modules/kernel.graphql#L815-L865 (Adjudication)`
-- `release:sdl/modules/kernel.graphql#L708-L803 (Assertion)`
-- `release:sdl/modules/kernel.graphql#L953-L1030 (Assessment)`
-- `release:sdl/modules/kernel.graphql#L885-L933 (Claim)`
-- `release:sdl/modules/kernel.graphql#L1048-L1124 (Report)`
+- `release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)`
+- `release:sdl/modules/kernel.graphql#L817-L867 (Adjudication)`
+- `release:sdl/modules/kernel.graphql#L710-L805 (Assertion)`
+- `release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)`
+- `release:sdl/modules/kernel.graphql#L887-L935 (Claim)`
+- `release:sdl/modules/kernel.graphql#L1050-L1126 (Report)`
 - `release:sdl/modules/D10.graphql#L187-L247 (ReportItem)`

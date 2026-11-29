@@ -14,7 +14,7 @@
 - [targets](release/targets.md)
 - [verdict-lattice](release/verdict-lattice.md)
 
-## Enums (195)
+## Enums (205)
 
 - [ActivityKind](ActivityKind.md) (7) — Kind of process (00-DIRECTIVE section 4); finer steps go in Activity.operationKind.
 - [AdjudicationDecision](AdjudicationDecision.md) (3) — verification.v1 adjudication decision (human review of a held result).
@@ -34,15 +34,18 @@
 - [AnalysisKind](AnalysisKind.md) (6) — Confirmatory status of an analysis as the stating source declares it.
 - [AnalysisSetKind](AnalysisSetKind.md) (7) — INTENTION_TO_TREAT, MODIFIED_INTENTION_TO_TREAT, PER_PROTOCOL, SAFETY_SET, COMPLETERS, OTHER
 - [AppearanceRole](AppearanceRole.md) (9) — Role of a person in a media work (APPEARS_IN).
+- [ArchitectureFamily](ArchitectureFamily.md) (10) — Coarse architecture family; the exact description is architectureText.
 - [ArmType](ArmType.md) (6) — Arm type as the stating source labels it.
 - [AssertionKind](AssertionKind.md) (5) — verification.v1 AssertionKindSchema minus report_assertion (report assertions live in the sealed report ledger, not the graph).
 - [AssertionStatus](AssertionStatus.md) (7) — Capture-fidelity status of an Assertion (is it an accurate record of what the asserter said at the span); never truth.
-- [AssessmentKind](AssessmentKind.md) (15) — Kind of Assessment.
+- [AssessmentKind](AssessmentKind.md) (16) — Kind of Assessment.
 - [AssessmentStatus](AssessmentStatus.md) (4) — Workflow state of an Assessment or Report record; not a verdict.
 - [AssociationKind](AssociationKind.md) (5) — Kind of materialized association (PLAN 6.1, directive 3.6).
 - [AwardInstrument](AwardInstrument.md) (10) — Funding instrument of an Award (ARPA-H programmes are contracts, NIH projects are grants, a company 'grant' to a lab may be a sponsored res…
 - [BasisKind](BasisKind.md) (12) — Epistemic basis of a proposition; CALCULATED needs derivationRule and DERIVED_FROM inputs.
+- [BenchmarkKind](BenchmarkKind.md) (4) — Kind of benchmark edition.
 - [BiomarkerKind](BiomarkerKind.md) (9) — What kind of biological referent a Biomarker is.
+- [BioModality](BioModality.md) (15) — Data modality of a model input or output or a data asset.
 - [BotanicalPreparationType](BotanicalPreparationType.md) (9) — Preparation type of a botanical material (Ph.
 - [BrandKind](BrandKind.md) (5) — What a brand is presented on.
 - [CadenceUnit](CadenceUnit.md) (5) — Period unit for occurrence ranges ('3-4 nights per week' = 3..4 per WEEK).
@@ -69,6 +72,8 @@
 - [CriterionBasis](CriterionBasis.md) (5) — Who set the criterion (pinned CriterionBasis kept).
 - [CriterionDirection](CriterionDirection.md) (4) — How a criterion's value orders options.
 - [CriterionKind](CriterionKind.md) (4) — Role of a DecisionCriterion in a ranking method (directive 3.5).
+- [DataAccessMode](DataAccessMode.md) (6) — Access mode of a data asset (latest observed).
+- [DataAssetKind](DataAssetKind.md) (9) — Kind of data asset.
 - [DeviceKind](DeviceKind.md) (10) — Kind of device or instrument MODEL (absorbs pinned ToolOrInstrument).
 - [DiagnosticResultKind](DiagnosticResultKind.md) (3) — Pinned DiagnosticResultKind: is a value measured, calculated from other values, or inferred by a model (DNAm surrogates, PPG-derived estima…
 - [DietaryPatternKind](DietaryPatternKind.md) (4) — What a dietary pattern constrains.
@@ -81,8 +86,8 @@
 - [EnrollmentCountType](EnrollmentCountType.md) (2) — ACTUAL, ESTIMATED
 - [EstimateDirection](EstimateDirection.md) (5) — Direction of the reported point estimate relative to the comparator arm (BETWEEN_ARM) or to baseline (WITHIN_ARM_CHANGE): ratios against 1,…
 - [EstimateQualifier](EstimateQualifier.md) (4) — AS_REPORTED, APPROXIMATE, READ_FROM_FIGURE, CALCULATED_BY_BELLLABS
-- [EventKind](EventKind.md) (26) — Kind of event (vocab-frontiers.yaml section 5).
-- [EventRole](EventRole.md) (14) — Role of an organization or person in an event (INVOLVES).
+- [EventKind](EventKind.md) (28) — Kind of event (vocab-frontiers.yaml section 5).
+- [EventRole](EventRole.md) (19) — Role of an organization or person in an event (INVOLVES).
 - [EventStatus](EventStatus.md) (4) — Materialized lifecycle of an Event from its time Assertions (never truth, never a judgment).
 - [EvidenceAuthority](EvidenceAuthority.md) (6) — verification.v1 SourceAuthorityVector.authority, per evidence edge (is this source fit for this kind of claim).
 - [EvidenceFacet](EvidenceFacet.md) (5) — verification.v1 VerificationMetricObservation evidence binding facet (which part of a metric the span evidences).
@@ -122,14 +127,17 @@
 - [MetricDefinitionSource](MetricDefinitionSource.md) (4) — Who defines the Metric: a terminology (LOINC), a vendor, a publication, or BellLabs (when no standard code exists).
 - [MetricKind](MetricKind.md) (5) — What a Metric defines: a terminology measurand, an algorithm output, a device estimate, a calculated quantity or a model feature.
 - [MetricScale](MetricScale.md) (4) — LOINC scale.
+- [ModelArtifactKind](ModelArtifactKind.md) (5) — What kind of artifact a ModelVersion is.
+- [ModelField](ModelField.md) (11) — Fields a source was checked for and does not report (PR-05) on ModelVersion and DataAssetVersion.
 - [ModelOrganism](ModelOrganism.md) (12) — Organism class of an evidence context or molecular entity (replaces the pinned Species node; exact taxon in ncbiTaxonId).
-- [MolecularEntityKind](MolecularEntityKind.md) (5) — Kind of molecular entity.
+- [ModelTask](ModelTask.md) (17) — Task a model performs (many-valued).
+- [MolecularEntityKind](MolecularEntityKind.md) (6) — Kind of molecular entity.
 - [NutrientKind](NutrientKind.md) (6) — Nutrient family (NUTRIENT constituents only).
 - [OptionDisposition](OptionDisposition.md) (5) — Outcome of one option row in a published comparison (CQ-RC-01, CQ-RC-06).
 - [OrderChannel](OrderChannel.md) (4) — How a test is ordered.
 - [OrganismGroup](OrganismGroup.md) (6) — Coarse organism group of a Taxon (filters botanical vs microbial vs animal-source materials).
 - [OrganizationEntityKind](OrganizationEntityKind.md) (5) — What kind of organizational record this is.
-- [OrganizationKind](OrganizationKind.md) (15) — Coarse, filterable kind of organization (trimmed from the pinned 37-value OrganizationType).
+- [OrganizationKind](OrganizationKind.md) (17) — Coarse, filterable kind of organization (trimmed from the pinned 37-value OrganizationType).
 - [OrganizationStatus](OrganizationStatus.md) (5) — Registry or self-declared status of an organization record; the dated history is in Assertions (predicate ORGANIZATION_STATUS).
 - [OrgRoleKind](OrgRoleKind.md) (12) — Normalized role kind on HOLDS_ROLE (source codes such as Sinclair's F/A/B, SEC 'Director' / 'Executive Officer' / 'Promoter', ICMJE items m…
 - [OutcomeKind](OutcomeKind.md) (6) — Kind of Outcome concept (study-independent endpoint concept; study-specific measures are D3 OutcomeDefinitions).
@@ -188,6 +196,7 @@
 - [SpecimenKind](SpecimenKind.md) (14) — Specimen type (absorbs pinned Specimen; ontology ids ride beside it in specimenOntologyIds).
 - [SpecPeriod](SpecPeriod.md) (4) — Period a criterion applies to: release limit, shelf-life limit, both.
 - [SpeechAct](SpeechAct.md) (7) — What the asserter does with the proposition.
+- [SplitKind](SplitKind.md) (8) — How a benchmark edition splits evaluation data from training data.
 - [StakeBand](StakeBand.md) (7) — Statutory band or disclosure threshold when the source gives no number (UK PSC bands; SEC 5 % table and 10 % owner thresholds).
 - [StakeKind](StakeKind.md) (6) — Kind of holding on HOLDS_STAKE.
 - [StatisticalConclusion](StatisticalConclusion.md) (4) — Statistical conclusion as stated by the source (never recomputed into this field); carries no favorable / unfavorable judgment (directive 3…
@@ -210,4 +219,5 @@
 - [VersionPopulatingMode](VersionPopulatingMode.md) (2) — How a RegistrationVersion entered the graph: captured by BellLabs (its own snapshot) or reconstructed from a dated history statement inside…
 - [ViabilityState](ViabilityState.md) (4) — Viability of a microbial preparation as stated.
 - [ViolationCategory](ViolationCategory.md) (13) — Violation category cited by an enforcement record (warning letter, recall, import alert).
+- [WeightsAccess](WeightsAccess.md) (7) — How the weights of a ModelVersion can be obtained (latest observed; history is TERMS_STATED).
 - [WorkKind](WorkKind.md) (13) — Kind of media work.

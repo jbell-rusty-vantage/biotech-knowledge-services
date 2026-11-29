@@ -2,11 +2,11 @@
 id: "pred:HAS_AUTHORIZED_DOSE_RANGE"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_AUTHORIZED_DOSE_RANGE"]
 aliases: ["has authorized dose range"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:ca921a83e2baeb1f89b669157f5e5e9278398d3dc4b74059e120c25f61c6e59e"
+cardDigest: "sha256:924a4d67dca8ebed8c327e780dc1785b2c2009b9651e9198967d97e6073f12a6"
 ---
 # Predicate HAS_AUTHORIZED_DOSE_RANGE
 

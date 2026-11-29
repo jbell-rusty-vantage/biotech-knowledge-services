@@ -2,11 +2,11 @@
 id: "pred:NO_EFFECT_ON_TARGET"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#NO_EFFECT_ON_TARGET"]
 aliases: ["no effect on target"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:046109ca9b6c651e5e409bf49c46a62d6811b509a137630f3cd5145420bb688a"
+cardDigest: "sha256:e1f70fd5b29f27c2dd2a993db375b0417bb695342412848844e5536b5fb6c96d"
 ---
 # Predicate NO_EFFECT_ON_TARGET
 

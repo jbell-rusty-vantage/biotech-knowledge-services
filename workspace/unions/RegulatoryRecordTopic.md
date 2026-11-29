@@ -2,11 +2,11 @@
 id: "union:RegulatoryRecordTopic"
 kind: "union"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L336-L336"]
 aliases: ["regulatory record topic"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:6d61d71ed889d4044b21476efe50932e53721e79c7a85efa96b17c402a38dbdb"
+cardDigest: "sha256:32f4f8d63069e7bcf7980312628d8e72a6ac94bdb6ce5da491273a8d43431d26"
 ---
 # Union RegulatoryRecordTopic
 

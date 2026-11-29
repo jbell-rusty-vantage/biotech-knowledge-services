@@ -2,11 +2,11 @@
 id: "mod:K"
 kind: "module"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql","release:sdl/assembled.manifest.json"]
 aliases: ["k","frag:k","kernel: evidence, identity, time, lineage","frag:W00","frag:W10","frag:W19","frag:W20","frag:W21","frag:W23"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:f71407aaa20ceed2d8c3d30836a1d50ce641b58aeb201dccb4ef3acc85f8ed3e"
+cardDigest: "sha256:0b6b77f70d74863c7019db684db8c6b93fd49409bc935e53f1de63c66bb98516"
 ---
 # Module K: kernel: evidence, identity, time, lineage
 
@@ -15,7 +15,7 @@ cardDigest: "sha256:f71407aaa20ceed2d8c3d30836a1d50ce641b58aeb201dccb4ef3acc85f8
 | id | `mod:K` (v1 id `frag:K`) |
 | owner | kernel |
 | domain | [Kernel, identity, time and provenance](../domains/kernel-and-provenance.md) |
-| source | `release:sdl/modules/kernel.graphql` (sha256 `12f13a6d3b4cfee4…`), assembled lines 5–1285 |
+| source | `release:sdl/modules/kernel.graphql` (sha256 `74e6a82b908bdd6d…`), assembled lines 5–1287 |
 | definitions | 53 |
 | questions | 35 (23 supported, 12 held, 0 unsupported) — [question set](../patterns/questions/K.md) |
 

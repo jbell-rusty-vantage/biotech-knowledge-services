@@ -2,11 +2,11 @@
 id: "enum:AeCollectionMethod"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L305-L309"]
 aliases: ["ae collection method"]
 capabilities: ["get"]
-cardDigest: "sha256:681b81aa2843a7f3ea9f8d54b89363382207640f29fba00c370434ea54ea63c6"
+cardDigest: "sha256:962e44f71f90a8c342062a215b41e8d1603ec552e06b2ad5b5b0a3dd6e59050b"
 ---
 # Enum AeCollectionMethod
 

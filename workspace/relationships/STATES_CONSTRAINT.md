@@ -2,11 +2,11 @@
 id: "rel:STATES_CONSTRAINT"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#STATES_CONSTRAINT","release:rules/temporal-rules.yaml#STATES_CONSTRAINT","release:sdl/modules/D5.graphql#L398-L473 (ProtocolStep)"]
 aliases: ["states constraint","rel:HAS_CONSTRAINT","HAS_CONSTRAINT"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:2c7365a5d00a4d35b62ba38f5989bb114d0ce2a6765e3dfa5e7416d5f9d5cf09"
+cardDigest: "sha256:08c076d8e4984815f2cd173b49ee74d3476d1ff4910e0b74cd901c0e5bcd4a80"
 ---
 # Relationship STATES_CONSTRAINT
 

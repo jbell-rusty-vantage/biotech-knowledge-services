@@ -2,11 +2,11 @@
 id: "node:Report"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L1048-L1124","release:registers/node-register.yaml#Report","release:workspace-inputs/identity-rules.yaml#Report"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L1050-L1126","release:registers/node-register.yaml#Report","release:workspace-inputs/identity-rules.yaml#Report"]
 aliases: ["report","node:AnswerRecord","node:NarrativeArc","AnswerRecord","NarrativeArc"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:dcafc8dcdcbc9f50a75456d33f9ca48613750fca36a6f4355691d8883f694028"
+cardDigest: "sha256:bf5ec2c5f3ef5cbaff3afb30ef2d52c6f70ac6891adf56e69cf0ba6cb67baa77"
 ---
 # Report
 
@@ -33,55 +33,55 @@ Purpose: the in-graph skeleton of a published artifact (PLAN 6.1): evidence repo
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1052 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1053 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1054 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1055 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Title. | kernel.graphql:L1055 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1057 |
-| `reportKind` | [ReportKind](../vocabularies/ReportKind.md) | yes | create+update |  | kernel.graphql:L1060 |
-| `skeletonKey` | `String` |  | create+update | D10 skeleton name and version (e.g. d10.compound-profile@1, d10.frontier-brief@1); refines reportKind without new enum values. | kernel.graphql:L1062 |
-| `status` | [AssessmentStatus](../vocabularies/AssessmentStatus.md) | yes | create+update |  | kernel.graphql:L1063 |
-| `verdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) |  | create+update | EVIDENCE_REPORT: the verification.v1 lattice verdict on the Claim it ASSESSES (the exact proposition: that Claim's propositionHash), after the missio… | kernel.graphql:L1065 |
-| `worldCorrectness` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update | EVIDENCE_REPORT: verification.v1 world-correctness of the judged Claim (orthogonal to verdict; no aggregate erases either). | kernel.graphql:L1067 |
-| `policyOutcome` | [PolicyOutcome](../vocabularies/PolicyOutcome.md) |  | create+update |  | kernel.graphql:L1068 |
-| `policyVersion` | `String!` | yes | create+update | PolicyVersion id the publication was admitted under (node in D10 if promoted). | kernel.graphql:L1070 |
-| `bodyDigest` | `String!` | yes | create+update | sha256:<hex> of the registered report bytes (verification-report-ledger.v1 reportArtifact). | kernel.graphql:L1072 |
-| `bodyUri` | `String` |  | create+update |  | kernel.graphql:L1073 |
-| `ledgerDigest` | `String` |  | create+update | sha256:<hex> of the verification report ledger and of the sealed audit bundle. | kernel.graphql:L1075 |
-| `bundleDigest` | `String` |  | create+update |  | kernel.graphql:L1076 |
-| `citationCompleteness` | `Float` |  | create+update | verification.v1 report-wide metrics: claimWeightedCitationCompleteness, citationCorrectness (nullable in v1). | kernel.graphql:L1078 |
-| `citationCorrectness` | `Float` |  | create+update |  | kernel.graphql:L1079 |
-| `independentSourceFamilyCount` | `Int` |  | create+update | verification.v1 reportWide independentSourceFamilyCount / distinctSourceFamilyCount (independence of the cited evidence). Source family = the evidenc… | kernel.graphql:L1081 |
-| `distinctSourceFamilyCount` | `Int` |  | create+update |  | kernel.graphql:L1082 |
-| `unsupportedHighSeverityCount` | `Int` |  | create+update | Count of verification.v1 reportWide.unsupportedHighSeverityAssertionIds (a publication gate input). | kernel.graphql:L1084 |
-| `queryDigest` | `String` |  | create+update | ANSWER: digest of the read intent (query shape) that produced it, for replay. | kernel.graphql:L1086 |
-| `reportRevisionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services report revision (ReportRevision) this Report materializes (R-SV10). | kernel.graphql:L1088 |
-| `reportSchema` | `String` |  | create+update | Report contract of that revision, e.g. research-report.v2 (R-SV10). | kernel.graphql:L1090 |
-| `reportKindRef` | `String` |  | create+update | Versioned report-kind reference of the revision (R-SV10); refines reportKind without new enum values. | kernel.graphql:L1092 |
-| `structuredBodyDigest` | `String` |  | create+update | sha256:<hex> of the structured report body the rendered body (bodyDigest) was compiled from (R-SV10). | kernel.graphql:L1094 |
-| `supersedesReportRevisionRef` | `String` |  | create+update | Report revision this one supersedes (R-SV10); the graph-level revision link stays supersedesUid. | kernel.graphql:L1096 |
-| `custodyKind` | `String` |  | create+update | Custody kind of bodyUri (e.g. supabase-knowledge-artifacts, content-addressed and immutable; OD-14) (R-SV10). | kernel.graphql:L1098 |
-| `publishedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1099 |
-| `supersedesUid` | `String` |  | create+update |  | kernel.graphql:L1103 |
+| `name` | `String` |  | create+update | Title. | kernel.graphql:L1057 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1059 |
+| `reportKind` | [ReportKind](../vocabularies/ReportKind.md) | yes | create+update |  | kernel.graphql:L1062 |
+| `skeletonKey` | `String` |  | create+update | D10 skeleton name and version (e.g. d10.compound-profile@1, d10.frontier-brief@1); refines reportKind without new enum values. | kernel.graphql:L1064 |
+| `status` | [AssessmentStatus](../vocabularies/AssessmentStatus.md) | yes | create+update |  | kernel.graphql:L1065 |
+| `verdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) |  | create+update | EVIDENCE_REPORT: the verification.v1 lattice verdict on the Claim it ASSESSES (the exact proposition: that Claim's propositionHash), after the missio… | kernel.graphql:L1067 |
+| `worldCorrectness` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update | EVIDENCE_REPORT: verification.v1 world-correctness of the judged Claim (orthogonal to verdict; no aggregate erases either). | kernel.graphql:L1069 |
+| `policyOutcome` | [PolicyOutcome](../vocabularies/PolicyOutcome.md) |  | create+update |  | kernel.graphql:L1070 |
+| `policyVersion` | `String!` | yes | create+update | PolicyVersion id the publication was admitted under (node in D10 if promoted). | kernel.graphql:L1072 |
+| `bodyDigest` | `String!` | yes | create+update | sha256:<hex> of the registered report bytes (verification-report-ledger.v1 reportArtifact). | kernel.graphql:L1074 |
+| `bodyUri` | `String` |  | create+update |  | kernel.graphql:L1075 |
+| `ledgerDigest` | `String` |  | create+update | sha256:<hex> of the verification report ledger and of the sealed audit bundle. | kernel.graphql:L1077 |
+| `bundleDigest` | `String` |  | create+update |  | kernel.graphql:L1078 |
+| `citationCompleteness` | `Float` |  | create+update | verification.v1 report-wide metrics: claimWeightedCitationCompleteness, citationCorrectness (nullable in v1). | kernel.graphql:L1080 |
+| `citationCorrectness` | `Float` |  | create+update |  | kernel.graphql:L1081 |
+| `independentSourceFamilyCount` | `Int` |  | create+update | verification.v1 reportWide independentSourceFamilyCount / distinctSourceFamilyCount (independence of the cited evidence). Source family = the evidenc… | kernel.graphql:L1083 |
+| `distinctSourceFamilyCount` | `Int` |  | create+update |  | kernel.graphql:L1084 |
+| `unsupportedHighSeverityCount` | `Int` |  | create+update | Count of verification.v1 reportWide.unsupportedHighSeverityAssertionIds (a publication gate input). | kernel.graphql:L1086 |
+| `queryDigest` | `String` |  | create+update | ANSWER: digest of the read intent (query shape) that produced it, for replay. | kernel.graphql:L1088 |
+| `reportRevisionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services report revision (ReportRevision) this Report materializes (R-SV10). | kernel.graphql:L1090 |
+| `reportSchema` | `String` |  | create+update | Report contract of that revision, e.g. research-report.v2 (R-SV10). | kernel.graphql:L1092 |
+| `reportKindRef` | `String` |  | create+update | Versioned report-kind reference of the revision (R-SV10); refines reportKind without new enum values. | kernel.graphql:L1094 |
+| `structuredBodyDigest` | `String` |  | create+update | sha256:<hex> of the structured report body the rendered body (bodyDigest) was compiled from (R-SV10). | kernel.graphql:L1096 |
+| `supersedesReportRevisionRef` | `String` |  | create+update | Report revision this one supersedes (R-SV10); the graph-level revision link stays supersedesUid. | kernel.graphql:L1098 |
+| `custodyKind` | `String` |  | create+update | Custody kind of bodyUri (e.g. supabase-knowledge-artifacts, content-addressed and immutable; OD-14) (R-SV10). | kernel.graphql:L1100 |
+| `publishedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1101 |
+| `supersedesUid` | `String` |  | create+update |  | kernel.graphql:L1105 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1058 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1059 |
-| `recordedAt` | `DateTime!` | yes | create+update |  | kernel.graphql:L1100 |
-| `recordedTo` | `DateTime` |  | create+update | Written once when a revision (a new Report naming supersedesUid) or a withdrawal replaces this one. | kernel.graphql:L1102 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1060 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1061 |
+| `recordedAt` | `DateTime!` | yes | create+update |  | kernel.graphql:L1102 |
+| `recordedTo` | `DateTime` |  | create+update | Written once when a revision (a new Report naming supersedesUid) or a withdrawal replaces this one. | kernel.graphql:L1104 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1056 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1058 |
 
 ## Outgoing relationships (7)
 
@@ -89,7 +89,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | Claim.reports (IN); Report.about (OUT) | planner-emitted (kernel plumbing) |
+| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | Claim.reports (IN); Report.about (OUT) | planner-emitted (kernel plumbing) |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assertion](Assertion.md) | structural | recorded-only |  | Report.citesAssertions (OUT) | planner-emitted (kernel plumbing) |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assessment](Assessment.md) | structural | recorded-only |  | Report.citesAssessments (OUT) | planner-emitted (kernel plumbing) |
 | [HAS_EVIDENCE](../relationships/HAS_EVIDENCE.md) | [SourceLocator](SourceLocator.md) | structural | recorded-only | [EvidenceEdgeProperties](../edge-properties/EvidenceEdgeProperties.md) | Report.evidence (OUT) | planner-emitted (kernel plumbing) |
@@ -167,6 +167,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L1048-L1124`
+- `release:sdl/modules/kernel.graphql#L1050-L1126`
 - `release:registers/node-register.yaml#Report`
 - `release:workspace-inputs/identity-rules.yaml#Report`

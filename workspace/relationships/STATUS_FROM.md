@@ -2,11 +2,11 @@
 id: "rel:STATUS_FROM"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#STATUS_FROM","release:rules/temporal-rules.yaml#STATUS_FROM","release:sdl/modules/D8.graphql#L456-L486 (LegalStatus)"]
 aliases: ["status from","rel:RESULTS_FROM_RESPONSE","rel:SUBMISSION_HAS_RESPONSE","RESULTS_FROM_RESPONSE","SUBMISSION_HAS_RESPONSE"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:6606c949d638cf36953b9beff48d262bfcd329ff3cc6f9ef9e92e37ac68bcee1"
+cardDigest: "sha256:1773b47ffad1ed736fdbab1ec38d01846a1baf9faec1a7a6138e7fb863eeccd5"
 ---
 # Relationship STATUS_FROM
 

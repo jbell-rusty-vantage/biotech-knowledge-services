@@ -2,11 +2,11 @@
 id: "pred:FORM_483_ISSUED_AND_RESPONSE"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FORM_483_ISSUED_AND_RESPONSE"]
 aliases: ["form 483 issued and response"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f6dfe70f96d4824ba195f16a28685e81d330cccf0f49dcf858425b3ff133db70"
+cardDigest: "sha256:4d1ec1104b5404c4b78e148551e9403ed3eb4224aafb0224a3eb6123046fc9ff"
 ---
 # Predicate FORM_483_ISSUED_AND_RESPONSE
 

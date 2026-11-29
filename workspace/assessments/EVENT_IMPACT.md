@@ -2,11 +2,11 @@
 id: "asmt:EVENT_IMPACT"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/assessments.yaml#EVENT_IMPACT"]
 aliases: ["event impact"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:bd34dc71b8aa4714c5312bc59d0e08dd49e33974dde7c0f4dbf3c57711903392"
+cardDigest: "sha256:8eb6edacc5ae946d06c1e720d21da953278738f04b1aca998cb0272bf2f29d51"
 ---
 # Assessment kind EVENT_IMPACT
 

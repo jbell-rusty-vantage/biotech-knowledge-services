@@ -2,11 +2,11 @@
 id: "pred:ASSIGNS_LIKELIHOOD_SCORE"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ASSIGNS_LIKELIHOOD_SCORE"]
 aliases: ["assigns likelihood score"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:1736494fd4c5f54b2784777dc08bb6adc1d4cd78f3e79607794af4b0d5f8005a"
+cardDigest: "sha256:5f476018a159f9a6d35813ab1c6ea84d254781ea25d21580bd94b59782b69ded"
 ---
 # Predicate ASSIGNS_LIKELIHOOD_SCORE
 

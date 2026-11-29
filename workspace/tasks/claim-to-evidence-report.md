@@ -2,11 +2,11 @@
 id: "task:claim-to-evidence-report"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#claim-to-evidence-report"]
 aliases: ["claim-to-evidence-report","claim to evidence report"]
 capabilities: ["get","slice","propose:assessment.record","propose:adjudication","propose:report.publish"]
-cardDigest: "sha256:72f3994a627f3d5d18a587ce1ab778d99cc8ed88341495486de03e67e577c20d"
+cardDigest: "sha256:795329c6d71495d44503d787b16682894f57cb0d9208cc8cfeb7e0b820ee7a27"
 ---
 # Task: Take a claim through vetting, an evidence mission and a published evidence report
 

@@ -2,11 +2,11 @@
 id: "rel:OCCURRENCE_OF"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#OCCURRENCE_OF","release:rules/temporal-rules.yaml#OCCURRENCE_OF","release:sdl/modules/kernel.graphql#L708-L803 (Assertion)","release:sdl/modules/kernel.graphql#L885-L933 (Claim)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#OCCURRENCE_OF","release:rules/temporal-rules.yaml#OCCURRENCE_OF","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L887-L935 (Claim)"]
 aliases: ["occurrence of","rel:INSTANCE_OF","INSTANCE_OF"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:3f6ece0eed31689a3aafb9af2ad2f94b4a26d4687e3a35f2d61161eef11aa10f"
+cardDigest: "sha256:05f6283a18880b146f5c34f4fdf72d33ac5a417d399dc3ea3eaf53081617b5b1"
 ---
 # Relationship OCCURRENCE_OF
 
@@ -82,5 +82,5 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#OCCURRENCE_OF`
 - `release:rules/temporal-rules.yaml#OCCURRENCE_OF`
-- `release:sdl/modules/kernel.graphql#L708-L803 (Assertion)`
-- `release:sdl/modules/kernel.graphql#L885-L933 (Claim)`
+- `release:sdl/modules/kernel.graphql#L710-L805 (Assertion)`
+- `release:sdl/modules/kernel.graphql#L887-L935 (Claim)`

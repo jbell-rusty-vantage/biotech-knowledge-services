@@ -2,11 +2,11 @@
 id: "node:Award"
 kind: "node"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L434-L471","release:registers/node-register.yaml#Award","release:workspace-inputs/identity-rules.yaml#Award"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L438-L475","release:registers/node-register.yaml#Award","release:workspace-inputs/identity-rules.yaml#Award"]
 aliases: ["award"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:5fbdfdcc18b64de6938d6187ffec4dcbefccbc20fc4a7ec57834327b80216fb0"
+cardDigest: "sha256:d4fff49bf8a01d2819ad04d6ce99389b3480797244958860aa3c0f471bcd746e"
 ---
 # Award
 
@@ -33,36 +33,36 @@ Purpose: one funding award — grant, contract, sponsored research agreement, pr
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D7.graphql:L438 |
-| `uid` | `String!` | yes | create+update |  | D7.graphql:L439 |
+| `id` | `ID!` | yes | create+update |  | D7.graphql:L442 |
+| `uid` | `String!` | yes | create+update |  | D7.graphql:L443 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Award title as published. | D7.graphql:L441 |
-| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L443 |
-| `instrument` | [AwardInstrument](../vocabularies/AwardInstrument.md) | yes | create+update |  | D7.graphql:L446 |
-| `awardNumberVerbatim` | `String` |  | create+update | Award number exactly as printed by the citing or issuing source (the normalized value is an Identifier). | D7.graphql:L448 |
-| `programName` | `String` |  | create+update | Funding programme as named by the funder (e.g. an ARPA-H programme acronym); a programme node is deferred. | D7.graphql:L450 |
-| `amount` | `Float` |  | create+update | Total amount as stated by the funder; null when not disclosed (ARPA-H per-team amounts are not public). | D7.graphql:L452 |
-| `currency` | `String` |  | create+update | ISO 4217. | D7.graphql:L454 |
-| `startDate` | `DateTime` |  | create+update | Award period as stated by the funder's record (the award's own clock, not an episode). | D7.graphql:L456 |
-| `endDate` | `DateTime` |  | create+update |  | D7.graphql:L457 |
-| `datePrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D7.graphql:L458 |
+| `name` | `String` |  | create+update | Award title as published. | D7.graphql:L445 |
+| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L447 |
+| `instrument` | [AwardInstrument](../vocabularies/AwardInstrument.md) | yes | create+update |  | D7.graphql:L450 |
+| `awardNumberVerbatim` | `String` |  | create+update | Award number exactly as printed by the citing or issuing source (the normalized value is an Identifier). | D7.graphql:L452 |
+| `programName` | `String` |  | create+update | Funding programme as named by the funder (e.g. an ARPA-H programme acronym); a programme node is deferred. | D7.graphql:L454 |
+| `amount` | `Float` |  | create+update | Total amount as stated by the funder; null when not disclosed (ARPA-H per-team amounts are not public). | D7.graphql:L456 |
+| `currency` | `String` |  | create+update | ISO 4217. | D7.graphql:L458 |
+| `startDate` | `DateTime` |  | create+update | Award period as stated by the funder's record (the award's own clock, not an episode). | D7.graphql:L460 |
+| `endDate` | `DateTime` |  | create+update |  | D7.graphql:L461 |
+| `datePrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D7.graphql:L462 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L444 |
-| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L445 |
+| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L448 |
+| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L449 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L442 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L446 |
 
 ## Outgoing relationships (5)
 
@@ -149,6 +149,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D7.graphql#L434-L471`
+- `release:sdl/modules/D7.graphql#L438-L475`
 - `release:registers/node-register.yaml#Award`
 - `release:workspace-inputs/identity-rules.yaml#Award`

@@ -2,11 +2,11 @@
 id: "pred:SUPPLIES_MATERIAL"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SUPPLIES_MATERIAL"]
 aliases: ["supplies material","EXCLUSIVE_SUPPLIER_OF","SOLE_SOURCE_SUPPLIER_DEPENDENCE","SOLE_SUPPLIER_OF","SUPPLIED_INGREDIENT","SUPPLIES","SUPPLIES_INGREDIENT","exclusive supplier of","sole source supplier dependence","sole supplier of","supplied ingredient","supplies","supplies ingredient"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:31f733f7207831d06f00cbac09e9d2a76c62bc1bf48f6807fdf3c8673f99ed35"
+cardDigest: "sha256:c4a133dcff9e778b71dce7e26c0813deb099ae079d4a46efbecf317dc299a256"
 ---
 # Predicate SUPPLIES_MATERIAL
 

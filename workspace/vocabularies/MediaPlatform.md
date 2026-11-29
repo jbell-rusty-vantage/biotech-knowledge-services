@@ -2,11 +2,11 @@
 id: "enum:MediaPlatform"
 kind: "enum"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L47-L63"]
 aliases: ["media platform"]
 capabilities: ["get"]
-cardDigest: "sha256:8f74ce4e107826548b8edd774302b70f45477c7f71106854ec6e79ca294280e3"
+cardDigest: "sha256:900c7bf2a18ab2b9964209b48582b30ca6c13b44483cb481b36ccfdcbe7657ea"
 ---
 # Enum MediaPlatform
 

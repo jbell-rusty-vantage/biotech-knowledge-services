@@ -2,11 +2,11 @@
 id: "enum:EvidenceFacet"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L369-L375"]
 aliases: ["evidence facet"]
 capabilities: ["get"]
-cardDigest: "sha256:bf27cb16055a681b9232a02ff39c8e8d776d4d85a0a26d5a2c874b9bdceb161d"
+cardDigest: "sha256:b68ffbaf0270413323e979e10f5dce18eaf07f3899d36c6873a71b3431965e4a"
 ---
 # Enum EvidenceFacet
 

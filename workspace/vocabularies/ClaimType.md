@@ -2,11 +2,11 @@
 id: "enum:ClaimType"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L224-L239"]
 aliases: ["claim type"]
 capabilities: ["get"]
-cardDigest: "sha256:f55e919624265ddc8d249c0eecda8bef38d8ea30f9bf0eaafa5313db39d878c5"
+cardDigest: "sha256:80719dce7251777cab663f85a2ceb7e2a6ccfc57a9fb421f81c7ad3d0d45b30e"
 ---
 # Enum ClaimType
 

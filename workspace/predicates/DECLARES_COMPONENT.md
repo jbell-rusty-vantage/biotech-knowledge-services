@@ -2,11 +2,11 @@
 id: "pred:DECLARES_COMPONENT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECLARES_COMPONENT"]
 aliases: ["declares component"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:8e9e697e93d81eb5a4a8a5d39f32c6a8ae1d263b087a4793f515747441037dd8"
+cardDigest: "sha256:d9f305ac498d59e78de7c2026163dbb39d0d993b45aedcdff90ba8f5e5e2b2d7"
 ---
 # Predicate DECLARES_COMPONENT
 

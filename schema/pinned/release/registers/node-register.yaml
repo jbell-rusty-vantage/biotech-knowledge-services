@@ -465,6 +465,7 @@ nodes:
       - ENSEMBL_GENE
       - WIKIDATA
       - CHEMBL (target ids; kernel v2 folded CHEMBL_TARGET into CHEMBL)
+      - SEQUENCE_DIGEST
     whyNode: Q-D2-08 (curated MoA target, e.g. sirolimus INHIBITS FKBP1A, read as Assertions) and Q-D2-20 (gene manipulation → lifespan) filter and join on it; Q-D2-11 lists it as a participant; the projection rule and Q-D2-19 (GDS over INHIBITS/ACTIVATES/BINDS Assertions) roll substance → target → mechanism up through its PARTICIPATES_IN edges; D4 HAS_ANALYTE joins protein biomarkers (IL-6) to it.
     filterProperties:
       - geneSymbol
@@ -949,6 +950,7 @@ nodes:
       - PMID
       - PMCID
       - OPENALEX
+      - ARXIV
     whyNode: Corrections, retractions and versions are relations between works, per asserter (CQ-EV-05 value 1, Q-D3-03, Q-D3-11, Q-D3-12), and a work has several kernel Sources (PubMed, PMC, DOI landing, PDF) that need one identity, grouped by the kernel-meaning RENDITION_OF Source -> Publication (R-43; source family for Q-K-21); it is the stating record for paper-side arms, outcomes and results and reports on studies (CQ-ST-07).
     filterProperties:
       - name: publicationKind
@@ -2067,6 +2069,100 @@ nodes:
       graphql: none
       executor: create / update only by a vocabulary version bump; never delete
     mutationsNote: created and edited only by a vocabulary version bump (vocab-frontiers.yaml) applied by the executor (R-03 reading)
+  - module: D14
+    name: ModelVersion
+    uidToken: model-version
+    identityKeys:
+      - (familyKey, artifactKind, issuer, versionLabel)
+      - else (familyKey, artifactKind, issuer, versionPinnedAt) with versionBasis
+    identifierSchemes:
+      - HUGGINGFACE_REPO
+      - GITHUB_REPO
+      - SWHID
+      - BIOIMAGE_IO
+    whyNode: "Every D14 question starts from a fixed model realization: Q-D14-01 lists an organization's versions with terms and cutoffs, Q-D14-02 traverses DESIGNED_WITH_MODEL from a clinical molecule, Q-D14-03 walks DERIVED_FROM_MODEL lineage, Q-D14-04 compares results per version, Q-D14-10 reads BUILT_ON_MODEL episodes and Q-D14-12 reads terms history per version (ID-17, ID-18)."
+    filterProperties:
+      - familyKey
+      - artifactKind
+      - versionBasis
+      - inputModalities
+      - outputModalities
+      - tasks
+      - architectureFamily
+      - trainingDataCutoff
+      - weightsAccess
+      - notReported
+    otherProperties: 6
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    mutations:
+      graphql: none
+      executor: create only (insert-only versioned state)
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    name: DataAssetVersion
+    uidToken: data-asset-version
+    identityKeys:
+      - (datasetKey, versionLabel)
+      - else (datasetKey, snapshotAt)
+    identifierSchemes:
+      - DOI
+      - HUGGINGFACE_REPO
+      - CELLXGENE_COLLECTION
+    whyNode: "Data is the economic input of the model layer: Q-D14-05 ranks data assets by downstream models and access mode, Q-D14-03 names the contributors behind a federated fine-tune (ID-19)."
+    filterProperties:
+      - datasetKey
+      - assetKind
+      - modalities
+      - snapshotAt
+      - accessMode
+      - notReported
+    otherProperties: 4
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    mutations:
+      graphql: none
+      executor: create only (insert-only versioned state)
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    name: BenchmarkVersion
+    uidToken: benchmark-version
+    identityKeys:
+      - (benchmarkKey, editionLabel, splitDefinitionDigest)
+    identifierSchemes:
+      - GITHUB_REPO
+    whyNode: "Scores are only comparable within one edition and split (PR-12): Q-D14-04 filters results by benchmark version and compares its dataAsOf with model cutoffs (ID-20)."
+    filterProperties:
+      - benchmarkKey
+      - benchmarkKind
+      - splitKind
+      - dataAsOf
+    otherProperties: 5
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    mutations:
+      graphql: none
+      executor: create only (insert-only versioned state)
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    name: EvaluationResult
+    uidToken: evaluation-result
+    identityKeys:
+      - payloadHash over (model version uid
+      - benchmark version uid
+      - metricKey
+      - subsetText
+      - value
+      - unitCode)
+    identifierSchemes: []
+    whyNode: "Q-D14-04 ranks and separates self-reported from third-party scores; one benchmark page yields many results, each a separate filterable record with its own asserters (ID-21)."
+    filterProperties:
+      - metricKey
+      - value
+      - higherIsBetter
+    otherProperties: 7
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    mutations:
+      graphql: none
+      executor: create only (insert-only versioned state)
+    release: R-BC1 (biotech-schema-v2.3.0)
 deferred:
   - module: K
     name: Mention

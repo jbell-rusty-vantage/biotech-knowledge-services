@@ -2,11 +2,11 @@
 id: "pred:MATERIAL_CONTAINS"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MATERIAL_CONTAINS"]
 aliases: ["material contains"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:824f2b62ebb3e0d5a7680837599b5c059ea8e882f9a4215d25a505f56e4fbac8"
+cardDigest: "sha256:adde26eb554cf0f2124a27aea6394aa528ebaaef23de780faf485cdfd73a37ab"
 ---
 # Predicate MATERIAL_CONTAINS
 

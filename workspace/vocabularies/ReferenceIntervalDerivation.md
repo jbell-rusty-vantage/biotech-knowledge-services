@@ -2,11 +2,11 @@
 id: "enum:ReferenceIntervalDerivation"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L240-L248"]
 aliases: ["reference interval derivation"]
 capabilities: ["get"]
-cardDigest: "sha256:e649308af8486dbc9d52d0f51f5bf436183caf37599080d92ee6aa31b24814c2"
+cardDigest: "sha256:e77ccb95c33a8743c7b60d0698b52ee16ad93bf7eed3dbfc99b09eaa4714fa08"
 ---
 # Enum ReferenceIntervalDerivation
 

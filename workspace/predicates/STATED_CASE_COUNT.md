@@ -2,11 +2,11 @@
 id: "pred:STATED_CASE_COUNT"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATED_CASE_COUNT"]
 aliases: ["stated case count"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:09661ac4f0cbcfe6a4c214e655cfb492a632041bef1eef5765274391d99dcef9"
+cardDigest: "sha256:6cf6cfdd62a5e58567170b9840c629dbd8d793a90991250bc70fff65eab4e1b8"
 ---
 # Predicate STATED_CASE_COUNT
 

@@ -2,11 +2,11 @@
 id: "enum:OrgRoleKind"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L176-L189"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L180-L193"]
 aliases: ["org role kind"]
 capabilities: ["get"]
-cardDigest: "sha256:0c7cdb2e600808a35eec976b8e2b800c3f95c5e868d158bd4c6f0a85d606daed"
+cardDigest: "sha256:2e38bd40e35d78b62f80a7a60a83e704f940ec55507dd04686cc3f7cf702abc9"
 ---
 # Enum OrgRoleKind
 

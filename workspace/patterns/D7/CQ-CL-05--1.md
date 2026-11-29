@@ -2,11 +2,11 @@
 id: "pattern:D7/CQ-CL-05#1"
 kind: "pattern"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:query-catalog/catalog.json#D7/CQ-CL-05#1"]
 aliases: ["d7/cq-cl-05#1","CQ-CL-05"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:9a050c753e95d1e8a79e8d5244038ef4d7379eb060269e212bc162aae657287d"
+cardDigest: "sha256:0b5c0d26972d3d08a0cc38efcef47c61e6faac58000e4b79bf6eb16a2345d264"
 ---
 # Pattern D7/CQ-CL-05#1
 

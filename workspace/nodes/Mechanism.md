@@ -2,11 +2,11 @@
 id: "node:Mechanism"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L255-L288","release:registers/node-register.yaml#Mechanism","release:workspace-inputs/identity-rules.yaml#Mechanism"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L257-L290","release:registers/node-register.yaml#Mechanism","release:workspace-inputs/identity-rules.yaml#Mechanism"]
 aliases: ["mechanism","node:Pathway","Pathway"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:b9f348cf1f58140c12673d4474e465f6fe5085a7b56d9e40a02ce0e7a3a21a06"
+cardDigest: "sha256:1bcca5bff7273435b5241e923de1bce8488bd57abdd497ef486f612fef4c598d"
 ---
 # Mechanism
 
@@ -33,34 +33,34 @@ Purpose: a curated mechanism concept — hallmark of aging, biological process, 
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D2.graphql:L259 |
-| `uid` | `String!` | yes | create+update |  | D2.graphql:L260 |
+| `id` | `ID!` | yes | create+update |  | D2.graphql:L261 |
+| `uid` | `String!` | yes | create+update |  | D2.graphql:L262 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D2.graphql:L261 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L263 |
-| `key` | `String` |  | create+update | Stable vocabulary key (identity); never reused. | D2.graphql:L267 |
-| `mechanismKind` | [MechanismKind](../vocabularies/MechanismKind.md) |  | create+update |  | D2.graphql:L268 |
-| `referenceScheme` | [MechanismReferenceScheme](../vocabularies/MechanismReferenceScheme.md) |  | create+update |  | D2.graphql:L269 |
-| `referenceRelease` | `String` |  | create+update | Authority release currently loaded for this record (e.g. R-HSA-196807.8). | D2.graphql:L271 |
-| `description` | `String` |  | create+update |  | D2.graphql:L272 |
-| `synonyms` | `[String!]` |  | create+update | Alternative names; feed the fulltext index mechanism_text (name, description, synonyms) used for entity linking. | D2.graphql:L274 |
+| `name` | `String` |  | create+update |  | D2.graphql:L263 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L265 |
+| `key` | `String` |  | create+update | Stable vocabulary key (identity); never reused. | D2.graphql:L269 |
+| `mechanismKind` | [MechanismKind](../vocabularies/MechanismKind.md) |  | create+update |  | D2.graphql:L270 |
+| `referenceScheme` | [MechanismReferenceScheme](../vocabularies/MechanismReferenceScheme.md) |  | create+update |  | D2.graphql:L271 |
+| `referenceRelease` | `String` |  | create+update | Authority release currently loaded for this record (e.g. R-HSA-196807.8). | D2.graphql:L273 |
+| `description` | `String` |  | create+update |  | D2.graphql:L274 |
+| `synonyms` | `[String!]` |  | create+update | Alternative names; feed the fulltext index mechanism_text (name, description, synonyms) used for entity linking. | D2.graphql:L276 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L264 |
-| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L265 |
+| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L266 |
+| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L267 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L262 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L264 |
 
 ## Outgoing relationships (3)
 
@@ -162,6 +162,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L255-L288`
+- `release:sdl/modules/D2.graphql#L257-L290`
 - `release:registers/node-register.yaml#Mechanism`
 - `release:workspace-inputs/identity-rules.yaml#Mechanism`

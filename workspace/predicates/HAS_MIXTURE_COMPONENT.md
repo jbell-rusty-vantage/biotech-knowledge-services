@@ -2,11 +2,11 @@
 id: "pred:HAS_MIXTURE_COMPONENT"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_MIXTURE_COMPONENT"]
 aliases: ["has mixture component"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:e0d94a924dc56430e333bef95e43a7a15bdcaf92d482822b86a9831b2ae306db"
+cardDigest: "sha256:aeb01fe2ada4e763aed0a3b05db0579c0778b88d4938fd3493ccd854d4141f89"
 ---
 # Predicate HAS_MIXTURE_COMPONENT
 

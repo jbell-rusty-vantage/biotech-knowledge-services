@@ -2,11 +2,11 @@
 id: "edge:AssertedEdgeProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L79-L91"]
 aliases: ["asserted edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:396a058dc2e6f3ec8e087039197e14310e8ab854d2548ede05a01cb8ee42ba5c"
+cardDigest: "sha256:6aa392e2dfbb42df95eab4ec53feb60cf42f775b1d21c6e1f3b63a3dea0a24c1"
 ---
 # Edge properties AssertedEdgeProperties
 
@@ -16,7 +16,7 @@ Asserted edge episode (bitemporal). One relationship per recorded-time episode, 
 | --- | --- |
 | id | `edge:AssertedEdgeProperties` · raw SDL [sdl:AssertedEdgeProperties](../sdl/AssertedEdgeProperties.graphql) |
 | module | [K](../modules/K.md) |
-| used by relationship types | [ASSIGNED_TO](../relationships/ASSIGNED_TO.md), [BRANDED_AS](../relationships/BRANDED_AS.md), [CONTENT_SPONSORED_BY](../relationships/CONTENT_SPONSORED_BY.md), [COVERS](../relationships/COVERS.md), [HAS_EDITION](../relationships/HAS_EDITION.md), [HAS_LABEL_VERSION](../relationships/HAS_LABEL_VERSION.md), [HAS_REFERENCE_FOOD](../relationships/HAS_REFERENCE_FOOD.md), [HAS_REGISTRATION_VERSION](../relationships/HAS_REGISTRATION_VERSION.md), [INCLUDES_TEST](../relationships/INCLUDES_TEST.md), [IN_FOOD_CATEGORY](../relationships/IN_FOOD_CATEGORY.md), [LICENSED_TO](../relationships/LICENSED_TO.md), [LISTING_FOR](../relationships/LISTING_FOR.md), [MEASURES_METRIC](../relationships/MEASURES_METRIC.md), [OWNS_BRAND](../relationships/OWNS_BRAND.md), [PARENT_TAXON](../relationships/PARENT_TAXON.md), [PERFORMED_WITH_VERSION](../relationships/PERFORMED_WITH_VERSION.md), [RUNS_ON_DEVICE](../relationships/RUNS_ON_DEVICE.md), [SELLER_OF_RECORD](../relationships/SELLER_OF_RECORD.md), [STATUS_OF](../relationships/STATUS_OF.md) |
+| used by relationship types | [ASSIGNED_TO](../relationships/ASSIGNED_TO.md), [BRANDED_AS](../relationships/BRANDED_AS.md), [BUILT_ON_MODEL](../relationships/BUILT_ON_MODEL.md), [CONTENT_SPONSORED_BY](../relationships/CONTENT_SPONSORED_BY.md), [COVERS](../relationships/COVERS.md), [HAS_EDITION](../relationships/HAS_EDITION.md), [HAS_LABEL_VERSION](../relationships/HAS_LABEL_VERSION.md), [HAS_REFERENCE_FOOD](../relationships/HAS_REFERENCE_FOOD.md), [HAS_REGISTRATION_VERSION](../relationships/HAS_REGISTRATION_VERSION.md), [INCLUDES_TEST](../relationships/INCLUDES_TEST.md), [IN_FOOD_CATEGORY](../relationships/IN_FOOD_CATEGORY.md), [LICENSED_TO](../relationships/LICENSED_TO.md), [LISTING_FOR](../relationships/LISTING_FOR.md), [MEASURES_METRIC](../relationships/MEASURES_METRIC.md), [MODEL_DISTRIBUTED_BY](../relationships/MODEL_DISTRIBUTED_BY.md), [OWNS_BRAND](../relationships/OWNS_BRAND.md), [PARENT_TAXON](../relationships/PARENT_TAXON.md), [PERFORMED_WITH_VERSION](../relationships/PERFORMED_WITH_VERSION.md), [RUNS_ON_DEVICE](../relationships/RUNS_ON_DEVICE.md), [SELLER_OF_RECORD](../relationships/SELLER_OF_RECORD.md), [STATUS_OF](../relationships/STATUS_OF.md) |
 | set by the executor | `relationshipUid`, `assertionUid`, `validFrom`, `validTo`, `validFromPrecision`, `validToPrecision`, `validFromBasis`, `validToBasis`, `recordedFrom`, `lastWriterRunId` |
 
 ## Properties (11)
@@ -35,7 +35,7 @@ Asserted edge episode (bitemporal). One relationship per recorded-time episode, 
 | `recordedTo` | `DateTime` |  | create+update |  | kernel.graphql:L89 |
 | `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L90 |
 
-## Declared on (21 fields)
+## Declared on (23 fields)
 
 - [Taxon](../nodes/Taxon.md).`parents` ([PARENT_TAXON](../relationships/PARENT_TAXON.md))
 - [Study](../nodes/Study.md).`registrationVersions` ([HAS_REGISTRATION_VERSION](../relationships/HAS_REGISTRATION_VERSION.md))
@@ -58,6 +58,8 @@ Asserted edge episode (bitemporal). One relationship per recorded-time episode, 
 - [FoodItem](../nodes/FoodItem.md).`categories` ([IN_FOOD_CATEGORY](../relationships/IN_FOOD_CATEGORY.md))
 - [FoodItem](../nodes/FoodItem.md).`referencedByProducts` ([HAS_REFERENCE_FOOD](../relationships/HAS_REFERENCE_FOOD.md))
 - [FoodCategory](../nodes/FoodCategory.md).`memberProducts` ([IN_FOOD_CATEGORY](../relationships/IN_FOOD_CATEGORY.md))
+- [ModelVersion](../nodes/ModelVersion.md).`builtOn` ([BUILT_ON_MODEL](../relationships/BUILT_ON_MODEL.md))
+- [ModelVersion](../nodes/ModelVersion.md).`distributors` ([MODEL_DISTRIBUTED_BY](../relationships/MODEL_DISTRIBUTED_BY.md))
 
 ## Source definition
 

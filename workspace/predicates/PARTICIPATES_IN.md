@@ -2,11 +2,11 @@
 id: "pred:PARTICIPATES_IN"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PARTICIPATES_IN"]
 aliases: ["participates in"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:fc188bd28d5a957d2da939cd9e7c7f1bc7948d14b3aec21360886060c6d26e0a"
+cardDigest: "sha256:985db4dfb4bfed3f4aa12b9385335cf59975045cbce2e38329969c0e47c4f5ce"
 ---
 # Predicate PARTICIPATES_IN
 

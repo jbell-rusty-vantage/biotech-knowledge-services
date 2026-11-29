@@ -2,11 +2,11 @@
 id: "pred:OFFER_SUBSCRIPTION_TERMS"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_SUBSCRIPTION_TERMS"]
 aliases: ["offer subscription terms"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:7841adac8fe239c97f804bac4d0db3a842cf45fe6736011e38b765ae994f73a2"
+cardDigest: "sha256:4bfa3738c02ead60a356a29dcb33865e2e0c5eb7a8ae6a78c95c5c80b4a416f1"
 ---
 # Predicate OFFER_SUBSCRIPTION_TERMS
 

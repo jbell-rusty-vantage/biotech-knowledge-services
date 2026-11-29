@@ -2,11 +2,11 @@
 id: "pred:DECLARES_NO_COMPETING_INTEREST"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECLARES_NO_COMPETING_INTEREST"]
 aliases: ["declares no competing interest"]
 capabilities: ["get"]
-cardDigest: "sha256:42b130fb6d6835f5fad049784dbc798824fdf65f55c2ab282ec14f89230d986b"
+cardDigest: "sha256:bc9dde09dce6cf70fde6f1b4a2124caa428a63acc3ce3ef4350848f6f7fc2d44"
 ---
 # Predicate DECLARES_NO_COMPETING_INTEREST
 

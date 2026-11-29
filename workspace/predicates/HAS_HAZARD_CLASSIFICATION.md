@@ -2,11 +2,11 @@
 id: "pred:HAS_HAZARD_CLASSIFICATION"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_HAZARD_CLASSIFICATION"]
 aliases: ["has hazard classification"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c0ef887ee689c110027aec6a7a700b39fc94c645f0e6d2bacc7467474300f41d"
+cardDigest: "sha256:2f1a23109458892838def3acdc76c6ae6fcc186f102c9cf4a02c0f6e48e6d647"
 ---
 # Predicate HAS_HAZARD_CLASSIFICATION
 

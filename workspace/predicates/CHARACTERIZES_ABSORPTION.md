@@ -2,11 +2,11 @@
 id: "pred:CHARACTERIZES_ABSORPTION"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CHARACTERIZES_ABSORPTION"]
 aliases: ["characterizes absorption"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:5495241845638dd06bc766b18e9d09b7a5621a4a951531a3620fc08c6a3a5a0f"
+cardDigest: "sha256:e23ac418ef83ef936cbd8f1c653cf78bf3a6290d83a9729a2f018180ced377a7"
 ---
 # Predicate CHARACTERIZES_ABSORPTION
 

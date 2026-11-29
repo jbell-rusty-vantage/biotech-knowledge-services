@@ -2,11 +2,11 @@
 id: "rel:ASSOCIATES"
 kind: "relationship"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#ASSOCIATES","release:rules/temporal-rules.yaml#ASSOCIATES","release:sdl/modules/D10.graphql#L271-L314 (Association)"]
 aliases: ["associates"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:33d0f81b36f4b41642450fe0435758a4281fd8cf90c429d02d5806d812faff95"
+cardDigest: "sha256:3d98a190eeb6903a7e080e85e4ff5364da17bb7521c6e2e2fcdcf4e691c1954c"
 ---
 # Relationship ASSOCIATES
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:33d0f81b36f4b41642450fe0435758a4281fd8cf90c429d02d5806d812fa
 | cardinality | exactly_two per Association (anchorUid names the oriented-from member) |
 | temporal | **recorded-only** |
 | projection gate | (none) |
-| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (56 members, registered-exception) |
+| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (60 members, registered-exception) |
 | registered | yes (relationship register) |
 | required indexes | `rel_ASSOCIATES_writer` |
 | write with | read-only |
@@ -33,13 +33,13 @@ cardDigest: "sha256:33d0f81b36f4b41642450fe0435758a4281fd8cf90c429d02d5806d812fa
 - Fields in the stored direction (OUT): `Association.members (OUT)`
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): (none)
 
-## Endpoints (1 declared, 56 concrete pairs)
+## Endpoints (1 declared, 60 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:ASSOCIATES --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [Association](../nodes/Association.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [Association](../nodes/Association.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 
 ## Authorization and evidence
 

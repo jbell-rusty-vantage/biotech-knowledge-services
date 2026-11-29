@@ -2,11 +2,11 @@
 id: "pred:DISTRICT_COURT_INVALIDITY"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISTRICT_COURT_INVALIDITY"]
 aliases: ["district court invalidity"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:34aa95341bd22f435484d415e2f519fe2be5f8057b9addf3bd391884170599a2"
+cardDigest: "sha256:41d9d6cd13fc12e874236417db420e77ce93546bf775a4c9fc6699b77db76fd8"
 ---
 # Predicate DISTRICT_COURT_INVALIDITY
 

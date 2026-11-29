@@ -2,11 +2,11 @@
 id: "rule:temporal-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:rules/temporal-rules.yaml"]
 aliases: ["temporal-rules","temporal rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:ee90908538141e5d9a566c8827097a3ed01ab3eea99e72c367c637708ca60993"
+cardDigest: "sha256:2a2fc5364622f94d6d27e1885767ea2ed499e224d7875ad42ade893be8545d53"
 ---
 # Temporal rules
 
@@ -33,7 +33,7 @@ Authority: `rules/temporal-rules.yaml` of the pinned release. Valid time is the 
 | `TM-05` | OD-16 | Registry history starts at the first retained observation; older versions are imported only from trustworthy captures; coverage start and unavailable historical intervals are shown, never implied complete. |
 | `TM-06` | R-24 | validObservedAt / source record times are the source's own clocks; recordedAt/recordedFrom are BellLabs recording times; the two are never interchanged. |
 
-## Relationship types (106)
+## Relationship types (116)
 
 | type | temporal | exclusive | exclusivity note |
 | --- | --- | --- | --- |
@@ -49,18 +49,24 @@ Authority: `rules/temporal-rules.yaml` of the pinned release. Valid time is the 
 | [AWARDED_TO](../relationships/AWARDED_TO.md) | recorded-only |  |  |
 | [BLOCKED_BY](../relationships/BLOCKED_BY.md) | recorded-only |  |  |
 | [BRANDED_AS](../relationships/BRANDED_AS.md) | episode |  |  |
+| [BUILT_ON_MODEL](../relationships/BUILT_ON_MODEL.md) | episode |  |  |
 | [CHUNK_OF](../relationships/CHUNK_OF.md) | recorded-only |  |  |
 | [CONCERNS](../relationships/CONCERNS.md) | recorded-only |  |  |
 | [CONTENT_SPONSORED_BY](../relationships/CONTENT_SPONSORED_BY.md) | episode |  |  |
 | [COUNTS_TOWARD_NUTRIENT](../relationships/COUNTS_TOWARD_NUTRIENT.md) | recorded-only |  |  |
 | [COVERS](../relationships/COVERS.md) | episode |  |  |
 | [COVERS_LOCATOR](../relationships/COVERS_LOCATOR.md) | recorded-only |  |  |
+| [DATA_PROVIDED_BY](../relationships/DATA_PROVIDED_BY.md) | recorded-only |  |  |
 | [DECLARES_COMPONENT](../relationships/DECLARES_COMPONENT.md) | recorded-only |  |  |
 | [DELIVERS](../relationships/DELIVERS.md) | recorded-only |  |  |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | recorded-only |  |  |
 | [DERIVED_FROM_ALGORITHM_VERSION](../relationships/DERIVED_FROM_ALGORITHM_VERSION.md) | recorded-only |  |  |
+| [DERIVED_FROM_MODEL](../relationships/DERIVED_FROM_MODEL.md) | recorded-only |  |  |
 | [DERIVED_FROM_TAXON](../relationships/DERIVED_FROM_TAXON.md) | recorded-only |  |  |
+| [DESIGNED_WITH_MODEL](../relationships/DESIGNED_WITH_MODEL.md) | recorded-only |  |  |
+| [DEVELOPED_BY](../relationships/DEVELOPED_BY.md) | recorded-only |  |  |
 | [DOCUMENTED_BY_RECORD](../relationships/DOCUMENTED_BY_RECORD.md) | recorded-only |  |  |
+| [EVALUATES_ON](../relationships/EVALUATES_ON.md) | recorded-only |  |  |
 | [EXPOSED_TO](../relationships/EXPOSED_TO.md) | recorded-only |  |  |
 | [FOOD_CONTAINS](../relationships/FOOD_CONTAINS.md) | recorded-only |  |  |
 | [HAS_ACTIVE_MOIETY](../relationships/HAS_ACTIVE_MOIETY.md) | recorded-only |  |  |
@@ -103,6 +109,7 @@ Authority: `rules/temporal-rules.yaml` of the pinned release. Valid time is the 
 | [MEASURES_ANALYTE](../relationships/MEASURES_ANALYTE.md) | recorded-only |  |  |
 | [MEASURES_METRIC](../relationships/MEASURES_METRIC.md) | episode |  |  |
 | [MENTIONS](../relationships/MENTIONS.md) | recorded-only |  |  |
+| [MODEL_DISTRIBUTED_BY](../relationships/MODEL_DISTRIBUTED_BY.md) | episode |  |  |
 | [NAMES_RESPONSIBLE_PARTY](../relationships/NAMES_RESPONSIBLE_PARTY.md) | recorded-only |  |  |
 | [OBSERVED_IN_CONTEXT](../relationships/OBSERVED_IN_CONTEXT.md) | recorded-only |  |  |
 | [OCCURRENCE_OF](../relationships/OCCURRENCE_OF.md) | recorded-only |  |  |
@@ -131,6 +138,8 @@ Authority: `rules/temporal-rules.yaml` of the pinned release. Valid time is the 
 | [RESPONDS_TO](../relationships/RESPONDS_TO.md) | recorded-only |  |  |
 | [RESULT_FOR](../relationships/RESULT_FOR.md) | recorded-only |  |  |
 | [RESULT_FOR_ARM](../relationships/RESULT_FOR_ARM.md) | recorded-only |  |  |
+| [RESULT_OF_MODEL](../relationships/RESULT_OF_MODEL.md) | recorded-only |  |  |
+| [RESULT_ON_BENCHMARK](../relationships/RESULT_ON_BENCHMARK.md) | recorded-only |  |  |
 | [REVISES](../relationships/REVISES.md) | recorded-only |  |  |
 | [RUNS_ON_DEVICE](../relationships/RUNS_ON_DEVICE.md) | episode |  |  |
 | [SELLER_OF_RECORD](../relationships/SELLER_OF_RECORD.md) | episode |  |  |
@@ -139,6 +148,7 @@ Authority: `rules/temporal-rules.yaml` of the pinned release. Valid time is the 
 | [STATUS_FROM](../relationships/STATUS_FROM.md) | recorded-only |  |  |
 | [STATUS_OF](../relationships/STATUS_OF.md) | episode |  |  |
 | [STEP_USES](../relationships/STEP_USES.md) | recorded-only |  |  |
+| [TRAINED_ON](../relationships/TRAINED_ON.md) | recorded-only |  |  |
 | [USES_CRITERION](../relationships/USES_CRITERION.md) | recorded-only |  |  |
 | [WAS_ASSOCIATED_WITH](../relationships/WAS_ASSOCIATED_WITH.md) | recorded-only |  |  |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | recorded-only |  |  |

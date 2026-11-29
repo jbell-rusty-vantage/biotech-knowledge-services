@@ -2,11 +2,11 @@
 id: "pred:EVENT_CANCELLED"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#EVENT_CANCELLED"]
 aliases: ["event cancelled"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:760b27664d19a7de54fd4e753888a6bf67ce0f1e93938ce19e7120d545da53ef"
+cardDigest: "sha256:6d36f9bf349d7a272934c4b860263caa709d394d1d276daf0f7c1b03d6401e12"
 ---
 # Predicate EVENT_CANCELLED
 

@@ -2,11 +2,11 @@
 id: "pred:HAS_EDITION"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_EDITION"]
 aliases: ["has edition"]
 capabilities: ["get","neighbors","propose:state.attach"]
-cardDigest: "sha256:19a4c9a4d8b391013d825fa12d75f0550784da7a727f98e20c7163f52ff88cbf"
+cardDigest: "sha256:790c2ea33221e6fb4280ded4b52daccf6d7b8c2f644613973db78bb5da52eb13"
 ---
 # Predicate HAS_EDITION
 

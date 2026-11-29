@@ -2,11 +2,11 @@
 id: "node:Offer"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L487-L517","release:registers/node-register.yaml#Offer","release:workspace-inputs/identity-rules.yaml#Offer"]
 aliases: ["offer","node:PriceObservation","node:SubscriptionPlan","PriceObservation","SubscriptionPlan"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:d84cee6e0cbe04fb7f44880961b3a8000664179f0f6adcab30622bf48b4aa5e5"
+cardDigest: "sha256:63018ed3c297617effa4dc560d2e93bc20122c4c0e14ee6b78a3d1e8e389b6ed"
 ---
 # Offer
 

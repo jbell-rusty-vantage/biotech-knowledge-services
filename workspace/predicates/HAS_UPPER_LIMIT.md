@@ -2,11 +2,11 @@
 id: "pred:HAS_UPPER_LIMIT"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_UPPER_LIMIT"]
 aliases: ["has upper limit","UPPER_LIMIT_FOR_POPULATION","upper limit for population"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:57b35783401cf40f5e0fc970314490dcfec752adb203972234259c1d05d42813"
+cardDigest: "sha256:c6a795d1cbdf60e174acafe4149aaf3460fca9b0fb5cdd132fc9e610d111af4e"
 ---
 # Predicate HAS_UPPER_LIMIT
 

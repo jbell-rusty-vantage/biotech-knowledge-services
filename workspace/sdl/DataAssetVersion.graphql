@@ -1,0 +1,39 @@
+"""
+Purpose: one release or dated snapshot of a dataset or database used as a model input or benchmark source: OpenGenome2,
+Tahoe-100M, a PDB snapshot, OpenProteinSet, or a proprietary pool recorded as such (contents never captured).
+Identity rule (ID-19): (datasetKey, versionLabel), or (datasetKey, snapshotAt) for a living database; one DOI per version.
+A federated contribution never mints a data asset whose contents are captured.
+uid token: `data-asset-version`.
+Questions: Q-D14-03, Q-D14-05.
+"""
+type DataAssetVersion implements Entity & Subjectable
+  @node(labels: ["DataAssetVersion", "Entity"])
+  @query(aggregate: false)
+  @mutation(operations: []) {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  lastWriterRunId: String
+  createdAt: DateTime
+  updatedAt: DateTime
+  "Dataset name as sources write it (Tahoe-100M, OpenGenome2, PDB)."
+  datasetFamily: String!
+  "Normalized dataset slug (tahoe-100m, opengenome2, pdb)."
+  datasetKey: String!
+  assetKind: DataAssetKind!
+  modalities: [BioModality!]
+  versionLabel: String
+  "Snapshot or release date the source states (living databases are pinned by it)."
+  snapshotAt: Date
+  "Payload copy of the stated record count; its unit is recordUnitText (cells, structures, nucleotides, experiments)."
+  recordCountStated: Float
+  recordUnitText: String @filterable(byValue: false, byAggregate: false) @sortable(byValue: false)
+  "Latest observed access mode; terms history is TERMS_STATED Assertions."
+  accessMode: DataAccessMode
+  notReported: [ModelField!]
+  """class: asserted; cardinality: many (steward, contributor or generator; the role is the Assertion qualifier providerRole=); questions: Q-D14-05, Q-D14-06."""
+  providers: [Organization!]!
+    @relationship(type: "DATA_PROVIDED_BY", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+}

@@ -2,11 +2,11 @@
 id: "pred:RUNS_ON_DEVICE"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RUNS_ON_DEVICE"]
 aliases: ["runs on device"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:c8540231dcadd5595ceb53500b345e462ce698bc5c4d295c535873a89e1d30b5"
+cardDigest: "sha256:3d7000cfc011a3e59dc0109c9312f7cdab1682c2d7774e32119099b5e4dca95c"
 ---
 # Predicate RUNS_ON_DEVICE
 

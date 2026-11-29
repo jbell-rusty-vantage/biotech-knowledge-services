@@ -2,11 +2,11 @@
 id: "pred:LEGAL_NAME"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#LEGAL_NAME"]
 aliases: ["legal name"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:af02a75f55da4387263f59d1e8e1c20437351a985c2d0fd5c098c1938d95e1b2"
+cardDigest: "sha256:d15123910b411825cbfdb615dcf2361fa3bfdbad852b235f9911fb80aac53767"
 ---
 # Predicate LEGAL_NAME
 

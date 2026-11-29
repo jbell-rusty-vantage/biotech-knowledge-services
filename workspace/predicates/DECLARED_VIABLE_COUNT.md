@@ -2,11 +2,11 @@
 id: "pred:DECLARED_VIABLE_COUNT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECLARED_VIABLE_COUNT"]
 aliases: ["declared viable count"]
 capabilities: ["get"]
-cardDigest: "sha256:de24be2f145271a6eeefcff0f8ea52a5f223fe5aee40b4e3a9ae657b0f1c6740"
+cardDigest: "sha256:4d7686b4448dac26621a900dd893ea3bc76d131e486bae8e969a069573c86bdc"
 ---
 # Predicate DECLARED_VIABLE_COUNT
 

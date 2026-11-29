@@ -2,11 +2,11 @@
 id: "pattern:D12/Q-D12-03#option-a"
 kind: "pattern"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:query-catalog/catalog.json#D12/Q-D12-03#option-a"]
 aliases: ["d12/q-d12-03#option-a","Q-D12-03"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:31358e4c11b874ab372f388350d5f3cb12f7b9440b1372770c2edf2ad068e8e7"
+cardDigest: "sha256:f3d9210afa7092417bc6a68c810773f3411bafc0e72935e5d6ae8e1ab7e69626"
 ---
 # Pattern D12/Q-D12-03#option-a
 

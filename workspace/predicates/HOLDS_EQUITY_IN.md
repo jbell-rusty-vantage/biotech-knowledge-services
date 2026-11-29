@@ -2,11 +2,11 @@
 id: "pred:HOLDS_EQUITY_IN"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HOLDS_EQUITY_IN"]
 aliases: ["holds equity in"]
 capabilities: ["get"]
-cardDigest: "sha256:9aa353ec3b0c6cb2ba76790658034a11730a55218797b401bb83a677bdf33fdf"
+cardDigest: "sha256:b53aa56ba1bbfce3cbb50d61247467345df6a88bd9b8ef8b6c25c8a0f14ff695"
 ---
 # Predicate HOLDS_EQUITY_IN
 

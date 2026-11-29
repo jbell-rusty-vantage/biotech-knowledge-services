@@ -2,11 +2,11 @@
 id: "node:Assertion"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L708-L803","release:registers/node-register.yaml#Assertion","release:workspace-inputs/identity-rules.yaml#Assertion"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L710-L805","release:registers/node-register.yaml#Assertion","release:workspace-inputs/identity-rules.yaml#Assertion"]
 aliases: ["assertion","node:ClaimOccurrence","node:ContraindicationAssertion","node:InteractionAssertion","node:ManufacturingCapability","node:Observation","node:ProtocolResult","node:RelationshipAssertion","ClaimOccurrence","ContraindicationAssertion","InteractionAssertion","ManufacturingCapability","Observation","ProtocolResult","RelationshipAssertion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:dfd18eed2dbe87b4a244730bff974daa800040ea12709a5398550a2ab9b41dfc"
+cardDigest: "sha256:702d2f8ca21dfcd88ad545edbbf5bfa3119cafc9d50a70d0260a78dc747396b3"
 ---
 # Assertion
 
@@ -33,61 +33,61 @@ Purpose: one attributable proposition (verification.v1 Assertion): exactly one s
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L712 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L713 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L714 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L715 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L714 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L716 |
-| `predicate` | `String!` | yes | create+update | Registered predicate (release vocabularies/predicates.yaml, status registered; an alias-of name is re-keyed to its target before ingest, a retired or… | kernel.graphql:L720 |
-| `assertionKind` | [AssertionKind](../vocabularies/AssertionKind.md) | yes | create+update |  | kernel.graphql:L721 |
-| `claimType` | [ClaimType](../vocabularies/ClaimType.md) |  | create+update | Required when assertionKind is CLAIM (verification.v1 rule). | kernel.graphql:L723 |
-| `status` | [AssertionStatus](../vocabularies/AssertionStatus.md) | yes | create+update |  | kernel.graphql:L724 |
-| `polarity` | [Polarity](../vocabularies/Polarity.md) |  | create+update |  | kernel.graphql:L725 |
-| `speechAct` | [SpeechAct](../vocabularies/SpeechAct.md) |  | create+update |  | kernel.graphql:L726 |
-| `basisKind` | [BasisKind](../vocabularies/BasisKind.md) |  | create+update |  | kernel.graphql:L727 |
-| `proposition` | `String` |  | create+update | Natural-language proposition (verification.v1 proposition) when the record is not a typed literal. | kernel.graphql:L729 |
-| `qualifiers` | `[String!]` |  | create+update | verification.v1 qualifiers (population, dose, condition) that must survive any retelling; registered prefixes such as `segment:<KIND>` (D9 segment of… | kernel.graphql:L731 |
-| `valueString` | `String` |  | create+update |  | kernel.graphql:L732 |
-| `valueNumber` | `Float` |  | create+update |  | kernel.graphql:L733 |
-| `valueBoolean` | `Boolean` |  | create+update |  | kernel.graphql:L734 |
-| `unitCode` | `String` |  | create+update | UCUM unit of valueNumber, or an ISO 4217 currency written `iso4217:<CODE>` for a price. | kernel.graphql:L736 |
-| `validObservedAt` | `DateTime` |  | create+update | Date at which the source states the fact held when it gives no bounds (validFromBasis OBSERVATION_ONLY keeps validFrom null). | kernel.graphql:L744 |
-| `validObservedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update | Precision of validObservedAt (R-24). | kernel.graphql:L746 |
-| `contentHash` | `String` |  | create+update | sha256:<hex> over the canonical immutable content. | kernel.graphql:L752 |
-| `supersedesUid` | `String` |  | create+update | uid of the Assertion this one supersedes (newer → older); same asserter only (R-23). | kernel.graphql:L754 |
-| `derivationRule` | `String` |  | create+update | Named rule for a CALCULATED assertion or an INFERRED bound. | kernel.graphql:L756 |
-| `extractionConfidence` | `Float` |  | create+update | Extraction dimension of confidence; interpretable only with the generating Activity's methodVersion. | kernel.graphql:L758 |
-| `riskClass` | `String` |  | create+update | verification.v1 riskClass (low\|medium\|high\|critical) when the producer declared one. | kernel.graphql:L760 |
-| `verificationAssertionId` | `String` |  | create+update | verification.v1 assertionId when the verifier saw this record. | kernel.graphql:L762 |
-| `assertionVersionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services AssertionVersion this record materializes (R-SV10); the version store is PostgreSQL, not the graph. | kernel.graphql:L764 |
-| `logicalAssertionId` | `String` |  | create+update | Logical assertion id shared by every version of the same proposition (Knowledge Services AssertionVersion.logicalId, R-SV10). | kernel.graphql:L766 |
-| `supportSetDigest` | `String` |  | create+update | sha256:<hex> of the selected support set (conjunctive required premises and their evidence fragments) the use decision bound (R-SV10). | kernel.graphql:L768 |
-| `qualifiersDigest` | `String` |  | create+update | sha256:<hex> over the canonical JSON of the profile-specific qualifiers of the AssertionVersion (R-SV10). The graph does not model profile qualifier… | kernel.graphql:L770 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L716 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L718 |
+| `predicate` | `String!` | yes | create+update | Registered predicate (release vocabularies/predicates.yaml, status registered; an alias-of name is re-keyed to its target before ingest, a retired or… | kernel.graphql:L722 |
+| `assertionKind` | [AssertionKind](../vocabularies/AssertionKind.md) | yes | create+update |  | kernel.graphql:L723 |
+| `claimType` | [ClaimType](../vocabularies/ClaimType.md) |  | create+update | Required when assertionKind is CLAIM (verification.v1 rule). | kernel.graphql:L725 |
+| `status` | [AssertionStatus](../vocabularies/AssertionStatus.md) | yes | create+update |  | kernel.graphql:L726 |
+| `polarity` | [Polarity](../vocabularies/Polarity.md) |  | create+update |  | kernel.graphql:L727 |
+| `speechAct` | [SpeechAct](../vocabularies/SpeechAct.md) |  | create+update |  | kernel.graphql:L728 |
+| `basisKind` | [BasisKind](../vocabularies/BasisKind.md) |  | create+update |  | kernel.graphql:L729 |
+| `proposition` | `String` |  | create+update | Natural-language proposition (verification.v1 proposition) when the record is not a typed literal. | kernel.graphql:L731 |
+| `qualifiers` | `[String!]` |  | create+update | verification.v1 qualifiers (population, dose, condition) that must survive any retelling; registered prefixes such as `segment:<KIND>` (D9 segment of… | kernel.graphql:L733 |
+| `valueString` | `String` |  | create+update |  | kernel.graphql:L734 |
+| `valueNumber` | `Float` |  | create+update |  | kernel.graphql:L735 |
+| `valueBoolean` | `Boolean` |  | create+update |  | kernel.graphql:L736 |
+| `unitCode` | `String` |  | create+update | UCUM unit of valueNumber, or an ISO 4217 currency written `iso4217:<CODE>` for a price. | kernel.graphql:L738 |
+| `validObservedAt` | `DateTime` |  | create+update | Date at which the source states the fact held when it gives no bounds (validFromBasis OBSERVATION_ONLY keeps validFrom null). | kernel.graphql:L746 |
+| `validObservedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update | Precision of validObservedAt (R-24). | kernel.graphql:L748 |
+| `contentHash` | `String` |  | create+update | sha256:<hex> over the canonical immutable content. | kernel.graphql:L754 |
+| `supersedesUid` | `String` |  | create+update | uid of the Assertion this one supersedes (newer → older); same asserter only (R-23). | kernel.graphql:L756 |
+| `derivationRule` | `String` |  | create+update | Named rule for a CALCULATED assertion or an INFERRED bound. | kernel.graphql:L758 |
+| `extractionConfidence` | `Float` |  | create+update | Extraction dimension of confidence; interpretable only with the generating Activity's methodVersion. | kernel.graphql:L760 |
+| `riskClass` | `String` |  | create+update | verification.v1 riskClass (low\|medium\|high\|critical) when the producer declared one. | kernel.graphql:L762 |
+| `verificationAssertionId` | `String` |  | create+update | verification.v1 assertionId when the verifier saw this record. | kernel.graphql:L764 |
+| `assertionVersionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services AssertionVersion this record materializes (R-SV10); the version store is PostgreSQL, not the graph. | kernel.graphql:L766 |
+| `logicalAssertionId` | `String` |  | create+update | Logical assertion id shared by every version of the same proposition (Knowledge Services AssertionVersion.logicalId, R-SV10). | kernel.graphql:L768 |
+| `supportSetDigest` | `String` |  | create+update | sha256:<hex> of the selected support set (conjunctive required premises and their evidence fragments) the use decision bound (R-SV10). | kernel.graphql:L770 |
+| `qualifiersDigest` | `String` |  | create+update | sha256:<hex> over the canonical JSON of the profile-specific qualifiers of the AssertionVersion (R-SV10). The graph does not model profile qualifier… | kernel.graphql:L772 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L717 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L718 |
-| `validFrom` | `DateTime` |  | create+update |  | kernel.graphql:L737 |
-| `validTo` | `DateTime` |  | create+update |  | kernel.graphql:L738 |
-| `validFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | kernel.graphql:L739 |
-| `validToPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | kernel.graphql:L740 |
-| `validFromBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | kernel.graphql:L741 |
-| `validToBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | kernel.graphql:L742 |
-| `recordedAt` | `DateTime!` | yes | create+update | Service-assigned commit time (recorded-time start); never before the cited snapshot's retrievedAt. | kernel.graphql:L748 |
-| `recordedTo` | `DateTime` |  | create+update | Written once on supersession. | kernel.graphql:L750 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L719 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L720 |
+| `validFrom` | `DateTime` |  | create+update |  | kernel.graphql:L739 |
+| `validTo` | `DateTime` |  | create+update |  | kernel.graphql:L740 |
+| `validFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | kernel.graphql:L741 |
+| `validToPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | kernel.graphql:L742 |
+| `validFromBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | kernel.graphql:L743 |
+| `validToBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | kernel.graphql:L744 |
+| `recordedAt` | `DateTime!` | yes | create+update | Service-assigned commit time (recorded-time start); never before the cited snapshot's retrievedAt. | kernel.graphql:L750 |
+| `recordedTo` | `DateTime` |  | create+update | Written once on supersession. | kernel.graphql:L752 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L715 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L717 |
 
 ## Outgoing relationships (10)
 
@@ -95,11 +95,11 @@ Stored direction is this type -> target. Interface and union targets are collaps
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASSERTED_BY](../relationships/ASSERTED_BY.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | Assertion.assertedBy (OUT) | planner-emitted (kernel plumbing) |
+| [ASSERTED_BY](../relationships/ASSERTED_BY.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | Assertion.assertedBy (OUT) | planner-emitted (kernel plumbing) |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assertion](Assertion.md) | structural | recorded-only |  | Assertion.derivedFrom (OUT) | planner-emitted (kernel plumbing) |
 | [HAS_EVIDENCE](../relationships/HAS_EVIDENCE.md) | [SourceLocator](SourceLocator.md) | structural | recorded-only | [EvidenceEdgeProperties](../edge-properties/EvidenceEdgeProperties.md) | Assertion.evidence (OUT) | planner-emitted (kernel plumbing) |
-| [HAS_OBJECT](../relationships/HAS_OBJECT.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | Assertion.object (OUT) | planner-emitted (kernel plumbing) |
-| [HAS_SUBJECT](../relationships/HAS_SUBJECT.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | Assertion.subject (OUT) | planner-emitted (kernel plumbing) |
+| [HAS_OBJECT](../relationships/HAS_OBJECT.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | Assertion.object (OUT) | planner-emitted (kernel plumbing) |
+| [HAS_SUBJECT](../relationships/HAS_SUBJECT.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | Assertion.subject (OUT) | planner-emitted (kernel plumbing) |
 | [OBSERVED_IN_CONTEXT](../relationships/OBSERVED_IN_CONTEXT.md) | [MechanismEvidenceContext](MechanismEvidenceContext.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | MechanismEvidenceContext.assertions (IN) | `edge.structural` |
 | [OCCURRENCE_OF](../relationships/OCCURRENCE_OF.md) | [Claim](Claim.md) | structural | recorded-only |  | Assertion.occurrenceOf (OUT); Claim.occurrences (IN) | planner-emitted (kernel plumbing) |
 | [OCCURS_IN](../relationships/OCCURS_IN.md) | [MediaWork](MediaWork.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | MediaWork.occurrences (IN) | `edge.structural` |
@@ -198,6 +198,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L708-L803`
+- `release:sdl/modules/kernel.graphql#L710-L805`
 - `release:registers/node-register.yaml#Assertion`
 - `release:workspace-inputs/identity-rules.yaml#Assertion`

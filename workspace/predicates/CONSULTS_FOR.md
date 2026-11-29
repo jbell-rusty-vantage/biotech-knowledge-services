@@ -2,11 +2,11 @@
 id: "pred:CONSULTS_FOR"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONSULTS_FOR"]
 aliases: ["consults for"]
 capabilities: ["get"]
-cardDigest: "sha256:ac56a017225b9153c90be77cc025b79de98bef723351f9e176b1f877b7affe1e"
+cardDigest: "sha256:9ab7caea3730e0f523f13ad9b473e02630dca5ebcc5ffc82fc639523b3e8adec"
 ---
 # Predicate CONSULTS_FOR
 

@@ -2,11 +2,11 @@
 id: "rel:AFFECTS_MECHANISM"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#AFFECTS_MECHANISM","release:rules/temporal-rules.yaml#AFFECTS_MECHANISM","release:sdl/modules/D2.graphql#L255-L288 (Mechanism)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#AFFECTS_MECHANISM","release:rules/temporal-rules.yaml#AFFECTS_MECHANISM","release:sdl/modules/D2.graphql#L257-L290 (Mechanism)"]
 aliases: ["affects mechanism"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:043cce0e6316b62206044646cd09192b536c05545be7361c0974805f068633bd"
+cardDigest: "sha256:f9358ea884d22341cce78e91c17e2ffbd981822831254e7f008d9de237df6db2"
 ---
 # Relationship AFFECTS_MECHANISM
 
@@ -78,4 +78,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#AFFECTS_MECHANISM`
 - `release:rules/temporal-rules.yaml#AFFECTS_MECHANISM`
-- `release:sdl/modules/D2.graphql#L255-L288 (Mechanism)`
+- `release:sdl/modules/D2.graphql#L257-L290 (Mechanism)`

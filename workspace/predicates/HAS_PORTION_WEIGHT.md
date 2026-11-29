@@ -2,11 +2,11 @@
 id: "pred:HAS_PORTION_WEIGHT"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_PORTION_WEIGHT"]
 aliases: ["has portion weight"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:db8ddc46e2d027f5cfac73fa9ad817db694cdc714f929860385aa299b000adb2"
+cardDigest: "sha256:76892a5fe0acfaa84bbac982aa5551bd4a268bab5d777af6ae7b520e3f64f4a7"
 ---
 # Predicate HAS_PORTION_WEIGHT
 

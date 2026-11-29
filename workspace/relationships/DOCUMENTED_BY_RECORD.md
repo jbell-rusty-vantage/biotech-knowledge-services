@@ -2,11 +2,11 @@
 id: "rel:DOCUMENTED_BY_RECORD"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#DOCUMENTED_BY_RECORD","release:rules/temporal-rules.yaml#DOCUMENTED_BY_RECORD","release:sdl/modules/D13.graphql#L224-L312 (Event)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#DOCUMENTED_BY_RECORD","release:rules/temporal-rules.yaml#DOCUMENTED_BY_RECORD","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["documented by record"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:638f71d60abf53638b578870b87e8c404f132afd30d0ee1a93ee1b8a0b0d0055"
+cardDigest: "sha256:5f539f45c752e8f695657e93bd6e2b9ae0c19b68d2781feb2ec14d2d4784f198"
 ---
 # Relationship DOCUMENTED_BY_RECORD
 
@@ -75,4 +75,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#DOCUMENTED_BY_RECORD`
 - `release:rules/temporal-rules.yaml#DOCUMENTED_BY_RECORD`
-- `release:sdl/modules/D13.graphql#L224-L312 (Event)`
+- `release:sdl/modules/D13.graphql#L238-L326 (Event)`

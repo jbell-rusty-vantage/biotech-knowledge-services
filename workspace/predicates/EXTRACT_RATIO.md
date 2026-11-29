@@ -2,11 +2,11 @@
 id: "pred:EXTRACT_RATIO"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#EXTRACT_RATIO"]
 aliases: ["extract ratio"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:4588ec4def2975f9fd5d90324fea19e7bd0d50f19b7c36d073b4fd09a5b6c0ed"
+cardDigest: "sha256:83cf7609a4af9f5d5aab9e6e7fa67d20f577d08695e069a0fdc14b78f62b575a"
 ---
 # Predicate EXTRACT_RATIO
 

@@ -2,11 +2,11 @@
 id: "enum:MeasureKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L210-L219"]
 aliases: ["measure kind"]
 capabilities: ["get"]
-cardDigest: "sha256:6783c25ef6381f7ad075f0ab4ec9041c3f7e57886b86ddeca777828d8bacb16e"
+cardDigest: "sha256:3dfbc3f28d4f7ed2f5cbe7e7688dfbfac527f0d5f3f2359cff713b96e55a704e"
 ---
 # Enum MeasureKind
 

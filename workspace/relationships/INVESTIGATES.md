@@ -2,11 +2,11 @@
 id: "rel:INVESTIGATES"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#INVESTIGATES","release:rules/temporal-rules.yaml#INVESTIGATES","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
 aliases: ["investigates"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:3c1bcd7e53892d4970754b6f26540e2624f30e22297f0c6ebd1cc298f721c9b3"
+cardDigest: "sha256:1465dc34ab267de9e0da4228c837864be65b8d47f5c45a5d0936862d90143de4"
 ---
 # Relationship INVESTIGATES
 

@@ -2,11 +2,11 @@
 id: "task:attach-identifier"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#attach-identifier"]
 aliases: ["attach-identifier","attach identifier"]
 capabilities: ["get","slice","propose:identifier.attach"]
-cardDigest: "sha256:d6378f5de730686663e04b931fbd083a9e63ae07fb40cc6227f7ada1ae229dce"
+cardDigest: "sha256:f772183d266f94e67ff532bde8fde37cf052d4aed40e5617493b3dbbff33a2af"
 ---
 # Task: Attach an external identifier to a node
 

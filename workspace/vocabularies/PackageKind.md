@@ -2,11 +2,11 @@
 id: "enum:PackageKind"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L121-L133"]
 aliases: ["package kind"]
 capabilities: ["get"]
-cardDigest: "sha256:651b58de5491d383dc8177cf440e6a89d2d86b20786d6a876c4bb9979a0d4dcd"
+cardDigest: "sha256:a12d0712602fa6097cafc15e8139f207f8a41249a6f50cdcbf555600a0528460"
 ---
 # Enum PackageKind
 

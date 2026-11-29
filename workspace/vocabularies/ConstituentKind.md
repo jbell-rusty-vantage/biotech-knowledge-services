@@ -2,11 +2,11 @@
 id: "enum:ConstituentKind"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D1.graphql#L151-L156"]
 aliases: ["constituent kind"]
 capabilities: ["get"]
-cardDigest: "sha256:1bb181aaf03d9acb796a0aa8d7bd52f62c4fb770a02f7134328057d17d1bfb86"
+cardDigest: "sha256:003f41bcaa63ac65ba12030fd1acde98905fdd01582043a1956fa10c313a7657"
 ---
 # Enum ConstituentKind
 

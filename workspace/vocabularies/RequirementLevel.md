@@ -2,11 +2,11 @@
 id: "enum:RequirementLevel"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L92-L98"]
 aliases: ["requirement level"]
 capabilities: ["get"]
-cardDigest: "sha256:3a6dd0c35bd6ec624108099c8252ccc300fed9b8a6b418cae770cf90baed0843"
+cardDigest: "sha256:f869cb5dcaf3f3723d9e7be5ee5c50aad09349385b8ffebe221396c8cc7d85e1"
 ---
 # Enum RequirementLevel
 

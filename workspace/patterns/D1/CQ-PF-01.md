@@ -2,11 +2,11 @@
 id: "pattern:D1/CQ-PF-01"
 kind: "pattern"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:query-catalog/catalog.json#D1/CQ-PF-01"]
 aliases: ["d1/cq-pf-01","CQ-PF-01"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:6b22ed9233c019871697949f095e6489ff7310c8a6da928031cca81ad2bab6b0"
+cardDigest: "sha256:2c7372ca90189ec79a6eab84aff5aeb6f9e7f18e9680f59e290f91d05066c382"
 ---
 # Pattern D1/CQ-PF-01
 

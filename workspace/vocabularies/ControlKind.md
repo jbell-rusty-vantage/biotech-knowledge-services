@@ -2,11 +2,11 @@
 id: "enum:ControlKind"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L245-L254"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L249-L258"]
 aliases: ["control kind"]
 capabilities: ["get"]
-cardDigest: "sha256:5e354c242b5dfb5ab848e8a3ca1cd863c65999e5a811c13f4ed1c96c4a5a3409"
+cardDigest: "sha256:acb5786940706a61ab7533def694aab4d6868db4e4a0ae5f79e102cf03770b7f"
 ---
 # Enum ControlKind
 

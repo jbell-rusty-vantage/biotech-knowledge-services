@@ -2,11 +2,11 @@
 id: "pred:MARKETED_UNDER_MARK"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MARKETED_UNDER_MARK"]
 aliases: ["marketed under mark"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:4beb54483dc5409d2b6a04bfbda0b3f892a44000b1a8c804652d32362a2a55da"
+cardDigest: "sha256:7933fd60be414a827b607a18e1ec32268f04eb59bb80b087448be78e17b718bf"
 ---
 # Predicate MARKETED_UNDER_MARK
 

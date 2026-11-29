@@ -2,11 +2,11 @@
 id: "pred:INCREASES_ACTIVITY_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INCREASES_ACTIVITY_OF"]
 aliases: ["increases activity of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:d421814349926bdf106c07c79301ec4a5f50fe26367b7960649c55d261c883ca"
+cardDigest: "sha256:fa3c8cd752032599ac558c82472a1a129e2af3fbdb43d09c0a9d8d3064bc5e5d"
 ---
 # Predicate INCREASES_ACTIVITY_OF
 

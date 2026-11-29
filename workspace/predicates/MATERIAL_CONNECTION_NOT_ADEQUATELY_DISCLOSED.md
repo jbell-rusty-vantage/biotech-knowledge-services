@@ -2,11 +2,11 @@
 id: "pred:MATERIAL_CONNECTION_NOT_ADEQUATELY_DISCLOSED"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MATERIAL_CONNECTION_NOT_ADEQUATELY_DISCLOSED"]
 aliases: ["material connection not adequately disclosed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:613cf4ac246621b0f47e439b299a6d09162b5ce3ac030593d1e89c6d5124456b"
+cardDigest: "sha256:6dc755b8e2a5b7c8d1e41d2d437966b19cb3d03462a8e96b27b45740dd9d03ee"
 ---
 # Predicate MATERIAL_CONNECTION_NOT_ADEQUATELY_DISCLOSED
 

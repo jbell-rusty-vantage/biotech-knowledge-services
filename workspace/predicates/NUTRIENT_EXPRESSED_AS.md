@@ -2,11 +2,11 @@
 id: "pred:NUTRIENT_EXPRESSED_AS"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#NUTRIENT_EXPRESSED_AS"]
 aliases: ["nutrient expressed as"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:921faefc79ab4820ce8d16488f83547a61278cdfebdbd0ecb01c081ef445bdee"
+cardDigest: "sha256:42d4c40ed32cedaae6c0bf68e73a0e0581f98a8c4de41a4b761e367f29300144"
 ---
 # Predicate NUTRIENT_EXPRESSED_AS
 

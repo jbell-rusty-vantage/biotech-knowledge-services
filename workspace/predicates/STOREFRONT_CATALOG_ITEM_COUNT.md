@@ -2,11 +2,11 @@
 id: "pred:STOREFRONT_CATALOG_ITEM_COUNT"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#STOREFRONT_CATALOG_ITEM_COUNT"]
 aliases: ["storefront catalog item count"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:d4247c1bd8c3f04019b2ddf32aa7b455933449cf5f85547c3ae8f51434c1caca"
+cardDigest: "sha256:22e504fcd3467ff37e706542ea7ef8870b213ff0dba2ebea9ba1cef51c1f313d"
 ---
 # Predicate STOREFRONT_CATALOG_ITEM_COUNT
 

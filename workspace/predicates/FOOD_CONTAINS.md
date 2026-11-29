@@ -2,11 +2,11 @@
 id: "pred:FOOD_CONTAINS"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FOOD_CONTAINS"]
 aliases: ["food contains"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:887352f944d86c8f07a5e3a279fb13c998687c19201b642b256d71fe96f5beae"
+cardDigest: "sha256:3e6619e954fd7a1b66b2601985cc3deb6b1c746d6324b8daf88a3f1ea3bb335d"
 ---
 # Predicate FOOD_CONTAINS
 

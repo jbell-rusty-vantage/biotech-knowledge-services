@@ -2,11 +2,11 @@
 id: "enum:AllocationKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L121-L126"]
 aliases: ["allocation kind"]
 capabilities: ["get"]
-cardDigest: "sha256:345e6aba212a47fcfbfc99a55983b4ac1dc947daaf804a572c9e4591b8755ae4"
+cardDigest: "sha256:e91c38bd4ea9116cb622be71a73010e408b7154a80f0343c72fdc52604064421"
 ---
 # Enum AllocationKind
 

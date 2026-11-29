@@ -2,11 +2,11 @@
 id: "enum:SpecimenKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L165-L180"]
 aliases: ["specimen kind"]
 capabilities: ["get"]
-cardDigest: "sha256:49d56dc345d191f22f643404b7c470b7d089e1965b074eedb134cd351b064c0a"
+cardDigest: "sha256:f01b724beeee872ead5fb8df05ac0b26b444704bcaf37685cf15250dc8cfdddb"
 ---
 # Enum SpecimenKind
 

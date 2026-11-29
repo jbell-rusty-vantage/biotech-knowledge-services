@@ -2,11 +2,11 @@
 id: "edge:ValueEdgeProperties"
 kind: "edge-properties"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D7.graphql#L92-L108"]
 aliases: ["value edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:ee10074218f52397c93757a156f2bd7548a773988900ba7a9dfadb366b3cb175"
+cardDigest: "sha256:3a33f772103836cb208a3d218ed19b61c1f7c880050e6cc87c44e94699497690"
 ---
 # Edge properties ValueEdgeProperties
 

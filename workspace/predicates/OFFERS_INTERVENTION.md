@@ -2,11 +2,11 @@
 id: "pred:OFFERS_INTERVENTION"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFERS_INTERVENTION"]
 aliases: ["offers intervention"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:e2cd79778b322d1618d3c18b805661c44686f811630a3926c0046da1369ab5cf"
+cardDigest: "sha256:6b7666720c45cceb810739d8b46d62037059717a339643018fea0c0ff3866b78"
 ---
 # Predicate OFFERS_INTERVENTION
 

@@ -2,11 +2,11 @@
 id: "enum:ProtocolChangeProvenance"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L65-L72"]
 aliases: ["protocol change provenance"]
 capabilities: ["get"]
-cardDigest: "sha256:215c5bda3ae12d33c86c9b7507448ecea82da72a6c80ad8076c1f39a4db69b8c"
+cardDigest: "sha256:2114f6fb45b49ce81ea07bf062aa6cefd8e122ad42ba20a06764dcdb0d8fa53e"
 ---
 # Enum ProtocolChangeProvenance
 

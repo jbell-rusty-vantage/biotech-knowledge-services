@@ -2,11 +2,11 @@
 id: "enum:FoodDataSystem"
 kind: "enum"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D12.graphql#L98-L108"]
 aliases: ["food data system"]
 capabilities: ["get"]
-cardDigest: "sha256:b7f16b266eb0890d2ef374bc16d0b72881600c251aa9c2922c507aa13bec05ac"
+cardDigest: "sha256:37a489cbc944699d01a2560cb5f8557c0c81fdd8a580eea1f3364a76a10f9e03"
 ---
 # Enum FoodDataSystem
 

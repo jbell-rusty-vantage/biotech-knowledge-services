@@ -2,11 +2,11 @@
 id: "pred:DOSE_EXCEEDS_LABEL_RECOMMENDATION"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DOSE_EXCEEDS_LABEL_RECOMMENDATION"]
 aliases: ["dose exceeds label recommendation"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:6a3bf8f93c3e06d9093510e167013fe3357caaa1066492513636b5da3d8c840e"
+cardDigest: "sha256:89c96758ea6b2562d841f37492f4360ece4ec1a635ded3c97e7e294ac8f5fd62"
 ---
 # Predicate DOSE_EXCEEDS_LABEL_RECOMMENDATION
 

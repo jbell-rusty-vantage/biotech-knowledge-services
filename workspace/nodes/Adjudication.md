@@ -2,11 +2,11 @@
 id: "node:Adjudication"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L815-L865","release:registers/node-register.yaml#Adjudication","release:workspace-inputs/identity-rules.yaml#Adjudication"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L817-L867","release:registers/node-register.yaml#Adjudication","release:workspace-inputs/identity-rules.yaml#Adjudication"]
 aliases: ["adjudication"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:13eaeb900dcc00fd139d9a1b7df1b50e3e8574a9c43d64922229fbb0c2033e60"
+cardDigest: "sha256:f579bb1d2299b3a6d68dab5b779f4782e2f98689776e242225076dd4ad4948b5"
 ---
 # Adjudication
 
@@ -33,48 +33,48 @@ Purpose: one verification.v1 judgment about one Assertion, immutable (a re-revie
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L819 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L820 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L821 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L822 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L821 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L823 |
-| `adjudicationKind` | [AdjudicationKind](../vocabularies/AdjudicationKind.md) | yes | create+update |  | kernel.graphql:L826 |
-| `verdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) | yes | create+update |  | kernel.graphql:L827 |
-| `mechanicalStatus` | `String` |  | create+update | Deterministic stage result (passed \| failed \| review_required). | kernel.graphql:L829 |
-| `policyOutcome` | [PolicyOutcome](../vocabularies/PolicyOutcome.md) |  | create+update |  | kernel.graphql:L830 |
-| `judgeKind` | [JudgeKind](../vocabularies/JudgeKind.md) | yes | create+update |  | kernel.graphql:L831 |
-| `methodVersion` | `String!` | yes | create+update | verification.v1 graderVersion; the method that makes the verdict interpretable. | kernel.graphql:L833 |
-| `evidenceSupport` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L834 |
-| `worldCorrectness` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L835 |
-| `attributionFaithfulness` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L836 |
-| `sourceAuthority` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L837 |
-| `provenanceIntegrity` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L838 |
-| `unsupportedFacets` | `[String!]` |  | create+update | Facets of the claim the evidence did not support. | kernel.graphql:L840 |
-| `calibratedProbability` | `Float` |  | create+update |  | kernel.graphql:L841 |
-| `rationale` | `String` |  | create+update | verification.v1 publicRationale. | kernel.graphql:L843 |
-| `decision` | [AdjudicationDecision](../vocabularies/AdjudicationDecision.md) |  | create+update | Human decision on a held result. Only AFFIRM with decisionProvenance HUMAN_ORIGIN moves a held Assertion to ACCEPTED; DEFER changes nothing. | kernel.graphql:L845 |
-| `decisionProvenance` | `String` |  | create+update | HUMAN_ORIGIN \| SYNTHETIC_ENGINEERING (verification.v1 decision provenance); synthetic decisions never change Assertion.status. | kernel.graphql:L847 |
-| `judgmentId` | `String` |  | create+update | verification.v1 judgmentId. | kernel.graphql:L849 |
-| `supersedesUid` | `String` |  | create+update |  | kernel.graphql:L852 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L823 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L825 |
+| `adjudicationKind` | [AdjudicationKind](../vocabularies/AdjudicationKind.md) | yes | create+update |  | kernel.graphql:L828 |
+| `verdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) | yes | create+update |  | kernel.graphql:L829 |
+| `mechanicalStatus` | `String` |  | create+update | Deterministic stage result (passed \| failed \| review_required). | kernel.graphql:L831 |
+| `policyOutcome` | [PolicyOutcome](../vocabularies/PolicyOutcome.md) |  | create+update |  | kernel.graphql:L832 |
+| `judgeKind` | [JudgeKind](../vocabularies/JudgeKind.md) | yes | create+update |  | kernel.graphql:L833 |
+| `methodVersion` | `String!` | yes | create+update | verification.v1 graderVersion; the method that makes the verdict interpretable. | kernel.graphql:L835 |
+| `evidenceSupport` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L836 |
+| `worldCorrectness` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L837 |
+| `attributionFaithfulness` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L838 |
+| `sourceAuthority` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L839 |
+| `provenanceIntegrity` | [PropertyStatus](../vocabularies/PropertyStatus.md) |  | create+update |  | kernel.graphql:L840 |
+| `unsupportedFacets` | `[String!]` |  | create+update | Facets of the claim the evidence did not support. | kernel.graphql:L842 |
+| `calibratedProbability` | `Float` |  | create+update |  | kernel.graphql:L843 |
+| `rationale` | `String` |  | create+update | verification.v1 publicRationale. | kernel.graphql:L845 |
+| `decision` | [AdjudicationDecision](../vocabularies/AdjudicationDecision.md) |  | create+update | Human decision on a held result. Only AFFIRM with decisionProvenance HUMAN_ORIGIN moves a held Assertion to ACCEPTED; DEFER changes nothing. | kernel.graphql:L847 |
+| `decisionProvenance` | `String` |  | create+update | HUMAN_ORIGIN \| SYNTHETIC_ENGINEERING (verification.v1 decision provenance); synthetic decisions never change Assertion.status. | kernel.graphql:L849 |
+| `judgmentId` | `String` |  | create+update | verification.v1 judgmentId. | kernel.graphql:L851 |
+| `supersedesUid` | `String` |  | create+update |  | kernel.graphql:L854 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L824 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L825 |
-| `recordedAt` | `DateTime!` | yes | create+update |  | kernel.graphql:L850 |
-| `recordedTo` | `DateTime` |  | create+update |  | kernel.graphql:L851 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L826 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L827 |
+| `recordedAt` | `DateTime!` | yes | create+update |  | kernel.graphql:L852 |
+| `recordedTo` | `DateTime` |  | create+update |  | kernel.graphql:L853 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L822 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L824 |
 
 ## Outgoing relationships (3)
 
@@ -159,6 +159,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L815-L865`
+- `release:sdl/modules/kernel.graphql#L817-L867`
 - `release:registers/node-register.yaml#Adjudication`
 - `release:workspace-inputs/identity-rules.yaml#Adjudication`

@@ -2,11 +2,11 @@
 id: "pred:DOSAGE_FORM"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DOSAGE_FORM"]
 aliases: ["dosage form"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:63fb4cbd4bbc57c638c85a9322dfcc33549811c97fbb20c925b200749e07f978"
+cardDigest: "sha256:412c8950b5294b02918cb3650ddefc2e16fb7fdc3e8e374190c0f421ff29f72b"
 ---
 # Predicate DOSAGE_FORM
 

@@ -2,11 +2,11 @@
 id: "pred:MANUFACTURES"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MANUFACTURES"]
 aliases: ["manufactures","MANUFACTURES_MATERIAL","PROCESSED_INGREDIENT","manufactures material","processed ingredient"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:336372c89baf07b11f0d468f029675465718b30a48e70fa17c4ae5e535db0d56"
+cardDigest: "sha256:5f1c5b89c5d2e416093eb58015c5e2e38778a45609cc1ce27f889ffc62188896"
 ---
 # Predicate MANUFACTURES
 

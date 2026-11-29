@@ -2,11 +2,11 @@
 id: "pred:CGMP_FINDING"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CGMP_FINDING"]
 aliases: ["cgmp finding"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:678e11d116190cbf17c46c8008547eeb644938e4b5f388445b764abbac391f3a"
+cardDigest: "sha256:58f95e24a09f163865c6680122769ca36e4aad2a77b91b0ba8b3595668b0c72b"
 ---
 # Predicate CGMP_FINDING
 

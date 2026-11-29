@@ -2,11 +2,11 @@
 id: "rel:RECEIVES_VALUE_FROM"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#RECEIVES_VALUE_FROM","release:rules/temporal-rules.yaml#RECEIVES_VALUE_FROM","release:sdl/modules/D7.graphql#L355-L390 (Person)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#RECEIVES_VALUE_FROM","release:rules/temporal-rules.yaml#RECEIVES_VALUE_FROM","release:sdl/modules/D7.graphql#L359-L394 (Person)"]
 aliases: ["receives value from","rel:HAS_IP_INTEREST_IN","rel:RECEIVES_COMPENSATION_FROM","HAS_IP_INTEREST_IN","RECEIVES_COMPENSATION_FROM"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:21fb802bc2aeddf397390cd2e054cca55f00e70b3e65cb96189715bc98b482fb"
+cardDigest: "sha256:4a00b00b516158ef3d298ba20286b7a3147dedeaca94c9280e29f3f6506d6625"
 ---
 # Relationship RECEIVES_VALUE_FROM
 
@@ -73,4 +73,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#RECEIVES_VALUE_FROM`
 - `release:rules/temporal-rules.yaml#RECEIVES_VALUE_FROM`
-- `release:sdl/modules/D7.graphql#L355-L390 (Person)`
+- `release:sdl/modules/D7.graphql#L359-L394 (Person)`

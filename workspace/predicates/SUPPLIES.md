@@ -2,11 +2,11 @@
 id: "pred:SUPPLIES"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SUPPLIES"]
 aliases: ["supplies"]
 capabilities: ["get"]
-cardDigest: "sha256:8fe5d9153ebd10912c0b1dd5043d30cd5333d16b8b0f79d118b8765c16d4efcd"
+cardDigest: "sha256:93342da2ea7d53f091440cc25a2226ecb139bbcc7b0afbd2b27479591b1f12bc"
 ---
 # Predicate SUPPLIES
 

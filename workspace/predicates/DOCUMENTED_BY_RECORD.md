@@ -2,11 +2,11 @@
 id: "pred:DOCUMENTED_BY_RECORD"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DOCUMENTED_BY_RECORD"]
 aliases: ["documented by record"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:8133024bba23c19c7e5bd11710db94c3b2982765931fefd088d4b3c8d6129d0a"
+cardDigest: "sha256:12f17ece8e6b4eef9541a7e8b3660b74c3ca851cadf007d796b1e6715c273020"
 ---
 # Predicate DOCUMENTED_BY_RECORD
 

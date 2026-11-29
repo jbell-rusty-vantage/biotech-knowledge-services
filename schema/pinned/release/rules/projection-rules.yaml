@@ -139,6 +139,22 @@ policies:
     decision: OD-42
     name: hallmark-mapping-authority
     rule: A versioned curation Source is authoritative for hallmark mappings; a Report view cites that source and exact mapping version and is not a second authority.
+  - id: PR-12
+    decision: R-BC1
+    name: evaluation-comparability/v1
+    rule: Evaluation metric definitions are a versioned table (key, definition, direction, unit), not nodes (as PR-06 / PR-07). Results compare only within one BenchmarkVersion; a cross-model ranking is comparable only through a COMPARABILITY Assessment that weighs each ModelVersion.trainingDataCutoff against BenchmarkVersion.dataAsOf (leakage). Self-reported, organizer and third-party scores are separated at query time from the asserter.
+  - id: PR-13
+    decision: R-BC1
+    name: compute-figures/v1
+    rule: Compute figures keep precision (precision=) and basis; figures of different precision are never summed or ranked together, and a vendor figure is read with its SOURCE_AUTHORITY context.
+  - id: PR-14
+    decision: R-BC1
+    name: ai-contribution-gate/v1
+    rule: "'AI-discovered', 'AI-designed' and similar wording is a Claim (FIRST_OF_KIND_CLAIM or assertion text). DESIGNED_WITH_MODEL projects only from an Assertion naming contributionStage= with a SUPPORT Adjudication or an accepted AI_CONTRIBUTION Assessment; each stage is its own Assertion."
+  - id: PR-15
+    decision: R-BC1
+    name: deal-value-components/v1
+    rule: A deal's headline value is never stored. Totals are computed at query time from DEAL_AMOUNT components with their amountKind, and contingent amounts (MILESTONES_MAX) are reported apart from upfront and equity.
 decisionCriterionPublisherUid:
   decision: MD-D10-06
   field: DecisionCriterion.publisherUid
@@ -497,6 +513,38 @@ notReported:
       - INTERVAL_PARTITION
       - EFFECTIVE_DATE
       - FIRMWARE_VERSION
+  ModelVersion:
+    module: D14
+    field: notReported
+    itemType: ModelField
+    values:
+      - VERSION_LABEL
+      - PARAMETER_COUNT
+      - TRAINING_DATA
+      - TRAINING_DATA_CUTOFF
+      - TRAINING_COMPUTE
+      - WEIGHTS_TERMS
+      - CODE_TERMS
+      - DATA_TERMS
+      - ARCHITECTURE
+      - RECORD_COUNT
+      - SNAPSHOT_DATE
+  DataAssetVersion:
+    module: D14
+    field: notReported
+    itemType: ModelField
+    values:
+      - VERSION_LABEL
+      - PARAMETER_COUNT
+      - TRAINING_DATA
+      - TRAINING_DATA_CUTOFF
+      - TRAINING_COMPUTE
+      - WEIGHTS_TERMS
+      - CODE_TERMS
+      - DATA_TERMS
+      - ARCHITECTURE
+      - RECORD_COUNT
+      - SNAPSHOT_DATE
 operationalExclusions:
   releaseId: biotech-schema-v2.0.1
   rule: Every operational name of rules/operational-names.yaml is excluded from the consumer projection, from typed reads and from catalog templates; legacy nodes (LegacyV0) are never returned as v2 facts.

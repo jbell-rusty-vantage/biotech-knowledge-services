@@ -2,15 +2,15 @@
 id: "migration:legacy-map"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:migration/legacy-map.yaml"]
 aliases: ["legacy-map","legacy map","live legacy graph"]
 capabilities: ["get"]
-cardDigest: "sha256:daf94623ed4bf090bd4b2f06812da14daeb550aae73d436ee7a7894162552a87"
+cardDigest: "sha256:b75b3b6e669eb4d831a18ac6a6abe8b0254bd638de56dfc5ad06eb79ff285970"
 ---
 # Live legacy graph to v2 navigation
 
-Source: `migration/legacy-map.yaml` of release biotech-schema-v2.2.0 (format bks-legacy-map.v1, map version 1.0.0, status **candidate**). Navigation only: the migration tooling (`packages/kg-ops/src/migration`) executes it; this page is never an execution script. Legacy data is never deleted.
+Source: `migration/legacy-map.yaml` of release biotech-schema-v2.3.0 (format bks-legacy-map.v1, map version 1.0.0, status **candidate**). Navigation only: the migration tooling (`packages/kg-ops/src/migration`) executes it; this page is never an execution script. Legacy data is never deleted.
 
 Reference export `20261011T224403Z-aura-neo4j` (`sha256:7f76eefcf7b50977d78efc7d761e00a4622f7e45d4afa97d11c8d0a84a385ba1`): 210 nodes, 288 relationships, 19 labels, 25 relationship types.
 

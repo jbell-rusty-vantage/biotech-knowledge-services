@@ -2,11 +2,11 @@
 id: "node:Package"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L341-L366","release:registers/node-register.yaml#Package","release:workspace-inputs/identity-rules.yaml#Package"]
 aliases: ["package","node:Bundle","node:BundleComponent","node:PackageConfiguration","Bundle","BundleComponent","PackageConfiguration"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:a8a22648ebe322c1ba2ed5b1a39e9d0133b262b11a680d3024f6679b197b6a20"
+cardDigest: "sha256:95ccd051d7b62c34965122ec41813faaa03fc321b7501142bf07329c218274a5"
 ---
 # Package
 

@@ -2,11 +2,11 @@
 id: "pattern:D11/CQ-PV-05"
 kind: "pattern"
 module: "D11"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:query-catalog/catalog.json#D11/CQ-PV-05"]
 aliases: ["d11/cq-pv-05","CQ-PV-05"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:fb439418b803ed64cbedb79d1b96f30e34b18374beaf207b44ccd5942e9fd01b"
+cardDigest: "sha256:b327cbd76de0215c67ce78a2cd7567a9c299c74101b51cfaa5bcfb506d90a3d3"
 ---
 # Pattern D11/CQ-PV-05
 

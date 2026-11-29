@@ -2,15 +2,15 @@
 id: "migration:navigation-aliases"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/aliases.yaml"]
 aliases: ["navigation-aliases","v1 workspace ids (domains, fragments, tasks, terms)"]
 capabilities: ["get"]
-cardDigest: "sha256:9ab4a58404c9a3b542973eb4c96ff6011999e792763412c209d8de05053f27c1"
+cardDigest: "sha256:d603577f5a0479eb21df971cf2d475dbe13fb2d77cb832a3e6178e8e5dcdea86"
 ---
 # v1 workspace ids (domains, fragments, tasks, terms)
 
-Navigation only: how a v1-proposal name maps to release biotech-schema-v2.2.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
+Navigation only: how a v1-proposal name maps to release biotech-schema-v2.3.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
 
 | v1 id | kind | to | see also | explanation |
 | --- | --- | --- | --- | --- |

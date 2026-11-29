@@ -2,11 +2,11 @@
 id: "enum:AdministrationRoute"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L158-L173"]
 aliases: ["administration route"]
 capabilities: ["get"]
-cardDigest: "sha256:8aeb975728a32b6be749d7e0399da3c132fe00087ecd226efd01f7812969839c"
+cardDigest: "sha256:3ac58255de951106755630b0afdc46f15abe09b23cb40d9adf4bace42f1cbde8"
 ---
 # Enum AdministrationRoute
 

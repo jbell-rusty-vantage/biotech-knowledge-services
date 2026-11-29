@@ -1693,6 +1693,295 @@ qualifiers:
     sources:
       - migration/legacy-map.yaml commonProperties.mongoResearchRunId
       - rules/operational-names.yaml
+  developerRole=:
+    name: developerRole
+    separator: "="
+    valueGrammar: enum:[LEAD|CO_DEVELOPER|FUNDER_NAMED]
+    owner: D14
+    description: "Role of a developer in DEVELOPED_BY."
+    status: registered
+    usedByPredicates:
+      - DEVELOPED_BY
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  derivationKind=:
+    name: derivationKind
+    separator: "="
+    valueGrammar: enum:[FINE_TUNE|DISTILLATION|SUCCESSOR|REIMPLEMENTATION|QUANTIZATION|FEDERATED_FINE_TUNE]
+    owner: D14
+    description: "Kind of model derivation (DERIVED_FROM_MODEL)."
+    status: registered
+    usedByPredicates:
+      - DERIVED_FROM_MODEL
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  dataRole=:
+    name: dataRole
+    separator: "="
+    valueGrammar: enum:[PRETRAINING|FINE_TUNING|DISTILLATION_SOURCE]
+    owner: D14
+    description: "Role of a data asset in training (TRAINED_ON)."
+    status: registered
+    usedByPredicates:
+      - TRAINED_ON
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  contributionMode=:
+    name: contributionMode
+    separator: "="
+    valueGrammar: enum:[DIRECT|FEDERATED]
+    owner: D14
+    description: "Whether data moved to the trainer or stayed with the contributor (federated)."
+    status: registered
+    usedByPredicates:
+      - TRAINED_ON
+      - DATA_PROVIDED_BY
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  providerRole=:
+    name: providerRole
+    separator: "="
+    valueGrammar: enum:[STEWARD|CONTRIBUTOR|GENERATOR]
+    owner: D14
+    description: "Role of an organization toward a data asset (DATA_PROVIDED_BY)."
+    status: registered
+    usedByPredicates:
+      - DATA_PROVIDED_BY
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  contributionStage=:
+    name: contributionStage
+    separator: "="
+    valueGrammar: enum:[TARGET_IDENTIFICATION|HIT_FINDING|LEAD_OPTIMIZATION|DE_NOVO_GENERATION|STRUCTURE_PREDICTION|PROPERTY_PREDICTION|INDICATION_SELECTION|PATIENT_STRATIFICATION|TRIAL_DESIGN]
+    owner: D14
+    description: "Required stage of a DESIGNED_WITH_MODEL Assertion; one Assertion per stage (PR-14)."
+    status: registered
+    usedByPredicates:
+      - DESIGNED_WITH_MODEL
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  component=:
+    name: component
+    separator: "="
+    valueGrammar: enum:[CODE|WEIGHTS|DATA|OUTPUTS|SERVICE]
+    owner: D14
+    description: "Component whose terms a TERMS_STATED Assertion records (ID-18)."
+    status: registered
+    usedByPredicates:
+      - TERMS_STATED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  termsClass=:
+    name: termsClass
+    separator: "="
+    valueGrammar: enum:[PUBLIC_DOMAIN|PERMISSIVE|COPYLEFT|NON_COMMERCIAL|CUSTOM_RESTRICTED|PROPRIETARY]
+    owner: D14
+    description: "Coarse class of stated terms; the licence id or title is valueString."
+    status: registered
+    usedByPredicates:
+      - TERMS_STATED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  countBasis::
+    name: countBasis
+    separator: ":"
+    valueGrammar: text
+    owner: D14
+    description: "What a stated parameter count counts."
+    status: registered
+    usedByPredicates:
+      - PARAMETER_COUNT
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  precision=:
+    name: precision
+    separator: "="
+    valueGrammar: enum:[FP64|FP32|TF32|BF16|FP16|FP8|FP4|INT8|MIXED|UNSTATED]
+    owner: D14
+    description: "Numeric precision of a compute figure; figures of different precision are never summed or ranked together (PR-13)."
+    status: registered
+    usedByPredicates:
+      - TRAINING_COMPUTE_STATED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  assayKind::
+    name: assayKind
+    separator: ":"
+    valueGrammar: text
+    owner: D14
+    description: "Assay behind a claimed hit rate (binding by SPR/BLI, functional, expression)."
+    status: registered
+    usedByPredicates:
+      - HIT_RATE_CLAIMED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  targetCount::
+    name: targetCount
+    separator: ":"
+    valueGrammar: number
+    owner: D14
+    description: "Number of targets a claimed hit rate covers."
+    status: registered
+    usedByPredicates:
+      - HIT_RATE_CLAIMED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  denominatorText::
+    name: denominatorText
+    separator: ":"
+    valueGrammar: text
+    owner: D14
+    description: "What the hit rate is a fraction of, as stated."
+    status: registered
+    usedByPredicates:
+      - HIT_RATE_CLAIMED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  thresholdText::
+    name: thresholdText
+    separator: ":"
+    valueGrammar: text
+    owner: D14
+    description: "Activity or affinity threshold a hit had to meet, as stated."
+    status: registered
+    usedByPredicates:
+      - HIT_RATE_CLAIMED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  businessModel=:
+    name: businessModel
+    separator: "="
+    valueGrammar: enum:[PIPELINE|PLATFORM_PARTNERING|TOOLS_OR_API|FEDERATED_DATA_NETWORK|MODEL_LICENSING|AUTONOMOUS_LAB|VENTURE_CREATION]
+    owner: D14
+    description: "Business model value of a BUSINESS_MODEL_STATED Assertion."
+    status: registered
+    usedByPredicates:
+      - BUSINESS_MODEL_STATED
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
+  valuationBasis=:
+    name: valuationBasis
+    separator: "="
+    valueGrammar: enum:[PRICED_POST|PRICED_PRE|SECONDARY_MARKET|REPORTED_IN_TALKS|COMPANY_CLAIMED]
+    owner: D14
+    description: "Basis of a valuation figure."
+    status: registered
+    usedByPredicates:
+      - VALUATION_AMOUNT
+    sources:
+      - sdl/modules/D14.graphql (R-BC1 (biotech-schema-v2.3.0))
+    observed:
+      count: 0
+      fixtures: 0
+      conforming: 0
+      nonconforming: 0
+      spaceAfterSeparator: 0
+      observedValues: []
 migrations:
   - from: comparator:GE
     to: comparator:GTE

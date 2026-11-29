@@ -2,11 +2,11 @@
 id: "pred:INVENTOR_OF_PATENT_LICENSED_TO"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INVENTOR_OF_PATENT_LICENSED_TO"]
 aliases: ["inventor of patent licensed to"]
 capabilities: ["get"]
-cardDigest: "sha256:f0a1f3d217e0d05062b2a32f65e8c8308b77df69fe01bd897ec8906360d8004b"
+cardDigest: "sha256:3b4f5eb1fa5145c3c4c1f688b8d2e380eb00d0244aec1e907c758775bc0c3b44"
 ---
 # Predicate INVENTOR_OF_PATENT_LICENSED_TO
 

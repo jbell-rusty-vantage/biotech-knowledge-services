@@ -2,11 +2,11 @@
 id: "pred:MATERIAL_MANUFACTURED_BY"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MATERIAL_MANUFACTURED_BY"]
 aliases: ["material manufactured by"]
 capabilities: ["get"]
-cardDigest: "sha256:6a2eeadcd7d103f7ecef2566731dbc9fd241aff971b0c3c6bfe80b7e81587516"
+cardDigest: "sha256:ca6065a0f7c2f6dd76cd4e2f4747b64b1824e448b8b48b5469e49b73190b76d5"
 ---
 # Predicate MATERIAL_MANUFACTURED_BY
 

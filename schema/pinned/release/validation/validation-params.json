@@ -61,14 +61,19 @@
     "AWARDED_BY",
     "AWARDED_TO",
     "BRANDED_AS",
+    "BUILT_ON_MODEL",
     "CONCERNS",
     "CONTENT_SPONSORED_BY",
     "COUNTS_TOWARD_NUTRIENT",
     "COVERS",
+    "DATA_PROVIDED_BY",
     "DECLARES_COMPONENT",
     "DELIVERS",
     "DERIVED_FROM_ALGORITHM_VERSION",
+    "DERIVED_FROM_MODEL",
     "DERIVED_FROM_TAXON",
+    "DESIGNED_WITH_MODEL",
+    "DEVELOPED_BY",
     "DOCUMENTED_BY_RECORD",
     "FOOD_CONTAINS",
     "HAS_ACTIVE_MOIETY",
@@ -93,6 +98,7 @@
     "MEASURES",
     "MEASURES_ANALYTE",
     "MEASURES_METRIC",
+    "MODEL_DISTRIBUTED_BY",
     "NAMES_RESPONSIBLE_PARTY",
     "ON_FRONTIER",
     "OPERATIONALIZED_BY",
@@ -111,12 +117,15 @@
     "RENDITION_OF",
     "REPORTS_ON",
     "RESPONDS_TO",
+    "RESULT_OF_MODEL",
+    "RESULT_ON_BENCHMARK",
     "REVISES",
     "RUNS_ON_DEVICE",
     "SELLER_OF_RECORD",
     "STATED_IN",
     "STATUS_FROM",
-    "STATUS_OF"
+    "STATUS_OF",
+    "TRAINED_ON"
   ],
   "derivedTypes": [
     "AFFECTS_MECHANISM",
@@ -159,6 +168,9 @@
     "BRANDED_AS": [
       "AssertedEdgeProperties"
     ],
+    "BUILT_ON_MODEL": [
+      "AssertedEdgeProperties"
+    ],
     "CHUNK_OF": [
       "StructuralEdgeProperties"
     ],
@@ -177,6 +189,9 @@
     "COVERS_LOCATOR": [
       "DerivedEdgeProperties"
     ],
+    "DATA_PROVIDED_BY": [
+      "AssertedRecordedProperties"
+    ],
     "DECLARES_COMPONENT": [
       "ComponentLineProperties"
     ],
@@ -187,11 +202,23 @@
     "DERIVED_FROM_ALGORITHM_VERSION": [
       "AssertedRecordedProperties"
     ],
+    "DERIVED_FROM_MODEL": [
+      "AssertedRecordedProperties"
+    ],
     "DERIVED_FROM_TAXON": [
+      "AssertedRecordedProperties"
+    ],
+    "DESIGNED_WITH_MODEL": [
+      "AssertedRecordedProperties"
+    ],
+    "DEVELOPED_BY": [
       "AssertedRecordedProperties"
     ],
     "DOCUMENTED_BY_RECORD": [
       "AssertedRecordedProperties"
+    ],
+    "EVALUATES_ON": [
+      "StructuralEdgeProperties"
     ],
     "EXPOSED_TO": [
       "ExposureRoleProperties"
@@ -315,6 +342,9 @@
     "MENTIONS": [
       "DerivedEdgeProperties"
     ],
+    "MODEL_DISTRIBUTED_BY": [
+      "AssertedEdgeProperties"
+    ],
     "NAMES_RESPONSIBLE_PARTY": [
       "AssertedRecordedProperties"
     ],
@@ -397,6 +427,12 @@
     "RESULT_FOR_ARM": [
       "StructuralEdgeProperties"
     ],
+    "RESULT_OF_MODEL": [
+      "AssertedRecordedProperties"
+    ],
+    "RESULT_ON_BENCHMARK": [
+      "AssertedRecordedProperties"
+    ],
     "REVISES": [
       "RevisionEdgeProperties"
     ],
@@ -420,6 +456,9 @@
     ],
     "STEP_USES": [
       "StructuralEdgeProperties"
+    ],
+    "TRAINED_ON": [
+      "AssertedRecordedProperties"
     ],
     "USES_CRITERION": [
       "StructuralEdgeProperties"
@@ -505,6 +544,13 @@
       "policy": "create; update",
       "stated": true
     },
+    "BenchmarkVersion": {
+      "ops": [
+        "create"
+      ],
+      "policy": "create only (insert-only versioned state)",
+      "stated": true
+    },
     "Biomarker": {
       "ops": [
         "create",
@@ -584,6 +630,13 @@
       "policy": "create; update",
       "stated": true
     },
+    "DataAssetVersion": {
+      "ops": [
+        "create"
+      ],
+      "policy": "create only (insert-only versioned state)",
+      "stated": true
+    },
     "DecisionCriterion": {
       "ops": [
         "create"
@@ -605,6 +658,13 @@
         "update"
       ],
       "policy": "create; update; never delete",
+      "stated": true
+    },
+    "EvaluationResult": {
+      "ops": [
+        "create"
+      ],
+      "policy": "create only (insert-only versioned state)",
       "stated": true
     },
     "Event": {
@@ -738,6 +798,13 @@
         "update"
       ],
       "policy": "create; update descriptive fields; never delete",
+      "stated": true
+    },
+    "ModelVersion": {
+      "ops": [
+        "create"
+      ],
+      "policy": "create only (insert-only versioned state)",
       "stated": true
     },
     "MolecularEntity": {
@@ -976,13 +1043,22 @@
   "generatedBy": "scripts/release/generate.mjs (lib/params.mjs)",
   "implicationNotes": {
     "CONTENT_SPONSORED_BY->RECOMMENDS_USE": "sponsorship of content never implies endorsement (pinned SPONSORS_CONTENT -> ENDORSES_PRODUCT)",
+    "DATA_PROVIDED_BY->DEVELOPED_BY": "contributing data, including to a federated model, is not building the model (R-BC1)",
+    "DERIVED_FROM_MODEL->TERMS_STATED": "terms are never inherited along model lineage (ID-18)",
+    "DESIGNED_WITH_MODEL->HAS_APPROVED_INDICATION": "computational origin is never evidence of benefit or approval (R-BC1, PR-14)",
     "HOLDS_ROLE->RECOMMENDS_USE": "a role (advisor, employee, officer) never implies a recommendation or endorsement (pinned ADVISES_ORGANIZATION -> ENDORSES_PRODUCT; migration-notes 5.7 ingest-03)",
+    "HOLDS_STAKE->DEVELOPED_BY": "an investor is not a developer; investor, compute supplier, co-developer and distributor are distinct roles (R-BC1)",
+    "HOLDS_STAKE->MODEL_DISTRIBUTED_BY": "a stake never implies distribution (R-BC1)",
     "HOLDS_STAKE->OWNS_BRAND": "a stake never implies brand ownership (MD-D7-08: OWNS_BRAND requires ownership evidence)",
+    "INVOLVES->DESIGNED_WITH_MODEL": "taking part in a deal with an AI company says nothing about how a molecule was found (R-BC1, PR-14)",
     "LICENSED_TO->STATUS_OF": "licence validity never implies market presence or approval status (MD-D8-02, MD-D10-05)",
     "LISTING_FOR->SELLER_OF_RECORD": "hosting a listing never implies being the seller of record (pinned HOSTS_LISTING -> SELLS_PRODUCT)",
     "MEASURED_CONTENT_IN_PRODUCT->DECLARES_COMPONENT": "a lab measurement never becomes a label declaration (FX-05)",
     "OPERATED_BY->OWNS_BRAND": "operating a brand or channel is not ownership (MD-D7-08)",
-    "RECEIVES_VALUE_FROM->RECOMMENDS_USE": "a financial interest never implies a recommendation (pinned HAS_FINANCIAL_INTEREST -> ENDORSES_PRODUCT)"
+    "RECEIVES_VALUE_FROM->RECOMMENDS_USE": "a financial interest never implies a recommendation (pinned HAS_FINANCIAL_INTEREST -> ENDORSES_PRODUCT)",
+    "RESULT_OF_MODEL->HIT_RATE_CLAIMED": "an in-silico benchmark result is never a wet-lab or clinical result (R-BC1)",
+    "TRAINED_ON->TERMS_STATED": "training use never establishes a licence to the data (R-BC1)",
+    "USES_MODEL->DESIGNED_WITH_MODEL": "using a model is not evidence that a molecule was designed with it (R-BC1, PR-14)"
   },
   "implicationPairs": [
     [
@@ -1016,6 +1092,42 @@
     [
       "LICENSED_TO",
       "STATUS_OF"
+    ],
+    [
+      "DESIGNED_WITH_MODEL",
+      "HAS_APPROVED_INDICATION"
+    ],
+    [
+      "INVOLVES",
+      "DESIGNED_WITH_MODEL"
+    ],
+    [
+      "HOLDS_STAKE",
+      "DEVELOPED_BY"
+    ],
+    [
+      "HOLDS_STAKE",
+      "MODEL_DISTRIBUTED_BY"
+    ],
+    [
+      "DATA_PROVIDED_BY",
+      "DEVELOPED_BY"
+    ],
+    [
+      "TRAINED_ON",
+      "TERMS_STATED"
+    ],
+    [
+      "DERIVED_FROM_MODEL",
+      "TERMS_STATED"
+    ],
+    [
+      "RESULT_OF_MODEL",
+      "HIT_RATE_CLAIMED"
+    ],
+    [
+      "USES_MODEL",
+      "DESIGNED_WITH_MODEL"
     ]
   ],
   "legacyTypes": [],
@@ -1052,6 +1164,10 @@
     ],
     "Award": [
       "Award",
+      "Entity"
+    ],
+    "BenchmarkVersion": [
+      "BenchmarkVersion",
       "Entity"
     ],
     "Biomarker": [
@@ -1093,6 +1209,10 @@
       "Constituent",
       "Entity"
     ],
+    "DataAssetVersion": [
+      "DataAssetVersion",
+      "Entity"
+    ],
     "DecisionCriterion": [
       "DecisionCriterion",
       "Entity"
@@ -1103,6 +1223,10 @@
     ],
     "DietaryPattern": [
       "DietaryPattern",
+      "Entity"
+    ],
+    "EvaluationResult": [
+      "EvaluationResult",
       "Entity"
     ],
     "Event": [
@@ -1170,6 +1294,10 @@
     ],
     "Metric": [
       "Metric",
+      "Entity"
+    ],
+    "ModelVersion": [
+      "ModelVersion",
       "Entity"
     ],
     "MolecularEntity": [
@@ -1389,6 +1517,7 @@
   "privateUidTokens": [],
   "privateUidTokensNote": "v2 holds no private-personal node type (private context is a separate store, round 0008); any uid starting hu:private- or urn:hu:private is rejected by the executor",
   "projectionGates": {
+    "DESIGNED_WITH_MODEL": "SUPPORT",
     "LEADS_TO": "SUPPORT",
     "RESPONDS_TO": "SUPPORT"
   },
@@ -1417,7 +1546,10 @@
     "AWARD_AMOUNT_FISCAL_YEAR",
     "BEARS_SEAL",
     "BINDS",
+    "BIOSAFETY_MEASURE_STATED",
     "BRANDED_AS",
+    "BUILT_ON_MODEL",
+    "BUSINESS_MODEL_STATED",
     "CALCULATED_DAILY_MAX_INTAKE",
     "CALCULATED_SERVING_MASS_TOTAL",
     "CAUSES_ADVERSE_EFFECT",
@@ -1441,12 +1573,15 @@
     "CONTAINS_PACKAGE",
     "CONTAINS_UNDECLARED_SUBSTANCE",
     "CONTENT_SPONSORED_BY",
+    "CONTEXT_OF_USE_STATED",
     "CONTINGENT_ON",
     "CONTRACT_MANUFACTURES_FOR",
     "CORRECTS",
     "COUNTS_TOWARD_NUTRIENT",
     "COVERS",
+    "DATA_PROVIDED_BY",
     "DATE_OF_FIRST_SALE",
+    "DEAL_AMOUNT",
     "DECLARATION_STOICHIOMETRY_CHECK",
     "DECLARES_COMPONENT",
     "DECREASES_ACTIVITY_OF",
@@ -1456,8 +1591,11 @@
     "DELIVERS",
     "DEPICTS",
     "DERIVED_FROM_ALGORITHM_VERSION",
+    "DERIVED_FROM_MODEL",
     "DERIVED_FROM_TAXON",
     "DESIGNATION_TYPE",
+    "DESIGNED_WITH_MODEL",
+    "DEVELOPED_BY",
     "DEVELOPED_WITH",
     "DEVELOPS_THERAPY_TARGETING",
     "DISCLAIMS_DIAGNOSTIC_USE",
@@ -1517,9 +1655,11 @@
     "HAS_UPPER_LIMIT",
     "HAS_VARIANT",
     "HIGHER_BIOAVAILABILITY_THAN",
+    "HIT_RATE_CLAIMED",
     "HOLDS_ROLE",
     "HOLDS_STAKE",
     "HOSTED_BY",
+    "IMPLEMENTS_MODEL",
     "IMPLEMENTS_PUBLICATION",
     "IMPROVES_TARGET",
     "INCLUDED_STUDY_COUNT",
@@ -1581,6 +1721,7 @@
     "MEMBER_OF_CLASS",
     "MIXED_EFFECT_ON",
     "MIXED_EFFECT_ON_TARGET",
+    "MODEL_DISTRIBUTED_BY",
     "MOIETY_EQUIVALENT_AMOUNT",
     "MOLECULAR_FORMULA",
     "MOLECULAR_WEIGHT",
@@ -1606,9 +1747,11 @@
     "OPERATED_BY",
     "OPERATIONALIZED_BY",
     "ORGANIZATION_STATUS",
+    "ORGANIZES_BENCHMARK",
     "ORTHOLOG_OF",
     "OUTCOME_MEASURED_WITH",
     "OWNS_BRAND",
+    "PARAMETER_COUNT",
     "PARENT_OF",
     "PARENT_TAXON",
     "PARTICIPATES_IN",
@@ -1661,6 +1804,8 @@
     "REQUIRES_INPUT_METRIC",
     "REQUIRES_QUALIFIED_CLAIM_WORDING",
     "RESPONDS_TO",
+    "RESULT_OF_MODEL",
+    "RESULT_ON_BENCHMARK",
     "RETAILER_DISCONTINUED",
     "RETAILER_REFORMULATION_STATEMENT",
     "RETAINED_SAMPLE_TEST_RESULT",
@@ -1686,18 +1831,23 @@
     "SUCCEEDED_BY",
     "SUPPLIES_MATERIAL",
     "TAKES",
+    "TERMS_STATED",
     "TITLE_AS_DEPOSITED",
+    "TRAINED_ON",
+    "TRAINING_COMPUTE_STATED",
     "UNIT_DOSE_AMOUNT",
     "USED_COMPOSITION_DATABASE",
     "USED_FOOD_CLASSIFICATION",
+    "USES_MODEL",
     "USES_RANKING_CRITERION",
     "USE_CONSTRAINED_IN",
+    "VALUATION_AMOUNT",
     "VARIANT_OF",
     "WARNING_LETTERS_SENT",
     "WELL_TOLERATED_AT_DOSE",
     "WORSENS_TARGET"
   ],
-  "releaseId": "biotech-schema-v2.2.0",
+  "releaseId": "biotech-schema-v2.3.0",
   "retiredPredicates": {
     "ADJUSTED_MEAN_DIFFERENCE": {
       "replacedBy": [
@@ -1917,13 +2067,14 @@
     "RESOLVES_TO_CONSTRAINT",
     "STATES_CONSTRAINT"
   ],
-  "schemaDigest": "sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576",
+  "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
   "structuralTypes": [
     "ASSERTED_BY",
     "ASSESSES",
     "BLOCKED_BY",
     "CHUNK_OF",
     "DERIVED_FROM",
+    "EVALUATES_ON",
     "EXPOSED_TO",
     "HAS_ANALYTE",
     "HAS_ARM",
@@ -1968,6 +2119,7 @@
     "Assessment": "assessment",
     "Association": "association",
     "Award": "award",
+    "BenchmarkVersion": "benchmark-version",
     "Biomarker": "biomarker",
     "Brand": "brand",
     "CaptureAttempt": "capture-attempt",
@@ -1978,9 +2130,11 @@
     "Claim": "claim",
     "Condition": "condition",
     "Constituent": "constituent",
+    "DataAssetVersion": "data-asset-version",
     "DecisionCriterion": "decision-criterion",
     "Device": "device",
     "DietaryPattern": "dietary-pattern",
+    "EvaluationResult": "evaluation-result",
     "Event": "event",
     "FoodCategory": "food-category",
     "FoodItem": "food",
@@ -1998,6 +2152,7 @@
     "MediaWork": "media-work",
     "MerchantListing": "listing",
     "Metric": "metric",
+    "ModelVersion": "model-version",
     "MolecularEntity": "molecular-entity",
     "Offer": "offer",
     "Organization": "org",

@@ -2,11 +2,11 @@
 id: "enum:Polarity"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L242-L247"]
 aliases: ["polarity"]
 capabilities: ["get"]
-cardDigest: "sha256:5eb516498f56f4bdc90026bf117b41f3c71935ae58f6db5f3f8bd8cb22e01a54"
+cardDigest: "sha256:f52b5f316e1155455afa63261ee0bb52ceee680b1bd26379a8e65c94ceb184c1"
 ---
 # Enum Polarity
 

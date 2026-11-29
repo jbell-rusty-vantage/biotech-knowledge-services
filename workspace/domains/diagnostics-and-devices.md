@@ -2,11 +2,11 @@
 id: "dom:diagnostics-and-devices"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#diagnostics-and-devices"]
 aliases: ["diagnostics-and-devices","diagnostics and devices"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:129a244bc27ccf12684101839b807fc92c5683b8be7119ad4a83cc1dc58b0130"
+cardDigest: "sha256:a32e8c886d469b87b3b9d44d00b6d3bc791e21854d9180c4a69716a5f1d35781"
 ---
 # Domain: Diagnostics, biomarkers, measurement and devices
 

@@ -2,11 +2,11 @@
 id: "node:Claim"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L885-L933","release:registers/node-register.yaml#Claim","release:workspace-inputs/identity-rules.yaml#Claim"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L887-L935","release:registers/node-register.yaml#Claim","release:workspace-inputs/identity-rules.yaml#Claim"]
 aliases: ["claim"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:a8fcc1f28381178de4724a65ab7cb423c472b6db4ce4817e50203c24a2778dac"
+cardDigest: "sha256:61b9e0fbde1515675d52dfdafed166208bf378a29297b3d27828b2f1d4b3d4fc"
 ---
 # Claim
 
@@ -33,41 +33,41 @@ Purpose: the proposition itself, independent of who said it (00-DIRECTIVE 3.4): 
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L889 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L890 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L891 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L892 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Short label. | kernel.graphql:L892 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L894 |
-| `proposition` | `String!` | yes | create+update | Normalized proposition text. | kernel.graphql:L898 |
-| `propositionHash` | `String!` | yes | create+update |  | kernel.graphql:L899 |
-| `claimType` | [ClaimType](../vocabularies/ClaimType.md) | yes | create+update |  | kernel.graphql:L900 |
-| `lifecycleState` | [ClaimLifecycleState](../vocabularies/ClaimLifecycleState.md) |  | create+update | Projection cache maintained by the lifecycle projection; authority is the Assessments and Reports. | kernel.graphql:L902 |
-| `latestVerdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) |  | create+update | Projection cache of the latest published evidence report's verdict. | kernel.graphql:L904 |
-| `refinesClaimUid` | `String` |  | create+update | Projection cache: uid of the broader Claim this one refines (authority: the accepted EQUIVALENCE Assessment with conclusionCode REFINES). | kernel.graphql:L906 |
-| `discourseFirstHandCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06): occurrences of this Claim whose asserter states it first-hand. Written by a PROJECTION Activity under di… | kernel.graphql:L908 |
-| `discourseRetellingCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06, Q-D9-08): occurrences that retell an earlier occurrence. | kernel.graphql:L910 |
-| `discourseRecutCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06, Q-D9-08): occurrences in re-published cuts of an earlier work. | kernel.graphql:L912 |
-| `discourseIndependentCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06): independent source families among the occurrences, under discourseMethodVersion. | kernel.graphql:L914 |
-| `discourseFirstOccurrenceAt` | `DateTime` |  | create+update | Discourse projection cache (R-49, Q-D9-08): earliest valid time among the occurrences (first assertion). | kernel.graphql:L916 |
-| `discourseMethodVersion` | `String` |  | create+update | Method version of the discourse projection cache (R-45 condition 3). | kernel.graphql:L918 |
-| `discourseDerivedAt` | `DateTime` |  | create+update | When the PROJECTION Activity derived the discourse cache (R-45 condition 3). | kernel.graphql:L920 |
+| `name` | `String` |  | create+update | Short label. | kernel.graphql:L894 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L896 |
+| `proposition` | `String!` | yes | create+update | Normalized proposition text. | kernel.graphql:L900 |
+| `propositionHash` | `String!` | yes | create+update |  | kernel.graphql:L901 |
+| `claimType` | [ClaimType](../vocabularies/ClaimType.md) | yes | create+update |  | kernel.graphql:L902 |
+| `lifecycleState` | [ClaimLifecycleState](../vocabularies/ClaimLifecycleState.md) |  | create+update | Projection cache maintained by the lifecycle projection; authority is the Assessments and Reports. | kernel.graphql:L904 |
+| `latestVerdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) |  | create+update | Projection cache of the latest published evidence report's verdict. | kernel.graphql:L906 |
+| `refinesClaimUid` | `String` |  | create+update | Projection cache: uid of the broader Claim this one refines (authority: the accepted EQUIVALENCE Assessment with conclusionCode REFINES). | kernel.graphql:L908 |
+| `discourseFirstHandCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06): occurrences of this Claim whose asserter states it first-hand. Written by a PROJECTION Activity under di… | kernel.graphql:L910 |
+| `discourseRetellingCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06, Q-D9-08): occurrences that retell an earlier occurrence. | kernel.graphql:L912 |
+| `discourseRecutCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06, Q-D9-08): occurrences in re-published cuts of an earlier work. | kernel.graphql:L914 |
+| `discourseIndependentCount` | `Int` |  | create+update | Discourse projection cache (R-49, CQ-CL-06): independent source families among the occurrences, under discourseMethodVersion. | kernel.graphql:L916 |
+| `discourseFirstOccurrenceAt` | `DateTime` |  | create+update | Discourse projection cache (R-49, Q-D9-08): earliest valid time among the occurrences (first assertion). | kernel.graphql:L918 |
+| `discourseMethodVersion` | `String` |  | create+update | Method version of the discourse projection cache (R-45 condition 3). | kernel.graphql:L920 |
+| `discourseDerivedAt` | `DateTime` |  | create+update | When the PROJECTION Activity derived the discourse cache (R-45 condition 3). | kernel.graphql:L922 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L895 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L896 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L897 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L898 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L893 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L895 |
 
 ## Outgoing relationships (2)
 
@@ -166,6 +166,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L885-L933`
+- `release:sdl/modules/kernel.graphql#L887-L935`
 - `release:registers/node-register.yaml#Claim`
 - `release:workspace-inputs/identity-rules.yaml#Claim`

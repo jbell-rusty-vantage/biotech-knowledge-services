@@ -2,17 +2,17 @@
 id: "enum:TimePrecision"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L185-L192"]
 aliases: ["time precision"]
 capabilities: ["get"]
-cardDigest: "sha256:ba8ed4bfffcf4ab2cebc13bba17ee49867c538c61ddc3dbcad726ab1587ac89e"
+cardDigest: "sha256:177e1c672d563a443c0b0e68d0923ae374a22aa01b97d3f7caf9c465dbc896d2"
 ---
 # Enum TimePrecision
 
 Precision of a valid-time bound.
 
-Id `enum:TimePrecision` · module [K](../modules/K.md) · 6 values · used by 30 fields · raw SDL [sdl:TimePrecision](../sdl/TimePrecision.graphql)
+Id `enum:TimePrecision` · module [K](../modules/K.md) · 6 values · used by 31 fields · raw SDL [sdl:TimePrecision](../sdl/TimePrecision.graphql)
 
 ## Values (6)
 
@@ -59,3 +59,4 @@ Any value not listed here is not allowed in this release.
 - [Event](../nodes/Event.md).`effectiveFromPrecision`
 - [Event](../nodes/Event.md).`scheduledFromPrecision`
 - [Event](../nodes/Event.md).`scheduledToPrecision`
+- [ModelVersion](../nodes/ModelVersion.md).`trainingDataCutoffPrecision`

@@ -2,11 +2,11 @@
 id: "rel:REALIZES_SUBSTANCE"
 kind: "relationship"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#REALIZES_SUBSTANCE","release:rules/temporal-rules.yaml#REALIZES_SUBSTANCE","release:sdl/modules/D1.graphql#L305-L350 (IngredientMaterial)"]
 aliases: ["realizes substance","rel:FORM_OF_SUBSTANCE","rel:HAS_CHEMICAL_FORM","FORM_OF_SUBSTANCE","HAS_CHEMICAL_FORM"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:bb6707fa577d29ec23bdcee90fd54ed03723332bbef7ebb47366daba9b64b1b2"
+cardDigest: "sha256:4eaa196b809606b4d6e0dc996f07680565c6b8edec1499f8db1068138b4f49af"
 ---
 # Relationship REALIZES_SUBSTANCE
 

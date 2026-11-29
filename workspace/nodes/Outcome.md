@@ -2,11 +2,11 @@
 id: "node:Outcome"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L437-L452","release:registers/node-register.yaml#Outcome","release:workspace-inputs/identity-rules.yaml#Outcome"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L439-L454","release:registers/node-register.yaml#Outcome","release:workspace-inputs/identity-rules.yaml#Outcome"]
 aliases: ["outcome"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach"]
-cardDigest: "sha256:1c5e7f4bccb35208b0f3ae96089afa557fe48b61e4622863197d7641be7838d0"
+cardDigest: "sha256:44762ebb5a5a749ea6fff3957bd3952ddd3b78a2096c8bd862339e352c484427"
 ---
 # Outcome
 
@@ -33,32 +33,32 @@ Purpose: a study-independent endpoint concept (lifespan, all-cause mortality, ha
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D2.graphql:L441 |
-| `uid` | `String!` | yes | create+update |  | D2.graphql:L442 |
+| `id` | `ID!` | yes | create+update |  | D2.graphql:L443 |
+| `uid` | `String!` | yes | create+update |  | D2.graphql:L444 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D2.graphql:L443 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L445 |
-| `key` | `String` |  | create+update |  | D2.graphql:L448 |
-| `outcomeKind` | [OutcomeKind](../vocabularies/OutcomeKind.md) |  | create+update |  | D2.graphql:L449 |
-| `description` | `String` |  | create+update |  | D2.graphql:L450 |
-| `synonyms` | `[String!]` |  | create+update |  | D2.graphql:L451 |
+| `name` | `String` |  | create+update |  | D2.graphql:L445 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L447 |
+| `key` | `String` |  | create+update |  | D2.graphql:L450 |
+| `outcomeKind` | [OutcomeKind](../vocabularies/OutcomeKind.md) |  | create+update |  | D2.graphql:L451 |
+| `description` | `String` |  | create+update |  | D2.graphql:L452 |
+| `synonyms` | `[String!]` |  | create+update |  | D2.graphql:L453 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L446 |
-| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L447 |
+| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L448 |
+| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L449 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L444 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L446 |
 
 ## Outgoing relationships (2)
 
@@ -144,6 +144,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L437-L452`
+- `release:sdl/modules/D2.graphql#L439-L454`
 - `release:registers/node-register.yaml#Outcome`
 - `release:workspace-inputs/identity-rules.yaml#Outcome`

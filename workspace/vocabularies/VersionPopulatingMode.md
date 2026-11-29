@@ -2,11 +2,11 @@
 id: "enum:VersionPopulatingMode"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L106-L109"]
 aliases: ["version populating mode"]
 capabilities: ["get"]
-cardDigest: "sha256:79a66d46e235f2d4b008f07896295e2fc1bfb48149cae1fecaf112729d1dbe5c"
+cardDigest: "sha256:d59c8f1fe4eb4162fbd7396a6402c38f9fe47080bb5b5369508f351143271efc"
 ---
 # Enum VersionPopulatingMode
 

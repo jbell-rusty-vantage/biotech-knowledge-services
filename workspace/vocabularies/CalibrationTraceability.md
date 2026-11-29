@@ -2,11 +2,11 @@
 id: "enum:CalibrationTraceability"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L183-L190"]
 aliases: ["calibration traceability"]
 capabilities: ["get"]
-cardDigest: "sha256:f02800143eff1b12738e47c08ae8664d16dd26e55c9c339ec449db798ca1e343"
+cardDigest: "sha256:fe304e8ae97dfa4926ce686d2da6306009d96269094d3757102f1597fe0097ed"
 ---
 # Enum CalibrationTraceability
 

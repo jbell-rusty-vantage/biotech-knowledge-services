@@ -2,11 +2,11 @@
 id: "edge:EventRoleEdgeProperties"
 kind: "edge-properties"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D13.graphql#L170-L177"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D13.graphql#L184-L191"]
 aliases: ["event role edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:cf9a10b73ba4d3c8ac214df4ce8f5893c1727819774b2c7fd71852055224b294"
+cardDigest: "sha256:89664f3dfe3da1089ca895ea65af8a378cffdbb7b3c53333a50e58bb435fee99"
 ---
 # Edge properties EventRoleEdgeProperties
 
@@ -23,12 +23,12 @@ Asserted recorded-time episode for INVOLVES (Event → Organization | Person). D
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `relationshipUid` | `String!` | yes | create+update |  | D13.graphql:L171 |
-| `assertionUid` | `String!` | yes | create+update |  | D13.graphql:L172 |
-| `recordedFrom` | `DateTime!` | yes | create+update |  | D13.graphql:L173 |
-| `recordedTo` | `DateTime` |  | create+update |  | D13.graphql:L174 |
-| `lastWriterRunId` | `String` |  | create+update |  | D13.graphql:L175 |
-| `role` | [EventRole](../vocabularies/EventRole.md) | yes | create+update |  | D13.graphql:L176 |
+| `relationshipUid` | `String!` | yes | create+update |  | D13.graphql:L185 |
+| `assertionUid` | `String!` | yes | create+update |  | D13.graphql:L186 |
+| `recordedFrom` | `DateTime!` | yes | create+update |  | D13.graphql:L187 |
+| `recordedTo` | `DateTime` |  | create+update |  | D13.graphql:L188 |
+| `lastWriterRunId` | `String` |  | create+update |  | D13.graphql:L189 |
+| `role` | [EventRole](../vocabularies/EventRole.md) | yes | create+update |  | D13.graphql:L190 |
 
 ## Declared on (2 fields)
 
@@ -37,4 +37,4 @@ Asserted recorded-time episode for INVOLVES (Event → Organization | Person). D
 
 ## Source definition
 
-- `release:sdl/modules/D13.graphql#L170-L177`
+- `release:sdl/modules/D13.graphql#L184-L191`

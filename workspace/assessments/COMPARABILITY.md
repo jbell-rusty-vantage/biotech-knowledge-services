@@ -2,11 +2,11 @@
 id: "asmt:COMPARABILITY"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/assessments.yaml#COMPARABILITY"]
 aliases: ["comparability","d4.comparability"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:e6beeb321ff4b066b09c45bc3be8fb47c961ef9c52d9582fa231103413b0c5ba"
+cardDigest: "sha256:3c6fb081a69207d701aed29291becfbdb7ac9b406407a9849311ea81bf3fed54"
 ---
 # Assessment kind COMPARABILITY
 

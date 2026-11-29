@@ -2,11 +2,11 @@
 id: "enum:CaptureFailureKind"
 kind: "enum"
 module: "D11"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D11.graphql#L36-L62"]
 aliases: ["capture failure kind"]
 capabilities: ["get"]
-cardDigest: "sha256:7353b9b1bac0df4ac801108b0cbb8c8d9752e384ed1d4e068a282cbbc4c94939"
+cardDigest: "sha256:2aa2c81c41120098e9e841051eebb1a47b5cc2ba2b39493668dddb57ae50ca3c"
 ---
 # Enum CaptureFailureKind
 

@@ -2,11 +2,11 @@
 id: "rel:STATED_IN"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#STATED_IN","release:rules/temporal-rules.yaml#STATED_IN","release:sdl/modules/D3.graphql#L707-L734 (OutcomeDefinition)","release:sdl/modules/D3.graphql#L569-L595 (StudyArm)","release:sdl/modules/D3.graphql#L656-L688 (StudyPopulation)","release:sdl/modules/D3.graphql#L752-L811 (StudyResult)"]
 aliases: ["stated in","rel:DEFINED_IN","DEFINED_IN"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:3dd4f8bc6b3a81967d6afb10662534b3f16364d2899abbe4e8f70589b79b51fb"
+cardDigest: "sha256:40a2447b16b74c8a6f040fe3ced78336dba52b71faab763075e889742bf80894"
 ---
 # Relationship STATED_IN
 

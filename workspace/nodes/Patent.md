@@ -2,11 +2,11 @@
 id: "node:Patent"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L645-L689","release:registers/node-register.yaml#Patent","release:workspace-inputs/identity-rules.yaml#Patent"]
 aliases: ["patent","node:GrantedPatent","node:PatentApplication","node:PatentFamily","node:PatentLicense","GrantedPatent","PatentApplication","PatentFamily","PatentLicense"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:f7ac2cd79dcbbb734a6d999950dde54a6411a6e0a769b2829d0b5d3ad7499aee"
+cardDigest: "sha256:1558c0449910725e4cc545c37e0398a9a78d01d60ddc2430a2ecb8ccb27a561f"
 ---
 # Patent
 

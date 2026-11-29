@@ -2,11 +2,11 @@
 id: "node:UseConstraint"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L499-L535","release:registers/node-register.yaml#UseConstraint","release:workspace-inputs/identity-rules.yaml#UseConstraint"]
 aliases: ["use constraint","use-constraint","useconstraint","node:Constraint","Constraint"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:77ed8817695b3e22efc2899f535456d0a0af2ad492a9f165b9493873981dc3a7"
+cardDigest: "sha256:c48d6defb1523881f6dc9b721a467eb663f5f96c918df1a5c28c315a7a8fd31c"
 ---
 # UseConstraint
 

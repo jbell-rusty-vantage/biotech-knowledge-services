@@ -2,19 +2,19 @@
 id: "enum:AssessmentKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L454-L470"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L454-L472"]
 aliases: ["assessment kind"]
 capabilities: ["get"]
-cardDigest: "sha256:7a51240bf17cb94e74ab588017a8bfacfd10e3759a4d32f8e4a20001a7b4895b"
+cardDigest: "sha256:49035b356777e6a59b90f29e87be89872859d8343ccf50aad56c9a258b0fc940"
 ---
 # Enum AssessmentKind
 
 Kind of Assessment. Domains request new values through their 11-open-questions.md; additions are additive kernel changes.
 
-Id `enum:AssessmentKind` · module [K](../modules/K.md) · 15 values · used by 1 fields · raw SDL [sdl:AssessmentKind](../sdl/AssessmentKind.graphql)
+Id `enum:AssessmentKind` · module [K](../modules/K.md) · 16 values · used by 1 fields · raw SDL [sdl:AssessmentKind](../sdl/AssessmentKind.graphql)
 
-## Values (15)
+## Values (16)
 
 | value | description |
 | --- | --- |
@@ -32,6 +32,7 @@ Id `enum:AssessmentKind` · module [K](../modules/K.md) · 15 values · used by 
 | `COMPARABILITY` |  |
 | `EVENT_IMPACT` |  |
 | `BREAKTHROUGH_JUDGMENT` |  |
+| `AI_CONTRIBUTION` | Whether located evidence supports a stated computational contribution stage (D14 DESIGNED_WITH_MODEL support gate, PR-14; biotech-schema-v2.3.0, R-BC1). |
 | `OTHER` |  |
 
 Any value not listed here is not allowed in this release.

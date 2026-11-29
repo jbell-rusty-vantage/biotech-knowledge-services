@@ -2,15 +2,15 @@
 id: "migration:v1-relationship-types"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:migration/v1-map.yaml#relationshipTypes"]
 aliases: ["v1-relationship-types","v1 relationship types"]
 capabilities: ["get"]
-cardDigest: "sha256:f9709c0a329cc157958947594b4bb648a08a40838be7302e5ac4a0bc75b3b5e8"
+cardDigest: "sha256:222d4106782a7fde1fac7bd13ab18ef9f7f839cd9fe895ec635505310be8fd48"
 ---
 # v1 relationship types
 
-Navigation only: how a v1-proposal name maps to release biotech-schema-v2.2.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
+Navigation only: how a v1-proposal name maps to release biotech-schema-v2.3.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
 
 `predicate-only`: no typed edge, an Assertion with the named predicate. `carried-by-pattern`: the meaning is carried by the listed kernel pattern edges.
 

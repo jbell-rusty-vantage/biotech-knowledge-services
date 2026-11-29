@@ -2,11 +2,11 @@
 id: "vocab:verdict-lattice"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/verdict-lattice.yaml"]
 aliases: ["verdict-lattice","verdict lattice"]
 capabilities: ["get"]
-cardDigest: "sha256:743ac79b48642e3f8d5fea209edd5f6ed7cdaa5c689311515c31b423e60298c6"
+cardDigest: "sha256:caea0d5aba6cf3e1c0d5e05b348e21a18cd9c16d7721fffc38a7607d2a7a42e2"
 ---
 # Vocabulary verdict-lattice
 

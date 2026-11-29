@@ -2,11 +2,11 @@
 id: "enum:LegalStatusKind"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L187-L214"]
 aliases: ["legal status kind"]
 capabilities: ["get"]
-cardDigest: "sha256:9dec5b1921c81d17220ed29834a8a61775ecc8745f58a89937c84e50257c5338"
+cardDigest: "sha256:e666a3c088452d3bff3f360713a16014a8e42f710fb476ef0e5a81fed871baac"
 ---
 # Enum LegalStatusKind
 

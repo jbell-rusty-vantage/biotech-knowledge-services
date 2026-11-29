@@ -2,11 +2,11 @@
 id: "rule:identity-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:rules/identity-rules.yaml","release:workspace-inputs/identity-rules.yaml","release:vocabularies/identifier-schemes.yaml"]
 aliases: ["identity-rules","identity rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:f338994d0b60dcee13ce8c282aa125bb581e48a30ffb88518d5943d640ba8966"
+cardDigest: "sha256:9e708b42d25581f9a65c472ddabc4d2c0fb4d6864e0929a6355d575bbd19cb57"
 ---
 # Identity rules
 
@@ -14,7 +14,7 @@ Authority: the release (`rules/identity-rules.yaml`, node register identity rule
 
 Resolution order: explicit uid > identifier (scheme + issuer + normalized value) > exact name on an identity property > alias > fulltext (candidate only, never auto-adopted).
 
-## Release identity rules (16)
+## Release identity rules (22)
 
 | id | decision | rule |
 | --- | --- | --- |
@@ -34,6 +34,12 @@ Resolution order: explicit uid > identifier (scheme + issuer + normalized value)
 | `ID-14` | OD-43 | A listing maps to a single evidenced Package only; ambiguous mappings become held resolution work. |
 | `ID-15` | MD-D7-10 / MD-D11-04 | A rename does not create a new Organization; sponsor names resolve through kernel RESOLUTION with time-aware aliases; no module-owned competing alias database. |
 | `ID-16` | EX-03 | Every capture attempt has a canonical request digest over method, normalized URI, body digest and behavior-affecting non-secret headers; secrets are referenced by credential identity/version, never by value. |
+| `ID-17` | R-BC1 | ModelVersion identity is (familyKey, artifactKind, issuer, versionLabel) when a label exists, else (familyKey, artifactKind, issuer, versionPinnedAt) with versionBasis. Distinct weights are a distinct version; a mirror or re-host stays distinct until an accepted EQUIVALENCE Assessment (as ID-10); a hosted endpoint's version is never inferred from its URL, and an evidenced silent change mints a new version with versionBasis CHANGE_EVENT_UNLABELED. |
+| `ID-18` | R-BC1 | Terms attach to one version and one component (code, weights, data, outputs, service) as dated TERMS_STATED Assertions; never to a family, and never inherited along DERIVED_FROM_MODEL. |
+| `ID-19` | R-BC1 | DataAssetVersion identity is (datasetKey, versionLabel), or (datasetKey, snapshotAt) for a living database; one DOI per version; a federated contribution never mints a data asset whose contents are captured. |
+| `ID-20` | R-BC1 | BenchmarkVersion identity is (benchmarkKey, editionLabel, splitDefinitionDigest); changed metric definitions or splits mint a new version. |
+| `ID-21` | R-BC1 | EvaluationResult payloadHash covers (model version uid, benchmark version uid, metricKey, subsetText, value, unitCode); the reporter is the asserter, never a field; two reporters of one number are two Assertions on one result. |
+| `ID-22` | R-BC1 | A program code name (ISM001-055) resolves to its ChemicalSubstance through kernel RESOLUTION with time-aware aliases (as ID-15); a designed protein without a registry accession is a MolecularEntity (entityKind DESIGNED_PROTEIN) identified by SEQUENCE_DIGEST. |
 
 ## Defaults
 
@@ -44,10 +50,13 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | scheme | rule |
 | --- | --- |
 | `APPLE_PODCAST` | digits |
+| `ARXIV` | as-is |
 | `ASIN` | uppercase |
 | `AWARD_NUMBER` | as-is |
+| `BIOIMAGE_IO` | as-is |
 | `CAS_RN` | as-is |
 | `CELEX` | as-is |
+| `CELLXGENE_COLLECTION` | lowercase |
 | `CERT_LISTING` | as-is |
 | `CHEBI` | as-is |
 | `CHEMBL` | uppercase |
@@ -81,10 +90,12 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | `FNDDS_FOOD_CODE` | as-is |
 | `FOODEX2` | as-is |
 | `FOODON` | as-is |
+| `GITHUB_REPO` | lowercase |
 | `GO` | as-is |
 | `GTIN` | digits |
 | `HGNC` | uppercase |
 | `HPO` | as-is |
+| `HUGGINGFACE_REPO` | as-is |
 | `ICD10CM` | as-is |
 | `INCHIKEY` | uppercase |
 | `ISBN` | as-is |
@@ -134,6 +145,7 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | `RXCUI` | digits |
 | `SEC_ACCESSION` | as-is |
 | `SEC_CIK` | digits |
+| `SEQUENCE_DIGEST` | as-is |
 | `SKU` | as-is |
 | `SNOMEDCT` | digits |
 | `SPL_SET_ID` | lowercase |
@@ -142,6 +154,7 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | `STOREFRONT_VARIANT_ID` | as-is |
 | `SUBSTACK_POST` | as-is |
 | `SUPPLIER_CODE` | as-is |
+| `SWHID` | as-is |
 | `TICKER` | as-is |
 | `UDI_DI` | digits |
 | `UEI` | uppercase |
@@ -157,7 +170,7 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | `YOUTUBE_CHANNEL` | as-is |
 | `YOUTUBE_VIDEO` | as-is |
 
-## Per type (69)
+## Per type (73)
 
 | type | identifier schemes | active schemes | name properties | uid slug from |
 | --- | --- | --- | --- | --- |
@@ -170,6 +183,7 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | [Assessment](../nodes/Assessment.md) | (none) | (none) | `name` | `name` |
 | [Association](../nodes/Association.md) | (none) | (none) | `name` | `name` |
 | [Award](../nodes/Award.md) | `AWARD_NUMBER`, `NIH_PROJECT`, `DOI` | `AWARD_NUMBER`, `NIH_PROJECT`, `DOI` | `name` | `name` |
+| [BenchmarkVersion](../nodes/BenchmarkVersion.md) | `GITHUB_REPO` | (none) | `name` | `name` |
 | [Biomarker](../nodes/Biomarker.md) | (none) | (none) | `name` | `name` |
 | [Brand](../nodes/Brand.md) | `WIKIDATA`, `WEB_DOMAIN` | `WIKIDATA` | `name` | `name` |
 | [CaptureAttempt](../nodes/CaptureAttempt.md) | (none) | (none) | `name` | `name` |
@@ -180,9 +194,11 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | [Claim](../nodes/Claim.md) | (none) | (none) | `name` | `name` |
 | [Condition](../nodes/Condition.md) | `MONDO`, `ICD10CM`, `HPO`, `SNOMEDCT`, `MESH`, `WIKIDATA`, `ORPHANET`, `OMIM`, `EFO` | `ICD10CM`, `MESH`, `WIKIDATA` | `name` | `key` |
 | [Constituent](../nodes/Constituent.md) | `CHEBI`, `MESH`, `FDC_NUTRIENT` | `CHEBI`, `MESH` | `name` | `name` |
+| [DataAssetVersion](../nodes/DataAssetVersion.md) | `DOI`, `HUGGINGFACE_REPO`, `CELLXGENE_COLLECTION` | `DOI` | `name` | `name` |
 | [DecisionCriterion](../nodes/DecisionCriterion.md) | (none) | (none) | `name` | `name` |
 | [Device](../nodes/Device.md) | `UDI_DI`, `FDA_510K`, `FDA_PRODUCT_CODE` | `UDI_DI`, `FDA_510K` | `name` | `name` |
 | [DietaryPattern](../nodes/DietaryPattern.md) | `WIKIDATA` | `WIKIDATA` | `name` | `name` |
+| [EvaluationResult](../nodes/EvaluationResult.md) | (none) | (none) | `name` | `name` |
 | [Event](../nodes/Event.md) | (none) | (none) | `name` | `name` |
 | [FoodCategory](../nodes/FoodCategory.md) | `WWEIA_CATEGORY`, `FOODEX2`, `LANGUAL` | (none) | `name`, `label` | `name` |
 | [FoodItem](../nodes/FoodItem.md) | `FDC_ID`, `NDB_NUMBER`, `FNDDS_FOOD_CODE`, `FOODON`, `PHENOL_EXPLORER_FOOD`, `WIKIDATA` | `NDB_NUMBER`, `WIKIDATA` | `name` | `name` |
@@ -200,7 +216,8 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | [MediaWork](../nodes/MediaWork.md) | `PODCAST_GUID`, `YOUTUBE_VIDEO`, `ISBN`, `DOI`, `WIKIDATA`, `X_POST`, `SUBSTACK_POST`, `SPOTIFY` | `PODCAST_GUID`, `DOI`, `WIKIDATA` | `name` | `name` |
 | [MerchantListing](../nodes/MerchantListing.md) | `ASIN`, `RETAILER_ITEM_ID`, `STOREFRONT_PRODUCT_ID` | `ASIN` | `name`, `titleAsDisplayed` | `name` |
 | [Metric](../nodes/Metric.md) | `LOINC` | `LOINC` | `name` | `name` |
-| [MolecularEntity](../nodes/MolecularEntity.md) | `UNIPROT`, `HGNC`, `NCBI_GENE`, `ENSEMBL_GENE`, `WIKIDATA`, `CHEMBL` | `UNIPROT`, `HGNC`, `WIKIDATA`, `CHEMBL` | `name` | `name` |
+| [ModelVersion](../nodes/ModelVersion.md) | `HUGGINGFACE_REPO`, `GITHUB_REPO`, `SWHID`, `BIOIMAGE_IO` | (none) | `name` | `name` |
+| [MolecularEntity](../nodes/MolecularEntity.md) | `UNIPROT`, `HGNC`, `NCBI_GENE`, `ENSEMBL_GENE`, `WIKIDATA`, `CHEMBL`, `SEQUENCE_DIGEST` | `UNIPROT`, `HGNC`, `WIKIDATA`, `CHEMBL` | `name` | `name` |
 | [Offer](../nodes/Offer.md) | `MARKETPLACE_SELLER_ID` | `MARKETPLACE_SELLER_ID` | `name` | `name` |
 | [Organization](../nodes/Organization.md) | `LEI`, `SEC_CIK`, `ROR`, `NPI`, `WIKIDATA`, `OPENALEX`, `COMPANY_NUMBER`, `UEI`, `CROSSREF_FUNDER`, `WEB_DOMAIN` | `LEI`, `SEC_CIK`, `ROR`, `WIKIDATA`, `OPENALEX`, `UEI` | `name`, `legalName` | `name` |
 | [Outcome](../nodes/Outcome.md) | `WIKIDATA` | `WIKIDATA` | `name` | `key` |
@@ -213,7 +230,7 @@ Name properties `name`; uid slug from `name`; fulltext is candidate only: true.
 | [Protocol](../nodes/Protocol.md) | `ISBN`, `DOI` | `DOI` | `name` | `name` |
 | [ProtocolEdition](../nodes/ProtocolEdition.md) | (none) | (none) | `name` | `name` |
 | [ProtocolStep](../nodes/ProtocolStep.md) | (none) | (none) | `name` | `name` |
-| [Publication](../nodes/Publication.md) | `DOI`, `PMID`, `PMCID`, `OPENALEX` | `DOI`, `PMID`, `PMCID`, `OPENALEX` | `name` | `name` |
+| [Publication](../nodes/Publication.md) | `DOI`, `PMID`, `PMCID`, `OPENALEX`, `ARXIV` | `DOI`, `PMID`, `PMCID`, `OPENALEX` | `name` | `name` |
 | [QualityResult](../nodes/QualityResult.md) | `LAB_REPORT` | (none) | `name` | `name` |
 | [ReferenceIntervalVersion](../nodes/ReferenceIntervalVersion.md) | (none) | (none) | `name` | `name` |
 | [RegistrationVersion](../nodes/RegistrationVersion.md) | (none) | (none) | `name` | `name` |

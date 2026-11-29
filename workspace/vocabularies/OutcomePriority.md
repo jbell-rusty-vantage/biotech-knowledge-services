@@ -2,11 +2,11 @@
 id: "enum:OutcomePriority"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L200-L207"]
 aliases: ["outcome priority"]
 capabilities: ["get"]
-cardDigest: "sha256:42cd15973750c5d831ab575982335521ee48c79099127a676b20fddd1f16967b"
+cardDigest: "sha256:72cd7c3bdab0687208338176c94194d27febbe317d4ec4384a8e26d80bcc6db0"
 ---
 # Enum OutcomePriority
 

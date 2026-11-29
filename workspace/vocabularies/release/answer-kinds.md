@@ -2,11 +2,11 @@
 id: "vocab:answer-kinds"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/answer-kinds.yaml"]
 aliases: ["answer-kinds","answer kinds"]
 capabilities: ["get"]
-cardDigest: "sha256:3de8c50709925f7b03cd10808cc4ab555c4e158f1fb369a339d97fb55bd692c9"
+cardDigest: "sha256:d06ca4e71e1ff5001a988bac041771fc641905b007d36528534d07e066365ce2"
 ---
 # Vocabulary answer-kinds
 

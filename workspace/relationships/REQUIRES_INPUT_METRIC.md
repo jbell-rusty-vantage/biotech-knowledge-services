@@ -2,11 +2,11 @@
 id: "rel:REQUIRES_INPUT_METRIC"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#REQUIRES_INPUT_METRIC","release:rules/temporal-rules.yaml#REQUIRES_INPUT_METRIC","release:sdl/modules/D4.graphql#L475-L520 (AlgorithmVersion)"]
 aliases: ["requires input metric"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:0d3b3e44a3e59a73d73dd48d1666e5a387b5d9846d428a88191f4257b93b0421"
+cardDigest: "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb"
 ---
 # Relationship REQUIRES_INPUT_METRIC
 

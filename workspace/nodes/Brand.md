@@ -2,11 +2,11 @@
 id: "node:Brand"
 kind: "node"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L402-L419","release:registers/node-register.yaml#Brand","release:workspace-inputs/identity-rules.yaml#Brand"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L406-L423","release:registers/node-register.yaml#Brand","release:workspace-inputs/identity-rules.yaml#Brand"]
 aliases: ["brand","node:ConsumerBrand","ConsumerBrand"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:9492dd18fa73ede1b5cf4f54e3122f7e500507c069ad04507927ad20272ac880"
+cardDigest: "sha256:e464cd01c4c7bba2fe88c27e1451924fffcdc5b714427fb72ce75ba6f73dd144"
 ---
 # Brand
 
@@ -33,30 +33,30 @@ Purpose: a name under which products, services, clinics or media are presented (
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D7.graphql:L406 |
-| `uid` | `String!` | yes | create+update |  | D7.graphql:L407 |
+| `id` | `ID!` | yes | create+update |  | D7.graphql:L410 |
+| `uid` | `String!` | yes | create+update |  | D7.graphql:L411 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D7.graphql:L408 |
-| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L410 |
-| `brandKind` | [BrandKind](../vocabularies/BrandKind.md) | yes | create+update |  | D7.graphql:L413 |
-| `description` | `String` |  | create+update |  | D7.graphql:L414 |
+| `name` | `String` |  | create+update |  | D7.graphql:L412 |
+| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L414 |
+| `brandKind` | [BrandKind](../vocabularies/BrandKind.md) | yes | create+update |  | D7.graphql:L417 |
+| `description` | `String` |  | create+update |  | D7.graphql:L418 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L411 |
-| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L412 |
+| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L415 |
+| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L416 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L409 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L413 |
 
 ## Outgoing relationships (2)
 
@@ -151,6 +151,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D7.graphql#L402-L419`
+- `release:sdl/modules/D7.graphql#L406-L423`
 - `release:registers/node-register.yaml#Brand`
 - `release:workspace-inputs/identity-rules.yaml#Brand`

@@ -2,11 +2,11 @@
 id: "node:StudyResult"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L752-L811","release:registers/node-register.yaml#StudyResult","release:workspace-inputs/identity-rules.yaml#StudyResult"]
 aliases: ["study result","study-result","studyresult","node:AdverseEventResult","AdverseEventResult"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:ae2b392aac61dbc2e72c766d98b888a9401ff712444c4165fed6531dfac680bb"
+cardDigest: "sha256:c94e2866d9251dd04ced306cabdfe8b49ce4d7d3825b92704fdd26ac03b7241f"
 ---
 # StudyResult
 

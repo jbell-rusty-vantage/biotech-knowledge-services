@@ -2,11 +2,11 @@
 id: "node:Publication"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L831-L868","release:registers/node-register.yaml#Publication","release:workspace-inputs/identity-rules.yaml#Publication"]
 aliases: ["publication","node:ProtocolVersion","ProtocolVersion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:d0d81bfbdee6b4ac9a6a27cc61db9b0bde60cb60ac5fe739d1768704e0ed581f"
+cardDigest: "sha256:2ea22a6dad8fd3862325415c1a6d85efdd60e1338fceb6a873301c9f615a28c2"
 ---
 # Publication
 
@@ -24,7 +24,7 @@ Purpose: one scholarly work or one version of it — journal article, preprint v
 | interfaces | [Entity](../interfaces/Entity.md), [Subjectable](../interfaces/Subjectable.md) |
 | identity rule (register) | `DOI (+ versionLabel for preprint versions and review updates)` + `else PMID` + `else PMCID` + `else (venueName, title, publishedAt)` |
 | identity keys | `uid`, `name` |
-| identifier schemes | `DOI` (active), `PMID` (active), `PMCID` (active), `OPENALEX` (active) |
+| identifier schemes | `DOI` (active), `PMID` (active), `PMCID` (active), `OPENALEX` (active), `ARXIV` (disabled) |
 | name match (workspace rule) | `name` · uid slug from `name` · rules [identity-rules](../rules/identity-rules.md) |
 
 ## Properties (16)

@@ -2,11 +2,11 @@
 id: "pred:PUBLICATION_DATE_STATED"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PUBLICATION_DATE_STATED"]
 aliases: ["publication date stated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:87d93a8a70f68141b9380c4171b4c724949425c4d340226e19bfb517ee792d04"
+cardDigest: "sha256:0895e364ac2a22688548b1ad865127c5f6d3d74d05239ea6de5f0ea7e59c6a15"
 ---
 # Predicate PUBLICATION_DATE_STATED
 

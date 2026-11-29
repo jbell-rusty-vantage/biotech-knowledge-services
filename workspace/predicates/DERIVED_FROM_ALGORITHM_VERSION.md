@@ -2,11 +2,11 @@
 id: "pred:DERIVED_FROM_ALGORITHM_VERSION"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DERIVED_FROM_ALGORITHM_VERSION"]
 aliases: ["derived from algorithm version"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:6dfe4d06b36f881f05bba62abac5a25b2657e4b61388d09e074fd8667bfeed36"
+cardDigest: "sha256:00e21fdf48140938825f3cfdaf4534863fd76346253ccdaf1ba7e732d81a2061"
 ---
 # Predicate DERIVED_FROM_ALGORITHM_VERSION
 

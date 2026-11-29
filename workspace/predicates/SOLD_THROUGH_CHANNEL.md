@@ -2,11 +2,11 @@
 id: "pred:SOLD_THROUGH_CHANNEL"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SOLD_THROUGH_CHANNEL"]
 aliases: ["sold through channel"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:ff06656248f089ec4c24caa36f178e3ec4e4bcc0a6fff65df7b563bc8592172e"
+cardDigest: "sha256:8307f4fc53f0e6281e2b21a7d65eb15aab30346e5d63cb67f86714722e25665c"
 ---
 # Predicate SOLD_THROUGH_CHANNEL
 

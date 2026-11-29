@@ -2,11 +2,11 @@
 id: "rel:HAS_POPULATION"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_POPULATION","release:rules/temporal-rules.yaml#HAS_POPULATION","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
 aliases: ["has population","rel:HAS_ANALYZED_COHORT","rel:HAS_ELIGIBLE_POPULATION","rel:HAS_ENROLLED_COHORT","HAS_ANALYZED_COHORT","HAS_ELIGIBLE_POPULATION","HAS_ENROLLED_COHORT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:c7411e78e22d4b6a14894ec04b3e1d659793b97a6bff0a765ef3563b0beada42"
+cardDigest: "sha256:fc3637647d1354f78f2ce2ecae8351c2f22c93b083158c844e2d83f2186007de"
 ---
 # Relationship HAS_POPULATION
 

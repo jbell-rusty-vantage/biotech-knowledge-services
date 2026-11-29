@@ -2,11 +2,11 @@
 id: "node:Protocol"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L321-L339","release:registers/node-register.yaml#Protocol","release:workspace-inputs/identity-rules.yaml#Protocol"]
 aliases: ["protocol"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:6261848cee8b47aa7973f2daeab87e03c4c04970e588293ccc4c238f80885022"
+cardDigest: "sha256:71016679875ab5efe5f6d6543f29ada169423b03a7d40ba9831373cf0946f519"
 ---
 # Protocol
 

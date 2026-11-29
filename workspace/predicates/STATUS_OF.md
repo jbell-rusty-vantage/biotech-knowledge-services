@@ -2,11 +2,11 @@
 id: "pred:STATUS_OF"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATUS_OF"]
 aliases: ["status of"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:06b18143f0749fd06dbc5db971290e482bc277111f25d294a0d60e52c7459f94"
+cardDigest: "sha256:2e0f8844ab25bec821bf4d8f429e861fd4de4e80f90d2861560aee1a71fe452f"
 ---
 # Predicate STATUS_OF
 

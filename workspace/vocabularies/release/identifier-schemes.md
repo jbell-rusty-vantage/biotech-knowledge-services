@@ -2,25 +2,28 @@
 id: "vocab:identifier-schemes"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/identifier-schemes.yaml"]
 aliases: ["identifier-schemes","identifier schemes"]
 capabilities: ["get"]
-cardDigest: "sha256:858f461c5f0f344a6881c033b28e578be3cc2db179578d755a790132344b5150"
+cardDigest: "sha256:d1919ab11523db9a022a53922443659d6b93cf0cd2fcc9da3282289472bd158e"
 ---
 # Vocabulary identifier-schemes
 
-Release vocabulary `vocabularies/identifier-schemes.yaml` (sha256 `52581c038a12a535…`).
+Release vocabulary `vocabularies/identifier-schemes.yaml` (sha256 `7ef7521950cb3bf2…`).
 
-113 schemes; 52 write-active in this release (ID-02).
+120 schemes; 52 write-active in this release (ID-02).
 
 | scheme | name | authority | status | write | used by |
 | --- | --- | --- | --- | --- | --- |
 | `APPLE_PODCAST` | Apple Podcasts collection or track id | Apple | requested | active | D9.Channel |
+| `ARXIV` | arXiv identifier (versionless) | arXiv (Cornell University) | requested | disabled | D3.Publication |
 | `ASIN` | Amazon Standard Identification Number | Amazon (per marketplace: issuer = marketplace host) | seed | active | D6.MerchantListing |
 | `AWARD_NUMBER` | grant or award number | the funder (issuer = funder uid) | requested | active | D7.Award |
+| `BIOIMAGE_IO` | BioImage Model Zoo resource id | BioImage Model Zoo (bioimage.io) | requested | disabled | D14.ModelVersion |
 | `CAS_RN` | CAS Registry Number | Chemical Abstracts Service | seed | disabled | D1.ChemicalSubstance |
 | `CELEX` | EUR-Lex CELEX number | Publications Office of the EU | requested | active | D8.RegulatoryRecord |
+| `CELLXGENE_COLLECTION` | CZ CELLxGENE collection id | Chan Zuckerberg Initiative | requested | disabled | D14.DataAssetVersion |
 | `CERT_LISTING` | certification listing id | the certifier (issuer = certifier uid) | requested | active | D8.CertificationListing |
 | `CHEBI` | ChEBI id | EMBL-EBI | seed | active | D1.ChemicalSubstance, D1.Constituent |
 | `CHEMBL` | ChEMBL id (compounds and targets share the namespace) | EMBL-EBI ChEMBL | requested | active | D2.MolecularEntity |
@@ -30,7 +33,7 @@ Release vocabulary `vocabularies/identifier-schemes.yaml` (sha256 `52581c038a12a
 | `CPT` | AMA CPT code (storage subject to licence) | American Medical Association | requested | disabled | D4.LabTest |
 | `CROSSREF_FUNDER` | Crossref Funder Registry id | Crossref | requested | disabled | D7.Organization |
 | `CULTURE_COLLECTION` | strain deposit number | the culture collection (ATCC, DSMZ, LMG, CCUG, NRRL, JCM) | requested | disabled | D1.Taxon |
-| `DOI` | Digital Object Identifier | DOI registration agency (Crossref, DataCite, ...) | seed | active | D3.Publication, D5.Protocol, D7.Award, D9.MediaWork, K.Source |
+| `DOI` | Digital Object Identifier | DOI registration agency (Crossref, DataCite, ...) | seed | active | D3.Publication, D5.Protocol, D7.Award, D9.MediaWork, K.Source, D14.DataAssetVersion |
 | `DRUGBANK` | DrugBank accession | DrugBank | seed | disabled | D1.ChemicalSubstance |
 | `DSLD` | NIH ODS Dietary Supplement Label Database label id | NIH ODS | seed | active | D6.LabelVersion, D6.Package |
 | `DSLD_INGREDIENT` | DSLD ingredient id | NIH ODS | requested | disabled | D1.IngredientMaterial |
@@ -54,10 +57,12 @@ Release vocabulary `vocabularies/identifier-schemes.yaml` (sha256 `52581c038a12a
 | `FNDDS_FOOD_CODE` | FNDDS survey food code (with validity window) | USDA ARS (FNDDS) | requested | disabled | D12.FoodItem |
 | `FOODEX2` | EFSA FoodEx2 term code | EFSA | requested | disabled | D12.FoodCategory |
 | `FOODON` | FoodOn ontology term | FoodOn (OBO Foundry) | requested | disabled | D12.FoodItem |
+| `GITHUB_REPO` | GitHub repository (owner/repo) | GitHub | requested | disabled | D14.ModelVersion, D14.BenchmarkVersion |
 | `GO` | Gene Ontology term | GO Consortium | seed | active | D2.Mechanism |
 | `GTIN` | GS1 Global Trade Item Number (UPC-A | GS1 | seed | active | D6.Package |
 | `HGNC` | HGNC gene id | HUGO Gene Nomenclature Committee | seed | active | D2.MolecularEntity |
 | `HPO` | Human Phenotype Ontology term | HPO | seed | disabled | D2.Condition |
+| `HUGGINGFACE_REPO` | Hugging Face Hub repository id (owner/name) | Hugging Face (huggingface.co) | requested | disabled | D14.ModelVersion, D14.DataAssetVersion |
 | `ICD10CM` | ICD-10-CM code | CDC NCHS | seed | active | D2.Condition |
 | `INCHIKEY` | InChIKey (computed structure key) | InChI Trust algorithm | seed | active | D1.ChemicalSubstance |
 | `ISBN` | International Standard Book Number (13) | ISBN agency | seed | disabled | D5.Protocol, D9.MediaWork |
@@ -107,6 +112,7 @@ Release vocabulary `vocabularies/identifier-schemes.yaml` (sha256 `52581c038a12a
 | `RXCUI` | RxNorm concept unique id | NLM RxNorm | seed | active | D1.ChemicalSubstance |
 | `SEC_ACCESSION` | SEC EDGAR filing accession number | US SEC | requested | disabled | K.Source |
 | `SEC_CIK` | SEC Central Index Key | US SEC | seed | active | D7.Organization, D7.Person |
+| `SEQUENCE_DIGEST` | BellLabs canonical sequence digest | BellLabs | requested | disabled | D2.MolecularEntity |
 | `SKU` | seller stock-keeping unit | the seller (issuer = seller uid) | seed | active | D6.Package, D6.ProductVariant |
 | `SNOMEDCT` | SNOMED CT concept id | SNOMED International | seed | disabled | D2.Condition, D5.Intervention |
 | `SPL_SET_ID` | FDA Structured Product Labeling set id (label lineage) | FDA SPL (labeler) | requested | active |  |
@@ -115,6 +121,7 @@ Release vocabulary `vocabularies/identifier-schemes.yaml` (sha256 `52581c038a12a
 | `STOREFRONT_VARIANT_ID` | storefront variant id (e.g. Shopify) | the store domain | requested | disabled | D6.ProductVariant |
 | `SUBSTACK_POST` | Substack post id or slug | the publication (issuer = publication domain) | requested | disabled | D9.MediaWork |
 | `SUPPLIER_CODE` | supplier material code | the supplier (issuer = supplier uid) | requested | disabled | D1.IngredientMaterial |
+| `SWHID` | Software Heritage persistent identifier | Software Heritage | requested | disabled | D14.ModelVersion |
 | `TICKER` | exchange ticker symbol | the exchange (issuer = exchange MIC) | requested | disabled |  |
 | `UDI_DI` | device identifier part of a UDI | the issuing agency (GS1, HIBCC, ICCBBA) | requested | active | D4.Device |
 | `UEI` | SAM.gov Unique Entity ID | US GSA SAM.gov | requested | active | D7.Organization |

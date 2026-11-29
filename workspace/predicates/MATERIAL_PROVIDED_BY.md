@@ -2,11 +2,11 @@
 id: "pred:MATERIAL_PROVIDED_BY"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MATERIAL_PROVIDED_BY"]
 aliases: ["material provided by"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:429ea12de1b4678bcd8a3ee73650d952a73bfb2d3eabf9d4f95248a626334610"
+cardDigest: "sha256:8d55b0bec94375cfde4245c62b9b8faf32b2db4b57754392f1ef79ce631822fd"
 ---
 # Predicate MATERIAL_PROVIDED_BY
 

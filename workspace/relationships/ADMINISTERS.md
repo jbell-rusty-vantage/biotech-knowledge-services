@@ -2,11 +2,11 @@
 id: "rel:ADMINISTERS"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#ADMINISTERS","release:rules/temporal-rules.yaml#ADMINISTERS","release:sdl/modules/D3.graphql#L608-L644 (InterventionComponent)"]
 aliases: ["administers","rel:FOLLOWS_INTERVENTION_DEFINITION","rel:USES_INTERVENTION_DEVICE","rel:USES_INTERVENTION_MATERIAL","FOLLOWS_INTERVENTION_DEFINITION","USES_INTERVENTION_DEVICE","USES_INTERVENTION_MATERIAL"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:90112710d96ea94104e7ccd4d81c259201a175611d132a3cba8233b0bf977cf3"
+cardDigest: "sha256:fdf967423efdf6501d6c8f95d5d424d3ba18b91ae80ee358dbf38db0d638a874"
 ---
 # Relationship ADMINISTERS
 

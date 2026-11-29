@@ -2,11 +2,11 @@
 id: "enum:RegistryKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L77-L89"]
 aliases: ["registry kind"]
 capabilities: ["get"]
-cardDigest: "sha256:30345af9af6f8adfd552254989760263a0cc466a9fc3df545e976c7bfd3af3b9"
+cardDigest: "sha256:a4a932341c486097749f6425dd1f7160df105726ba79341a803fac6cf5dda9ad"
 ---
 # Enum RegistryKind
 

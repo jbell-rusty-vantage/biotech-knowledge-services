@@ -2,11 +2,11 @@
 id: "node:RegulatoryRecord"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L372-L439","release:registers/node-register.yaml#RegulatoryRecord","release:workspace-inputs/identity-rules.yaml#RegulatoryRecord"]
 aliases: ["regulatory record","reg-record","regulatoryrecord","node:RegulatoryInspection","node:RegulatoryPathwayVersion","node:RegulatoryResponse","node:RegulatorySubmission","RegulatoryInspection","RegulatoryPathwayVersion","RegulatoryResponse","RegulatorySubmission"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:de3d5573cf6df2b9252fa82207cf17a321541310df769c5008a90aa3ae507c30"
+cardDigest: "sha256:d77be24e654871c554e1a1dc2b6b4b985e944bb6c48812afacb39f45444781eb"
 ---
 # RegulatoryRecord
 
@@ -115,7 +115,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [STATUS_FROM](../relationships/STATUS_FROM.md) | [LegalStatus](LegalStatus.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | LegalStatus.establishedBy (OUT) | `edge.assert` |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (21)
+## Legal predicates (22)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -128,6 +128,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [CITED_TRIAL_ID_AS_PARSED](../predicates/CITED_TRIAL_ID_AS_PARSED.md) | subject | literal | literal | D8 |
 | [CITES_AS_EVIDENCE](../predicates/CITES_AS_EVIDENCE.md) | subject+object | relationship | assertion-only | D8 |
 | [CONCERNS](../predicates/CONCERNS.md) | subject | authorizing | typed-edge | D8 |
+| [CONTEXT_OF_USE_STATED](../predicates/CONTEXT_OF_USE_STATED.md) | subject | literal | literal | D14 |
 | [DOCUMENTED_BY_RECORD](../predicates/DOCUMENTED_BY_RECORD.md) | object | authorizing | typed-edge | D13 |
 | [ENTRY_INTO_FORCE_COMPUTED](../predicates/ENTRY_INTO_FORCE_COMPUTED.md) | subject | literal | literal | D8 |
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |

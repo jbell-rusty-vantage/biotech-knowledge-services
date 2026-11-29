@@ -2,11 +2,11 @@
 id: "pred:FAMILY_OR_PERSONAL_RELATIONSHIP"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FAMILY_OR_PERSONAL_RELATIONSHIP"]
 aliases: ["family or personal relationship"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:53890759f6c33fda84dd270a700b296a845f7f45990d2d5027a33ce35f3e7ba6"
+cardDigest: "sha256:5c000388619058dcf583f29e4b3a9db502027fa7e9ac084b92476473fb5e52ce"
 ---
 # Predicate FAMILY_OR_PERSONAL_RELATIONSHIP
 

@@ -2,11 +2,11 @@
 id: "rel:LEADS_TO"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#LEADS_TO","release:rules/temporal-rules.yaml#LEADS_TO","release:sdl/modules/D13.graphql#L224-L312 (Event)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#LEADS_TO","release:rules/temporal-rules.yaml#LEADS_TO","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["leads to","rel:CAUSED_BY","CAUSED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:5e057e510e34968ad3c10162ba00e92bf899a5f3719a60522679956521515f1a"
+cardDigest: "sha256:5430a0b2411f6be8980975c21168831abf5444fb3d922bb699c5e5db1b54fedd"
 ---
 # Relationship LEADS_TO
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#LEADS_TO`
 - `release:rules/temporal-rules.yaml#LEADS_TO`
-- `release:sdl/modules/D13.graphql#L224-L312 (Event)`
+- `release:sdl/modules/D13.graphql#L238-L326 (Event)`

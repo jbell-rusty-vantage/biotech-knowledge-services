@@ -2,11 +2,11 @@
 id: "pred:SAMPLE_TESTED_POSITIVE_FOR"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SAMPLE_TESTED_POSITIVE_FOR"]
 aliases: ["sample tested positive for","SAMPLE_POSITIVE_OUTBREAK_STRAIN","sample positive outbreak strain"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:8c708d4e17d1b19a742e4722ddebce75141df61a7520357d17047904e243289c"
+cardDigest: "sha256:739ec9808fd50f997212b97bbbcafbd0f15fd16e9f74289ce7162fbe62c9b9fc"
 ---
 # Predicate SAMPLE_TESTED_POSITIVE_FOR
 

@@ -2,11 +2,11 @@
 id: "pred:PROCESSED_INGREDIENT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PROCESSED_INGREDIENT"]
 aliases: ["processed ingredient"]
 capabilities: ["get"]
-cardDigest: "sha256:7ea95f6d43080e8043a62fcf58f1164b54838a6e1c650e0dcd47edca0ff7342b"
+cardDigest: "sha256:6db5afd59c67d48ba8b0277fe6e5354fc2c282f602e5e51ea95850477fe18551"
 ---
 # Predicate PROCESSED_INGREDIENT
 

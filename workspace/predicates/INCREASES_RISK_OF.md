@@ -2,11 +2,11 @@
 id: "pred:INCREASES_RISK_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INCREASES_RISK_OF"]
 aliases: ["increases risk of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:734341b9049987d45892b1e3e2cd6ae9094194251c4fd36ecaebd6678acf9ef8"
+cardDigest: "sha256:270b9b578b4a0cb7261238989e19f2b8336287fd28bbb9a66c7538e32242be87"
 ---
 # Predicate INCREASES_RISK_OF
 

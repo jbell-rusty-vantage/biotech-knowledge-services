@@ -2,11 +2,11 @@
 id: "enum:UseDisposition"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L524-L528"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L526-L530"]
 aliases: ["use disposition"]
 capabilities: ["get"]
-cardDigest: "sha256:1a5a676311cbdeffcb986c640ae8fe2e51aa26d45256bd594381db5d1a430a39"
+cardDigest: "sha256:8bd3dc008ee19653fcab116620ede0651d07a228d4968d3952343b5e72d7f135"
 ---
 # Enum UseDisposition
 

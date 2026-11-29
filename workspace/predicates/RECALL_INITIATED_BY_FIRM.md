@@ -2,11 +2,11 @@
 id: "pred:RECALL_INITIATED_BY_FIRM"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECALL_INITIATED_BY_FIRM"]
 aliases: ["recall initiated by firm"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:3b53006784403b88c9141609fd91dab69b79ea7ebbbd363aa98c575c9aaa0399"
+cardDigest: "sha256:4f1c24290ece111b10f192191db94bb484b3262fea781badaca42f88cb076da7"
 ---
 # Predicate RECALL_INITIATED_BY_FIRM
 

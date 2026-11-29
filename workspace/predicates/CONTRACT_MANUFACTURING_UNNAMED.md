@@ -2,11 +2,11 @@
 id: "pred:CONTRACT_MANUFACTURING_UNNAMED"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTRACT_MANUFACTURING_UNNAMED"]
 aliases: ["contract manufacturing unnamed"]
 capabilities: ["get"]
-cardDigest: "sha256:89ab53be093b8870c7b2fdf29c3e6cc8971f3a31907e784f642e5357ff361190"
+cardDigest: "sha256:cfb3e6120abdefd583517085f567d9a73994187d607e8fddb34d5cc0868afed7"
 ---
 # Predicate CONTRACT_MANUFACTURING_UNNAMED
 

@@ -2,11 +2,11 @@
 id: "pred:MECHANISM_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MECHANISM_OF"]
 aliases: ["mechanism of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:3c6557748fa23a1da694cdc6e412601b64650ec91d41915e6035d6e66138f5da"
+cardDigest: "sha256:5efaf04d0286290dced5b0580d9112dd833433f046a4b80eedd2bf126ecbf65e"
 ---
 # Predicate MECHANISM_OF
 

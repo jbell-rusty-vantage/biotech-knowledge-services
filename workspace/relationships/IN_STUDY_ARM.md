@@ -2,11 +2,11 @@
 id: "rel:IN_STUDY_ARM"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#IN_STUDY_ARM","release:rules/temporal-rules.yaml#IN_STUDY_ARM","release:sdl/modules/D2.graphql#L343-L396 (MechanismEvidenceContext)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#IN_STUDY_ARM","release:rules/temporal-rules.yaml#IN_STUDY_ARM","release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)"]
 aliases: ["in study arm"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:788d6a049617660dedcf08f7a4eea17d3a2dd0dd909fdfcb2f6800fdce0ad4fa"
+cardDigest: "sha256:258202c767c2a56fae1c024e16844d12ab72d4d4fb218ac37993bde7aaee59b2"
 ---
 # Relationship IN_STUDY_ARM
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#IN_STUDY_ARM`
 - `release:rules/temporal-rules.yaml#IN_STUDY_ARM`
-- `release:sdl/modules/D2.graphql#L343-L396 (MechanismEvidenceContext)`
+- `release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)`

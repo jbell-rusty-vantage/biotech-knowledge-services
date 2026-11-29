@@ -2,11 +2,11 @@
 id: "pred:CITED_BY_COUNT"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CITED_BY_COUNT"]
 aliases: ["cited by count"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:7ab2a8fbec81c40167dded7ea0a9bb596c5ac63cc12b4c59dbe25bb2f5f519b3"
+cardDigest: "sha256:8b9390bf2f5d883e283072790b7e4a6608fc7b1a9df820875dcddc7755491f60"
 ---
 # Predicate CITED_BY_COUNT
 

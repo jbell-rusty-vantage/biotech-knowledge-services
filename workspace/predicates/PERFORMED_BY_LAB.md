@@ -2,11 +2,11 @@
 id: "pred:PERFORMED_BY_LAB"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PERFORMED_BY_LAB"]
 aliases: ["performed by lab"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:d2256ff6296d80d6ee8a8ff9106b79d189cb04e4ee08fd4433ddf411773bdda3"
+cardDigest: "sha256:34df0bb74e15588db37bd09bdee46902f9b5510bf51ca29c2317aa9494f92252"
 ---
 # Predicate PERFORMED_BY_LAB
 

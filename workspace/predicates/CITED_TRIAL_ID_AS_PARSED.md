@@ -2,11 +2,11 @@
 id: "pred:CITED_TRIAL_ID_AS_PARSED"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CITED_TRIAL_ID_AS_PARSED"]
 aliases: ["cited trial id as parsed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c4f5e847160cc66362ca93d65a3f850b066ea8c0bf80ce6dd994787c688bc2ad"
+cardDigest: "sha256:6ae61be9eb1281c2a25ef1e0157c3346d4c41750f956b9c1a2d7a1ad1876b13f"
 ---
 # Predicate CITED_TRIAL_ID_AS_PARSED
 

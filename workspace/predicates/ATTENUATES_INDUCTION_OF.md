@@ -2,11 +2,11 @@
 id: "pred:ATTENUATES_INDUCTION_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ATTENUATES_INDUCTION_OF"]
 aliases: ["attenuates induction of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:217c6a81137df2a47fa46d46098f04f1a492f34a798021f778f6332c36c98239"
+cardDigest: "sha256:f3a025221070ab6d3b06adea38a4daa6f80054cb6c0b2f5ba875f26876aede27"
 ---
 # Predicate ATTENUATES_INDUCTION_OF
 

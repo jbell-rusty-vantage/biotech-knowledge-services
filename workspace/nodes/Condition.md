@@ -2,11 +2,11 @@
 id: "node:Condition"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L408-L423","release:registers/node-register.yaml#Condition","release:workspace-inputs/identity-rules.yaml#Condition"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L410-L425","release:registers/node-register.yaml#Condition","release:workspace-inputs/identity-rules.yaml#Condition"]
 aliases: ["condition","node:AdverseEffect","node:RiskFactor","AdverseEffect","RiskFactor"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:141ab89bdca2abf7333eaa2306c0f2666dcc77695b6d3aab93b951740986124b"
+cardDigest: "sha256:18ee69473849b8d6865ae5068f86a7b5ae752fdb0ffb2483a406933bbcf8dce9"
 ---
 # Condition
 
@@ -33,32 +33,32 @@ Purpose: a disease, syndrome, phenotype or risk state (conditionKind) that mecha
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D2.graphql:L412 |
-| `uid` | `String!` | yes | create+update |  | D2.graphql:L413 |
+| `id` | `ID!` | yes | create+update |  | D2.graphql:L414 |
+| `uid` | `String!` | yes | create+update |  | D2.graphql:L415 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D2.graphql:L414 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L416 |
-| `key` | `String` |  | create+update |  | D2.graphql:L419 |
-| `conditionKind` | [ConditionKind](../vocabularies/ConditionKind.md) |  | create+update |  | D2.graphql:L420 |
-| `description` | `String` |  | create+update |  | D2.graphql:L421 |
-| `synonyms` | `[String!]` |  | create+update |  | D2.graphql:L422 |
+| `name` | `String` |  | create+update |  | D2.graphql:L416 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L418 |
+| `key` | `String` |  | create+update |  | D2.graphql:L421 |
+| `conditionKind` | [ConditionKind](../vocabularies/ConditionKind.md) |  | create+update |  | D2.graphql:L422 |
+| `description` | `String` |  | create+update |  | D2.graphql:L423 |
+| `synonyms` | `[String!]` |  | create+update |  | D2.graphql:L424 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L417 |
-| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L418 |
+| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L419 |
+| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L420 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L415 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L417 |
 
 ## Outgoing relationships (2)
 
@@ -145,7 +145,7 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Forbidden implications
 
-(none)
+- `DESIGNED_WITH_MODEL` does NOT imply `HAS_APPROVED_INDICATION`
 
 ## Tasks
 
@@ -159,6 +159,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L408-L423`
+- `release:sdl/modules/D2.graphql#L410-L425`
 - `release:registers/node-register.yaml#Condition`
 - `release:workspace-inputs/identity-rules.yaml#Condition`

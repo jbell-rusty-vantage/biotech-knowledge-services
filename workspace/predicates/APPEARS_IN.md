@@ -2,11 +2,11 @@
 id: "pred:APPEARS_IN"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#APPEARS_IN"]
 aliases: ["appears in"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:c92b577aa6270997810f943fee273ceaa631ed793bf35efc9be77f17f1b05431"
+cardDigest: "sha256:d2b7254a414eb0bdb8f591fa5519d03c4e7832833608b5bdf7abe8dbd5c1cd50"
 ---
 # Predicate APPEARS_IN
 

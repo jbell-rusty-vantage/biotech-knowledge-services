@@ -2,11 +2,11 @@
 id: "pred:SAMPLE_POSITIVE_OUTBREAK_STRAIN"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SAMPLE_POSITIVE_OUTBREAK_STRAIN"]
 aliases: ["sample positive outbreak strain"]
 capabilities: ["get"]
-cardDigest: "sha256:033d25f2bf0a2d00f28e066d3c32f5b714b8659151f8ada65b9d915bb439d12d"
+cardDigest: "sha256:a35e7ed97c1ca11195414ed7864f1a14be79f61203516b2fad9a5c7296eb1f30"
 ---
 # Predicate SAMPLE_POSITIVE_OUTBREAK_STRAIN
 

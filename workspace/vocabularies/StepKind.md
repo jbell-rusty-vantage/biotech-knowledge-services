@@ -2,11 +2,11 @@
 id: "enum:StepKind"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L75-L89"]
 aliases: ["step kind"]
 capabilities: ["get"]
-cardDigest: "sha256:cd79f7287742e2cefc57b2a98fe7ba2c9fbbc9456758bec991fe1c28283be9fc"
+cardDigest: "sha256:42a405878ff2570cd139c484ac0aff92bd53e346d624d1cd00949b4c673f6f83"
 ---
 # Enum StepKind
 

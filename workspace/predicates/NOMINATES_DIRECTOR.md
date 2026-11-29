@@ -2,11 +2,11 @@
 id: "pred:NOMINATES_DIRECTOR"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#NOMINATES_DIRECTOR"]
 aliases: ["nominates director"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:7594a14b34198b6ff8b3708327f4c9678d06b182bad2b0d8de6abda85b05f925"
+cardDigest: "sha256:561c76b2e3c75ba7ceaccebc571ec401dcda7835f5eeb518e7049ee257abd6d6"
 ---
 # Predicate NOMINATES_DIRECTOR
 

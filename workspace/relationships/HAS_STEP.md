@@ -2,11 +2,11 @@
 id: "rel:HAS_STEP"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_STEP","release:rules/temporal-rules.yaml#HAS_STEP","release:sdl/modules/D5.graphql#L353-L382 (ProtocolEdition)"]
 aliases: ["has step","rel:HAS_PROTOCOL_STEP","HAS_PROTOCOL_STEP"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:9f43cb96cd9679a9b318aa017c45aa1a062755c8cfb969193bde1ac2b05a306b"
+cardDigest: "sha256:48d269cd6dce6085ed0d89259093183b317c7c167daf268ef271bfb6fc6bed29"
 ---
 # Relationship HAS_STEP
 

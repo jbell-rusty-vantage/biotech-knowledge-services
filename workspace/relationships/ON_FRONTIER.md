@@ -2,11 +2,11 @@
 id: "rel:ON_FRONTIER"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#ON_FRONTIER","release:rules/temporal-rules.yaml#ON_FRONTIER","release:sdl/modules/D13.graphql#L224-L312 (Event)","release:sdl/modules/D13.graphql#L332-L366 (Frontier)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#ON_FRONTIER","release:rules/temporal-rules.yaml#ON_FRONTIER","release:sdl/modules/D13.graphql#L238-L326 (Event)","release:sdl/modules/D13.graphql#L346-L380 (Frontier)"]
 aliases: ["on frontier"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:558e76e96e6e06b95b033857f30c8e0cc4432514e1af68a805c0f0ee610a7b20"
+cardDigest: "sha256:c41b9fb02a03ee7206944f86ac1bbb95c127a19d391e6e4fc9d79c7bacf542a7"
 ---
 # Relationship ON_FRONTIER
 
@@ -79,5 +79,5 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#ON_FRONTIER`
 - `release:rules/temporal-rules.yaml#ON_FRONTIER`
-- `release:sdl/modules/D13.graphql#L224-L312 (Event)`
-- `release:sdl/modules/D13.graphql#L332-L366 (Frontier)`
+- `release:sdl/modules/D13.graphql#L238-L326 (Event)`
+- `release:sdl/modules/D13.graphql#L346-L380 (Frontier)`

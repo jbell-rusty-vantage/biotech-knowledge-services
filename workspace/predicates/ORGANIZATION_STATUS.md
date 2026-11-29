@@ -2,11 +2,11 @@
 id: "pred:ORGANIZATION_STATUS"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ORGANIZATION_STATUS"]
 aliases: ["organization status"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:07cf7e3af2867971b3daa84cd014420ad2648da91d280c1f7e2f8bd984ea479c"
+cardDigest: "sha256:55471e5cc233d946174f1980a941c4fb2b7be9d1605ac73a2a44107a7320e8bb"
 ---
 # Predicate ORGANIZATION_STATUS
 

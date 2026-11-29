@@ -2,11 +2,11 @@
 id: "enum:CriterionKind"
 kind: "enum"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L34-L39"]
 aliases: ["criterion kind"]
 capabilities: ["get"]
-cardDigest: "sha256:dbf437d4c354bee8d2886a18a17d9df177cbf6428b22f48b66a7db29fa191494"
+cardDigest: "sha256:f188953d111f2614ca713d9ece45ecd22fb6e759e39f09c924c486c2ada30e7d"
 ---
 # Enum CriterionKind
 

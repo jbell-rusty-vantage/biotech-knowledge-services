@@ -2,11 +2,11 @@
 id: "node:Event"
 kind: "node"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D13.graphql#L224-L312","release:registers/node-register.yaml#Event","release:workspace-inputs/identity-rules.yaml#Event"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D13.graphql#L238-L326","release:registers/node-register.yaml#Event","release:workspace-inputs/identity-rules.yaml#Event"]
 aliases: ["event"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:bbb721fab0308da119bb531fbf4c14318fbe79e55706fa0c23cfc438afcb860f"
+cardDigest: "sha256:4368570fbf601a9c1783c01c970f98db95a8bdabf9cdb441a83c29f94c611414"
 ---
 # Event
 
@@ -33,59 +33,59 @@ Purpose: one dated public occurrence in biotech that investors, researchers and 
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D13.graphql:L228 |
-| `uid` | `String!` | yes | create+update |  | D13.graphql:L229 |
+| `id` | `ID!` | yes | create+update |  | D13.graphql:L242 |
+| `uid` | `String!` | yes | create+update |  | D13.graphql:L243 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D13.graphql:L230 |
-| `lastWriterRunId` | `String` |  | create+update |  | D13.graphql:L232 |
-| `eventKind` | [EventKind](../vocabularies/EventKind.md) | yes | create+update | Kind of event; filter key of every D13 question (vocab-frontiers.yaml section 5). | D13.graphql:L236 |
-| `eventKindNote` | `String` |  | create+update | Required when eventKind is OTHER: what the source calls it (reviewed for a vocabulary bump). | D13.graphql:L238 |
-| `eventStatus` | [EventStatus](../vocabularies/EventStatus.md) | yes | create+update | Materialized from the time Assertions; never truth. | D13.graphql:L240 |
-| `identityKey` | `String` |  | create+update | Mint-time key per the identity rule (kind \| primary subject uid \| jurisdiction \| first-stated time at precision \| discriminator); frozen, never recom… | D13.graphql:L242 |
-| `summaryText` | `String` |  | create+update | One-paragraph neutral summary written from the cited spans (presentation and retrieval only; never evidence). | D13.graphql:L244 |
-| `jurisdiction` | `String` |  | create+update | ISO 3166-1 alpha-2 or region code (US, EU, GB, JP); required for regulatory kinds (vocab-frontiers.yaml `requires`). When a D8 RegulatoryRecord docum… | D13.graphql:L246 |
-| `startedAt` | `DateTime` |  | create+update | When it happened (valid-time start, first instant of its precision period) ← EVENT_OCCURRED. | D13.graphql:L248 |
-| `startedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L249 |
-| `startedAtBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | D13.graphql:L250 |
-| `endedAt` | `DateTime` |  | create+update | When a durative event ended (half-open); null = unknown or instantaneous, never 'ongoing'. | D13.graphql:L252 |
-| `endedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L253 |
-| `timeAssertionUid` | `String` |  | create+update | uid of the EVENT_OCCURRED Assertion that startedAt/endedAt materialize. | D13.graphql:L255 |
-| `announcedAt` | `DateTime` |  | create+update | First public announcement by a party to the event (press-release dateline or publication instant) ← EVENT_ANNOUNCED. | D13.graphql:L257 |
-| `announcedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L258 |
-| `announcementAssertionUid` | `String` |  | create+update |  | D13.graphql:L259 |
-| `effectiveFrom` | `DateTime` |  | create+update | When the legal, regulatory or contractual effect begins ← EVENT_EFFECTIVE; never proxied from announcedAt. | D13.graphql:L261 |
-| `effectiveFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L262 |
-| `effectiveFromBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | D13.graphql:L263 |
-| `effectiveAssertionUid` | `String` |  | create+update |  | D13.graphql:L264 |
-| `localTimeZone` | `String` |  | create+update | IANA time zone in which the source stated a local time ("5:00 p.m. Eastern Time"); instants are stored in UTC. | D13.graphql:L266 |
-| `scheduledFrom` | `DateTime` |  | create+update | Start of the latest accepted scheduled window (half-open) ← EVENT_SCHEDULED; null bound = unknown. | D13.graphql:L268 |
-| `scheduledTo` | `DateTime` |  | create+update | Exclusive end of the latest accepted scheduled window (a PDUFA goal date D is [D, D+1 day)). | D13.graphql:L270 |
-| `scheduledFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L271 |
-| `scheduledToPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L272 |
-| `scheduleAssertionUid` | `String` |  | create+update | uid of the EVENT_SCHEDULED Assertion the window materializes; earlier windows stay as superseded Assertions (Q-D13-11). | D13.graphql:L274 |
-| `clockRule` | `String` |  | create+update | Named precedence rule used when several asserters give the same clock, e.g. event-clock/v1 (regulator > registry > filing > sponsor release > press). | D13.graphql:L276 |
-| `readoutStage` | [ReadoutStage](../vocabularies/ReadoutStage.md) |  | create+update | READOUT only. | D13.graphql:L278 |
-| `primaryEndpointStatement` | [EndpointStatement](../vocabularies/EndpointStatement.md) |  | create+update | READOUT only: what the source states about the primary endpoint(s); a capture, not a judgment. | D13.graphql:L280 |
-| `approvalPathway` | [RegulatoryPathway](../vocabularies/RegulatoryPathway.md) |  | create+update | APPROVAL only; D8 vocabulary (R-66, OQ-D8-02 mapping: FULL → US_DRUG_NDA \| US_BLA, ACCELERATED → US_ACCELERATED_APPROVAL, CONDITIONAL → EU_CONDITIONA… | D13.graphql:L282 |
-| `designationType` | [RegulatoryPathway](../vocabularies/RegulatoryPathway.md) |  | create+update | REGULATORY_DESIGNATION (and PRIORITY_REVIEW announced with REGULATORY_ACCEPTANCE) only; D8 vocabulary (R-66): the designation programme, e.g. US_BREA… | D13.graphql:L284 |
-| `discontinuationScope` | [DiscontinuationScope](../vocabularies/DiscontinuationScope.md) |  | create+update | PROGRAM_DISCONTINUATION only. | D13.graphql:L286 |
+| `name` | `String` |  | create+update |  | D13.graphql:L244 |
+| `lastWriterRunId` | `String` |  | create+update |  | D13.graphql:L246 |
+| `eventKind` | [EventKind](../vocabularies/EventKind.md) | yes | create+update | Kind of event; filter key of every D13 question (vocab-frontiers.yaml section 5). | D13.graphql:L250 |
+| `eventKindNote` | `String` |  | create+update | Required when eventKind is OTHER: what the source calls it (reviewed for a vocabulary bump). | D13.graphql:L252 |
+| `eventStatus` | [EventStatus](../vocabularies/EventStatus.md) | yes | create+update | Materialized from the time Assertions; never truth. | D13.graphql:L254 |
+| `identityKey` | `String` |  | create+update | Mint-time key per the identity rule (kind \| primary subject uid \| jurisdiction \| first-stated time at precision \| discriminator); frozen, never recom… | D13.graphql:L256 |
+| `summaryText` | `String` |  | create+update | One-paragraph neutral summary written from the cited spans (presentation and retrieval only; never evidence). | D13.graphql:L258 |
+| `jurisdiction` | `String` |  | create+update | ISO 3166-1 alpha-2 or region code (US, EU, GB, JP); required for regulatory kinds (vocab-frontiers.yaml `requires`). When a D8 RegulatoryRecord docum… | D13.graphql:L260 |
+| `startedAt` | `DateTime` |  | create+update | When it happened (valid-time start, first instant of its precision period) ← EVENT_OCCURRED. | D13.graphql:L262 |
+| `startedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L263 |
+| `startedAtBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | D13.graphql:L264 |
+| `endedAt` | `DateTime` |  | create+update | When a durative event ended (half-open); null = unknown or instantaneous, never 'ongoing'. | D13.graphql:L266 |
+| `endedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L267 |
+| `timeAssertionUid` | `String` |  | create+update | uid of the EVENT_OCCURRED Assertion that startedAt/endedAt materialize. | D13.graphql:L269 |
+| `announcedAt` | `DateTime` |  | create+update | First public announcement by a party to the event (press-release dateline or publication instant) ← EVENT_ANNOUNCED. | D13.graphql:L271 |
+| `announcedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L272 |
+| `announcementAssertionUid` | `String` |  | create+update |  | D13.graphql:L273 |
+| `effectiveFrom` | `DateTime` |  | create+update | When the legal, regulatory or contractual effect begins ← EVENT_EFFECTIVE; never proxied from announcedAt. | D13.graphql:L275 |
+| `effectiveFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L276 |
+| `effectiveFromBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) |  | create+update |  | D13.graphql:L277 |
+| `effectiveAssertionUid` | `String` |  | create+update |  | D13.graphql:L278 |
+| `localTimeZone` | `String` |  | create+update | IANA time zone in which the source stated a local time ("5:00 p.m. Eastern Time"); instants are stored in UTC. | D13.graphql:L280 |
+| `scheduledFrom` | `DateTime` |  | create+update | Start of the latest accepted scheduled window (half-open) ← EVENT_SCHEDULED; null bound = unknown. | D13.graphql:L282 |
+| `scheduledTo` | `DateTime` |  | create+update | Exclusive end of the latest accepted scheduled window (a PDUFA goal date D is [D, D+1 day)). | D13.graphql:L284 |
+| `scheduledFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L285 |
+| `scheduledToPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D13.graphql:L286 |
+| `scheduleAssertionUid` | `String` |  | create+update | uid of the EVENT_SCHEDULED Assertion the window materializes; earlier windows stay as superseded Assertions (Q-D13-11). | D13.graphql:L288 |
+| `clockRule` | `String` |  | create+update | Named precedence rule used when several asserters give the same clock, e.g. event-clock/v1 (regulator > registry > filing > sponsor release > press). | D13.graphql:L290 |
+| `readoutStage` | [ReadoutStage](../vocabularies/ReadoutStage.md) |  | create+update | READOUT only. | D13.graphql:L292 |
+| `primaryEndpointStatement` | [EndpointStatement](../vocabularies/EndpointStatement.md) |  | create+update | READOUT only: what the source states about the primary endpoint(s); a capture, not a judgment. | D13.graphql:L294 |
+| `approvalPathway` | [RegulatoryPathway](../vocabularies/RegulatoryPathway.md) |  | create+update | APPROVAL only; D8 vocabulary (R-66, OQ-D8-02 mapping: FULL → US_DRUG_NDA \| US_BLA, ACCELERATED → US_ACCELERATED_APPROVAL, CONDITIONAL → EU_CONDITIONA… | D13.graphql:L296 |
+| `designationType` | [RegulatoryPathway](../vocabularies/RegulatoryPathway.md) |  | create+update | REGULATORY_DESIGNATION (and PRIORITY_REVIEW announced with REGULATORY_ACCEPTANCE) only; D8 vocabulary (R-66): the designation programme, e.g. US_BREA… | D13.graphql:L298 |
+| `discontinuationScope` | [DiscontinuationScope](../vocabularies/DiscontinuationScope.md) |  | create+update | PROGRAM_DISCONTINUATION only. | D13.graphql:L300 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D13.graphql:L233 |
-| `updatedAt` | `DateTime` |  | create+update |  | D13.graphql:L234 |
+| `createdAt` | `DateTime` |  | create+update |  | D13.graphql:L247 |
+| `updatedAt` | `DateTime` |  | create+update |  | D13.graphql:L248 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D13.graphql:L231 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D13.graphql:L245 |
 
 ## Outgoing relationships (8)
 
@@ -119,7 +119,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [MENTIONS](../relationships/MENTIONS.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Chunk](Chunk.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (27)
+## Legal predicates (28)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -128,6 +128,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [APPROVAL_PATHWAY](../predicates/APPROVAL_PATHWAY.md) | subject | literal | literal | D13 |
 | [CONTINGENT_ON](../predicates/CONTINGENT_ON.md) | subject | relationship | assertion-only | D13 |
 | [DATE_OF_FIRST_SALE](../predicates/DATE_OF_FIRST_SALE.md) | subject | literal | literal | D13 |
+| [DEAL_AMOUNT](../predicates/DEAL_AMOUNT.md) | subject | literal | literal | D14 |
 | [DESIGNATION_TYPE](../predicates/DESIGNATION_TYPE.md) | subject | literal | literal | D13 |
 | [DISCONTINUATION_SCOPE](../predicates/DISCONTINUATION_SCOPE.md) | subject | literal | literal | D13 |
 | [DOCUMENTED_BY_RECORD](../predicates/DOCUMENTED_BY_RECORD.md) | subject | authorizing | typed-edge | D13 |
@@ -189,7 +190,7 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Forbidden implications
 
-(none)
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
 
 ## Tasks
 
@@ -202,6 +203,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D13.graphql#L224-L312`
+- `release:sdl/modules/D13.graphql#L238-L326`
 - `release:registers/node-register.yaml#Event`
 - `release:workspace-inputs/identity-rules.yaml#Event`

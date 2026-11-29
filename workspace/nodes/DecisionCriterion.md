@@ -2,11 +2,11 @@
 id: "node:DecisionCriterion"
 kind: "node"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L113-L167","release:registers/node-register.yaml#DecisionCriterion","release:workspace-inputs/identity-rules.yaml#DecisionCriterion"]
 aliases: ["decision criterion","decision-criterion","decisioncriterion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:40126b3602a98142dfec4fc517f0234fa050a34a6cc329d62d9cfb1ccec7abde"
+cardDigest: "sha256:e25f83287400b4c162b36de06d3e21266e272528d322c1125717862049dfbdb5"
 ---
 # DecisionCriterion
 

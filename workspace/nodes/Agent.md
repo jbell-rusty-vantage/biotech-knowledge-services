@@ -2,11 +2,11 @@
 id: "node:Agent"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L1223-L1239","release:registers/node-register.yaml#Agent","release:workspace-inputs/identity-rules.yaml#Agent"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L1225-L1241","release:registers/node-register.yaml#Agent","release:workspace-inputs/identity-rules.yaml#Agent"]
 aliases: ["agent"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:054d8ee6c6e7cee1b092ec73b589dece0f4e9bb77eba2c24a3ab850f786c01bd"
+cardDigest: "sha256:89b07f1e517c15b633fe992802b586714aedd87a383b3fec117cc469e2aac964"
 ---
 # Agent
 
@@ -33,33 +33,33 @@ Purpose: a software or human-operated agent identity (executor, extraction model
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1227 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1228 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1229 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1230 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L1229 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1231 |
-| `agentKind` | [AgentKind](../vocabularies/AgentKind.md) | yes | create+update |  | kernel.graphql:L1234 |
-| `model` | `String` |  | create+update |  | kernel.graphql:L1235 |
-| `promptVersion` | `String` |  | create+update |  | kernel.graphql:L1236 |
-| `skillVersion` | `String` |  | create+update |  | kernel.graphql:L1237 |
-| `toolVersion` | `String` |  | create+update |  | kernel.graphql:L1238 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L1231 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1233 |
+| `agentKind` | [AgentKind](../vocabularies/AgentKind.md) | yes | create+update |  | kernel.graphql:L1236 |
+| `model` | `String` |  | create+update |  | kernel.graphql:L1237 |
+| `promptVersion` | `String` |  | create+update |  | kernel.graphql:L1238 |
+| `skillVersion` | `String` |  | create+update |  | kernel.graphql:L1239 |
+| `toolVersion` | `String` |  | create+update |  | kernel.graphql:L1240 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1232 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1233 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1234 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1235 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1230 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1232 |
 
 ## Outgoing relationships (2)
 
@@ -137,6 +137,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L1223-L1239`
+- `release:sdl/modules/kernel.graphql#L1225-L1241`
 - `release:registers/node-register.yaml#Agent`
 - `release:workspace-inputs/identity-rules.yaml#Agent`

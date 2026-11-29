@@ -2,11 +2,11 @@
 id: "pred:COMMISSIONED_TEST"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#COMMISSIONED_TEST"]
 aliases: ["commissioned test"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:ebb3a2dd18d2cf46b20b9b7d30ece00342dffc7b6baba3b5a4f474d625526ff7"
+cardDigest: "sha256:16ad7284239a3347292ff5ed23dc0190dd2e5764f02706b41c5bcaba2397afcc"
 ---
 # Predicate COMMISSIONED_TEST
 

@@ -2,11 +2,11 @@
 id: "node:Identifier"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L1253-L1277","release:registers/node-register.yaml#Identifier","release:workspace-inputs/identity-rules.yaml#Identifier"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L1255-L1279","release:registers/node-register.yaml#Identifier","release:workspace-inputs/identity-rules.yaml#Identifier"]
 aliases: ["identifier","node:TradeItemIdentifier","TradeItemIdentifier"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:d2bdbf4bb3896f2703db8ddd0c82aaaf1416601c1ed5f4157ac4fd5137868b11"
+cardDigest: "sha256:14dddae1d181ba9d668801aa9ffe49bdbda7cde45e4a3d8067a4852a99b54176"
 ---
 # Identifier
 
@@ -33,34 +33,34 @@ Purpose: an external identifier string with scheme and issuer (PMID, DOI, NCT, U
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1257 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1258 |
-| `scheme` | `String!` | yes | create+update | Scheme code from the register (upper case). | kernel.graphql:L1265 |
-| `issuer` | `String!` | yes | create+update |  | kernel.graphql:L1266 |
-| `value` | `String!` | yes | create+update | Normalized value (normalizationRule applied). | kernel.graphql:L1268 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1259 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1260 |
+| `scheme` | `String!` | yes | create+update | Scheme code from the register (upper case). | kernel.graphql:L1267 |
+| `issuer` | `String!` | yes | create+update |  | kernel.graphql:L1268 |
+| `value` | `String!` | yes | create+update | Normalized value (normalizationRule applied). | kernel.graphql:L1270 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L1259 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1261 |
-| `normalizationRule` | `String` |  | create+update |  | kernel.graphql:L1269 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L1261 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1263 |
+| `normalizationRule` | `String` |  | create+update |  | kernel.graphql:L1271 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1262 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1263 |
-| `validFrom` | `DateTime` |  | create+update | Scheme-level validity of the identifier string itself (e.g. a deprecated code). | kernel.graphql:L1271 |
-| `validTo` | `DateTime` |  | create+update |  | kernel.graphql:L1272 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1264 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1265 |
+| `validFrom` | `DateTime` |  | create+update | Scheme-level validity of the identifier string itself (e.g. a deprecated code). | kernel.graphql:L1273 |
+| `validTo` | `DateTime` |  | create+update |  | kernel.graphql:L1274 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1260 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1262 |
 
 ## Outgoing relationships (1)
 
@@ -76,7 +76,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 
 | type | from | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [HAS_IDENTIFIER](../relationships/HAS_IDENTIFIER.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | asserted | episode | [IdentifierLinkProperties](../edge-properties/IdentifierLinkProperties.md) | Identifier.identifies (IN) | `identifier.attach` |
+| [HAS_IDENTIFIER](../relationships/HAS_IDENTIFIER.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | asserted | episode | [IdentifierLinkProperties](../edge-properties/IdentifierLinkProperties.md) | Identifier.identifies (IN) | `identifier.attach` |
 
 ## Legal predicates (1)
 
@@ -136,6 +136,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L1253-L1277`
+- `release:sdl/modules/kernel.graphql#L1255-L1279`
 - `release:registers/node-register.yaml#Identifier`
 - `release:workspace-inputs/identity-rules.yaml#Identifier`

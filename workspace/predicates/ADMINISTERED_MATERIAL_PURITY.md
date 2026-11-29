@@ -2,11 +2,11 @@
 id: "pred:ADMINISTERED_MATERIAL_PURITY"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ADMINISTERED_MATERIAL_PURITY"]
 aliases: ["administered material purity"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:64200865f12660f0e2a4a5d50685694aaf7da910568cf4c06469eb3d07a44ae8"
+cardDigest: "sha256:fb067e42d6448cfde0af4cf9f055a00ef93a6217e9095abc0a689485bdb26f16"
 ---
 # Predicate ADMINISTERED_MATERIAL_PURITY
 

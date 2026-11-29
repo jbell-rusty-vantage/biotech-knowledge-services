@@ -2,11 +2,11 @@
 id: "pred:DOING_BUSINESS_AS"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DOING_BUSINESS_AS"]
 aliases: ["doing business as"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:ca4a189af501505221ce40bcb087af6594ec68e8dd15503155d9a9555a306004"
+cardDigest: "sha256:6cdd52479ffdc7786c7b4074b9da8f9f00f13d7e8e65c17199e53062dd0acc6c"
 ---
 # Predicate DOING_BUSINESS_AS
 

@@ -2,11 +2,11 @@
 id: "pred:DEVELOPED_WITH"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DEVELOPED_WITH"]
 aliases: ["developed with"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:fdea06b112614079f59b148073257d0b2473f8fe6e38f5ec561c698822cd4570"
+cardDigest: "sha256:13d83d74512b96cdac17da3b4495633c470e1f43a95936d3154297ec9c2fdb2c"
 ---
 # Predicate DEVELOPED_WITH
 

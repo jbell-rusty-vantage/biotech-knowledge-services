@@ -1,21 +1,21 @@
 {
   "format": "bks-ddl.v1",
-  "releaseId": "biotech-schema-v2.2.0",
-  "schemaDigest": "sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576",
+  "releaseId": "biotech-schema-v2.3.0",
+  "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
   "cypher": "CYPHER 5",
   "baseline": "Neo4j 5.26 Community (tested); 5.27-aura Enterprise (target)",
   "counts": {
-    "total": 574,
-    "required": 359,
-    "enterprise": 211,
+    "total": 623,
+    "required": 391,
+    "enterprise": 228,
     "optional": 3,
     "byType": {
       "FULLTEXT": 15,
-      "NODE_PROPERTY_EXISTENCE": 79,
-      "NODE_PROPERTY_TYPE": 70,
-      "RANGE": 261,
-      "RELATIONSHIP_PROPERTY_EXISTENCE": 63,
-      "UNIQUENESS": 83,
+      "NODE_PROPERTY_EXISTENCE": 83,
+      "NODE_PROPERTY_TYPE": 74,
+      "RANGE": 289,
+      "RELATIONSHIP_PROPERTY_EXISTENCE": 72,
+      "UNIQUENESS": 87,
       "VECTOR": 3
     }
   },
@@ -243,6 +243,29 @@
       "edition": "community",
       "source": "SDL @node labels (FU-07; patterns-ddl section A)",
       "purpose": "uid identity on :Award",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "A uid uniqueness"
+    },
+    {
+      "name": "uid_BenchmarkVersion",
+      "kind": "constraint",
+      "type": "UNIQUENESS",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "BenchmarkVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_BenchmarkVersion IF NOT EXISTS FOR (n:BenchmarkVersion) REQUIRE n.uid IS UNIQUE",
+      "requirement": "required",
+      "edition": "community",
+      "source": "SDL @node labels (FU-07; patterns-ddl section A)",
+      "purpose": "uid identity on :BenchmarkVersion",
       "invariant": true,
       "phase": "pre-migration",
       "status": "active",
@@ -481,6 +504,29 @@
       "section": "A uid uniqueness"
     },
     {
+      "name": "uid_DataAssetVersion",
+      "kind": "constraint",
+      "type": "UNIQUENESS",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "DataAssetVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_DataAssetVersion IF NOT EXISTS FOR (n:DataAssetVersion) REQUIRE n.uid IS UNIQUE",
+      "requirement": "required",
+      "edition": "community",
+      "source": "SDL @node labels (FU-07; patterns-ddl section A)",
+      "purpose": "uid identity on :DataAssetVersion",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "A uid uniqueness"
+    },
+    {
       "name": "uid_DecisionCriterion",
       "kind": "constraint",
       "type": "UNIQUENESS",
@@ -542,6 +588,29 @@
       "edition": "community",
       "source": "SDL @node labels (FU-07; patterns-ddl section A)",
       "purpose": "uid identity on :DietaryPattern",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "A uid uniqueness"
+    },
+    {
+      "name": "uid_EvaluationResult",
+      "kind": "constraint",
+      "type": "UNIQUENESS",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "EvaluationResult"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_EvaluationResult IF NOT EXISTS FOR (n:EvaluationResult) REQUIRE n.uid IS UNIQUE",
+      "requirement": "required",
+      "edition": "community",
+      "source": "SDL @node labels (FU-07; patterns-ddl section A)",
+      "purpose": "uid identity on :EvaluationResult",
       "invariant": true,
       "phase": "pre-migration",
       "status": "active",
@@ -979,6 +1048,29 @@
       "edition": "community",
       "source": "SDL @node labels (FU-07; patterns-ddl section A)",
       "purpose": "uid identity on :Metric",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "A uid uniqueness"
+    },
+    {
+      "name": "uid_ModelVersion",
+      "kind": "constraint",
+      "type": "UNIQUENESS",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "ModelVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_ModelVersion IF NOT EXISTS FOR (n:ModelVersion) REQUIRE n.uid IS UNIQUE",
+      "requirement": "required",
+      "edition": "community",
+      "source": "SDL @node labels (FU-07; patterns-ddl section A)",
+      "purpose": "uid identity on :ModelVersion",
       "invariant": true,
       "phase": "pre-migration",
       "status": "active",
@@ -3027,6 +3119,52 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_BUILT_ON_MODEL_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "BUILT_ON_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_BUILT_ON_MODEL_assertion IF NOT EXISTS FOR ()-[r:BUILT_ON_MODEL]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_BUILT_ON_MODEL_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "BUILT_ON_MODEL"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_BUILT_ON_MODEL_writer IF NOT EXISTS FOR ()-[r:BUILT_ON_MODEL]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_CHUNK_OF_writer",
       "kind": "index",
       "type": "RANGE",
@@ -3257,6 +3395,52 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_DATA_PROVIDED_BY_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DATA_PROVIDED_BY"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_DATA_PROVIDED_BY_assertion IF NOT EXISTS FOR ()-[r:DATA_PROVIDED_BY]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DATA_PROVIDED_BY_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DATA_PROVIDED_BY"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_DATA_PROVIDED_BY_writer IF NOT EXISTS FOR ()-[r:DATA_PROVIDED_BY]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_DECLARES_COMPONENT_assertion",
       "kind": "index",
       "type": "RANGE",
@@ -3395,6 +3579,52 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_DERIVED_FROM_MODEL_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DERIVED_FROM_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_DERIVED_FROM_MODEL_assertion IF NOT EXISTS FOR ()-[r:DERIVED_FROM_MODEL]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DERIVED_FROM_MODEL_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DERIVED_FROM_MODEL"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_DERIVED_FROM_MODEL_writer IF NOT EXISTS FOR ()-[r:DERIVED_FROM_MODEL]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_DERIVED_FROM_TAXON_assertion",
       "kind": "index",
       "type": "RANGE",
@@ -3441,6 +3671,98 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_DESIGNED_WITH_MODEL_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DESIGNED_WITH_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_DESIGNED_WITH_MODEL_assertion IF NOT EXISTS FOR ()-[r:DESIGNED_WITH_MODEL]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DESIGNED_WITH_MODEL_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DESIGNED_WITH_MODEL"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_DESIGNED_WITH_MODEL_writer IF NOT EXISTS FOR ()-[r:DESIGNED_WITH_MODEL]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DEVELOPED_BY_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DEVELOPED_BY"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_DEVELOPED_BY_assertion IF NOT EXISTS FOR ()-[r:DEVELOPED_BY]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DEVELOPED_BY_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DEVELOPED_BY"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_DEVELOPED_BY_writer IF NOT EXISTS FOR ()-[r:DEVELOPED_BY]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_DOCUMENTED_BY_RECORD_assertion",
       "kind": "index",
       "type": "RANGE",
@@ -3475,6 +3797,29 @@
         "lastWriterRunId"
       ],
       "statement": "CREATE INDEX rel_DOCUMENTED_BY_RECORD_writer IF NOT EXISTS FOR ()-[r:DOCUMENTED_BY_RECORD]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_EVALUATES_ON_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "EVALUATES_ON"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_EVALUATES_ON_writer IF NOT EXISTS FOR ()-[r:EVALUATES_ON]-() ON (r.lastWriterRunId)",
       "requirement": "required",
       "edition": "community",
       "source": "kernel P13; patterns-ddl section B",
@@ -4936,6 +5281,52 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_MODEL_DISTRIBUTED_BY_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "MODEL_DISTRIBUTED_BY"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_MODEL_DISTRIBUTED_BY_assertion IF NOT EXISTS FOR ()-[r:MODEL_DISTRIBUTED_BY]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_MODEL_DISTRIBUTED_BY_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "MODEL_DISTRIBUTED_BY"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_MODEL_DISTRIBUTED_BY_writer IF NOT EXISTS FOR ()-[r:MODEL_DISTRIBUTED_BY]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_NAMES_RESPONSIBLE_PARTY_assertion",
       "kind": "index",
       "type": "RANGE",
@@ -5971,6 +6362,98 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_RESULT_OF_MODEL_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_OF_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_RESULT_OF_MODEL_assertion IF NOT EXISTS FOR ()-[r:RESULT_OF_MODEL]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_RESULT_OF_MODEL_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_OF_MODEL"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_RESULT_OF_MODEL_writer IF NOT EXISTS FOR ()-[r:RESULT_OF_MODEL]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_RESULT_ON_BENCHMARK_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_ON_BENCHMARK"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_RESULT_ON_BENCHMARK_assertion IF NOT EXISTS FOR ()-[r:RESULT_ON_BENCHMARK]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_RESULT_ON_BENCHMARK_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_ON_BENCHMARK"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_RESULT_ON_BENCHMARK_writer IF NOT EXISTS FOR ()-[r:RESULT_ON_BENCHMARK]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_REVISES_assertion",
       "kind": "index",
       "type": "RANGE",
@@ -6293,6 +6776,52 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_TRAINED_ON_assertion",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "TRAINED_ON"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE INDEX rel_TRAINED_ON_assertion IF NOT EXISTS FOR ()-[r:TRAINED_ON]-() ON (r.assertionUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "edge episode -> authorizing Assertion",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_TRAINED_ON_writer",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "TRAINED_ON"
+      ],
+      "properties": [
+        "lastWriterRunId"
+      ],
+      "statement": "CREATE INDEX rel_TRAINED_ON_writer IF NOT EXISTS FOR ()-[r:TRAINED_ON]-() ON (r.lastWriterRunId)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "kernel P13; patterns-ddl section B",
+      "purpose": "lineage by writer run",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_USES_CRITERION_writer",
       "kind": "index",
       "type": "RANGE",
@@ -6477,6 +7006,29 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_BUILT_ON_MODEL_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "BUILT_ON_MODEL"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_BUILT_ON_MODEL_uid IF NOT EXISTS FOR ()-[r:BUILT_ON_MODEL]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_CONCERNS_uid",
       "kind": "index",
       "type": "RANGE",
@@ -6569,6 +7121,29 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_DATA_PROVIDED_BY_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DATA_PROVIDED_BY"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_DATA_PROVIDED_BY_uid IF NOT EXISTS FOR ()-[r:DATA_PROVIDED_BY]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_DECLARES_COMPONENT_uid",
       "kind": "index",
       "type": "RANGE",
@@ -6638,6 +7213,29 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_DERIVED_FROM_MODEL_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DERIVED_FROM_MODEL"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_DERIVED_FROM_MODEL_uid IF NOT EXISTS FOR ()-[r:DERIVED_FROM_MODEL]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_DERIVED_FROM_TAXON_uid",
       "kind": "index",
       "type": "RANGE",
@@ -6649,6 +7247,52 @@
         "relationshipUid"
       ],
       "statement": "CREATE INDEX rel_DERIVED_FROM_TAXON_uid IF NOT EXISTS FOR ()-[r:DERIVED_FROM_TAXON]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DESIGNED_WITH_MODEL_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DESIGNED_WITH_MODEL"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_DESIGNED_WITH_MODEL_uid IF NOT EXISTS FOR ()-[r:DESIGNED_WITH_MODEL]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_DEVELOPED_BY_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DEVELOPED_BY"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_DEVELOPED_BY_uid IF NOT EXISTS FOR ()-[r:DEVELOPED_BY]-() ON (r.relationshipUid)",
       "requirement": "required",
       "edition": "community",
       "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
@@ -7213,6 +7857,29 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_MODEL_DISTRIBUTED_BY_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "MODEL_DISTRIBUTED_BY"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_MODEL_DISTRIBUTED_BY_uid IF NOT EXISTS FOR ()-[r:MODEL_DISTRIBUTED_BY]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_NAMES_RESPONSIBLE_PARTY_uid",
       "kind": "index",
       "type": "RANGE",
@@ -7627,6 +8294,52 @@
       "section": "D relationship-property indexes"
     },
     {
+      "name": "rel_RESULT_OF_MODEL_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_OF_MODEL"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_RESULT_OF_MODEL_uid IF NOT EXISTS FOR ()-[r:RESULT_OF_MODEL]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_RESULT_ON_BENCHMARK_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_ON_BENCHMARK"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_RESULT_ON_BENCHMARK_uid IF NOT EXISTS FOR ()-[r:RESULT_ON_BENCHMARK]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
       "name": "rel_REVISES_uid",
       "kind": "index",
       "type": "RANGE",
@@ -7753,6 +8466,29 @@
         "relationshipUid"
       ],
       "statement": "CREATE INDEX rel_STATUS_OF_uid IF NOT EXISTS FOR ()-[r:STATUS_OF]-() ON (r.relationshipUid)",
+      "requirement": "required",
+      "edition": "community",
+      "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
+      "purpose": "asserted edge episode by relationshipUid (executor identity / close)",
+      "invariant": false,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/required.cypher",
+      "phaseFile": "ddl/required.pre.cypher",
+      "section": "D relationship-property indexes"
+    },
+    {
+      "name": "rel_TRAINED_ON_uid",
+      "kind": "index",
+      "type": "RANGE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "TRAINED_ON"
+      ],
+      "properties": [
+        "relationshipUid"
+      ],
+      "statement": "CREATE INDEX rel_TRAINED_ON_uid IF NOT EXISTS FOR ()-[r:TRAINED_ON]-() ON (r.relationshipUid)",
       "requirement": "required",
       "edition": "community",
       "source": "S3 operationalDdl() rel_uid_<type> (relationshipUid per asserted type)",
@@ -8827,6 +9563,52 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "uid_exists_BenchmarkVersion",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_EXISTENCE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "BenchmarkVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_exists_BenchmarkVersion IF NOT EXISTS FOR (n:BenchmarkVersion) REQUIRE n.uid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07 (edition-specific defense in depth)",
+      "purpose": "uid present on every stored node",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "uid_type_BenchmarkVersion",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_TYPE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "BenchmarkVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_type_BenchmarkVersion IF NOT EXISTS FOR (n:BenchmarkVersion) REQUIRE n.uid IS :: STRING",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07",
+      "purpose": "uid is a string",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "uid_exists_Biomarker",
       "kind": "constraint",
       "type": "NODE_PROPERTY_EXISTENCE",
@@ -9287,6 +10069,52 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "uid_exists_DataAssetVersion",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_EXISTENCE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "DataAssetVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_exists_DataAssetVersion IF NOT EXISTS FOR (n:DataAssetVersion) REQUIRE n.uid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07 (edition-specific defense in depth)",
+      "purpose": "uid present on every stored node",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "uid_type_DataAssetVersion",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_TYPE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "DataAssetVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_type_DataAssetVersion IF NOT EXISTS FOR (n:DataAssetVersion) REQUIRE n.uid IS :: STRING",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07",
+      "purpose": "uid is a string",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "uid_exists_DecisionCriterion",
       "kind": "constraint",
       "type": "NODE_PROPERTY_EXISTENCE",
@@ -9413,6 +10241,52 @@
         "uid"
       ],
       "statement": "CREATE CONSTRAINT uid_type_DietaryPattern IF NOT EXISTS FOR (n:DietaryPattern) REQUIRE n.uid IS :: STRING",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07",
+      "purpose": "uid is a string",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "uid_exists_EvaluationResult",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_EXISTENCE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "EvaluationResult"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_exists_EvaluationResult IF NOT EXISTS FOR (n:EvaluationResult) REQUIRE n.uid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07 (edition-specific defense in depth)",
+      "purpose": "uid present on every stored node",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "uid_type_EvaluationResult",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_TYPE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "EvaluationResult"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_type_EvaluationResult IF NOT EXISTS FOR (n:EvaluationResult) REQUIRE n.uid IS :: STRING",
       "requirement": "optional",
       "edition": "enterprise",
       "source": "FU-07",
@@ -10195,6 +11069,52 @@
         "uid"
       ],
       "statement": "CREATE CONSTRAINT uid_type_Metric IF NOT EXISTS FOR (n:Metric) REQUIRE n.uid IS :: STRING",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07",
+      "purpose": "uid is a string",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "uid_exists_ModelVersion",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_EXISTENCE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "ModelVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_exists_ModelVersion IF NOT EXISTS FOR (n:ModelVersion) REQUIRE n.uid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07 (edition-specific defense in depth)",
+      "purpose": "uid present on every stored node",
+      "invariant": true,
+      "phase": "pre-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.pre.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "uid_type_ModelVersion",
+      "kind": "constraint",
+      "type": "NODE_PROPERTY_TYPE",
+      "entity": "NODE",
+      "labelsOrTypes": [
+        "ModelVersion"
+      ],
+      "properties": [
+        "uid"
+      ],
+      "statement": "CREATE CONSTRAINT uid_type_ModelVersion IF NOT EXISTS FOR (n:ModelVersion) REQUIRE n.uid IS :: STRING",
       "requirement": "optional",
       "edition": "enterprise",
       "source": "FU-07",
@@ -11748,6 +12668,29 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "rel_BUILT_ON_MODEL_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "BUILT_ON_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_BUILT_ON_MODEL_assertion_exists IF NOT EXISTS FOR ()-[r:BUILT_ON_MODEL]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "rel_CONCERNS_assertion_exists",
       "kind": "constraint",
       "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
@@ -11840,6 +12783,29 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "rel_DATA_PROVIDED_BY_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DATA_PROVIDED_BY"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_DATA_PROVIDED_BY_assertion_exists IF NOT EXISTS FOR ()-[r:DATA_PROVIDED_BY]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "rel_DECLARES_COMPONENT_assertion_exists",
       "kind": "constraint",
       "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
@@ -11909,6 +12875,29 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "rel_DERIVED_FROM_MODEL_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DERIVED_FROM_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_DERIVED_FROM_MODEL_assertion_exists IF NOT EXISTS FOR ()-[r:DERIVED_FROM_MODEL]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "rel_DERIVED_FROM_TAXON_assertion_exists",
       "kind": "constraint",
       "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
@@ -11920,6 +12909,52 @@
         "assertionUid"
       ],
       "statement": "CREATE CONSTRAINT rel_DERIVED_FROM_TAXON_assertion_exists IF NOT EXISTS FOR ()-[r:DERIVED_FROM_TAXON]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "rel_DESIGNED_WITH_MODEL_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DESIGNED_WITH_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_DESIGNED_WITH_MODEL_assertion_exists IF NOT EXISTS FOR ()-[r:DESIGNED_WITH_MODEL]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "rel_DEVELOPED_BY_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "DEVELOPED_BY"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_DEVELOPED_BY_assertion_exists IF NOT EXISTS FOR ()-[r:DEVELOPED_BY]-() REQUIRE r.assertionUid IS NOT NULL",
       "requirement": "optional",
       "edition": "enterprise",
       "source": "FU-07; asserted edges carry assertionUid (kernel)",
@@ -12486,6 +13521,29 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "rel_MODEL_DISTRIBUTED_BY_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "MODEL_DISTRIBUTED_BY"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_MODEL_DISTRIBUTED_BY_assertion_exists IF NOT EXISTS FOR ()-[r:MODEL_DISTRIBUTED_BY]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "rel_NAMES_RESPONSIBLE_PARTY_assertion_exists",
       "kind": "constraint",
       "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
@@ -12900,6 +13958,52 @@
       "section": "H enterprise existence/type"
     },
     {
+      "name": "rel_RESULT_OF_MODEL_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_OF_MODEL"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_RESULT_OF_MODEL_assertion_exists IF NOT EXISTS FOR ()-[r:RESULT_OF_MODEL]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "rel_RESULT_ON_BENCHMARK_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "RESULT_ON_BENCHMARK"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_RESULT_ON_BENCHMARK_assertion_exists IF NOT EXISTS FOR ()-[r:RESULT_ON_BENCHMARK]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
       "name": "rel_REVISES_assertion_exists",
       "kind": "constraint",
       "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
@@ -13026,6 +14130,29 @@
         "assertionUid"
       ],
       "statement": "CREATE CONSTRAINT rel_STATUS_OF_assertion_exists IF NOT EXISTS FOR ()-[r:STATUS_OF]-() REQUIRE r.assertionUid IS NOT NULL",
+      "requirement": "optional",
+      "edition": "enterprise",
+      "source": "FU-07; asserted edges carry assertionUid (kernel)",
+      "purpose": "every asserted edge names its authorizing Assertion",
+      "invariant": true,
+      "phase": "post-migration",
+      "status": "active",
+      "file": "ddl/enterprise.cypher",
+      "phaseFile": "ddl/enterprise.post.cypher",
+      "section": "H enterprise existence/type"
+    },
+    {
+      "name": "rel_TRAINED_ON_assertion_exists",
+      "kind": "constraint",
+      "type": "RELATIONSHIP_PROPERTY_EXISTENCE",
+      "entity": "RELATIONSHIP",
+      "labelsOrTypes": [
+        "TRAINED_ON"
+      ],
+      "properties": [
+        "assertionUid"
+      ],
+      "statement": "CREATE CONSTRAINT rel_TRAINED_ON_assertion_exists IF NOT EXISTS FOR ()-[r:TRAINED_ON]-() REQUIRE r.assertionUid IS NOT NULL",
       "requirement": "optional",
       "edition": "enterprise",
       "source": "FU-07; asserted edges carry assertionUid (kernel)",
@@ -13447,8 +14574,8 @@
       "Study"
     ],
     "counts": {
-      "pre-migration": 504,
-      "post-migration": 69
+      "pre-migration": 544,
+      "post-migration": 78
     }
   },
   "exceptions": [

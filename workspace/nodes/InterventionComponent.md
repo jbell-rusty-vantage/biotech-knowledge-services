@@ -2,11 +2,11 @@
 id: "node:InterventionComponent"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L608-L644","release:registers/node-register.yaml#InterventionComponent","release:workspace-inputs/identity-rules.yaml#InterventionComponent"]
 aliases: ["intervention component","intervention-component","interventioncomponent"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:26e7bb356c3cd4dd4ababfbec887e7b5892a4ef11b41b8a9794180b0f3f4017d"
+cardDigest: "sha256:4cba9c9ec4e0c693a0f1d2176fe5477a4c5feb56bf701bfa4a5beefe4aae97ef"
 ---
 # InterventionComponent
 

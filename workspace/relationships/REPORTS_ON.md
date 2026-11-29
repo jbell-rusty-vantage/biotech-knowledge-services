@@ -2,11 +2,11 @@
 id: "rel:REPORTS_ON"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#REPORTS_ON","release:rules/temporal-rules.yaml#REPORTS_ON","release:sdl/modules/D3.graphql#L831-L868 (Publication)"]
 aliases: ["reports on","rel:ANALYZES_DATASET","rel:PRODUCED_DATASET","ANALYZES_DATASET","PRODUCED_DATASET"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:895973709dd5c22940dcdc8f60b685eaed56753deb730e093e6933a4639a43a3"
+cardDigest: "sha256:fe6d70c61780121df129466571ad112f85a69a18500f7f7563bcb30f3f199021"
 ---
 # Relationship REPORTS_ON
 

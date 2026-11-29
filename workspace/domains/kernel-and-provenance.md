@@ -2,11 +2,11 @@
 id: "dom:kernel-and-provenance"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#kernel-and-provenance"]
 aliases: ["kernel-and-provenance","kernel and provenance"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:5449ab1b583eac3b0b990d41e09b92a510e9069dfca271eb4b4279aaae73c74b"
+cardDigest: "sha256:946fedcfdcf220f591a67d52bc60c73b53cdaf2b1c9eb5bb187dba7a400a23cd"
 ---
 # Domain: Kernel, identity, time and provenance
 

@@ -2,11 +2,11 @@
 id: "rel:OWNS_BRAND"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#OWNS_BRAND","release:rules/temporal-rules.yaml#OWNS_BRAND","release:sdl/modules/D7.graphql#L402-L419 (Brand)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#OWNS_BRAND","release:rules/temporal-rules.yaml#OWNS_BRAND","release:sdl/modules/D7.graphql#L406-L423 (Brand)"]
 aliases: ["owns brand"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:0812b539771de46424867cb5e3354894af0391404249e08e747a4bc5f7781bf0"
+cardDigest: "sha256:d0eb8babad60db9c9c10b260d7e7e95e2654da2eef47fe17422af05f08095329"
 ---
 # Relationship OWNS_BRAND
 
@@ -81,4 +81,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#OWNS_BRAND`
 - `release:rules/temporal-rules.yaml#OWNS_BRAND`
-- `release:sdl/modules/D7.graphql#L402-L419 (Brand)`
+- `release:sdl/modules/D7.graphql#L406-L423 (Brand)`

@@ -2,11 +2,11 @@
 id: "pred:CHANGE_DIFFERENCE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CHANGE_DIFFERENCE"]
 aliases: ["change difference"]
 capabilities: ["get"]
-cardDigest: "sha256:2603586c1be837a749df328776507aabb626a459357e4eb70315e9b655a41421"
+cardDigest: "sha256:729cf82a271c36f9292d9742f2ab5b4c76382fe9fb65cc1aa216425dddea007c"
 ---
 # Predicate CHANGE_DIFFERENCE
 

@@ -2,11 +2,11 @@
 id: "asmt:EVIDENCE_SYNTHESIS"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/assessments.yaml#EVIDENCE_SYNTHESIS"]
 aliases: ["evidence synthesis","d10.harm-causality","d10.strength","d2.evidence-aggregate","d2.marketing-mechanism-support","d4.bio-age-claim-disconfirmation","d5.claim-disconfirmation","d5.step-evidence","d5.target-effect","d7.role-agreement"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:6698f42f429afdfbbbe55c53a3f652dd442b842710d8dc1ef730025333fc9010"
+cardDigest: "sha256:586ec7e30ebd476d4ee5403ef5ae6d9a00f898df366cc443add8abb0557d60fb"
 ---
 # Assessment kind EVIDENCE_SYNTHESIS
 

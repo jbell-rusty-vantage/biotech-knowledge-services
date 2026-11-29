@@ -2,11 +2,11 @@
 id: "dom:products-and-commerce"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#products-and-commerce"]
 aliases: ["products-and-commerce","products and commerce"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:4bc44ce5a8fb9273e2c2d1aa010245a1daecc544ff2a5edff40c50992892282c"
+cardDigest: "sha256:4fbd608dc83f9b5acfd2a70b3a87db5695531c3be893845eae6afc7e94aa81d8"
 ---
 # Domain: Products, labels and commerce
 

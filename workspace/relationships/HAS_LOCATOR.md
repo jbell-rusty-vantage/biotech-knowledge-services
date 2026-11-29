@@ -2,11 +2,11 @@
 id: "rel:HAS_LOCATOR"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_LOCATOR","release:rules/temporal-rules.yaml#HAS_LOCATOR","release:sdl/modules/kernel.graphql#L631-L669 (SourceLocator)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_LOCATOR","release:rules/temporal-rules.yaml#HAS_LOCATOR","release:sdl/modules/kernel.graphql#L633-L671 (SourceLocator)"]
 aliases: ["has locator"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:2c24d74e00ad06580c0d3577b413d90dac12b19d8d21a80d5677bc8fad093a2c"
+cardDigest: "sha256:ad0da02aa136ed9ae8ab31af6bc4c00f12816eec719b047b93637f4f13d39c73"
 ---
 # Relationship HAS_LOCATOR
 
@@ -92,4 +92,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_LOCATOR`
 - `release:rules/temporal-rules.yaml#HAS_LOCATOR`
-- `release:sdl/modules/kernel.graphql#L631-L669 (SourceLocator)`
+- `release:sdl/modules/kernel.graphql#L633-L671 (SourceLocator)`

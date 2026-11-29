@@ -2,11 +2,11 @@
 id: "rel:REVISES"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#REVISES","release:rules/temporal-rules.yaml#REVISES","release:sdl/modules/D3.graphql#L831-L868 (Publication)"]
 aliases: ["revises","rel:CORRECTS","rel:RETRACTS","CORRECTS","RETRACTS"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:a7cba83745bb5b1484687a75e0f497c19a512da88bb9cd82195da9e855a050d8"
+cardDigest: "sha256:49a140795ca5b7bb4e2513bf8145310ba2d6c6b45fa59a7576150b3c8407e835"
 ---
 # Relationship REVISES
 

@@ -2,11 +2,11 @@
 id: "pred:PRESENTED_AT_CONFERENCE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PRESENTED_AT_CONFERENCE"]
 aliases: ["presented at conference"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c10aff2e260164c45f043e25a6aff8703694fc7cdc68b9785f17dd6e65eb9e0e"
+cardDigest: "sha256:5976f79ac3ecbfd8f6e13820e814357e5799aed3ab384d0a10f3842039bb47fa"
 ---
 # Predicate PRESENTED_AT_CONFERENCE
 

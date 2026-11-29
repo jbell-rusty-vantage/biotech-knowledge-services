@@ -2,11 +2,11 @@
 id: "task:what-do-we-know-about-entity"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#what-do-we-know-about-entity"]
 aliases: ["what-do-we-know-about-entity","what do we know about entity"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:148011f9db1a7a87419eca425d5b92d0f7772191cc1999b591fa15e9efd81186"
+cardDigest: "sha256:e589e6379c21a9ca89ecb9f772c15d7b05dc6d16d0d79b92e1b2020ec54a89d7"
 ---
 # Task: What do we already know about X? (run before every research mission)
 

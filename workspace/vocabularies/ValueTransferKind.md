@@ -2,11 +2,11 @@
 id: "enum:ValueTransferKind"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L229-L242"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L233-L246"]
 aliases: ["value transfer kind"]
 capabilities: ["get"]
-cardDigest: "sha256:7d72f059d381297e684265aa66290ae78a807e580c299e25aa1cc7781093bacb"
+cardDigest: "sha256:882f5dc5ef2ca811bbc915285b2aa1d421efdd2d964e11f9fa0745b450702ef9"
 ---
 # Enum ValueTransferKind
 

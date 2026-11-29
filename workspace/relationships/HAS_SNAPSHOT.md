@@ -2,11 +2,11 @@
 id: "rel:HAS_SNAPSHOT"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_SNAPSHOT","release:rules/temporal-rules.yaml#HAS_SNAPSHOT","release:sdl/modules/kernel.graphql#L546-L570 (Source)","release:sdl/modules/kernel.graphql#L580-L622 (SourceSnapshot)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_SNAPSHOT","release:rules/temporal-rules.yaml#HAS_SNAPSHOT","release:sdl/modules/kernel.graphql#L548-L572 (Source)","release:sdl/modules/kernel.graphql#L582-L624 (SourceSnapshot)"]
 aliases: ["has snapshot","rel:PRIOR_SNAPSHOT","rel:RESULTING_SNAPSHOT","rel:REVISES_SOURCE","PRIOR_SNAPSHOT","RESULTING_SNAPSHOT","REVISES_SOURCE"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:2e89abc21bffb471b1c59c3d0e27d7b090a49412d88c5bdc7de5f28bacb8e4e8"
+cardDigest: "sha256:6bb7db6460a3b13c76c9b22ef382ae4c52150f09996ffb9cd2b8ba4f45765bb9"
 ---
 # Relationship HAS_SNAPSHOT
 
@@ -93,5 +93,5 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_SNAPSHOT`
 - `release:rules/temporal-rules.yaml#HAS_SNAPSHOT`
-- `release:sdl/modules/kernel.graphql#L546-L570 (Source)`
-- `release:sdl/modules/kernel.graphql#L580-L622 (SourceSnapshot)`
+- `release:sdl/modules/kernel.graphql#L548-L572 (Source)`
+- `release:sdl/modules/kernel.graphql#L582-L624 (SourceSnapshot)`

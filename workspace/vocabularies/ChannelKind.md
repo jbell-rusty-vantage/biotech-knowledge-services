@@ -2,11 +2,11 @@
 id: "enum:ChannelKind"
 kind: "enum"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L29-L44"]
 aliases: ["channel kind"]
 capabilities: ["get"]
-cardDigest: "sha256:7fe14c77b5ccba571526a1efb044f219ca02173d92e4287262ba7fc9e8698008"
+cardDigest: "sha256:8e01482ea2f5a9cd95439d6936764e6e3e1c4aeae2f45e3a70e08a9d33b7fdb1"
 ---
 # Enum ChannelKind
 

@@ -2,11 +2,11 @@
 id: "pred:STATED_IN"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATED_IN"]
 aliases: ["stated in"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:fcd3cad2be362a748337465b3772048dec05b085cfb2d79b461cb1c8bd14bd83"
+cardDigest: "sha256:b359b061edb301bb220e3f7f6d6984d972ae4d9cbcff28fcbd99272543bb1775"
 ---
 # Predicate STATED_IN
 

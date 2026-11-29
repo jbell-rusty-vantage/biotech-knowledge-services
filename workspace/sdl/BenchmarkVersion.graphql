@@ -1,0 +1,40 @@
+"""
+Purpose: one edition of an evaluation with its split and metric definitions: PoseBusters v2, Runs N' Poses, ProteinGym
+substitutions, the CASP16 ligand category, the Virtual Cell Challenge 2025 and 2026 (separate versions because the 2026
+metrics were revised), BixBench and BixBench3. Metric keys point into the versioned metric table (PR-12), not nodes.
+Identity rule (ID-20): (benchmarkKey, editionLabel, splitDefinitionDigest); changed metric definitions or splits mint a new
+version. The organizer is the ORGANIZES_BENCHMARK Assertion (assertion-only).
+uid token: `benchmark-version`.
+Questions: Q-D14-04.
+"""
+type BenchmarkVersion implements Entity & Subjectable
+  @node(labels: ["BenchmarkVersion", "Entity"])
+  @query(aggregate: false)
+  @mutation(operations: []) {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  lastWriterRunId: String
+  createdAt: DateTime
+  updatedAt: DateTime
+  benchmarkFamily: String!
+  "Normalized benchmark slug (posebusters, runs-n-poses, proteingym, virtual-cell-challenge)."
+  benchmarkKey: String!
+  benchmarkKind: BenchmarkKind!
+  "Edition or version label ('v2', '2026', 'CASP16')."
+  editionLabel: String
+  splitKind: SplitKind
+  "Keys of the versioned metric table this edition defines (eval-metrics table, PR-12)."
+  metricKeys: [String!]
+  "sha256:<hex> over the canonical split definition the source publishes (part of identity)."
+  splitDefinitionDigest: String @filterable(byValue: false, byAggregate: false) @sortable(byValue: false)
+  "Task as the benchmark states it."
+  taskText: String @filterable(byValue: false, byAggregate: false) @sortable(byValue: false)
+  "Date of the newest data the edition uses (for leakage checks against ModelVersion.trainingDataCutoff, PR-12)."
+  dataAsOf: Date
+  """class: structural; cardinality: many (the data assets the edition evaluates on); questions: Q-D14-04."""
+  evaluatesOn: [DataAssetVersion!]!
+    @relationship(type: "EVALUATES_ON", direction: OUT, properties: "StructuralEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+}

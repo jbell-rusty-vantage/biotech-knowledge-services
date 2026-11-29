@@ -2,11 +2,11 @@
 id: "pred:RANKS_OPTION"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RANKS_OPTION"]
 aliases: ["ranks option"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:1b108a4bfe5078f47901bbe814afa50cb7d50ff3bc130d093ee4a41e3740c5d3"
+cardDigest: "sha256:def635af3dff164a8d64d309aea20b5220eaa8dd591d27391561a17cc5ce301b"
 ---
 # Predicate RANKS_OPTION
 

@@ -2,11 +2,11 @@
 id: "pred:ENTRY_INTO_FORCE_COMPUTED"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ENTRY_INTO_FORCE_COMPUTED"]
 aliases: ["entry into force computed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2e55d8378c1e0eec208d775f9bf15bfeba96fe6257fe8e2c7ac99f7db5f34211"
+cardDigest: "sha256:c49c26e845cf015366ff2cf9f6127a041682b787a6369ea37ae4b0236ebe0cfb"
 ---
 # Predicate ENTRY_INTO_FORCE_COMPUTED
 

@@ -2,11 +2,11 @@
 id: "pred:SALT_OR_SOLVATE_OF"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SALT_OR_SOLVATE_OF"]
 aliases: ["salt or solvate of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:9211b6c0dc6c42f484519467bf2e2f9888898854a22e6f33f473eaeb2adb65ac"
+cardDigest: "sha256:a9714bcb012076889f35c0ac093ea40bff2a3a5e2cdefe5f7858d0aa1cf5023e"
 ---
 # Predicate SALT_OR_SOLVATE_OF
 

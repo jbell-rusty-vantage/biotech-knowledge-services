@@ -2,11 +2,11 @@
 id: "enum:GeneticManipulation"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L129-L135"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L131-L137"]
 aliases: ["genetic manipulation"]
 capabilities: ["get"]
-cardDigest: "sha256:47a5946050bc181111527e0dc7b2b8688a49b6506c7116dd64b760cc634bc6e4"
+cardDigest: "sha256:548707e907cac1f7a47412fbc98395aff62fde10ac0e04738324456ce0e5f1b6"
 ---
 # Enum GeneticManipulation
 

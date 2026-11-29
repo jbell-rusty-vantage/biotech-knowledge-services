@@ -2,11 +2,11 @@
 id: "enum:ExposureRole"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L138-L142"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L140-L144"]
 aliases: ["exposure role"]
 capabilities: ["get"]
-cardDigest: "sha256:f79f2cdfe05fa0c07a125de22dc24812cdf9d1e7da3b2fb2499bdaeca073b246"
+cardDigest: "sha256:e179203e2028c45490833ef5ab2a24575850c0be74c1d821e0145899d1227d42"
 ---
 # Enum ExposureRole
 

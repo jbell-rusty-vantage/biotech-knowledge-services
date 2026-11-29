@@ -2,11 +2,11 @@
 id: "pred:LOT_EXPIRY_AS_PRINTED"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#LOT_EXPIRY_AS_PRINTED"]
 aliases: ["lot expiry as printed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:9321a9b83d4750ff32da9c75221f309993637ba7b6355fb49c8e6fe8bcd44967"
+cardDigest: "sha256:6e8c13b62ca4e31a5c15bb2e6b97a3a46843aa89bcaa4bf70632873ade0ce6e3"
 ---
 # Predicate LOT_EXPIRY_AS_PRINTED
 

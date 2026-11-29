@@ -2,11 +2,11 @@
 id: "dom:manufacturing-quality-regulatory-ip"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#manufacturing-quality-regulatory-ip"]
 aliases: ["manufacturing-quality-regulatory-ip","manufacturing quality regulatory ip"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:1606e42556efa49f9ec6f1b2ca17e5c7919b8b96e5f7441f6b71ad73d36d0fbd"
+cardDigest: "sha256:c9989d92f5a49632da48f87c65df3b19ec8e70130eb871d760b271f3a8c0cb6e"
 ---
 # Domain: Manufacturing, quality, regulation and intellectual property
 

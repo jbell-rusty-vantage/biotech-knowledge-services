@@ -2,11 +2,11 @@
 id: "pred:OPERATED_BY"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OPERATED_BY"]
 aliases: ["operated by","OPERATES_CHANNEL","operates channel"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:e9d24b3fb0a45bd175ceda724e984fdd528145709328ce0694b6e5c3fb6f50fe"
+cardDigest: "sha256:dd3dc98be64be27c3753ffa102f70482c329655b155bca52ab1513af981d4eba"
 ---
 # Predicate OPERATED_BY
 
