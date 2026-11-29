@@ -1,0 +1,849 @@
+{
+  "compilerVersions": {
+    "generator": "scripts/release/generate.mjs@1.0.0",
+    "generators": {
+      "scripts/release/bootstrap-workspace-inputs.mjs": "04d6280960f38ce95a259899c468d5cfa61bdaaeb76fd004b59b04ff033b3493",
+      "scripts/release/derive-patch.mjs": "38b3be76a0da9a17feebdefd725185b5a3fd720677034c0417236860d052d16b",
+      "scripts/release/derive.mjs": "682aebc39f277e64c694dad1254008ca10bcaa71641d5a4c7ad041a395debb66",
+      "scripts/release/explain-catalog.mjs": "9f4319988f32539eba6b6ad9c9e4e8bbbefe72bd9a5bce269bdb833e8a73ef50",
+      "scripts/release/generate.mjs": "e0be5d0529a6f88e223b39091ca2c0f1afb50b51c37e3408b2d235610bdadd14",
+      "scripts/release/lib/assemble.mjs": "b7b90d447869cd0c7f9925248b4395fe0b39f4e8a0f426f20067632cd28d6ff8",
+      "scripts/release/lib/capture-methods.mjs": "eadd84f562f030aca3dd6d8b34c794eca3e183ac84d90604f47e21e117404bfa",
+      "scripts/release/lib/catalog.mjs": "aa5309778db14ac515aa21e9b1e8d748062d617c5a3f5ab02834cfc692abf825",
+      "scripts/release/lib/common.mjs": "8380fbd6bea496bcc74ae3c67e68451575f1ab7a5374aab161290a80af96eb86",
+      "scripts/release/lib/corrections.mjs": "111ce229116feff397e4f36d3b03fc38d6509c0c3df25350f0f77ed737dae089",
+      "scripts/release/lib/ddl.mjs": "3c910813e247177dddefbda8d4b5d3171c90712d15079e058077adbb95567a89",
+      "scripts/release/lib/metrics.mjs": "0da8ee3b7b53700116d4ba6ca4608df96520b123cb8adc6de45b471712e00f4a",
+      "scripts/release/lib/params.mjs": "cf75cd16cff377d1c75af4fb331b2b956ab3ab0d58e68bd5b6809241d72f9c27",
+      "scripts/release/lib/registries.mjs": "5e0a4e852972cdc7c84fae4fe7a69ba798016e6f183e6377c041d6546462f0ea",
+      "scripts/release/lib/reports.mjs": "219044d07bee036a815e0d7f5828e36dac5b9d177fd64becabb55fd34ece2cac",
+      "scripts/release/lib/sdl-model.mjs": "eaeaadc21b521f698fa3866047351915145793078bfd67067ca192e71c767d5c",
+      "scripts/release/lib/v1map.mjs": "9119415ccc8dbff6750a0fe5ae58075709a4816ce9f294b2a738b3d8cc3b62fd",
+      "scripts/release/promote.mjs": "ad46d29c40b682183da3e3de41e0b4618a6429edddd418915840409176325f36"
+    },
+    "graphqlJs": "16.14.2",
+    "neo4jGraphql": "7.6.3",
+    "yaml": "2.9.1"
+  },
+  "contractVersions": {
+    "assessmentVocabulary": "bks-assessment-vocabulary.v1",
+    "ddl": "bks-ddl.v1",
+    "ir": "bks-schema-ir.v2",
+    "legacyMap": "bks-legacy-map.v1",
+    "nativeContracts": {
+      "apply": "biotech-knowledge-apply.v2",
+      "applyWitness": "bks-apply-witness.v1",
+      "canonicalJson": "bks-canonical-json.v2",
+      "cypherRead": "biotech-cypher-read-intent.v1",
+      "ingestionIntent": "biotech-knowledge-intent.v2",
+      "owner": "S3 (packages/contracts)",
+      "plan": "biotech-knowledge-plan.v2",
+      "readResult": "biotech-knowledge-read-result.v2",
+      "receipt": "biotech-knowledge-receipt.v2",
+      "schemaContext": "biotech-schema-context.v1",
+      "typedRead": "biotech-knowledge-read-intent.v2"
+    },
+    "pin": "bks-pin.v2",
+    "qualifierGrammar": "bks-qualifier-grammar.v1",
+    "queryCatalog": "bks-query-catalog.v1",
+    "queryExplain": "bks-query-explain.v1",
+    "release": "bks-schema-release.v1",
+    "rules": "bks-rules.v1",
+    "sdlAssembly": "bks-sdl-assembly.v1",
+    "v1Map": "bks-v1-map.v1",
+    "validationParams": "bks-validation-params.v2"
+  },
+  "createdAt": "2026-11-23T00:00:00.000Z",
+  "decisionLedger": {
+    "entries": 160,
+    "input": "v2.0.2 decisions/DECISIONS.md (160-entry v2 closeout ledger) plus the appended release decisions R-SV10, R-SV11 and R-BC1",
+    "path": "decisions/DECISIONS.md",
+    "sha256": "7b9fb6d3fdb74bd8bb86de2a116b207a79f92daf338dda86de015de42b583b3a",
+    "source": "biotech-knowledge-services schema/source/biotech-schema-v2.3.0/decisions/DECISIONS.md"
+  },
+  "decisionLedgerDigest": "sha256:7b9fb6d3fdb74bd8bb86de2a116b207a79f92daf338dda86de015de42b583b3a",
+  "description": "Minor release of biotech-schema-v2.2.0 (R-BC1, owner approval 2026-11-23 of docs/plans/bio-computation-2026-11/PROPOSAL.md phase P1): new module D14 computational biology (ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult; ten relationship types including the SUPPORT-gated DESIGNED_WITH_MODEL bridge from D1/D2/D5), twenty-two predicates, sixteen qualifiers, seven requested identifier schemes (disabled until a capture route is exercised), identity rules ID-17..ID-22, projection rules PR-12..PR-15, nine forbidden implications, and additive enum values in K, D2, D7 and D13. No existing label, relationship type, field or enum value is removed or changed.",
+  "excludedFromFrozenDigestSet": {},
+  "files": {
+    "COMPATIBILITY.md": {
+      "bytes": 12928,
+      "role": "generated",
+      "sha256": "ac43327cd8cd41d1cd652029e9f9278bdca0a05dce9cebe1e22ad1d904391be7"
+    },
+    "README.md": {
+      "bytes": 1319,
+      "role": "source (authored upstream)",
+      "sha256": "87328247c43d4cc988c235efb2e7764fc2078f9010414213208a8e3de183decd"
+    },
+    "compatibility.json": {
+      "bytes": 16073,
+      "role": "generated",
+      "sha256": "8a0dc8656062321d9a6816b54291d27a527f858196663b4ab0f8834c0897a3cb"
+    },
+    "ddl/ddl.json": {
+      "bytes": 492448,
+      "role": "generated",
+      "sha256": "dd8aba1de426dd625dfa284a99861c433059a096ed9179f8cb6210ee8b1b9789"
+    },
+    "ddl/enterprise.cypher": {
+      "bytes": 26223,
+      "role": "generated",
+      "sha256": "6da1628967a29ca30894ee80ca8fdfed521c7916fa7654466c46176e4df0cafa"
+    },
+    "ddl/enterprise.post.cypher": {
+      "bytes": 10911,
+      "role": "generated",
+      "sha256": "944384f58f13b240570e4ff5fa16238982810ecb95324e696f974d5779eacd0f"
+    },
+    "ddl/enterprise.pre.cypher": {
+      "bytes": 16164,
+      "role": "generated",
+      "sha256": "582268f3882de04041a1c748990ed64aeaaa36bba280c0b16bab1fa4a58e62be"
+    },
+    "ddl/optional.cypher": {
+      "bytes": 1126,
+      "role": "generated",
+      "sha256": "af815c227998dc005524d0503bccba58c510ffa6bcb919d9922a8e5a88da9a07"
+    },
+    "ddl/required.cypher": {
+      "bytes": 40496,
+      "role": "generated",
+      "sha256": "ebbd08eaf4de1ab7fb3117ba21f04a14c2f4f556a7e6e5d1821ee036b6d29491"
+    },
+    "ddl/required.post.cypher": {
+      "bytes": 691,
+      "role": "generated",
+      "sha256": "519e0dab9f6d1f50d242e185350263f2d5acc1fed314f86c687c8333a653589b"
+    },
+    "ddl/required.pre.cypher": {
+      "bytes": 40570,
+      "role": "generated",
+      "sha256": "528968d8f07f42e208b3cf77aae98c7727b492cb8ea503dfc470b86c8d94e6f0"
+    },
+    "decisions/DECISIONS.md": {
+      "bytes": 49020,
+      "role": "copy",
+      "sha256": "7b9fb6d3fdb74bd8bb86de2a116b207a79f92daf338dda86de015de42b583b3a"
+    },
+    "migration/legacy-map.yaml": {
+      "bytes": 50164,
+      "role": "source (promotion-generated)",
+      "sha256": "a78218f983379eaefd25bf1ed8952b41f01af693b6d4f0ac1267b3f84568f32b"
+    },
+    "migration/v1-map.yaml": {
+      "bytes": 183285,
+      "role": "source (promotion-generated)",
+      "sha256": "92b99d020a202362dd1d98fed87f8fcbea9142fc449474eb417ecfb937c73f1c"
+    },
+    "query-catalog/catalog.json": {
+      "bytes": 1169544,
+      "role": "generated",
+      "sha256": "f1f3ad89c31a2260e43d748994644f1cfb9d9d3b7fb3629b0a06ddcd6911a1d1"
+    },
+    "query-catalog/explain.json": {
+      "bytes": 25421,
+      "role": "evidence",
+      "sha256": "3e8a9d0b74e32219259b729c6ddde205a3fc4b1970b508a426f80d559c2fcefc"
+    },
+    "query-catalog/sources/patterns-by-question/D1.md": {
+      "bytes": 24163,
+      "role": "source",
+      "sha256": "b4d1f9c55a86fb944eb3fc7035f148e12877d964161004bf8f020efb70921764"
+    },
+    "query-catalog/sources/patterns-by-question/D10.md": {
+      "bytes": 21495,
+      "role": "source",
+      "sha256": "9d1fae4d829c1b35b9cbcc1ec60c65ce35f39169675267d4d8d19bccc47178ba"
+    },
+    "query-catalog/sources/patterns-by-question/D11.md": {
+      "bytes": 22201,
+      "role": "source",
+      "sha256": "8bc29696a4863aa544223a0b9a81230899afa0478aa1ebf3e5c3d9eb3b090d67"
+    },
+    "query-catalog/sources/patterns-by-question/D12.md": {
+      "bytes": 16015,
+      "role": "source",
+      "sha256": "d0222a2d647aac7cde3646a1db90846b3611eb1bb3f6263af8c622c3e75a87e5"
+    },
+    "query-catalog/sources/patterns-by-question/D13.md": {
+      "bytes": 20489,
+      "role": "source",
+      "sha256": "d1aa1cf132a411e447ec305c7a02f0f78ec8d069f1df3783bfbd7a699bc9a3ea"
+    },
+    "query-catalog/sources/patterns-by-question/D2.md": {
+      "bytes": 11974,
+      "role": "source",
+      "sha256": "6ef8dd6e6742415c0ceb6cedf93722bb38e5e3a0e80f5bdba931a2a34c394415"
+    },
+    "query-catalog/sources/patterns-by-question/D3.md": {
+      "bytes": 14658,
+      "role": "source",
+      "sha256": "bd8a67d6ca1c21f59a27fc161e5961153b4d17a7f49d93a0b90dc3c0a97e7ad1"
+    },
+    "query-catalog/sources/patterns-by-question/D5.md": {
+      "bytes": 17336,
+      "role": "source",
+      "sha256": "6e62cebf2e716e4f9225e696fa14d153b684ac0e23ccbd523efda2ce308c1da5"
+    },
+    "query-catalog/sources/patterns-by-question/D6.md": {
+      "bytes": 23957,
+      "role": "source",
+      "sha256": "4ca83e997ccc32cc2ceaad0fca2a4c11a8fc3ad767a410200fa083a9ce4a9699"
+    },
+    "query-catalog/sources/patterns-by-question/D7.md": {
+      "bytes": 26082,
+      "role": "source",
+      "sha256": "63d555d223bfcf4d9b1a7bb10f5613d4037554f06ccc53c080ac37f0067ee8e0"
+    },
+    "query-catalog/sources/patterns-by-question/D8.md": {
+      "bytes": 34639,
+      "role": "source",
+      "sha256": "8523c8d8eae8101f47a5fc52235986d1bf7e0ddc50751005d1adec9e5bacdee8"
+    },
+    "query-catalog/sources/patterns-by-question/D9.md": {
+      "bytes": 65414,
+      "role": "source",
+      "sha256": "6e2d03f183f07255340b9a63ffcc06dac85a28c8dfa1900fe38982f9e3e50a15"
+    },
+    "query-catalog/sources/patterns-by-question/K.md": {
+      "bytes": 39381,
+      "role": "source",
+      "sha256": "5a63b65c34edc45f7928c33c1f41f29b45d3c304d759c4ca120d5f7016357f8a"
+    },
+    "query-catalog/sources/query-patterns.md": {
+      "bytes": 94212,
+      "role": "source",
+      "sha256": "e76e82642b7ce80adc5da8559b8088c0b47d2e1ee760fde26a07250ecb481525"
+    },
+    "query-catalog/sources/questions-catalog.md": {
+      "bytes": 450303,
+      "role": "source",
+      "sha256": "59021ecacfc2f0b2a37b84e66657cd12e99aa2f9ccf542a4bff3877f7f3555c0"
+    },
+    "query-catalog/sources/s4/catalog-patch.json": {
+      "bytes": 33767,
+      "role": "source",
+      "sha256": "ce344c25afce43559acdb8b00e7e24d5dd752395069aff5833a626f51f7bb95c"
+    },
+    "query-catalog/sources/s4/question-status.json": {
+      "bytes": 221782,
+      "role": "source",
+      "sha256": "83e72d55c6e9668e57b8a25a75daf09b6fa89684b6a5a9cf63e17207961613bd"
+    },
+    "registers/node-register.yaml": {
+      "bytes": 161574,
+      "role": "source",
+      "sha256": "a8ddd0863bd47d8a0d9fd228b7309b0841e1faf46ae44eb7afd04eec1839922b"
+    },
+    "registers/relationship-register.yaml": {
+      "bytes": 313570,
+      "role": "source",
+      "sha256": "d0e39828f8b36483892851cb444b15343a524d60e695ac3f413c0f2985c35d50"
+    },
+    "registers/seams.yaml": {
+      "bytes": 306955,
+      "role": "source",
+      "sha256": "f57ace7361a7d2509ef9f04259802816d9b0cd76905462747166c04a6323c9f5"
+    },
+    "release-source.yaml": {
+      "bytes": 7052,
+      "role": "source (authored upstream)",
+      "sha256": "8ff12fc27fd600f8248e35f66fee5fd0847868ee83610fa864309d88432ac78f"
+    },
+    "reports/capture-methods.json": {
+      "bytes": 102056,
+      "role": "source (promotion-generated)",
+      "sha256": "c4b7b6668eca8fb2da24e2762c91cd473134764f40b9ff4229ca75cdb5480ef7"
+    },
+    "reports/corrections.json": {
+      "bytes": 29226,
+      "role": "source (promotion-generated)",
+      "sha256": "7b0ae043553757917e9e4d276daa2ed179a2f2a2f0b39f66469e189ef678e79c"
+    },
+    "reports/decision-closure.json": {
+      "bytes": 53169,
+      "role": "generated",
+      "sha256": "465a1cc91c76ddc5ceb2662b64b9f1baab65d2d33433b42b4fe2e90262a66bf6"
+    },
+    "reports/metrics.json": {
+      "bytes": 6753,
+      "role": "generated",
+      "sha256": "50c7b78affd0102b55f2c43e90d57e5ec0644eace55fb4c2cceb9ae859e57557"
+    },
+    "reports/predicate-registry-report.json": {
+      "bytes": 16661,
+      "role": "generated",
+      "sha256": "a0833b273a9b98c1e8862e4ae6688731c44cb9711ec0f779f205402cd5541ee5"
+    },
+    "reports/predicate-registry-report.md": {
+      "bytes": 7668,
+      "role": "generated",
+      "sha256": "177c7b13eeefb0979beee6d39c9b8689a6f1e1cb4ce7445907f6d87324b8c817"
+    },
+    "reports/subjectable-audit.json": {
+      "bytes": 99419,
+      "role": "generated",
+      "sha256": "09535f5bf2f1820d43a191032ee85219262586d9c534f582ad83aec717d9ac06"
+    },
+    "rules/compatibility.yaml": {
+      "bytes": 4992,
+      "role": "source (authored upstream)",
+      "sha256": "bd37bc7ffa22bc6ac7a7974b2d21295d8ec33e4c72335be0aef237825b0342d5"
+    },
+    "rules/ddl-policy.yaml": {
+      "bytes": 1639,
+      "role": "source (authored upstream)",
+      "sha256": "3ee32d1c050d4a0ce7bf17b67238bcc4a38ba7d8e0355ea20a6dd0d2512ab2a3"
+    },
+    "rules/identity-rules.yaml": {
+      "bytes": 34939,
+      "role": "source (promotion-generated)",
+      "sha256": "beca0d22ae050eeed3daf9f54964238947febb4362147130db21a5a346f3ddef"
+    },
+    "rules/operational-names.yaml": {
+      "bytes": 17498,
+      "role": "source (authored upstream)",
+      "sha256": "c9344887acd23080868237a1ddbd66e11acf60386dbacc604622a17e25e5d628"
+    },
+    "rules/projection-rules.yaml": {
+      "bytes": 28412,
+      "role": "source (promotion-generated)",
+      "sha256": "37488fa39c3c432e5fea895e00322f6389781852770e3a22da44268769c0169d"
+    },
+    "rules/temporal-rules.yaml": {
+      "bytes": 22987,
+      "role": "source (promotion-generated)",
+      "sha256": "8b11fad90a8d1542c7fcf5a29429f7476d00e377f5389a5d9d71355ea5e68554"
+    },
+    "sdl/assembled.graphql": {
+      "bytes": 413816,
+      "role": "generated",
+      "sha256": "96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb"
+    },
+    "sdl/assembled.manifest.json": {
+      "bytes": 38418,
+      "role": "generated",
+      "sha256": "3424d8d1550da1c3bebd430125a48e7c06e78ef63296c48e51e6e3ed8398f939"
+    },
+    "sdl/modules/D1.graphql": {
+      "bytes": 21149,
+      "role": "source",
+      "sha256": "5bb58e9fc1fa9c0140736fb5b24f611ae54e48a57fd50217e0db4b430bfb1257"
+    },
+    "sdl/modules/D10.graphql": {
+      "bytes": 20052,
+      "role": "source",
+      "sha256": "e2dce9e712e0ea6a17debbcfecd747080114d1a685b2d5e3213f52a5a63769fb"
+    },
+    "sdl/modules/D11.graphql": {
+      "bytes": 9176,
+      "role": "source",
+      "sha256": "ec9a90a90a15bb7cea1390504fdaf1df115a32a0312bd51238a28f1fea286ee6"
+    },
+    "sdl/modules/D12.graphql": {
+      "bytes": 18338,
+      "role": "source",
+      "sha256": "f7c6b4107e27f4db9f787db9de971e344522da674b6f1631e7c6132483fec4c0"
+    },
+    "sdl/modules/D13.graphql": {
+      "bytes": 27893,
+      "role": "source",
+      "sha256": "bf46c981085e69de02518a2c4a9713f92292a40d2adf4b62c55e5e2c0af70b5f"
+    },
+    "sdl/modules/D14.graphql": {
+      "bytes": 17993,
+      "role": "source",
+      "sha256": "067d8c52ce7229367617b764592d8a87a6c481d524ecdfe263426ce217bba755"
+    },
+    "sdl/modules/D2.graphql": {
+      "bytes": 24502,
+      "role": "source",
+      "sha256": "4f519a84c57a9479dde9e084908bb36b7ed9f5ef6fed1d624fc0dff25f5eb198"
+    },
+    "sdl/modules/D3.graphql": {
+      "bytes": 45070,
+      "role": "source",
+      "sha256": "6a3cdc8982074fc479ae467dee456865ee6f019958070d8f07906cfc83e2df75"
+    },
+    "sdl/modules/D4.graphql": {
+      "bytes": 26992,
+      "role": "source",
+      "sha256": "b62054b09a7740809ade7b6f3f01c9c424b7097d312a101cb090182201a1bb00"
+    },
+    "sdl/modules/D5.graphql": {
+      "bytes": 29856,
+      "role": "source",
+      "sha256": "7fb18a838e1b29b4576b4eedea3c20d0f86798b12cbc4fd21edf4f0e7a52a251"
+    },
+    "sdl/modules/D6.graphql": {
+      "bytes": 26137,
+      "role": "source",
+      "sha256": "6b14b735ef1a80f479264325feb62140ee078a81082661f79e78253d3abd1523"
+    },
+    "sdl/modules/D7.graphql": {
+      "bytes": 24268,
+      "role": "source",
+      "sha256": "c6f8218e24b4929ed0c98be86d6704ee6d1e891d5c07fd54555534703e7887dc"
+    },
+    "sdl/modules/D8.graphql": {
+      "bytes": 34833,
+      "role": "source",
+      "sha256": "735106bbfc1f667079b5d72bf5869d054eb0ec398ebc073bc352ee7e70029627"
+    },
+    "sdl/modules/D9.graphql": {
+      "bytes": 20530,
+      "role": "source",
+      "sha256": "216af59fccffbfd9d1ac09b309e69fc076b0450c0e975d7650f5160b971c7519"
+    },
+    "sdl/modules/kernel.graphql": {
+      "bytes": 63190,
+      "role": "source",
+      "sha256": "74e6a82b908bdd6dbc7fe24f64c3a51d0fd741bd0083dc6a4cc6b1a458257cdf"
+    },
+    "tooling/action-space.yaml": {
+      "bytes": 328318,
+      "role": "source",
+      "sha256": "f891cf001d56045bc696739c097fa8820d008aa16a944139ec27ae01d7b71eeb"
+    },
+    "validation/validation-params.json": {
+      "bytes": 50696,
+      "role": "generated",
+      "sha256": "07c00255e58fcf157621f3ee181f21865cf8f3f983ad7ec5d1cc3abc4b5c7a07"
+    },
+    "vocabularies/answer-kinds.yaml": {
+      "bytes": 14235,
+      "role": "source",
+      "sha256": "616e1c642f89464c8f55d24e1c34bb2a39ecb3eefe0061fbba403c863a1d0c16"
+    },
+    "vocabularies/assessments.yaml": {
+      "bytes": 78016,
+      "role": "source (promotion-generated)",
+      "sha256": "6af7720231ec70f20381b5edf577cffa8cfeb1988bfe1531963fe314a03ac82e"
+    },
+    "vocabularies/capture-methods.yaml": {
+      "bytes": 42236,
+      "role": "source (promotion-generated)",
+      "sha256": "8d25f04fb302a65d9b2af23c1c559c9d2b14b06d6cb7cf4b8b81a6d7b2e9fd8c"
+    },
+    "vocabularies/claim-lifecycle.yaml": {
+      "bytes": 11276,
+      "role": "source",
+      "sha256": "abb93b15d2242a51c1e7992e657b4860b10822e6ef60d618982fdd2ca4e0d0fc"
+    },
+    "vocabularies/frontiers.yaml": {
+      "bytes": 112688,
+      "role": "source",
+      "sha256": "0ec7d348a1a05f8f7e672562b83a0f27d51bc8fb097efcde32600731cf7817f2"
+    },
+    "vocabularies/goal-polarity.yaml": {
+      "bytes": 13298,
+      "role": "source",
+      "sha256": "1c0eaf27791cf6215a5f5654e6475df67b9caf911417720e4220b8175a47bb62"
+    },
+    "vocabularies/identifier-schemes.yaml": {
+      "bytes": 190510,
+      "role": "source",
+      "sha256": "7ef7521950cb3bf25c590e8f5ae500132ae7e37528265c99565c94499fab8ef1"
+    },
+    "vocabularies/predicates.yaml": {
+      "bytes": 454293,
+      "role": "source",
+      "sha256": "6cbece0e70241a05b3b27bb7542c6d35785698e604b442864f4c33a9b4efdd74"
+    },
+    "vocabularies/qualifiers.yaml": {
+      "bytes": 80422,
+      "role": "source (promotion-generated)",
+      "sha256": "eba05a7bccaec37d7051522b83618fa6f938bf037187c6e2deeb358d222bbe9a"
+    },
+    "vocabularies/targets.yaml": {
+      "bytes": 42063,
+      "role": "source",
+      "sha256": "02de43f1a6b5473d98ba9684ce91c6f298fdfd4432db1549cf67dbdb420c1402"
+    },
+    "vocabularies/verdict-lattice.yaml": {
+      "bytes": 15025,
+      "role": "source",
+      "sha256": "2641fb13db4ed30f0f4116fd37128304d8a9787c3c4b125d4990c5c2c40cac74"
+    },
+    "workspace-inputs/aliases.yaml": {
+      "bytes": 264933,
+      "role": "source (authored upstream)",
+      "sha256": "91aaf472cdbb418994da06e41dfdc7a056c6431457c5a5830651791481ff2b4e"
+    },
+    "workspace-inputs/domains.yaml": {
+      "bytes": 14077,
+      "role": "source (authored upstream)",
+      "sha256": "e3d833db24f9c638831291c64b5bad619b16228da43c35aae57bc188ea707cbe"
+    },
+    "workspace-inputs/identity-rules.yaml": {
+      "bytes": 27029,
+      "role": "source (authored upstream)",
+      "sha256": "68a29c144b93ad79d142dc7459d82c3920b4ee61c0004c3fa2e1805bfbfeacd3"
+    },
+    "workspace-inputs/ingestion-rules.yaml": {
+      "bytes": 8215,
+      "role": "source (authored upstream)",
+      "sha256": "6c2be4dae9b15b8dde0b643f323b080f8ecb5ef68396c03fcd6de82e2f2b75dd"
+    },
+    "workspace-inputs/task-routes.yaml": {
+      "bytes": 25256,
+      "role": "source (authored upstream)",
+      "sha256": "e0a11bab131baab3518c5daf26055466e34bd820f1641b2b0484faba917647ad"
+    },
+    "workspace-inputs/terminology.yaml": {
+      "bytes": 12562,
+      "role": "source (authored upstream)",
+      "sha256": "fc4cd928f3281b61856a78bd4881410c6a339d4dca956f72cbbbe269beeca018"
+    }
+  },
+  "identities": {
+    "contentTreeDigest": "sha256:73a243bce02e7f80921e569f557c231230f1495e3bb739d228864c957ba1745b",
+    "ddlDigest": "sha256:dd8aba1de426dd625dfa284a99861c433059a096ed9179f8cb6210ee8b1b9789",
+    "decisionLedgerDigest": "sha256:7b9fb6d3fdb74bd8bb86de2a116b207a79f92daf338dda86de015de42b583b3a",
+    "queryCatalogDigest": "sha256:f1f3ad89c31a2260e43d748994644f1cfb9d9d3b7fb3629b0a06ddcd6911a1d1",
+    "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
+    "validationParamsDigest": "sha256:07c00255e58fcf157621f3ee181f21865cf8f3f983ad7ec5d1cc3abc4b5c7a07"
+  },
+  "identityRules": {
+    "baselineReuse": "the parent baseline sha256:c7cf1235... is never reused for changed bytes",
+    "ddlDigest": "sha256 of ddl/ddl.json bytes (it embeds every statement); the migrator stamps it on :KsReleaseMarker",
+    "queryCatalogDigest": "sha256 of query-catalog/catalog.json bytes",
+    "schemaDigest": "sha256 of sdl/assembled.graphql bytes",
+    "schemaReleaseDigest": "sha256 of canonicalJson(release.json) (recursively sorted keys, no whitespace, UTF-8); not stored in release.json; recorded in biotech-knowledge-services schema/pinned/PIN.json and INTERFACES.md"
+  },
+  "metrics": {
+    "catalog": {
+      "aliases": 15,
+      "questions": 454,
+      "questionsByStatus": {
+        "held": 391,
+        "supported": 54,
+        "unsupported": 9
+      },
+      "templates": 157,
+      "templatesByExplain": {
+        "ok": 136,
+        "skipped": 21
+      },
+      "templatesByKind": {
+        "gds": 21,
+        "gds-projection": 10,
+        "read": 125,
+        "write": 1
+      },
+      "templatesByStatus": {
+        "held": 1,
+        "supported": 123,
+        "unsupported": 33
+      },
+      "valueOneByStatus": {
+        "held": 119,
+        "supported": 34,
+        "unsupported": 1
+      }
+    },
+    "ddlStatements": {
+      "byType": {
+        "FULLTEXT": 15,
+        "NODE_PROPERTY_EXISTENCE": 83,
+        "NODE_PROPERTY_TYPE": 74,
+        "RANGE": 289,
+        "RELATIONSHIP_PROPERTY_EXISTENCE": 72,
+        "UNIQUENESS": 87,
+        "VECTOR": 3
+      },
+      "enterprise": 228,
+      "optional": 3,
+      "required": 391,
+      "total": 623
+    },
+    "kernelRelationshipTypes": 15,
+    "nodeTypes": 73,
+    "pairsCollapsed": 194,
+    "pairsExpanded": 909,
+    "relationshipTypes": 116
+  },
+  "moduleOwnership": {
+    "D1": {
+      "definitions": 19,
+      "file": "sdl/modules/D1.graphql",
+      "nodeTypes": [
+        "ChemicalSubstance",
+        "Constituent",
+        "IngredientMaterial",
+        "Taxon"
+      ],
+      "owner": "D1",
+      "sha256": "5bb58e9fc1fa9c0140736fb5b24f611ae54e48a57fd50217e0db4b430bfb1257",
+      "title": "compounds and ingredients"
+    },
+    "D10": {
+      "definitions": 9,
+      "file": "sdl/modules/D10.graphql",
+      "nodeTypes": [
+        "Association",
+        "DecisionCriterion",
+        "ReportItem"
+      ],
+      "owner": "D10",
+      "sha256": "e2dce9e712e0ea6a17debbcfecd747080114d1a685b2d5e3213f52a5a63769fb",
+      "title": "derived knowledge: associations, insights, reports, recommendations"
+    },
+    "D11": {
+      "definitions": 3,
+      "file": "sdl/modules/D11.graphql",
+      "nodeTypes": [
+        "CaptureAttempt"
+      ],
+      "owner": "D11",
+      "sha256": "ec9a90a90a15bb7cea1390504fdaf1df115a32a0312bd51238a28f1fea286ee6",
+      "title": "bio-medical tooling action space"
+    },
+    "D12": {
+      "definitions": 12,
+      "file": "sdl/modules/D12.graphql",
+      "nodeTypes": [
+        "DietaryPattern",
+        "FoodCategory",
+        "FoodItem"
+      ],
+      "owner": "D12",
+      "sha256": "f7c6b4107e27f4db9f787db9de971e344522da674b6f1631e7c6132483fec4c0",
+      "title": "food and nutrition"
+    },
+    "D13": {
+      "definitions": 11,
+      "file": "sdl/modules/D13.graphql",
+      "nodeTypes": [
+        "Event",
+        "Frontier"
+      ],
+      "owner": "D13",
+      "sha256": "bf46c981085e69de02518a2c4a9713f92292a40d2adf4b62c55e5e2c0af70b5f",
+      "title": "frontiers, breakthroughs and events"
+    },
+    "D14": {
+      "definitions": 14,
+      "file": "sdl/modules/D14.graphql",
+      "nodeTypes": [
+        "BenchmarkVersion",
+        "DataAssetVersion",
+        "EvaluationResult",
+        "ModelVersion"
+      ],
+      "owner": "D14",
+      "sha256": "067d8c52ce7229367617b764592d8a87a6c481d524ecdfe263426ce217bba755",
+      "title": "computational biology: models, data assets and evaluations"
+    },
+    "D2": {
+      "definitions": 21,
+      "file": "sdl/modules/D2.graphql",
+      "nodeTypes": [
+        "Condition",
+        "Mechanism",
+        "MechanismEvidenceContext",
+        "MolecularEntity",
+        "Outcome"
+      ],
+      "owner": "D2",
+      "sha256": "4f519a84c57a9479dde9e084908bb36b7ed9f5ef6fed1d624fc0dff25f5eb198",
+      "title": "mechanisms and biology of aging"
+    },
+    "D3": {
+      "definitions": 42,
+      "file": "sdl/modules/D3.graphql",
+      "nodeTypes": [
+        "InterventionComponent",
+        "OutcomeDefinition",
+        "Publication",
+        "RegistrationVersion",
+        "Study",
+        "StudyArm",
+        "StudyPopulation",
+        "StudyResult"
+      ],
+      "owner": "D3",
+      "sha256": "6a3cdc8982074fc479ae467dee456865ee6f019958070d8f07906cfc83e2df75",
+      "title": "clinical and preclinical evidence"
+    },
+    "D4": {
+      "definitions": 28,
+      "file": "sdl/modules/D4.graphql",
+      "nodeTypes": [
+        "AlgorithmVersion",
+        "AssayVersion",
+        "Biomarker",
+        "Device",
+        "LabTest",
+        "Metric",
+        "ReferenceIntervalVersion"
+      ],
+      "owner": "D4",
+      "sha256": "b62054b09a7740809ade7b6f3f01c9c424b7097d312a101cb090182201a1bb00",
+      "title": "diagnostics, biomarkers and measurement"
+    },
+    "D5": {
+      "definitions": 20,
+      "file": "sdl/modules/D5.graphql",
+      "nodeTypes": [
+        "Intervention",
+        "Protocol",
+        "ProtocolEdition",
+        "ProtocolStep",
+        "Target",
+        "UseConstraint"
+      ],
+      "owner": "D5",
+      "sha256": "7fb18a838e1b29b4576b4eedea3c20d0f86798b12cbc4fd21edf4f0e7a52a251",
+      "title": "interventions, protocols and safety"
+    },
+    "D6": {
+      "definitions": 20,
+      "file": "sdl/modules/D6.graphql",
+      "nodeTypes": [
+        "LabelVersion",
+        "MerchantListing",
+        "Offer",
+        "Package",
+        "Product",
+        "ProductVariant"
+      ],
+      "owner": "D6",
+      "sha256": "6b14b735ef1a80f479264325feb62140ee078a81082661f79e78253d3abd1523",
+      "title": "consumer products and commerce"
+    },
+    "D7": {
+      "definitions": 21,
+      "file": "sdl/modules/D7.graphql",
+      "nodeTypes": [
+        "Award",
+        "Brand",
+        "Organization",
+        "Person"
+      ],
+      "owner": "D7",
+      "sha256": "c6f8218e24b4929ed0c98be86d6704ee6d1e891d5c07fd54555534703e7887dc",
+      "title": "organizations, people and money"
+    },
+    "D8": {
+      "definitions": 31,
+      "file": "sdl/modules/D8.graphql",
+      "nodeTypes": [
+        "CertificationListing",
+        "LegalStatus",
+        "Lot",
+        "Patent",
+        "QualityResult",
+        "RegulatoryRecord"
+      ],
+      "owner": "D8",
+      "sha256": "735106bbfc1f667079b5d72bf5869d054eb0ec398ebc073bc352ee7e70029627",
+      "title": "manufacturing, quality, regulation and IP"
+    },
+    "D9": {
+      "definitions": 12,
+      "file": "sdl/modules/D9.graphql",
+      "nodeTypes": [
+        "Channel",
+        "Chunk",
+        "MediaWork"
+      ],
+      "owner": "D9",
+      "sha256": "216af59fccffbfd9d1ac09b309e69fc076b0450c0e975d7650f5160b971c7519",
+      "title": "sources, media and discourse"
+    },
+    "K": {
+      "definitions": 53,
+      "file": "sdl/modules/kernel.graphql",
+      "nodeTypes": [
+        "Activity",
+        "Adjudication",
+        "Agent",
+        "Assertion",
+        "Assessment",
+        "Claim",
+        "Identifier",
+        "Report",
+        "Source",
+        "SourceLocator",
+        "SourceSnapshot"
+      ],
+      "owner": "kernel",
+      "sha256": "74e6a82b908bdd6dbc7fe24f64c3a51d0fd741bd0083dc6a4cc6b1a458257cdf",
+      "title": "kernel: evidence, identity, time, lineage"
+    }
+  },
+  "parentBaseline": {
+    "bytes": 387615,
+    "commit": "431c8a7c287ee3d914843390a080dbfbe949acdc",
+    "path": "schema/program/final/schema/final_biotech_schema_v2.graphql",
+    "repository": "biotech-knowledge-services",
+    "schemaDigest": "sha256:c7cf1235dba876b26460c54a6510028d2dcfc65989787eacd5b446f9034b4793"
+  },
+  "parentRelease": {
+    "contentTreeDigest": "sha256:4f6b35af801894420068a91acab33dbf8c95dab6f1d5bbad31447b7bc0504673",
+    "releaseId": "biotech-schema-v2.2.0",
+    "schemaDigest": "sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576",
+    "schemaReleaseDigest": "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+  },
+  "releaseFormat": "bks-schema-release.v1",
+  "releaseId": "biotech-schema-v2.3.0",
+  "releaseNotes": [
+    "D14 (new module): ModelVersion (family as familyKey, the D4 AlgorithmVersion precedent), DataAssetVersion, BenchmarkVersion, EvaluationResult; relationship types DEVELOPED_BY, DERIVED_FROM_MODEL, BUILT_ON_MODEL (episode), TRAINED_ON, DATA_PROVIDED_BY, MODEL_DISTRIBUTED_BY (episode), EVALUATES_ON (structural), RESULT_OF_MODEL, RESULT_ON_BENCHMARK and DESIGNED_WITH_MODEL (projectionGate SUPPORT, required qualifier contributionStage=), declared on ModelVersion with direction IN so D1, D2 and D5 spend no field",
+    "predicates: ten authorizing entries for the D14 typed edges plus USES_MODEL, IMPLEMENTS_MODEL, ORGANIZES_BENCHMARK (assertion-only) and TERMS_STATED, PARAMETER_COUNT, TRAINING_COMPUTE_STATED, BIOSAFETY_MEASURE_STATED, HIT_RATE_CLAIMED, BUSINESS_MODEL_STATED, VALUATION_AMOUNT, DEAL_AMOUNT, CONTEXT_OF_USE_STATED (literal)",
+    "qualifiers: developerRole=, derivationKind=, dataRole=, contributionMode=, providerRole=, contributionStage=, component=, termsClass=, countBasis:, precision=, assayKind:, targetCount:, denominatorText:, thresholdText:, businessModel=, valuationBasis=",
+    "identifier schemes (requested, writeStatus disabled per ID-02): HUGGINGFACE_REPO, GITHUB_REPO, ARXIV, SWHID, BIOIMAGE_IO, CELLXGENE_COLLECTION, SEQUENCE_DIGEST; executor normalization rules lower-v1, arxiv-v1 and sequence-digest-v1 added in packages/kg-ops",
+    "additive enum values: kernel AssessmentKind AI_CONTRIBUTION; D2 MolecularEntityKind DESIGNED_PROTEIN; D7 OrganizationKind TECHNOLOGY_OR_AI_DEVELOPER, COMPUTE_OR_CLOUD_PROVIDER; D13 EventKind MODEL_RELEASE, DATA_RELEASE; D13 EventRole LICENSOR, LICENSEE, COMPUTE_PROVIDER, DATA_CONTRIBUTOR, MODEL_PROVIDER",
+    "rules: identity ID-17..ID-22, projection PR-12..PR-15 and notReported for ModelVersion / DataAssetVersion, temporal rows for the ten D14 types; workspace domain computational-biology",
+    "query-catalog/explain.json: inherited unchanged from biotech-schema-v2.2.0 (no query source changed); Q-D14 templates are not in this release and need EXPLAIN evidence on a disposable Neo4j before they are added",
+    "deferred to P2 (proposal section 8): ComputeSystem and compute predicates, D8 regulatory record kinds, the ai-native-discovery frontier (decision BC-D5), Patent CONCERNS to MolecularEntity"
+  ],
+  "sourceRevision": {
+    "additionalInputs": {
+      "legacyMap": {
+        "author": "S8 (migration / qualification)",
+        "note": "carried from v2.0.2 (migration/legacy-map.yaml, hosted verbatim); its target block still names an earlier release and a ${SCHEMA_RELEASE_DIGEST} placeholder: the binding authority is this release.json",
+        "path": "schema/program/final/migration/legacy-map.yaml",
+        "sha256": "a78218f983379eaefd25bf1ed8952b41f01af693b6d4f0ac1267b3f84568f32b"
+      },
+      "s4CatalogPatch": {
+        "author": "S4 (native reads)",
+        "path": "query-catalog/sources/s4/catalog-patch.json",
+        "sha256": "ce344c25afce43559acdb8b00e7e24d5dd752395069aff5833a626f51f7bb95c",
+        "source": "docs/plans/schema-v2-service-release/reports/S4-catalog-patch.json"
+      },
+      "s4QuestionStatus": {
+        "author": "S4 (native reads)",
+        "path": "query-catalog/sources/s4/question-status.json",
+        "sha256": "83e72d55c6e9668e57b8a25a75daf09b6fa89684b6a5a9cf63e17207961613bd",
+        "source": "docs/plans/schema-v2-service-release/reports/S4-question-status.json"
+      }
+    },
+    "bksCommit": "c55d07ac8e3829aaaefa88c24621253fa8c59e82",
+    "bksCommitRule": "base commit of biotech-knowledge-services when this source tree was authored (fixed here so generation stays deterministic); the tree was uncommitted at creation, so the release identity is the content-tree digest (sourceRevision.dirtySnapshotDigest)",
+    "dirtySnapshotDigest": "sha256:73a243bce02e7f80921e569f557c231230f1495e3bb739d228864c957ba1745b",
+    "dirtySnapshotRule": "the release identity is the content-tree digest sha256 over the sorted lines '<path>\\0<sha256>\\n' of every frozen file below (identical to identities.contentTreeDigest); it holds whether or not the source tree is committed",
+    "initializedFrom": {
+      "path": "schema/source/biotech-schema-v2.2.0",
+      "releaseId": "biotech-schema-v2.2.0",
+      "schemaReleaseDigest": "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+    },
+    "sourcePath": "schema/source/biotech-schema-v2.3.0",
+    "sourceRepository": "biotech-knowledge-services"
+  },
+  "status": "frozen",
+  "supportedMatrix": {
+    "apoc": "APOC Core (required: DateTime projection in @neo4j/graphql reads); APOC Extended not required",
+    "cypher": "Cypher 5 (a CYPHER 5 prefix is allowed; CYPHER 25 is not used)",
+    "gds": "optional (OD-22); no required DDL or supported template depends on it",
+    "graphqlJs": "16.14.2",
+    "neo4j": {
+      "enterpriseEvaluation": "neo4j:5.26-enterprise (NEO4J_ACCEPT_LICENSE_AGREEMENT=eval) for Enterprise-only DDL",
+      "target": "Neo4j 5.27-aura Enterprise (Aura database neo4j, S0-INVENTORY)",
+      "tested": "Neo4j 5.26.31 community (disposable docker neo4j:5.26-community)"
+    },
+    "neo4jGraphql": "7.6.3",
+    "node": ">=22"
+  },
+  "version": "2.3.0"
+}
