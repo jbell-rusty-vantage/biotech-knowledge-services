@@ -5,7 +5,8 @@ Authored Biotech graph schema releases. Owner decision SV-D10 (2026-10-24, Sprin
 | Directory | Status |
 | --- | --- |
 | `biotech-schema-v2.1.0/` | Published. Initialized from the verified pinned v2.0.2 inputs; the copied inputs regenerate v2.0.2's content-tree digest exactly. |
-| `biotech-schema-v2.2.0/` | Current source (Sprint V SV-11, R-SV11): ReportKind STUDY_APPRAISAL, useDecisionDigest, KsIntentMarker dispatch lookup indexes. Pinned in `schema/pinned/`. Operational DDL can be declared in `rules/operational-names.yaml` (`ddl:`). |
+| `biotech-schema-v2.2.0/` | Published (Sprint V SV-11, R-SV11): ReportKind STUDY_APPRAISAL, useDecisionDigest, KsIntentMarker dispatch lookup indexes. Operational DDL can be declared in `rules/operational-names.yaml` (`ddl:`). |
+| `biotech-schema-v2.3.0/` | Current source (R-BC1): module D14 computational biology (ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult), additive over v2.2.0. Pinned in `schema/pinned/` (2026-11-23). |
 
 ## What is authored, what is generated
 

@@ -12,7 +12,7 @@ read service (`/kg/read`, `/kg/read/cypher`), the schema workspace routes (`/sch
 (`/capability`) and, as a separate stdio process, the MCP surface. It runs against the pinned release
 (`schema/pinned/PIN.json` + `schema/pinned/release/**`, byte-verified on every load) and the generated `workspace/`.
 
-Release state: the repository pins `biotech-schema-v2.2.0` (2026-10-25). The Sprint OC W0 disposable reinstall installed
+Release state: the repository pins `biotech-schema-v2.3.0` (2026-11-23). Production Aura `8032ec07` carries the v2.3.0 `KsReleaseMarker` (graph-only re-stamp from v2.2.0 by `scripts/graph-restamp.mjs` on 2026-11-23, after a backup export); a local executor and GraphQL API built from this pin returned `/readyz` 200 against it on 2026-11-28 (read-only check). Earlier, the Sprint OC W0 disposable reinstall installed
 the v2.2.0 DDL and `KsReleaseMarker` on Aura `8032ec07` on 2026-10-28
 ([W0 release bundle](../../../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md);
 not re-verified live), so the deployed v2.0.2 executor no longer matches that graph's release marker. The next deploy is
