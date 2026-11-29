@@ -48,6 +48,8 @@ export type AssertionStatus =
 
 /** Kind of Assessment. Domains request new values through their 11-open-questions.md; additions are additive kernel changes. */
 export type AssessmentKind =
+  /** Whether located evidence supports a stated computational contribution stage (D14 DESIGNED_WITH_MODEL support gate, PR-14; biotech-schema-v2.3.0, R-BC1). */
+  | 'AI_CONTRIBUTION'
   | 'APPLICABILITY'
   | 'BREAKTHROUGH_JUDGMENT'
   | 'COMPARABILITY'
@@ -214,6 +216,8 @@ export type OrganizationKind =
   | 'ACADEMIC_OR_RESEARCH_INSTITUTE'
   | 'BIOTECH_OR_PHARMA'
   | 'CLINIC_OR_HEALTHCARE_PROVIDER'
+  /** Supplies compute or cloud infrastructure (biotech-schema-v2.3.0, R-BC1). */
+  | 'COMPUTE_OR_CLOUD_PROVIDER'
   | 'CONTRACT_SERVICE_PROVIDER'
   | 'DIAGNOSTICS_OR_DEVICE'
   | 'FOOD_OR_BEVERAGE'
@@ -224,6 +228,8 @@ export type OrganizationKind =
   | 'OTHER'
   | 'RETAILER_OR_MARKETPLACE'
   | 'SUPPLEMENT_OR_CONSUMER_HEALTH'
+  /** Builds AI or computational models as a main activity (biotech-schema-v2.3.0, R-BC1); its business model is a BUSINESS_MODEL_STATED Assertion, never a kind. */
+  | 'TECHNOLOGY_OR_AI_DEVELOPER'
   | 'TESTING_OR_CERTIFICATION_BODY'
   | 'TRADE_OR_PROFESSIONAL_ASSOCIATION';
 
@@ -461,6 +467,7 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'AlgorithmVersion', uid: string, name: string | null }
       | { __typename: 'AssayVersion', uid: string, name: string | null }
       | { __typename: 'Award', uid: string, name: string | null }
+      | { __typename: 'BenchmarkVersion', uid: string, name: string | null }
       | { __typename: 'Biomarker', uid: string, name: string | null }
       | { __typename: 'Brand', uid: string, name: string | null }
       | { __typename: 'CertificationListing', uid: string, name: string | null }
@@ -469,9 +476,11 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'Claim', uid: string, name: string | null }
       | { __typename: 'Condition', uid: string, name: string | null }
       | { __typename: 'Constituent', uid: string, name: string | null }
+      | { __typename: 'DataAssetVersion', uid: string, name: string | null }
       | { __typename: 'DecisionCriterion', uid: string, name: string | null }
       | { __typename: 'Device', uid: string, name: string | null }
       | { __typename: 'DietaryPattern', uid: string, name: string | null }
+      | { __typename: 'EvaluationResult', uid: string, name: string | null }
       | { __typename: 'Event', uid: string, name: string | null }
       | { __typename: 'FoodCategory', uid: string, name: string | null }
       | { __typename: 'FoodItem', uid: string, name: string | null }
@@ -487,6 +496,7 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'MediaWork', uid: string, name: string | null }
       | { __typename: 'MerchantListing', uid: string, name: string | null }
       | { __typename: 'Metric', uid: string, name: string | null }
+      | { __typename: 'ModelVersion', uid: string, name: string | null }
       | { __typename: 'MolecularEntity', uid: string, name: string | null }
       | { __typename: 'Offer', uid: string, name: string | null }
       | { __typename: 'Organization', uid: string, name: string | null }
@@ -518,6 +528,7 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'AlgorithmVersion', uid: string, name: string | null }
       | { __typename: 'AssayVersion', uid: string, name: string | null }
       | { __typename: 'Award', uid: string, name: string | null }
+      | { __typename: 'BenchmarkVersion', uid: string, name: string | null }
       | { __typename: 'Biomarker', uid: string, name: string | null }
       | { __typename: 'Brand', uid: string, name: string | null }
       | { __typename: 'CertificationListing', uid: string, name: string | null }
@@ -526,9 +537,11 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'Claim', uid: string, name: string | null }
       | { __typename: 'Condition', uid: string, name: string | null }
       | { __typename: 'Constituent', uid: string, name: string | null }
+      | { __typename: 'DataAssetVersion', uid: string, name: string | null }
       | { __typename: 'DecisionCriterion', uid: string, name: string | null }
       | { __typename: 'Device', uid: string, name: string | null }
       | { __typename: 'DietaryPattern', uid: string, name: string | null }
+      | { __typename: 'EvaluationResult', uid: string, name: string | null }
       | { __typename: 'Event', uid: string, name: string | null }
       | { __typename: 'FoodCategory', uid: string, name: string | null }
       | { __typename: 'FoodItem', uid: string, name: string | null }
@@ -544,6 +557,7 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'MediaWork', uid: string, name: string | null }
       | { __typename: 'MerchantListing', uid: string, name: string | null }
       | { __typename: 'Metric', uid: string, name: string | null }
+      | { __typename: 'ModelVersion', uid: string, name: string | null }
       | { __typename: 'MolecularEntity', uid: string, name: string | null }
       | { __typename: 'Offer', uid: string, name: string | null }
       | { __typename: 'Organization', uid: string, name: string | null }
@@ -575,6 +589,7 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'AlgorithmVersion', uid: string, name: string | null }
       | { __typename: 'AssayVersion', uid: string, name: string | null }
       | { __typename: 'Award', uid: string, name: string | null }
+      | { __typename: 'BenchmarkVersion', uid: string, name: string | null }
       | { __typename: 'Biomarker', uid: string, name: string | null }
       | { __typename: 'Brand', uid: string, name: string | null }
       | { __typename: 'CertificationListing', uid: string, name: string | null }
@@ -583,9 +598,11 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'Claim', uid: string, name: string | null }
       | { __typename: 'Condition', uid: string, name: string | null }
       | { __typename: 'Constituent', uid: string, name: string | null }
+      | { __typename: 'DataAssetVersion', uid: string, name: string | null }
       | { __typename: 'DecisionCriterion', uid: string, name: string | null }
       | { __typename: 'Device', uid: string, name: string | null }
       | { __typename: 'DietaryPattern', uid: string, name: string | null }
+      | { __typename: 'EvaluationResult', uid: string, name: string | null }
       | { __typename: 'Event', uid: string, name: string | null }
       | { __typename: 'FoodCategory', uid: string, name: string | null }
       | { __typename: 'FoodItem', uid: string, name: string | null }
@@ -601,6 +618,7 @@ export type AssertionEvidenceTraceQuery = { assertions: Array<{ uid: string, pre
       | { __typename: 'MediaWork', uid: string, name: string | null }
       | { __typename: 'MerchantListing', uid: string, name: string | null }
       | { __typename: 'Metric', uid: string, name: string | null }
+      | { __typename: 'ModelVersion', uid: string, name: string | null }
       | { __typename: 'MolecularEntity', uid: string, name: string | null }
       | { __typename: 'Offer', uid: string, name: string | null }
       | { __typename: 'Organization', uid: string, name: string | null }
@@ -640,6 +658,7 @@ export type ClaimViewQuery = { claims: Array<{ uid: string, proposition: string,
             | { __typename: 'AlgorithmVersion', uid: string, name: string | null }
             | { __typename: 'AssayVersion', uid: string, name: string | null }
             | { __typename: 'Award', uid: string, name: string | null }
+            | { __typename: 'BenchmarkVersion', uid: string, name: string | null }
             | { __typename: 'Biomarker', uid: string, name: string | null }
             | { __typename: 'Brand', uid: string, name: string | null }
             | { __typename: 'CertificationListing', uid: string, name: string | null }
@@ -648,9 +667,11 @@ export type ClaimViewQuery = { claims: Array<{ uid: string, proposition: string,
             | { __typename: 'Claim', uid: string, name: string | null }
             | { __typename: 'Condition', uid: string, name: string | null }
             | { __typename: 'Constituent', uid: string, name: string | null }
+            | { __typename: 'DataAssetVersion', uid: string, name: string | null }
             | { __typename: 'DecisionCriterion', uid: string, name: string | null }
             | { __typename: 'Device', uid: string, name: string | null }
             | { __typename: 'DietaryPattern', uid: string, name: string | null }
+            | { __typename: 'EvaluationResult', uid: string, name: string | null }
             | { __typename: 'Event', uid: string, name: string | null }
             | { __typename: 'FoodCategory', uid: string, name: string | null }
             | { __typename: 'FoodItem', uid: string, name: string | null }
@@ -666,6 +687,7 @@ export type ClaimViewQuery = { claims: Array<{ uid: string, proposition: string,
             | { __typename: 'MediaWork', uid: string, name: string | null }
             | { __typename: 'MerchantListing', uid: string, name: string | null }
             | { __typename: 'Metric', uid: string, name: string | null }
+            | { __typename: 'ModelVersion', uid: string, name: string | null }
             | { __typename: 'MolecularEntity', uid: string, name: string | null }
             | { __typename: 'Offer', uid: string, name: string | null }
             | { __typename: 'Organization', uid: string, name: string | null }
@@ -709,6 +731,7 @@ export type EntityCardQuery = { entities: Array<
     | { __typename: 'Assessment', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Association', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Award', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
+    | { __typename: 'BenchmarkVersion', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Biomarker', biomarkerKind: BiomarkerKind, description: string | null, uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Brand', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'CertificationListing', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
@@ -718,9 +741,11 @@ export type EntityCardQuery = { entities: Array<
     | { __typename: 'Claim', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Condition', conditionKind: ConditionKind | null, description: string | null, uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Constituent', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
+    | { __typename: 'DataAssetVersion', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'DecisionCriterion', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Device', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'DietaryPattern', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
+    | { __typename: 'EvaluationResult', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Event', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'FoodCategory', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'FoodItem', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
@@ -738,6 +763,7 @@ export type EntityCardQuery = { entities: Array<
     | { __typename: 'MediaWork', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'MerchantListing', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Metric', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
+    | { __typename: 'ModelVersion', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'MolecularEntity', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Offer', uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
     | { __typename: 'Organization', organizationKind: OrganizationKind | null, legalName: string | null, jurisdiction: string | null, status: OrganizationStatus | null, description: string | null, uid: string, name: string | null, privacyClass: PrivacyClass | null, createdAt: string | null, updatedAt: string | null }
@@ -815,6 +841,7 @@ export type ReportViewQuery = { reports: Array<{ uid: string, reportKind: Report
       | { __typename: 'AlgorithmVersion', uid: string, name: string | null }
       | { __typename: 'AssayVersion', uid: string, name: string | null }
       | { __typename: 'Award', uid: string, name: string | null }
+      | { __typename: 'BenchmarkVersion', uid: string, name: string | null }
       | { __typename: 'Biomarker', uid: string, name: string | null }
       | { __typename: 'Brand', uid: string, name: string | null }
       | { __typename: 'CertificationListing', uid: string, name: string | null }
@@ -823,9 +850,11 @@ export type ReportViewQuery = { reports: Array<{ uid: string, reportKind: Report
       | { __typename: 'Claim', uid: string, name: string | null }
       | { __typename: 'Condition', uid: string, name: string | null }
       | { __typename: 'Constituent', uid: string, name: string | null }
+      | { __typename: 'DataAssetVersion', uid: string, name: string | null }
       | { __typename: 'DecisionCriterion', uid: string, name: string | null }
       | { __typename: 'Device', uid: string, name: string | null }
       | { __typename: 'DietaryPattern', uid: string, name: string | null }
+      | { __typename: 'EvaluationResult', uid: string, name: string | null }
       | { __typename: 'Event', uid: string, name: string | null }
       | { __typename: 'FoodCategory', uid: string, name: string | null }
       | { __typename: 'FoodItem', uid: string, name: string | null }
@@ -841,6 +870,7 @@ export type ReportViewQuery = { reports: Array<{ uid: string, reportKind: Report
       | { __typename: 'MediaWork', uid: string, name: string | null }
       | { __typename: 'MerchantListing', uid: string, name: string | null }
       | { __typename: 'Metric', uid: string, name: string | null }
+      | { __typename: 'ModelVersion', uid: string, name: string | null }
       | { __typename: 'MolecularEntity', uid: string, name: string | null }
       | { __typename: 'Offer', uid: string, name: string | null }
       | { __typename: 'Organization', uid: string, name: string | null }
@@ -880,6 +910,7 @@ export type ResolveIdentifierQuery = { identifiers: Array<{ uid: string, scheme:
       | { __typename: 'AlgorithmVersion', uid: string, name: string | null }
       | { __typename: 'AssayVersion', uid: string, name: string | null }
       | { __typename: 'Award', uid: string, name: string | null }
+      | { __typename: 'BenchmarkVersion', uid: string, name: string | null }
       | { __typename: 'Biomarker', uid: string, name: string | null }
       | { __typename: 'Brand', uid: string, name: string | null }
       | { __typename: 'CertificationListing', uid: string, name: string | null }
@@ -888,9 +919,11 @@ export type ResolveIdentifierQuery = { identifiers: Array<{ uid: string, scheme:
       | { __typename: 'Claim', uid: string, name: string | null }
       | { __typename: 'Condition', uid: string, name: string | null }
       | { __typename: 'Constituent', uid: string, name: string | null }
+      | { __typename: 'DataAssetVersion', uid: string, name: string | null }
       | { __typename: 'DecisionCriterion', uid: string, name: string | null }
       | { __typename: 'Device', uid: string, name: string | null }
       | { __typename: 'DietaryPattern', uid: string, name: string | null }
+      | { __typename: 'EvaluationResult', uid: string, name: string | null }
       | { __typename: 'Event', uid: string, name: string | null }
       | { __typename: 'FoodCategory', uid: string, name: string | null }
       | { __typename: 'FoodItem', uid: string, name: string | null }
@@ -906,6 +939,7 @@ export type ResolveIdentifierQuery = { identifiers: Array<{ uid: string, scheme:
       | { __typename: 'MediaWork', uid: string, name: string | null }
       | { __typename: 'MerchantListing', uid: string, name: string | null }
       | { __typename: 'Metric', uid: string, name: string | null }
+      | { __typename: 'ModelVersion', uid: string, name: string | null }
       | { __typename: 'MolecularEntity', uid: string, name: string | null }
       | { __typename: 'Offer', uid: string, name: string | null }
       | { __typename: 'Organization', uid: string, name: string | null }
@@ -942,6 +976,8 @@ type SubjectRef_AssayVersion_Fragment = { __typename: 'AssayVersion', uid: strin
 
 type SubjectRef_Award_Fragment = { __typename: 'Award', uid: string, name: string | null };
 
+type SubjectRef_BenchmarkVersion_Fragment = { __typename: 'BenchmarkVersion', uid: string, name: string | null };
+
 type SubjectRef_Biomarker_Fragment = { __typename: 'Biomarker', uid: string, name: string | null };
 
 type SubjectRef_Brand_Fragment = { __typename: 'Brand', uid: string, name: string | null };
@@ -958,11 +994,15 @@ type SubjectRef_Condition_Fragment = { __typename: 'Condition', uid: string, nam
 
 type SubjectRef_Constituent_Fragment = { __typename: 'Constituent', uid: string, name: string | null };
 
+type SubjectRef_DataAssetVersion_Fragment = { __typename: 'DataAssetVersion', uid: string, name: string | null };
+
 type SubjectRef_DecisionCriterion_Fragment = { __typename: 'DecisionCriterion', uid: string, name: string | null };
 
 type SubjectRef_Device_Fragment = { __typename: 'Device', uid: string, name: string | null };
 
 type SubjectRef_DietaryPattern_Fragment = { __typename: 'DietaryPattern', uid: string, name: string | null };
+
+type SubjectRef_EvaluationResult_Fragment = { __typename: 'EvaluationResult', uid: string, name: string | null };
 
 type SubjectRef_Event_Fragment = { __typename: 'Event', uid: string, name: string | null };
 
@@ -993,6 +1033,8 @@ type SubjectRef_MediaWork_Fragment = { __typename: 'MediaWork', uid: string, nam
 type SubjectRef_MerchantListing_Fragment = { __typename: 'MerchantListing', uid: string, name: string | null };
 
 type SubjectRef_Metric_Fragment = { __typename: 'Metric', uid: string, name: string | null };
+
+type SubjectRef_ModelVersion_Fragment = { __typename: 'ModelVersion', uid: string, name: string | null };
 
 type SubjectRef_MolecularEntity_Fragment = { __typename: 'MolecularEntity', uid: string, name: string | null };
 
@@ -1051,6 +1093,7 @@ export type SubjectRefFragment =
   | SubjectRef_AlgorithmVersion_Fragment
   | SubjectRef_AssayVersion_Fragment
   | SubjectRef_Award_Fragment
+  | SubjectRef_BenchmarkVersion_Fragment
   | SubjectRef_Biomarker_Fragment
   | SubjectRef_Brand_Fragment
   | SubjectRef_CertificationListing_Fragment
@@ -1059,9 +1102,11 @@ export type SubjectRefFragment =
   | SubjectRef_Claim_Fragment
   | SubjectRef_Condition_Fragment
   | SubjectRef_Constituent_Fragment
+  | SubjectRef_DataAssetVersion_Fragment
   | SubjectRef_DecisionCriterion_Fragment
   | SubjectRef_Device_Fragment
   | SubjectRef_DietaryPattern_Fragment
+  | SubjectRef_EvaluationResult_Fragment
   | SubjectRef_Event_Fragment
   | SubjectRef_FoodCategory_Fragment
   | SubjectRef_FoodItem_Fragment
@@ -1077,6 +1122,7 @@ export type SubjectRefFragment =
   | SubjectRef_MediaWork_Fragment
   | SubjectRef_MerchantListing_Fragment
   | SubjectRef_Metric_Fragment
+  | SubjectRef_ModelVersion_Fragment
   | SubjectRef_MolecularEntity_Fragment
   | SubjectRef_Offer_Fragment
   | SubjectRef_Organization_Fragment
