@@ -10,7 +10,7 @@
 //    issuer, Knowledge Services verifier), service tokens (only their sha256 reaches the executor), the grant registry
 //    (Mission Control grant authority stand-in), the verification-state file and the admission ledger;
 // 3. starts apps/executor/dist/index.js with cwd = the run directory (no .env is loaded) and an explicit environment;
-// 4. runs the Python proof in platform/mission-control (prove_biotech_knowledge_boundary);
+// 4. runs the Python proof in platform/agentic-mission-control (prove_biotech_knowledge_boundary);
 // 5. re-verifies, in TypeScript, the wrapped records the Python side produced (envelope digest, raw payload digest,
 //    native intent digest = executor-reported digest);
 // 6. stops the executor and writes evidence.json (rows from both sides).
@@ -25,7 +25,7 @@ import { envelopeDigest, KnowledgeRequestEnvelope } from "../../../packages/cont
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, "..", "..", "..");
-const mcRepo = resolve(repo, "..", "..", "platform", "mission-control");
+const mcRepo = resolve(repo, "..", "..", "platform", "agentic-mission-control");
 const URI = process.env.NEO4J_TEST_URI ?? "bolt://127.0.0.1:7704";
 const PASSWORD = process.env.NEO4J_TEST_PASSWORD ?? "bks-test-password";
 const PORT = Number(process.env.S7_EXECUTOR_PORT ?? 4127);

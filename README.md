@@ -63,7 +63,7 @@ installed 1.8.0 upgrades in place by applying 0066 and 0067 only), the graph rel
 (`biotech-schema-v2.2.0`: KsReleaseMarker + writer DDL on an empty graph) and the executor configuration by variable
 name, then writes a receipt. The KS component pin is the single `KS_COMPONENT_PIN` line (2.5.0: `0008_effect_dispatch_journal`; an installed 2.4.0 upgrades in place by
 applying 0008 only, with the same `--component-installation-id`); `--ks-root` selects the KS checkout (default
-`../../platform/knowledge-services`) and `--ks-component-root` an explicit component tree (the pin still applies).
+`../../platform/agent-knowledge-services`) and `--ks-component-root` an explicit component tree (the pin still applies).
 After the component, `component-grants` (OVE-168) lets the executor's component login `set local role` each bounded
 `knowledge_verification_{reader,writer,reviewer,outbox_worker}` role: `grant <role> to <login> with inherit false, set
 true`, issued only where `pg_has_role(login, role, 'SET')` is false (a repeat reports `current`). The login is the
@@ -98,7 +98,7 @@ Biotech Aura graph, OC-D184/OC-D196). Both commands pass the gates in
 
 ```bash
 # from this repository root, with database_url_env, BKS_BIOTECH_GRAPH_URI and the graph password variable exported
-T=../../platform/mission-control/deployments/biotech/target.toml
+T=../../platform/agentic-mission-control/deployments/biotech/target.toml
 node scripts/install-biotech.mjs wipe --dry-run --target $T --confirm-target <ref>:<installation_id> --identity-evidence <file> \
   --neo4j-uri "$BKS_BIOTECH_GRAPH_URI" --neo4j-password-env BKS_BIOTECH_GRAPH_PASSWORD --confirm-graph <host>
 node scripts/install-biotech.mjs wipe --target $T ... (same flags as the dry-run) \
@@ -183,7 +183,7 @@ Kernel rules the executor enforces: every asserted edge is authorized by one Ass
 
 ## Current pin and historical observations
 
-`schema/pinned/PIN.json` and `workspace/manifest.json` bind release `biotech-schema-v2.2.0` (pinned 2026-10-25 from `schema/source/biotech-schema-v2.2.0/`; this repository is the schema author, owner decision SV-D10). Graph: the Sprint OC W0 disposable remote reinstall (OVE-168) recorded the installer `graph-release` step `applied` (release DDL + `KsReleaseMarker`) for v2.2.0 on Biotech Aura `8032ec07` on 2026-10-28 (fresh-install run 05:11:51Z), then `current` on the repeat and upgrade runs ([W0 release bundle](../../platform/mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md), "Biotech graph schema" pin row and the install-receipt table; receipts in this repository's ignored `.scratch/sprint-oc/evidence/install-state/`). That is installer evidence on a disposable target, not qualification, and it has not been re-verified live since; read the graph's `KsReleaseMarker` before relying on it. Services: the Fly GraphQL API and executor were last released at `biotech-schema-v2.0.2` (2026-10-12) and have no v2.2.0 redeploy record. v2.1.0 was never installed. Read the dated v2 release record ([STATUS](docs/plans/schema-v2-service-release/STATUS.md), [VALIDATION](docs/plans/schema-v2-service-release/VALIDATION.md), [RELEASE-MANIFEST](docs/plans/schema-v2-service-release/RELEASE-MANIFEST.md)) for implementation evidence. The historical upstream schema home `../biotech-meta` is absent and is not an edit destination. The following v1 observations are preserved as history, not current release or deployment status.
+`schema/pinned/PIN.json` and `workspace/manifest.json` bind release `biotech-schema-v2.2.0` (pinned 2026-10-25 from `schema/source/biotech-schema-v2.2.0/`; this repository is the schema author, owner decision SV-D10). Graph: the Sprint OC W0 disposable remote reinstall (OVE-168) recorded the installer `graph-release` step `applied` (release DDL + `KsReleaseMarker`) for v2.2.0 on Biotech Aura `8032ec07` on 2026-10-28 (fresh-install run 05:11:51Z), then `current` on the repeat and upgrade runs ([W0 release bundle](../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md), "Biotech graph schema" pin row and the install-receipt table; receipts in this repository's ignored `.scratch/sprint-oc/evidence/install-state/`). That is installer evidence on a disposable target, not qualification, and it has not been re-verified live since; read the graph's `KsReleaseMarker` before relying on it. Services: the Fly GraphQL API and executor were last released at `biotech-schema-v2.0.2` (2026-10-12) and have no v2.2.0 redeploy record. v2.1.0 was never installed. Read the dated v2 release record ([STATUS](docs/plans/schema-v2-service-release/STATUS.md), [VALIDATION](docs/plans/schema-v2-service-release/VALIDATION.md), [RELEASE-MANIFEST](docs/plans/schema-v2-service-release/RELEASE-MANIFEST.md)) for implementation evidence. The historical upstream schema home `../biotech-meta` is absent and is not an edit destination. The following v1 observations are preserved as history, not current release or deployment status.
 
 ### V1 observations (2026-10-07 to 2026-10-10)
 

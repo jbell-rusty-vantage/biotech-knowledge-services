@@ -71,7 +71,7 @@ curl -s https://bks-biotech-graphql-api.fly.dev/readyz
 
 ## Product/client optimization plan
 
-The [platform GraphQL/client specification](../../../../platform/knowledge-services/docs/specs/belllabs-knowledge-platform/GRAPHQL-CLIENT.md) owns the coordinated optimization and typed TypeScript web/Expo client plan. The newer v2 assembly is the next owner review candidate, not an accepted migration. [Clarification gates](../../../../platform/knowledge-services/docs/specs/belllabs-knowledge-platform/CLARIFICATIONS.md) cover adoption, native agent contracts and corpus/index decisions. Agents use Neo4j skills or the native executor/schema workspace; they do not use this GraphQL API. Schema changes follow this repository's authoring and pinned-release rules ([AGENTS.md](../../AGENTS.md)).
+The [platform GraphQL/client specification](../../../../platform/agent-knowledge-services/docs/specs/belllabs-knowledge-platform/GRAPHQL-CLIENT.md) owns the coordinated optimization and typed TypeScript web/Expo client plan. The newer v2 assembly is the next owner review candidate, not an accepted migration. [Clarification gates](../../../../platform/agent-knowledge-services/docs/specs/belllabs-knowledge-platform/CLARIFICATIONS.md) cover adoption, native agent contracts and corpus/index decisions. Agents use Neo4j skills or the native executor/schema workspace; they do not use this GraphQL API. Schema changes follow this repository's authoring and pinned-release rules ([AGENTS.md](../../AGENTS.md)).
 
 ## Release design and measurements (S6 consumer API, 2026-10-12)
 

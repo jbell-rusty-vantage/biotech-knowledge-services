@@ -83,7 +83,7 @@ The message names only the variable, the ref and the host. Without the ref the c
 ## Installers and the Mission Control target
 
 `scripts/install-biotech.mjs --remote-reinstall` and `wipe` read the admin DSN from the variable NAMED by the target
-file's `database_url_env`. Mission Control's Biotech target (`platform/mission-control/deployments/biotech/target.toml`,
+file's `database_url_env`. Mission Control's Biotech target (`platform/agentic-mission-control/deployments/biotech/target.toml`,
 owned there) currently names `BIOTECH_DB_ADMIN_DSN`; export that name with the admin DSN, or have the target name
 `BKS_BIOTECH_DB_ADMIN_DSN`, before a remote run from this repository. The graph flags take
 `--neo4j-uri "$BKS_BIOTECH_GRAPH_URI" --neo4j-password-env BKS_BIOTECH_GRAPH_PASSWORD`, and the executor configuration

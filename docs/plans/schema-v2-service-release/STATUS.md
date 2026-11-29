@@ -24,7 +24,7 @@ Maintained by the lead. States: `not_started | in_progress | blocked | done | ve
 
 ## Sprint V SV-11 (BKS half), 2026-10-25
 
-State: **implemented, T0 + local T1 proved; committed** as `c398177` (2026-10-25; helper D1 of the Sprint V session; the integrator owns the Sprint V ledger). Authored on base `3ea0148`; the work now lives on branch `sprint-oc`, which tracks `origin/sprint-oc`. Deployment (corrected 2026-11-01): the v2.2.0 graph DDL and `KsReleaseMarker` were installed on disposable Aura `8032ec07` by the Sprint OC W0 reinstall on 2026-10-28 ([W0 release bundle](../../../../../platform/mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md), installer `graph-release` `applied`); not re-verified live, not qualified; the Fly executor was not redeployed.
+State: **implemented, T0 + local T1 proved; committed** as `c398177` (2026-10-25; helper D1 of the Sprint V session; the integrator owns the Sprint V ledger). Authored on base `3ea0148`; the work now lives on branch `sprint-oc`, which tracks `origin/sprint-oc`. Deployment (corrected 2026-11-01): the v2.2.0 graph DDL and `KsReleaseMarker` were installed on disposable Aura `8032ec07` by the Sprint OC W0 reinstall on 2026-10-28 ([W0 release bundle](../../../../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md), installer `graph-release` `applied`); not re-verified live, not qualified; the Fly executor was not redeployed.
 
 | Area | As built | Proof |
 | --- | --- | --- |

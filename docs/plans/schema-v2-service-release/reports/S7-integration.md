@@ -52,7 +52,7 @@ Role: Integration (work package S7). Date: 2026-10-12. No commits or pushes. No 
 
 No existing BKS file was edited. The S3-owned patches are listed in section 7.
 
-### platform/mission-control (new files only; zero edits to existing files)
+### platform/agentic-mission-control (new files only; zero edits to existing files)
 
 | File | Purpose |
 | --- | --- |
@@ -63,7 +63,7 @@ No existing BKS file was edited. The S3-owned patches are listed in section 7.
 
 Registration hook: none was added. `composition.py` (new) exposes `register_biotech_knowledge_capability(registry, settings)` and `build_biotech_knowledge_adapter(...)`. The domain bootstrap calls them next to `register_biotech_contracts`. The kernel imports nothing.
 
-### platform/knowledge-services (new files only; zero edits)
+### platform/agent-knowledge-services (new files only; zero edits)
 
 | File | Purpose |
 | --- | --- |
