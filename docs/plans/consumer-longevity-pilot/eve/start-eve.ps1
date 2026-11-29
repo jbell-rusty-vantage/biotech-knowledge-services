@@ -11,7 +11,7 @@ $indexToken = Join-Path $pilot 'embeddings/eve-search.token'
 if (Test-Path -LiteralPath $indexToken) {
     $env:EVE_LOCAL_EVIDENCE_TOKEN = [IO.File]::ReadAllText($indexToken).Trim()
 }
-Push-Location (Join-Path $bks '../../platform/knowledge-services/agents/eve-research')
+Push-Location (Join-Path $bks '../../platform/agent-knowledge-services/agents/eve-research')
 try {
     & node_modules/.bin/eve.cmd dev --host 127.0.0.1 --port 14230 --no-ui --no-default-extensions --logs error
 } finally {

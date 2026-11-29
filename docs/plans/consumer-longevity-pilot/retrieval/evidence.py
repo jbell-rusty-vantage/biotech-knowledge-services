@@ -15,7 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BKS = HERE.parents[3]
-KS = BKS.parents[1] / "platform/knowledge-services"
+KS = BKS.parents[1] / "platform/agent-knowledge-services"
 PILOT = BKS / ".scratch/consumer-longevity-pilot"
 RUN = PILOT / "embeddings"
 MODEL = "openai/text-embedding-3-small"

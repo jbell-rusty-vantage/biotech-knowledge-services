@@ -11,7 +11,7 @@ const fixture = readFileSync(new URL("decision-cases.json",import.meta.url));
 const digest = input => createHash("sha256").update(input).digest("hex");
 const fixtureSha256 = digest(fixture);
 const { cases,threshold } = JSON.parse(fixture);
-const ks = fileURLToPath(new URL("../../../../../../platform/knowledge-services/",import.meta.url));
+const ks = fileURLToPath(new URL("../../../../../../platform/agent-knowledge-services/",import.meta.url));
 const scratch = resolve(".scratch/consumer-longevity-pilot/decisions");
 mkdirSync(scratch,{recursive:true});
 const output = new URL("results-"+arm+".json",import.meta.url);

@@ -299,7 +299,7 @@ in the CLI and source set, like `derive` and `captions` today.
 
 GPT-6 Luna's $0.10 / $0.50 per million tokens comes from OpenAI's 2026-09-22 changelog as quoted by secondary pages;
 recheck on the OpenAI pricing page. Jev's $0.042 per million comes from the KS Jev research note
-(`platform/knowledge-services/docs/jev/RESEARCH.md`).
+(`platform/agent-knowledge-services/docs/jev/RESEARCH.md`).
 
 <a id="order"></a>
 ## Order of work
@@ -341,8 +341,8 @@ recheck on the OpenAI pricing page. Jev's $0.042 per million comes from the KS J
   words, structured summary, why it matters, takeaways, concepts, source verification).
   `aiengineer/.cursor/skills/starter-research-local/SKILL.md`.
 - **Jev course-track classifier:** Choice plus Noul criteria and the request shape.
-  `platform/knowledge-services/scripts/experiments/jev/local/classify-video-tracks.mjs`. Limits and caveats:
-  `platform/knowledge-services/docs/jev/RESEARCH.md`.
+  `platform/agent-knowledge-services/scripts/experiments/jev/local/classify-video-tracks.mjs`. Limits and caveats:
+  `platform/agent-knowledge-services/docs/jev/RESEARCH.md`.
 - **Source intake:**
   - the derive stage and its cost guard;
   - the claim review gate;

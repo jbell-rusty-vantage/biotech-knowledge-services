@@ -11,7 +11,7 @@ import uuid
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BKS, KS = HERE.parents[3], HERE.parents[5] / "platform/knowledge-services"
+BKS, KS = HERE.parents[3], HERE.parents[5] / "platform/agent-knowledge-services"
 PILOT = BKS / ".scratch/consumer-longevity-pilot"
 COMPONENT = PILOT / "verification-component"
 

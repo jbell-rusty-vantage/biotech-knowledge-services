@@ -371,7 +371,7 @@ selected sources and artifacts, notes, uploaded files, the objective and the con
 | Rendition matcher (generalized from the YouTube matcher, done) | `packages/source-intake/src/link/renditions.ts` |
 | Source sets | `packages/source-intake/source-sets/*.json`, `src/source-sets.ts`, `src/set-runner.ts`, `json-schema/source-set.v2.json` (v1 retired) |
 | Review gate | `packages/source-intake/src/review.ts` |
-| eve mission seed | `packages/source-intake/src/mission.ts`; eve agent `platform/knowledge-services/agents/eve-research/agent/lib/mission-schema.ts` |
+| eve mission seed | `packages/source-intake/src/mission.ts`; eve agent `platform/agent-knowledge-services/agents/eve-research/agent/lib/mission-schema.ts` |
 | Migrations | `packages/source-intake/sql/migrations/0001–0003` |
 | Graph bridge | [ADR 0006](../../architecture/0006-source-intake-staging-and-graph-bridge.md#decision) |
 | Sizing | [MAGNITUDE.md](MAGNITUDE.md#tiers) |

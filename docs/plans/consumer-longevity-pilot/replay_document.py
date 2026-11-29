@@ -39,7 +39,7 @@ def chunks(text):
 
 
 def check_knowledge_capture(text_path, version, public_url, row_quote):
-    cli = BKS.parents[1] / "platform/knowledge-services/apps/verification-executor/dist/index.js"
+    cli = BKS.parents[1] / "platform/agent-knowledge-services/apps/verification-executor/dist/index.js"
     env = {k: v for k, v in os.environ.items() if not k.startswith(("VERIFY_", "KNOWLEDGE_", "KS_"))}
     env["VERIFY_STORE_DIR"] = str(RUN / "ks-verification" / version)
     def invoke(args, expected):

@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BKS = HERE.parents[3]
-KS = BKS.parents[1] / "platform/knowledge-services"
+KS = BKS.parents[1] / "platform/agent-knowledge-services"
 LIBRARY = {"research-protocol", "evidence-ledger", "company-dossier", "trial-appraisal",
            "supplement-evidence-map", "schema-gap", "retrieval-experiment"}
 TERRA = dict(id="openai/gpt-6.1-terra", route="direct-openai", reasoning="medium")
