@@ -470,6 +470,22 @@ describe("WR-19 temporal precondition: a cited snapshot cannot be retrieved afte
   });
 });
 
+describe("biotech-schema-v2.3.0 identifier normalization (R-BC1)", () => {
+  const norm = (code: string, raw: string) => schema.normalizeIdentifier(schema.schemes.get(code)!, raw);
+  it("lower-v1, arxiv-v1 and sequence-digest-v1", () => {
+    expect(schema.schemes.get("GITHUB_REPO")!.rule).toBe("lower-v1");
+    expect(norm("GITHUB_REPO", " Jwohlwend/Boltz ")).toBe("jwohlwend/boltz");
+    expect(norm("CELLXGENE_COLLECTION", "0B9D8A04-BB9D-44DA-AA27-705BB65B54EB")).toBe("0b9d8a04-bb9d-44da-aa27-705bb65b54eb");
+    expect(norm("ARXIV", "arXiv:2405.04517v2")).toBe("2405.04517");
+    expect(norm("ARXIV", "https://arxiv.org/abs/2405.04517v1")).toBe("2405.04517");
+    expect(norm("ARXIV", "https://arxiv.org/pdf/2405.04517v3.pdf")).toBe("2405.04517");
+    expect(norm("ARXIV", "math.GT/0309136")).toBe("math.GT/0309136");
+    const hex = "AB".repeat(32);
+    expect(norm("SEQUENCE_DIGEST", `SHA256:${hex}`)).toBe(`sha256:${hex.toLowerCase()}`);
+    expect(norm("SEQUENCE_DIGEST", hex)).toBe(`sha256:${hex.toLowerCase()}`);
+  });
+});
+
 describe("document-chunk projection", () => {
   const snapshotUid = "hu:snapshot:927668e3413d62e4471f";
   const snapshotHash = `sha256:${"3".repeat(64)}`;
