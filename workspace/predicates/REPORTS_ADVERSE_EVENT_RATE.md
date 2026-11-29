@@ -2,11 +2,11 @@
 id: "pred:REPORTS_ADVERSE_EVENT_RATE"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_ADVERSE_EVENT_RATE"]
 aliases: ["reports adverse event rate"]
 capabilities: ["get"]
-cardDigest: "sha256:10177206315a3c14ca7155e9ee91c210a9d1b1502bd885238b10048c1eef13d9"
+cardDigest: "sha256:0f179fb37222fd2c422b9916da5b6764f635a9c74842ca06c41e0011acb08ca9"
 ---
 # Predicate REPORTS_ADVERSE_EVENT_RATE
 

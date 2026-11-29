@@ -2,15 +2,15 @@
 id: "dom:exposures-and-interventions"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#exposures-and-interventions"]
 aliases: ["exposures-and-interventions","exposures and interventions"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:652e0e890d8f77674c199505a33bdea91644adc18b16536fc14983f7dbb33ad6"
+cardDigest: "sha256:a4f11b20f850e79e294de69a1f44d1a8ff7a5288747e094eb6d44ecf62c70c87"
 ---
 # Domain: Interventions, protocols, safety, food and nutrition
 
-Id `dom:exposures-and-interventions` · modules [D5](../modules/D5.md), [D12](../modules/D12.md) · 9 node types · 3 internal relationship types · seams to 6 other domains.
+Id `dom:exposures-and-interventions` · modules [D5](../modules/D5.md), [D12](../modules/D12.md) · 9 node types · 3 internal relationship types · seams to 7 other domains.
 
 Targets (what helps or hurts), interventions, protocols with editions and steps, use constraints (dose limits, contraindications, interactions); foods, food categories and dietary patterns with their sourced content.
 
@@ -59,6 +59,10 @@ Help and harm toward a Target are Assertions or Assessments (IMPROVES_TARGET, WO
 | [STATES_CONSTRAINT](../relationships/STATES_CONSTRAINT.md) | derived | recorded-only (derivedAt) | ProtocolStep → UseConstraint |
 
 ## Seams to other domains
+
+### → [computational-biology](computational-biology.md) (1)
+
+- [DESIGNED_WITH_MODEL](../relationships/DESIGNED_WITH_MODEL.md) · asserted · ChemicalSubstance|MolecularEntity|Intervention → ModelVersion
 
 ### → [derived-knowledge-and-reports](derived-knowledge-and-reports.md) (1)
 

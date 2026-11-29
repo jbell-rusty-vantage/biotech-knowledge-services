@@ -2,11 +2,11 @@
 id: "enum:BotanicalPreparationType"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D1.graphql#L130-L140"]
 aliases: ["botanical preparation type"]
 capabilities: ["get"]
-cardDigest: "sha256:e630631cb5d29f04a1ddc8dea4988560379a35fa9f38afd39f5aa139afbc2fc7"
+cardDigest: "sha256:d2a962fb08adf746d6d2f7d11cca627d0f7d8bb12c178bd45816baeef4a042c9"
 ---
 # Enum BotanicalPreparationType
 

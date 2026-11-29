@@ -2,11 +2,11 @@
 id: "pred:ARM_DAILY_DOSE"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ARM_DAILY_DOSE"]
 aliases: ["arm daily dose"]
 capabilities: ["get"]
-cardDigest: "sha256:4b270c00f7c6ca3ca7b5f920d81df391219530f0023f02a9769effcf1a9987ce"
+cardDigest: "sha256:c344f16d77cd6d11d3ff4d696103977ea9e1d21b6c2c9704345255957b2ce348"
 ---
 # Predicate ARM_DAILY_DOSE
 

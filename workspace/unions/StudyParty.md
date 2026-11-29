@@ -2,11 +2,11 @@
 id: "union:StudyParty"
 kind: "union"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L404-L404"]
 aliases: ["study party"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:aaa8ee5816ec50498ff28da0b960d6a5f4052dd2451d74f638d7fc2db00331df"
+cardDigest: "sha256:613fcd498181483133f49e418c58a532930092bbf7cc0a1ee668cadb339aa1b7"
 ---
 # Union StudyParty
 

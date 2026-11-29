@@ -2,11 +2,11 @@
 id: "enum:ReportKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L507-L514"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L509-L516"]
 aliases: ["report kind"]
 capabilities: ["get"]
-cardDigest: "sha256:5856e5ddf09bed8aee7f7e321c9925477019fa0fb05224c221c45a2745a9a6d7"
+cardDigest: "sha256:3c00b705408706df002670b5db0c8796314ce6f6d35e49d6a9c053d63b83e7b3"
 ---
 # Enum ReportKind
 

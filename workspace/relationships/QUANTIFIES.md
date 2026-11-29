@@ -2,11 +2,11 @@
 id: "rel:QUANTIFIES"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#QUANTIFIES","release:rules/temporal-rules.yaml#QUANTIFIES","release:sdl/modules/D4.graphql#L330-L368 (Metric)"]
 aliases: ["quantifies"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:ae001470c686f2da64d420b364cc5a5c8fbf0244ada7982803a23e0e6af45ff9"
+cardDigest: "sha256:2d245ca0375227b89113527ec2b6b18509e95311e5eadd1cc14b4908c26a9cbb"
 ---
 # Relationship QUANTIFIES
 

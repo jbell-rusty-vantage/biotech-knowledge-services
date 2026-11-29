@@ -2,11 +2,11 @@
 id: "enum:IntakeScope"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L134-L138"]
 aliases: ["intake scope"]
 capabilities: ["get"]
-cardDigest: "sha256:94c56873f88d4fb587dbc3ab97d46c012318162354605cb6d42572a2adb04647"
+cardDigest: "sha256:77c0c56a03590c2227ea290ce87e351291f986bee2acdfb145ae1991afe5b0bc"
 ---
 # Enum IntakeScope
 

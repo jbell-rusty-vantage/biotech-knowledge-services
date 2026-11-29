@@ -2,11 +2,11 @@
 id: "pred:ISSUED_AT"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ISSUED_AT"]
 aliases: ["issued at"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:0d4ee739feb684811df7981e462952e9ed7215b7fb80f40d5c03031459bd8c23"
+cardDigest: "sha256:659df2d7a1f9d971c8a24fcb917521a513480fcf6963b10d12dbd855426222fe"
 ---
 # Predicate ISSUED_AT
 

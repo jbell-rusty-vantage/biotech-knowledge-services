@@ -2,11 +2,11 @@
 id: "pred:HAS_INTEREST_IN"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_INTEREST_IN"]
 aliases: ["has interest in"]
 capabilities: ["get"]
-cardDigest: "sha256:f9878fd393b28b5e21c6b35bb3acfa72f04ae840f7df65450eea170d705bcd72"
+cardDigest: "sha256:1d325100babf28effb65562bc84c87aa26fcd5703c72d362c8b19d62d9963d1d"
 ---
 # Predicate HAS_INTEREST_IN
 

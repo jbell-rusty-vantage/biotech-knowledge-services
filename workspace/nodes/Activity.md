@@ -2,11 +2,11 @@
 id: "node:Activity"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L1145-L1215","release:registers/node-register.yaml#Activity","release:workspace-inputs/identity-rules.yaml#Activity"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L1147-L1217","release:registers/node-register.yaml#Activity","release:workspace-inputs/identity-rules.yaml#Activity"]
 aliases: ["activity"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:f6950a5669cff6e6bd48efacaac83879b4e6bc3a714e27e86076eddc6eac4c7f"
+cardDigest: "sha256:ecd9452af99c9ad598b32b72d6a8a92897d9ce9689e0a86ab77ac36a25db1a14"
 ---
 # Activity
 
@@ -33,53 +33,53 @@ Purpose: the single lineage spine (00-DIRECTIVE 4). One Activity per Mission Con
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1149 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1150 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L1151 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L1152 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L1151 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1153 |
-| `activityKind` | [ActivityKind](../vocabularies/ActivityKind.md) | yes | create+update |  | kernel.graphql:L1156 |
-| `externalRunSystem` | `String!` | yes | create+update | mission-control \| ks-verification \| projection \| manual. | kernel.graphql:L1158 |
-| `runId` | `String!` | yes | create+update | Mission Control run.runId (or verification run UUID); replaces externalRunId / mongoResearchRunId. | kernel.graphql:L1160 |
-| `missionId` | `String` |  | create+update |  | kernel.graphql:L1161 |
-| `activationId` | `String` |  | create+update |  | kernel.graphql:L1162 |
-| `operationIds` | `[String!]` |  | create+update | Operation intent ids (Mission Control) or the Knowledge Services operation id(s) this run executed. | kernel.graphql:L1164 |
-| `operationKind` | `String` |  | create+update | The run's main step: knowledge.ingestion_apply, verification_claims, entity-link projection, ... | kernel.graphql:L1166 |
-| `startedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1167 |
-| `endedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1168 |
-| `methodVersion` | `String` |  | create+update | Executor or method version that makes outputs interpretable. | kernel.graphql:L1170 |
-| `intentDigests` | `[String!]` |  | create+update | biotech-knowledge-intent.v1 digests and plan digests of the intents the run applied (ADR 0003), in apply order. | kernel.graphql:L1172 |
-| `planDigests` | `[String!]` |  | create+update |  | kernel.graphql:L1173 |
-| `receiptIds` | `[String!]` |  | create+update | biotech-knowledge-receipt.v1 ids (the references Mission Control stores), in apply order. | kernel.graphql:L1175 |
-| `bundleDigest` | `String` |  | create+update | verification.v1 sealed audit bundle digest, when the run produced one. | kernel.graphql:L1177 |
-| `policyOutcome` | [PolicyOutcome](../vocabularies/PolicyOutcome.md) |  | create+update | verification.v1 policy outcome of the run, and the PolicyVersion id applied. | kernel.graphql:L1179 |
-| `policyVersion` | `String` |  | create+update |  | kernel.graphql:L1180 |
-| `verificationRunRef` | `String` |  | create+update | Knowledge Services verification run id (the common operational run; PostgreSQL owns the run and its manifests, R-SV10). | kernel.graphql:L1182 |
-| `runManifestDigest` | `String` |  | create+update | sha256:<hex> of the canonical unsigned sealed run manifest this Activity references (R-SV10). | kernel.graphql:L1184 |
-| `runSealKind` | [RunSealKind](../vocabularies/RunSealKind.md) |  | create+update | Which seal runManifestDigest names (verification, decision or admission snapshot, R-SV10). | kernel.graphql:L1186 |
-| `useDecisionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services use decision the applied effect was admitted under (R-SV10). | kernel.graphql:L1188 |
-| `useDecisionDigest` | `String` |  | create+update | sha256:<hex> digest of that use decision record (R-SV11); official reads compare it with the authority's record before serving. | kernel.graphql:L1190 |
-| `boundEffectDigest` | `String` |  | create+update | sha256:<hex> of the exact normalized native effect the use decision bound (R-SV10); the apply verifies it before writing. | kernel.graphql:L1192 |
-| `effectKey` | `String` |  | create+update | Effect key of the applied effect (the KsIntentMarker scope key, R-SV10). | kernel.graphql:L1194 |
-| `originatingOrigin` | `String` |  | create+update | Canonical JSON digest (or compact string) of the admitted original invocation (origin) the effect descends from (R-SV10). | kernel.graphql:L1196 |
-| `revocationEpoch` | `Int` |  | create+update | Revocation epoch checked at admission under the native transaction (R-SV10). | kernel.graphql:L1198 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L1153 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L1155 |
+| `activityKind` | [ActivityKind](../vocabularies/ActivityKind.md) | yes | create+update |  | kernel.graphql:L1158 |
+| `externalRunSystem` | `String!` | yes | create+update | mission-control \| ks-verification \| projection \| manual. | kernel.graphql:L1160 |
+| `runId` | `String!` | yes | create+update | Mission Control run.runId (or verification run UUID); replaces externalRunId / mongoResearchRunId. | kernel.graphql:L1162 |
+| `missionId` | `String` |  | create+update |  | kernel.graphql:L1163 |
+| `activationId` | `String` |  | create+update |  | kernel.graphql:L1164 |
+| `operationIds` | `[String!]` |  | create+update | Operation intent ids (Mission Control) or the Knowledge Services operation id(s) this run executed. | kernel.graphql:L1166 |
+| `operationKind` | `String` |  | create+update | The run's main step: knowledge.ingestion_apply, verification_claims, entity-link projection, ... | kernel.graphql:L1168 |
+| `startedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1169 |
+| `endedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1170 |
+| `methodVersion` | `String` |  | create+update | Executor or method version that makes outputs interpretable. | kernel.graphql:L1172 |
+| `intentDigests` | `[String!]` |  | create+update | biotech-knowledge-intent.v1 digests and plan digests of the intents the run applied (ADR 0003), in apply order. | kernel.graphql:L1174 |
+| `planDigests` | `[String!]` |  | create+update |  | kernel.graphql:L1175 |
+| `receiptIds` | `[String!]` |  | create+update | biotech-knowledge-receipt.v1 ids (the references Mission Control stores), in apply order. | kernel.graphql:L1177 |
+| `bundleDigest` | `String` |  | create+update | verification.v1 sealed audit bundle digest, when the run produced one. | kernel.graphql:L1179 |
+| `policyOutcome` | [PolicyOutcome](../vocabularies/PolicyOutcome.md) |  | create+update | verification.v1 policy outcome of the run, and the PolicyVersion id applied. | kernel.graphql:L1181 |
+| `policyVersion` | `String` |  | create+update |  | kernel.graphql:L1182 |
+| `verificationRunRef` | `String` |  | create+update | Knowledge Services verification run id (the common operational run; PostgreSQL owns the run and its manifests, R-SV10). | kernel.graphql:L1184 |
+| `runManifestDigest` | `String` |  | create+update | sha256:<hex> of the canonical unsigned sealed run manifest this Activity references (R-SV10). | kernel.graphql:L1186 |
+| `runSealKind` | [RunSealKind](../vocabularies/RunSealKind.md) |  | create+update | Which seal runManifestDigest names (verification, decision or admission snapshot, R-SV10). | kernel.graphql:L1188 |
+| `useDecisionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services use decision the applied effect was admitted under (R-SV10). | kernel.graphql:L1190 |
+| `useDecisionDigest` | `String` |  | create+update | sha256:<hex> digest of that use decision record (R-SV11); official reads compare it with the authority's record before serving. | kernel.graphql:L1192 |
+| `boundEffectDigest` | `String` |  | create+update | sha256:<hex> of the exact normalized native effect the use decision bound (R-SV10); the apply verifies it before writing. | kernel.graphql:L1194 |
+| `effectKey` | `String` |  | create+update | Effect key of the applied effect (the KsIntentMarker scope key, R-SV10). | kernel.graphql:L1196 |
+| `originatingOrigin` | `String` |  | create+update | Canonical JSON digest (or compact string) of the admitted original invocation (origin) the effect descends from (R-SV10). | kernel.graphql:L1198 |
+| `revocationEpoch` | `Int` |  | create+update | Revocation epoch checked at admission under the native transaction (R-SV10). | kernel.graphql:L1200 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1154 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1155 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L1156 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L1157 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1152 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L1154 |
 
 ## Outgoing relationships (4)
 
@@ -87,7 +87,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | Activity.about (OUT) | planner-emitted (kernel plumbing) |
+| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | Activity.about (OUT) | planner-emitted (kernel plumbing) |
 | [WAS_ASSOCIATED_WITH](../relationships/WAS_ASSOCIATED_WITH.md) | [Agent](Agent.md) | structural | recorded-only |  | Activity.agents (OUT) | planner-emitted (kernel plumbing) |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 | [WAS_INFORMED_BY](../relationships/WAS_INFORMED_BY.md) | [Activity](Activity.md) | structural | recorded-only |  | Activity.informedBy (OUT) | planner-emitted (kernel plumbing) |
@@ -101,7 +101,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | [Adjudication](Adjudication.md) | structural | recorded-only |  | Activity.generated (IN); Adjudication.generatedBy (OUT) | planner-emitted (kernel plumbing) |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | [Assertion](Assertion.md) | structural | recorded-only |  | Activity.generated (IN); Assertion.generatedBy (OUT) | planner-emitted (kernel plumbing) |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | [Assessment](Assessment.md) | structural | recorded-only |  | Activity.generated (IN); Assessment.generatedBy (OUT) | planner-emitted (kernel plumbing) |
-| [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | [Entity](../interfaces/Entity.md) (69 members) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
+| [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | [Entity](../interfaces/Entity.md) (73 members) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) | [Report](Report.md) | structural | recorded-only |  | Activity.generated (IN); Report.generatedBy (OUT) | planner-emitted (kernel plumbing) |
 
 ## Legal predicates (0)
@@ -172,6 +172,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L1145-L1215`
+- `release:sdl/modules/kernel.graphql#L1147-L1217`
 - `release:registers/node-register.yaml#Activity`
 - `release:workspace-inputs/identity-rules.yaml#Activity`

@@ -2,11 +2,11 @@
 id: "pred:ISSUED_BY"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ISSUED_BY"]
 aliases: ["issued by"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:d361e90cfe1f00249d9dba953f34f10c1f70b5e7813dd3c830baef55cf49e9cb"
+cardDigest: "sha256:ebd6b320b2821433afaf22674fe898295d83756b1cbeef0883f36e9aa28fb165"
 ---
 # Predicate ISSUED_BY
 

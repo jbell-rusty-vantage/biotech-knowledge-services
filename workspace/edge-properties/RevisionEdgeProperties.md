@@ -2,11 +2,11 @@
 id: "edge:RevisionEdgeProperties"
 kind: "edge-properties"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L381-L388"]
 aliases: ["revision edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:2f8cab54812c99693cef162a12258970adc881bcbd4962c2cc5b5e59034a6f56"
+cardDigest: "sha256:cb5d722da3e227a012b1845a7a393c6fc508387176d4d07d83874b26bc759b13"
 ---
 # Edge properties RevisionEdgeProperties
 

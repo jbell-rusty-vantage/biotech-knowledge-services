@@ -2,11 +2,11 @@
 id: "pred:WARNING_LETTERS_SENT"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#WARNING_LETTERS_SENT"]
 aliases: ["warning letters sent"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:48a776261b5eab0fb8eacfc22704b7b7f3cf6934b6f78f7c747d281869663a1b"
+cardDigest: "sha256:35eee3e1da9c38d271e6c73534d22d5ba10d959e57e20fdfe4795e3e01ac6937"
 ---
 # Predicate WARNING_LETTERS_SENT
 

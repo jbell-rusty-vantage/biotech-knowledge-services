@@ -2,11 +2,11 @@
 id: "iface:Subjectable"
 kind: "interface"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L58-L61"]
 aliases: ["subjectable"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:6f165de45ceb8cd567a4e809d3d5c51fcf693f4d94763a1f1ab4d70db87068d7"
+cardDigest: "sha256:5c55cb12a3125780f78842265591274f45bd1c4cfa0dfabd7984e6ffeca36bf8"
 ---
 # Interface Subjectable
 
@@ -16,7 +16,7 @@ The thin interface for anything an Assertion can be about, an Identifier can ide
 | --- | --- |
 | id | `iface:Subjectable` · raw SDL [sdl:Subjectable](../sdl/Subjectable.graphql) |
 | module | [K](../modules/K.md) |
-| implementers | 56 |
+| implementers | 60 |
 
 ## Fields
 
@@ -38,6 +38,6 @@ These are kernel traversal edges or registered exceptions (OD-45): they reach ev
 - [MENTIONS](../relationships/MENTIONS.md) · derived · kernel-traversal
 - [STEP_USES](../relationships/STEP_USES.md) · structural · registered-exception
 
-## Implementers (56)
+## Implementers (60)
 
-[Source](../nodes/Source.md), [Claim](../nodes/Claim.md), [Agent](../nodes/Agent.md), [ChemicalSubstance](../nodes/ChemicalSubstance.md), [IngredientMaterial](../nodes/IngredientMaterial.md), [Constituent](../nodes/Constituent.md), [Taxon](../nodes/Taxon.md), [Mechanism](../nodes/Mechanism.md), [MolecularEntity](../nodes/MolecularEntity.md), [Condition](../nodes/Condition.md), [Outcome](../nodes/Outcome.md), [Study](../nodes/Study.md), [RegistrationVersion](../nodes/RegistrationVersion.md), [StudyArm](../nodes/StudyArm.md), [InterventionComponent](../nodes/InterventionComponent.md), [StudyPopulation](../nodes/StudyPopulation.md), [OutcomeDefinition](../nodes/OutcomeDefinition.md), [StudyResult](../nodes/StudyResult.md), [Publication](../nodes/Publication.md), [Biomarker](../nodes/Biomarker.md), [Metric](../nodes/Metric.md), [LabTest](../nodes/LabTest.md), [AssayVersion](../nodes/AssayVersion.md), [AlgorithmVersion](../nodes/AlgorithmVersion.md), [ReferenceIntervalVersion](../nodes/ReferenceIntervalVersion.md), [Device](../nodes/Device.md), [Target](../nodes/Target.md), [Intervention](../nodes/Intervention.md), [Protocol](../nodes/Protocol.md), [ProtocolEdition](../nodes/ProtocolEdition.md), [ProtocolStep](../nodes/ProtocolStep.md), [UseConstraint](../nodes/UseConstraint.md), [Product](../nodes/Product.md), [ProductVariant](../nodes/ProductVariant.md), [Package](../nodes/Package.md), [LabelVersion](../nodes/LabelVersion.md), [MerchantListing](../nodes/MerchantListing.md), [Offer](../nodes/Offer.md), [Organization](../nodes/Organization.md), [Person](../nodes/Person.md), [Brand](../nodes/Brand.md), [Award](../nodes/Award.md), [RegulatoryRecord](../nodes/RegulatoryRecord.md), [LegalStatus](../nodes/LegalStatus.md), [Lot](../nodes/Lot.md), [QualityResult](../nodes/QualityResult.md), [CertificationListing](../nodes/CertificationListing.md), [Patent](../nodes/Patent.md), [Channel](../nodes/Channel.md), [MediaWork](../nodes/MediaWork.md), [DecisionCriterion](../nodes/DecisionCriterion.md), [FoodItem](../nodes/FoodItem.md), [FoodCategory](../nodes/FoodCategory.md), [DietaryPattern](../nodes/DietaryPattern.md), [Event](../nodes/Event.md), [Frontier](../nodes/Frontier.md)
+[Source](../nodes/Source.md), [Claim](../nodes/Claim.md), [Agent](../nodes/Agent.md), [ChemicalSubstance](../nodes/ChemicalSubstance.md), [IngredientMaterial](../nodes/IngredientMaterial.md), [Constituent](../nodes/Constituent.md), [Taxon](../nodes/Taxon.md), [Mechanism](../nodes/Mechanism.md), [MolecularEntity](../nodes/MolecularEntity.md), [Condition](../nodes/Condition.md), [Outcome](../nodes/Outcome.md), [Study](../nodes/Study.md), [RegistrationVersion](../nodes/RegistrationVersion.md), [StudyArm](../nodes/StudyArm.md), [InterventionComponent](../nodes/InterventionComponent.md), [StudyPopulation](../nodes/StudyPopulation.md), [OutcomeDefinition](../nodes/OutcomeDefinition.md), [StudyResult](../nodes/StudyResult.md), [Publication](../nodes/Publication.md), [Biomarker](../nodes/Biomarker.md), [Metric](../nodes/Metric.md), [LabTest](../nodes/LabTest.md), [AssayVersion](../nodes/AssayVersion.md), [AlgorithmVersion](../nodes/AlgorithmVersion.md), [ReferenceIntervalVersion](../nodes/ReferenceIntervalVersion.md), [Device](../nodes/Device.md), [Target](../nodes/Target.md), [Intervention](../nodes/Intervention.md), [Protocol](../nodes/Protocol.md), [ProtocolEdition](../nodes/ProtocolEdition.md), [ProtocolStep](../nodes/ProtocolStep.md), [UseConstraint](../nodes/UseConstraint.md), [Product](../nodes/Product.md), [ProductVariant](../nodes/ProductVariant.md), [Package](../nodes/Package.md), [LabelVersion](../nodes/LabelVersion.md), [MerchantListing](../nodes/MerchantListing.md), [Offer](../nodes/Offer.md), [Organization](../nodes/Organization.md), [Person](../nodes/Person.md), [Brand](../nodes/Brand.md), [Award](../nodes/Award.md), [RegulatoryRecord](../nodes/RegulatoryRecord.md), [LegalStatus](../nodes/LegalStatus.md), [Lot](../nodes/Lot.md), [QualityResult](../nodes/QualityResult.md), [CertificationListing](../nodes/CertificationListing.md), [Patent](../nodes/Patent.md), [Channel](../nodes/Channel.md), [MediaWork](../nodes/MediaWork.md), [DecisionCriterion](../nodes/DecisionCriterion.md), [FoodItem](../nodes/FoodItem.md), [FoodCategory](../nodes/FoodCategory.md), [DietaryPattern](../nodes/DietaryPattern.md), [Event](../nodes/Event.md), [Frontier](../nodes/Frontier.md), [ModelVersion](../nodes/ModelVersion.md), [DataAssetVersion](../nodes/DataAssetVersion.md), [BenchmarkVersion](../nodes/BenchmarkVersion.md), [EvaluationResult](../nodes/EvaluationResult.md)

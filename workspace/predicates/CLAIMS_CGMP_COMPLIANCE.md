@@ -2,11 +2,11 @@
 id: "pred:CLAIMS_CGMP_COMPLIANCE"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CLAIMS_CGMP_COMPLIANCE"]
 aliases: ["claims cgmp compliance"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:8bfe36fcb2752db9b6cfe3021a579cf2e6dda0e33fe556710c61018af64dc99c"
+cardDigest: "sha256:469053ed57864a1ed7c4f1c96aa3fc73b1d9bc906bc194d11c7c4de8e9ff50de"
 ---
 # Predicate CLAIMS_CGMP_COMPLIANCE
 

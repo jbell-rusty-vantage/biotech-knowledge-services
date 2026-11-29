@@ -2,11 +2,11 @@
 id: "pred:SOLE_SOURCE_SUPPLIER_DEPENDENCE"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SOLE_SOURCE_SUPPLIER_DEPENDENCE"]
 aliases: ["sole source supplier dependence"]
 capabilities: ["get"]
-cardDigest: "sha256:220a7af678eb1357db466392ae92ff38542cd42852889a3de8f6feac0a4217c4"
+cardDigest: "sha256:9fcac7636d0ae002394bda11bdb1aa9b34a586a76f88ec01b04d6bc3bd6ec42f"
 ---
 # Predicate SOLE_SOURCE_SUPPLIER_DEPENDENCE
 

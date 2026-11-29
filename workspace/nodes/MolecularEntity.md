@@ -2,11 +2,11 @@
 id: "node:MolecularEntity"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L300-L323","release:registers/node-register.yaml#MolecularEntity","release:workspace-inputs/identity-rules.yaml#MolecularEntity"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L302-L325","release:registers/node-register.yaml#MolecularEntity","release:workspace-inputs/identity-rules.yaml#MolecularEntity"]
 aliases: ["molecular entity","molecular-entity","molecularentity"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:2739925d51d52d8e215d254d463cfa86fad145cb0572141a918a246f9dbd0199"
+cardDigest: "sha256:6ba371a5c0c23e674fe6fc172a3cc6273dae4b3fd7e67d516ed395b3f797ee88"
 ---
 # MolecularEntity
 
@@ -24,7 +24,7 @@ Purpose: a gene, protein, protein complex, protein family or non-coding RNA that
 | interfaces | [Entity](../interfaces/Entity.md), [Subjectable](../interfaces/Subjectable.md) |
 | identity rule (register) | `ncbiTaxonId` + `primary identifier (UNIPROT for proteins, HGNC for human genes, NCBI_GENE / ENSEMBL_GENE otherwise)` |
 | identity keys | `uid`, `name`, `ncbiTaxonId` |
-| identifier schemes | `UNIPROT` (active), `HGNC` (active), `NCBI_GENE` (disabled), `ENSEMBL_GENE` (disabled), `WIKIDATA` (active), `CHEMBL` (active) |
+| identifier schemes | `UNIPROT` (active), `HGNC` (active), `NCBI_GENE` (disabled), `ENSEMBL_GENE` (disabled), `WIKIDATA` (active), `CHEMBL` (active), `SEQUENCE_DIGEST` (disabled) |
 | name match (workspace rule) | `name` · uid slug from `name` · rules [identity-rules](../rules/identity-rules.md) |
 
 ## Properties (13)
@@ -33,41 +33,42 @@ Purpose: a gene, protein, protein complex, protein family or non-coding RNA that
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D2.graphql:L304 |
-| `uid` | `String!` | yes | create+update |  | D2.graphql:L305 |
+| `id` | `ID!` | yes | create+update |  | D2.graphql:L306 |
+| `uid` | `String!` | yes | create+update |  | D2.graphql:L307 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D2.graphql:L306 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L308 |
-| `entityKind` | [MolecularEntityKind](../vocabularies/MolecularEntityKind.md) |  | create+update |  | D2.graphql:L311 |
-| `geneSymbol` | `String` |  | create+update | Official symbol (HGNC for human), e.g. SIRT1, MTOR, FKBP1A. | D2.graphql:L313 |
-| `organism` | [ModelOrganism](../vocabularies/ModelOrganism.md) |  | create+update |  | D2.graphql:L314 |
-| `ncbiTaxonId` | `String` |  | create+update | NCBI Taxonomy id as a string (9606 human, 10090 mouse). | D2.graphql:L316 |
-| `description` | `String` |  | create+update |  | D2.graphql:L317 |
-| `synonyms` | `[String!]` |  | create+update |  | D2.graphql:L318 |
+| `name` | `String` |  | create+update |  | D2.graphql:L308 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L310 |
+| `entityKind` | [MolecularEntityKind](../vocabularies/MolecularEntityKind.md) |  | create+update |  | D2.graphql:L313 |
+| `geneSymbol` | `String` |  | create+update | Official symbol (HGNC for human), e.g. SIRT1, MTOR, FKBP1A. | D2.graphql:L315 |
+| `organism` | [ModelOrganism](../vocabularies/ModelOrganism.md) |  | create+update |  | D2.graphql:L316 |
+| `ncbiTaxonId` | `String` |  | create+update | NCBI Taxonomy id as a string (9606 human, 10090 mouse). | D2.graphql:L318 |
+| `description` | `String` |  | create+update |  | D2.graphql:L319 |
+| `synonyms` | `[String!]` |  | create+update |  | D2.graphql:L320 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L309 |
-| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L310 |
+| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L311 |
+| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L312 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L307 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L309 |
 
-## Outgoing relationships (3)
+## Outgoing relationships (4)
 
 Stored direction is this type -> target. Interface and union targets are collapsed; expand with `bks-schema neighbors node:MolecularEntity --direction out --expand`.
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
+| [DESIGNED_WITH_MODEL](../relationships/DESIGNED_WITH_MODEL.md) | [ModelVersion](ModelVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ModelVersion.designedMolecularEntities (IN) | `edge.assert` |
 | [HAS_IDENTIFIER](../relationships/HAS_IDENTIFIER.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Identifier](Identifier.md) | asserted | episode | [IdentifierLinkProperties](../edge-properties/IdentifierLinkProperties.md) | Identifier.identifies (IN) | `identifier.attach` |
 | [PARTICIPATES_IN](../relationships/PARTICIPATES_IN.md) | [Mechanism](Mechanism.md) | asserted | recorded-only | [MechanismReferenceProperties](../edge-properties/MechanismReferenceProperties.md) | MolecularEntity.participatesIn (OUT) | `edge.assert` |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
@@ -90,7 +91,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [MENTIONS](../relationships/MENTIONS.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Chunk](Chunk.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (17)
+## Legal predicates (18)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -101,6 +102,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [DECREASES_ACTIVITY_OF](../predicates/DECREASES_ACTIVITY_OF.md) | object | relationship | assertion-only | D2 |
 | [DECREASES_LEVEL_OF](../predicates/DECREASES_LEVEL_OF.md) | subject+object | relationship | assertion-only | D2 |
 | [DECREASES_RISK_OF](../predicates/DECREASES_RISK_OF.md) | subject | relationship | assertion-only | D2 |
+| [DESIGNED_WITH_MODEL](../predicates/DESIGNED_WITH_MODEL.md) | subject | authorizing | typed-edge | D14 |
 | [DEVELOPS_THERAPY_TARGETING](../predicates/DEVELOPS_THERAPY_TARGETING.md) | object | relationship | assertion-only | D7 |
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |
 | [HAS_IDENTIFIER](../predicates/HAS_IDENTIFIER.md) | subject | authorizing | typed-edge | K |
@@ -141,7 +143,9 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Forbidden implications
 
-(none)
+- `DESIGNED_WITH_MODEL` does NOT imply `HAS_APPROVED_INDICATION`
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
+- `USES_MODEL` does NOT imply `DESIGNED_WITH_MODEL`
 
 ## Tasks
 
@@ -154,6 +158,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L300-L323`
+- `release:sdl/modules/D2.graphql#L302-L325`
 - `release:registers/node-register.yaml#MolecularEntity`
 - `release:workspace-inputs/identity-rules.yaml#MolecularEntity`

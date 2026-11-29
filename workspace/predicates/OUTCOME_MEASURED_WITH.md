@@ -2,11 +2,11 @@
 id: "pred:OUTCOME_MEASURED_WITH"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OUTCOME_MEASURED_WITH"]
 aliases: ["outcome measured with"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:b08f8576690c426002ba6f86c702b5548c2c339fae229f736b215e392bbd4191"
+cardDigest: "sha256:5823c2ba5aac5dcd76dcaa579e6891f7d418c6ec0a0f4efbcbfa3b01e70922fe"
 ---
 # Predicate OUTCOME_MEASURED_WITH
 

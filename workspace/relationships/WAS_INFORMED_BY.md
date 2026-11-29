@@ -2,11 +2,11 @@
 id: "rel:WAS_INFORMED_BY"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#WAS_INFORMED_BY","release:rules/temporal-rules.yaml#WAS_INFORMED_BY","release:sdl/modules/kernel.graphql#L1145-L1215 (Activity)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#WAS_INFORMED_BY","release:rules/temporal-rules.yaml#WAS_INFORMED_BY","release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)"]
 aliases: ["was informed by"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:aa770a80d58bed6ccca6f45da7e0855b809d0e706017752369a44255a98c5168"
+cardDigest: "sha256:eda61fff40a1580f851d1ba9a54cfaf194906572a7835f0cd8d0949231a3d81e"
 ---
 # Relationship WAS_INFORMED_BY
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#WAS_INFORMED_BY`
 - `release:rules/temporal-rules.yaml#WAS_INFORMED_BY`
-- `release:sdl/modules/kernel.graphql#L1145-L1215 (Activity)`
+- `release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)`

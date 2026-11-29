@@ -2,11 +2,11 @@
 id: "node:Intervention"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L288-L304","release:registers/node-register.yaml#Intervention","release:workspace-inputs/identity-rules.yaml#Intervention"]
 aliases: ["intervention","node:Exposure","node:Lifestyle","node:Procedure","node:Treatment","Exposure","Lifestyle","Procedure","Treatment"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:361adc6040c43d619d54961cfeaa7ea5cae88b3cec762a9a44c23b63b9e9e2b0"
+cardDigest: "sha256:021658e8e258a0f8210165b024e11d943fb21fdc2c26c002d962354f9da5411a"
 ---
 # Intervention
 
@@ -60,13 +60,14 @@ Purpose: an intervention CONCEPT that is not simply a substance or a product: a 
 | --- | --- | --- | --- | --- | --- |
 | `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D5.graphql:L295 |
 
-## Outgoing relationships (3)
+## Outgoing relationships (4)
 
 Stored direction is this type -> target. Interface and union targets are collapsed; expand with `bks-schema neighbors node:Intervention --direction out --expand`.
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
 | [AFFECTS_MECHANISM](../relationships/AFFECTS_MECHANISM.md) | [Mechanism](Mechanism.md) | derived | recorded-only | [MechanismProjectionProperties](../edge-properties/MechanismProjectionProperties.md) | Mechanism.affectedBy (IN) | read-only |
+| [DESIGNED_WITH_MODEL](../relationships/DESIGNED_WITH_MODEL.md) | [ModelVersion](ModelVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ModelVersion.designedInterventions (IN) | `edge.assert` |
 | [HAS_IDENTIFIER](../relationships/HAS_IDENTIFIER.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Identifier](Identifier.md) | asserted | episode | [IdentifierLinkProperties](../edge-properties/IdentifierLinkProperties.md) | Identifier.identifies (IN) | `identifier.attach` |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 
@@ -89,7 +90,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [MENTIONS](../relationships/MENTIONS.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Chunk](Chunk.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (11)
+## Legal predicates (12)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -99,6 +100,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [ATTENUATES_INDUCTION_OF](../predicates/ATTENUATES_INDUCTION_OF.md) | subject | relationship | assertion-only | D2 |
 | [CAUSES_ADVERSE_EFFECT](../predicates/CAUSES_ADVERSE_EFFECT.md) | subject | literal | literal | D5 |
 | [DECREASES_ACTIVITY_OF](../predicates/DECREASES_ACTIVITY_OF.md) | subject | relationship | assertion-only | D2 |
+| [DESIGNED_WITH_MODEL](../predicates/DESIGNED_WITH_MODEL.md) | subject | authorizing | typed-edge | D14 |
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |
 | [HAS_IDENTIFIER](../predicates/HAS_IDENTIFIER.md) | subject | authorizing | typed-edge | K |
 | [INCREASES_ACTIVITY_OF](../predicates/INCREASES_ACTIVITY_OF.md) | subject | relationship | assertion-only | D2 |
@@ -135,7 +137,9 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Forbidden implications
 
-(none)
+- `DESIGNED_WITH_MODEL` does NOT imply `HAS_APPROVED_INDICATION`
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
+- `USES_MODEL` does NOT imply `DESIGNED_WITH_MODEL`
 
 ## Tasks
 

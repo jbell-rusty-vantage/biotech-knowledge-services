@@ -2,11 +2,11 @@
 id: "enum:AlgorithmOutputKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L222-L229"]
 aliases: ["algorithm output kind"]
 capabilities: ["get"]
-cardDigest: "sha256:7bfca75171d0e1263c7a6abce7d6fc5001d66dc6c7ed9c80ce8e0059c53b7918"
+cardDigest: "sha256:7a1a5c9d302b769619772bbc4142279a8e6a296ffd8d50ab8b7e556ef745e03e"
 ---
 # Enum AlgorithmOutputKind
 

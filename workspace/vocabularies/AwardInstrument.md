@@ -2,11 +2,11 @@
 id: "enum:AwardInstrument"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L266-L277"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L270-L281"]
 aliases: ["award instrument"]
 capabilities: ["get"]
-cardDigest: "sha256:979637db4c20e6f89136bc889860c7338e4c1f33e02ad95dc38e025937071e90"
+cardDigest: "sha256:07fbde5a2a6aeee7d6dc43bb41936de65182ab1456bf22915bf75ad36d263f1a"
 ---
 # Enum AwardInstrument
 

@@ -2,11 +2,11 @@
 id: "rel:HAS_IDENTIFIER"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_IDENTIFIER","release:rules/temporal-rules.yaml#HAS_IDENTIFIER","release:sdl/modules/kernel.graphql#L1253-L1277 (Identifier)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_IDENTIFIER","release:rules/temporal-rules.yaml#HAS_IDENTIFIER","release:sdl/modules/kernel.graphql#L1255-L1279 (Identifier)"]
 aliases: ["has identifier"]
 capabilities: ["get","neighbors","slice","find","propose:identifier.attach","pattern"]
-cardDigest: "sha256:e8ea71a782bff68f742e0e429ae3437d028e6c402838db6e1e126533da237d66"
+cardDigest: "sha256:32dcb18aafde13b9d45f04fa472098f02490fe6df77e2e89f461faa94e353916"
 ---
 # Relationship HAS_IDENTIFIER
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:e8ea71a782bff68f742e0e429ae3437d028e6c402838db6e1e126533da23
 | cardinality | many (one episode per authorizing Assertion); one (scheme, issuer, normalized value) identifies at most one Subjectable (R-42) |
 | temporal | **episode** |
 | projection gate | (none) |
-| interface endpoints | from [Subjectable](../interfaces/Subjectable.md) (56 members, kernel-traversal) |
+| interface endpoints | from [Subjectable](../interfaces/Subjectable.md) (60 members, kernel-traversal) |
 | registered | yes (relationship register) |
 | required indexes | `rel_HAS_IDENTIFIER_assertion`, `rel_HAS_IDENTIFIER_uid`, `rel_HAS_IDENTIFIER_writer` |
 | write with | `identifier.attach` — emitted by the planner as part of other proposals |
@@ -33,13 +33,13 @@ cardDigest: "sha256:e8ea71a782bff68f742e0e429ae3437d028e6c402838db6e1e126533da23
 - Fields in the stored direction (OUT): (none)
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): `Identifier.identifies (IN)`
 
-## Endpoints (1 declared, 56 concrete pairs)
+## Endpoints (1 declared, 60 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:HAS_IDENTIFIER --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [Subjectable](../interfaces/Subjectable.md) | [Identifier](../nodes/Identifier.md) | 56 |
+| [Subjectable](../interfaces/Subjectable.md) | [Identifier](../nodes/Identifier.md) | 60 |
 
 ## Authorization and evidence
 
@@ -85,4 +85,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_IDENTIFIER`
 - `release:rules/temporal-rules.yaml#HAS_IDENTIFIER`
-- `release:sdl/modules/kernel.graphql#L1253-L1277 (Identifier)`
+- `release:sdl/modules/kernel.graphql#L1255-L1279 (Identifier)`

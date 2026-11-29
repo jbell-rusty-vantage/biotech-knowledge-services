@@ -2,11 +2,11 @@
 id: "enum:AssessmentStatus"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L473-L478"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L475-L480"]
 aliases: ["assessment status"]
 capabilities: ["get"]
-cardDigest: "sha256:60d85d63262fd995cf1423de1af60b2beffa3ca44a0c68b3bab3984476d6948a"
+cardDigest: "sha256:339c22be18e90c95f7d9951ff3c9bac3e0c50c5aba07a3ed994cd4c433113247"
 ---
 # Enum AssessmentStatus
 

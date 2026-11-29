@@ -2,11 +2,11 @@
 id: "node:LabTest"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L379-L418","release:registers/node-register.yaml#LabTest","release:workspace-inputs/identity-rules.yaml#LabTest"]
 aliases: ["lab test","lab-test","labtest","node:PanelDefinition","PanelDefinition"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:21f235f0e91d53c66857252295f2d7e02ece2ced5097ea64cc3972fb76a552f5"
+cardDigest: "sha256:7978e5e77e02f06a2ac19b0ae2cb19f32346d1b297fd181d171d5d2c7341597e"
 ---
 # LabTest
 

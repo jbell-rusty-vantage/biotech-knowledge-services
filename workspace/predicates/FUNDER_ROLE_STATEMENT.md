@@ -2,11 +2,11 @@
 id: "pred:FUNDER_ROLE_STATEMENT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FUNDER_ROLE_STATEMENT"]
 aliases: ["funder role statement"]
 capabilities: ["get"]
-cardDigest: "sha256:fd30e85f7b6e67091d0856ac54041b83d129e721eed36160c9d1a5366c255978"
+cardDigest: "sha256:a92801abdb9590b91fd9c9b27043347be0e20da6d71ee871ae9e2cc64969dcd8"
 ---
 # Predicate FUNDER_ROLE_STATEMENT
 

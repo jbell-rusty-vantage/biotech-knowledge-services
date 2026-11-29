@@ -2,11 +2,11 @@
 id: "pred:AFFECTS_ORGAN"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#AFFECTS_ORGAN"]
 aliases: ["affects organ"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:eb1ef1cf8802d89f83e80a18ed3266c5ea9fe4de8d94ba5f7b226d23e8bd149e"
+cardDigest: "sha256:2807c01a71b37d400f3d450b5976bc3be7c85b192b871c9553817bc4ee72811a"
 ---
 # Predicate AFFECTS_ORGAN
 

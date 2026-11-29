@@ -2,11 +2,11 @@
 id: "enum:BrandKind"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L257-L263"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L261-L267"]
 aliases: ["brand kind"]
 capabilities: ["get"]
-cardDigest: "sha256:96a5809226c37388a98b1b3b00a57f2222c57f7e4ee673678145e645eb9e5955"
+cardDigest: "sha256:411e08be7e8af20a8be53c21f6a01bcdb8097ba7ad66aceefbd0c33827b4293b"
 ---
 # Enum BrandKind
 

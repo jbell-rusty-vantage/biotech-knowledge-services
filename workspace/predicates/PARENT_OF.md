@@ -2,11 +2,11 @@
 id: "pred:PARENT_OF"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PARENT_OF"]
 aliases: ["parent of"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:08a6db407097dcc453d530f5cde7f449466a88221a63093bfbe1fb9b13ebb278"
+cardDigest: "sha256:0b01f8c07faa121c1f9e67fc5c35f141bce3a54a170e47caa1f1131e77e3a922"
 ---
 # Predicate PARENT_OF
 

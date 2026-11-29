@@ -2,11 +2,11 @@
 id: "pred:HAS_REFERENCE_FOOD"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_REFERENCE_FOOD"]
 aliases: ["has reference food"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:6a3f2f71913f4b5100ed88c80ea5fa6b5d90d279323ddb9302f0c9242a77e8f3"
+cardDigest: "sha256:c69f45ac85834e59d2eed6015d1d7768f6d964b142f61adb87b341f881233c54"
 ---
 # Predicate HAS_REFERENCE_FOOD
 

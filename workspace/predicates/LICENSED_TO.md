@@ -2,11 +2,11 @@
 id: "pred:LICENSED_TO"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#LICENSED_TO"]
 aliases: ["licensed to"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:3f6e0efe8900faf14407b1780d8948f398ddc88ab098e788bdb7790db75d52d0"
+cardDigest: "sha256:a5e332e8a42083bc3d940350cacd3704d33854c806ae9d55f25c82a525590424"
 ---
 # Predicate LICENSED_TO
 

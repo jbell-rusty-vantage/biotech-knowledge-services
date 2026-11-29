@@ -2,11 +2,11 @@
 id: "node:Assessment"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L953-L1030","release:registers/node-register.yaml#Assessment","release:workspace-inputs/identity-rules.yaml#Assessment"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L955-L1032","release:registers/node-register.yaml#Assessment","release:workspace-inputs/identity-rules.yaml#Assessment"]
 aliases: ["assessment","node:ApplicabilityDimension","node:ClaimEvidenceAssessment","node:ComparabilityAssessment","node:ConflictRelevanceAssessment","node:EndpointClassification","node:EquivalenceAssessment","node:EventImpactAssessment","node:EvidenceApplicability","node:EvidenceStrengthAssessment","node:EvidenceSynthesis","node:ResolutionHypothesis","node:ResultInterpretation","node:RetellingFidelityAssessment","node:SafetySignal","node:SourceAuthorityAssessment","ApplicabilityDimension","ClaimEvidenceAssessment","ComparabilityAssessment","ConflictRelevanceAssessment","EndpointClassification","EquivalenceAssessment","EventImpactAssessment","EvidenceApplicability","EvidenceStrengthAssessment","EvidenceSynthesis","ResolutionHypothesis","ResultInterpretation","RetellingFidelityAssessment","SafetySignal","SourceAuthorityAssessment"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:df0b6377e8c5e8ecafdce0d19213cddec9a000434f8ef528d926e5b24b49cfab"
+cardDigest: "sha256:376c8f481d3a11a784982db9e74fb2feb6d0c72996732db7f854f207e7e8b29d"
 ---
 # Assessment
 
@@ -33,56 +33,56 @@ Purpose: an immutable, versioned, supersedable judgment asserted by an agent or 
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L957 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L958 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L959 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L960 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L959 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L961 |
-| `assessmentKind` | [AssessmentKind](../vocabularies/AssessmentKind.md) | yes | create+update |  | kernel.graphql:L964 |
-| `assessmentSubkind` | `String` |  | create+update | Domain detail of the kind, registered by the owning domain (e.g. D5.interaction-risk). | kernel.graphql:L966 |
-| `status` | [AssessmentStatus](../vocabularies/AssessmentStatus.md) | yes | create+update |  | kernel.graphql:L967 |
-| `methodVersion` | `String!` | yes | create+update |  | kernel.graphql:L968 |
-| `disposition` | [ClaimDisposition](../vocabularies/ClaimDisposition.md) |  | create+update | VETTING only. | kernel.graphql:L970 |
-| `verdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) |  | create+update | When the assessment judges support of a proposition. | kernel.graphql:L972 |
-| `effectDirection` | [EffectDirection](../vocabularies/EffectDirection.md) |  | create+update |  | kernel.graphql:L973 |
-| `score` | `Float` |  | create+update | The method's own score (e.g. resolution score); never a truth value. | kernel.graphql:L975 |
-| `gradeScheme` | `String` |  | create+update | Named grading scheme (GRADE, OCEBM-2011, USPSTF-2012, CTCAE_V5, LIVERTOX-LIKELIHOOD, BELLLABS-<name>@<version>). | kernel.graphql:L977 |
-| `grade` | `String` |  | create+update | Grade under gradeScheme, as the scheme spells it. | kernel.graphql:L979 |
-| `certainty` | [CertaintyLevel](../vocabularies/CertaintyLevel.md) |  | create+update |  | kernel.graphql:L980 |
-| `conclusionCode` | `String` |  | create+update | Categorical outcome from the vocabulary registered for assessmentSubkind by the owning domain. | kernel.graphql:L982 |
-| `facets` | `[String!]` |  | create+update | Registered `<facet>=<value>` codes for further categorical facets (filter with includes). | kernel.graphql:L984 |
-| `summary` | `String` |  | create+update |  | kernel.graphql:L985 |
-| `rationale` | `String` |  | create+update |  | kernel.graphql:L986 |
-| `evidenceCutoffAt` | `DateTime` |  | create+update | Latest evidence the assessment considered (as-of cutoff). | kernel.graphql:L988 |
-| `inputSetDigest` | `String` |  | create+update | sha256:<hex> over the sorted input uids and their contentHashes. | kernel.graphql:L990 |
-| `rubricRef` | `String` |  | create+update | Versioned rubric reference (assessment kind version) the judgment applied (R-SV10). | kernel.graphql:L992 |
-| `policyRef` | `String` |  | create+update | Versioned policy reference the use decision was taken under (R-SV10). | kernel.graphql:L994 |
-| `useDecisionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services use decision (PostgreSQL authority) this assessment records (R-SV10). | kernel.graphql:L996 |
-| `useDecisionDigest` | `String` |  | create+update | sha256:<hex> digest of that use decision record (R-SV11); official reads compare it with the authority's record before serving. | kernel.graphql:L998 |
-| `useDisposition` | [UseDisposition](../vocabularies/UseDisposition.md) |  | create+update | Disposition of that use decision for the exact effect, use and audience (R-SV10). Separate from disposition (claim vetting). | kernel.graphql:L1000 |
-| `revocationEpoch` | `Int` |  | create+update | Revocation epoch (authoritative per-scope high-water mark) the decision was checked against (R-SV10). A projection never authorizes use after an obse… | kernel.graphql:L1002 |
-| `expiresAt` | `DateTime` |  | create+update | Expiry of the use decision, when it has one (R-SV10). | kernel.graphql:L1004 |
-| `reviewerAdjudicationRef` | `String` |  | create+update | Reference to the qualified human reviewer adjudication that signed the exact bindings, when one did (R-SV10). | kernel.graphql:L1006 |
-| `supersedesUid` | `String` |  | create+update |  | kernel.graphql:L1009 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L961 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L963 |
+| `assessmentKind` | [AssessmentKind](../vocabularies/AssessmentKind.md) | yes | create+update |  | kernel.graphql:L966 |
+| `assessmentSubkind` | `String` |  | create+update | Domain detail of the kind, registered by the owning domain (e.g. D5.interaction-risk). | kernel.graphql:L968 |
+| `status` | [AssessmentStatus](../vocabularies/AssessmentStatus.md) | yes | create+update |  | kernel.graphql:L969 |
+| `methodVersion` | `String!` | yes | create+update |  | kernel.graphql:L970 |
+| `disposition` | [ClaimDisposition](../vocabularies/ClaimDisposition.md) |  | create+update | VETTING only. | kernel.graphql:L972 |
+| `verdict` | [SemanticVerdict](../vocabularies/SemanticVerdict.md) |  | create+update | When the assessment judges support of a proposition. | kernel.graphql:L974 |
+| `effectDirection` | [EffectDirection](../vocabularies/EffectDirection.md) |  | create+update |  | kernel.graphql:L975 |
+| `score` | `Float` |  | create+update | The method's own score (e.g. resolution score); never a truth value. | kernel.graphql:L977 |
+| `gradeScheme` | `String` |  | create+update | Named grading scheme (GRADE, OCEBM-2011, USPSTF-2012, CTCAE_V5, LIVERTOX-LIKELIHOOD, BELLLABS-<name>@<version>). | kernel.graphql:L979 |
+| `grade` | `String` |  | create+update | Grade under gradeScheme, as the scheme spells it. | kernel.graphql:L981 |
+| `certainty` | [CertaintyLevel](../vocabularies/CertaintyLevel.md) |  | create+update |  | kernel.graphql:L982 |
+| `conclusionCode` | `String` |  | create+update | Categorical outcome from the vocabulary registered for assessmentSubkind by the owning domain. | kernel.graphql:L984 |
+| `facets` | `[String!]` |  | create+update | Registered `<facet>=<value>` codes for further categorical facets (filter with includes). | kernel.graphql:L986 |
+| `summary` | `String` |  | create+update |  | kernel.graphql:L987 |
+| `rationale` | `String` |  | create+update |  | kernel.graphql:L988 |
+| `evidenceCutoffAt` | `DateTime` |  | create+update | Latest evidence the assessment considered (as-of cutoff). | kernel.graphql:L990 |
+| `inputSetDigest` | `String` |  | create+update | sha256:<hex> over the sorted input uids and their contentHashes. | kernel.graphql:L992 |
+| `rubricRef` | `String` |  | create+update | Versioned rubric reference (assessment kind version) the judgment applied (R-SV10). | kernel.graphql:L994 |
+| `policyRef` | `String` |  | create+update | Versioned policy reference the use decision was taken under (R-SV10). | kernel.graphql:L996 |
+| `useDecisionRef` | `String` |  | create+update | Immutable reference to the Knowledge Services use decision (PostgreSQL authority) this assessment records (R-SV10). | kernel.graphql:L998 |
+| `useDecisionDigest` | `String` |  | create+update | sha256:<hex> digest of that use decision record (R-SV11); official reads compare it with the authority's record before serving. | kernel.graphql:L1000 |
+| `useDisposition` | [UseDisposition](../vocabularies/UseDisposition.md) |  | create+update | Disposition of that use decision for the exact effect, use and audience (R-SV10). Separate from disposition (claim vetting). | kernel.graphql:L1002 |
+| `revocationEpoch` | `Int` |  | create+update | Revocation epoch (authoritative per-scope high-water mark) the decision was checked against (R-SV10). A projection never authorizes use after an obse… | kernel.graphql:L1004 |
+| `expiresAt` | `DateTime` |  | create+update | Expiry of the use decision, when it has one (R-SV10). | kernel.graphql:L1006 |
+| `reviewerAdjudicationRef` | `String` |  | create+update | Reference to the qualified human reviewer adjudication that signed the exact bindings, when one did (R-SV10). | kernel.graphql:L1008 |
+| `supersedesUid` | `String` |  | create+update |  | kernel.graphql:L1011 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L962 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L963 |
-| `recordedAt` | `DateTime!` | yes | create+update |  | kernel.graphql:L1007 |
-| `recordedTo` | `DateTime` |  | create+update |  | kernel.graphql:L1008 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L964 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L965 |
+| `recordedAt` | `DateTime!` | yes | create+update |  | kernel.graphql:L1009 |
+| `recordedTo` | `DateTime` |  | create+update |  | kernel.graphql:L1010 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L960 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L962 |
 
 ## Outgoing relationships (5)
 
@@ -90,7 +90,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | Assessment.about (OUT); Claim.assessments (IN) | planner-emitted (kernel plumbing) |
+| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | Assessment.about (OUT); Claim.assessments (IN) | planner-emitted (kernel plumbing) |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assertion](Assertion.md) | structural | recorded-only |  | Assessment.inputAssertions (OUT) | planner-emitted (kernel plumbing) |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assessment](Assessment.md) | structural | recorded-only |  | Assessment.inputAssessments (OUT) | planner-emitted (kernel plumbing) |
 | [HAS_EVIDENCE](../relationships/HAS_EVIDENCE.md) | [SourceLocator](SourceLocator.md) | structural | recorded-only | [EvidenceEdgeProperties](../edge-properties/EvidenceEdgeProperties.md) | Assessment.evidence (OUT) | planner-emitted (kernel plumbing) |
@@ -189,6 +189,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L953-L1030`
+- `release:sdl/modules/kernel.graphql#L955-L1032`
 - `release:registers/node-register.yaml#Assessment`
 - `release:workspace-inputs/identity-rules.yaml#Assessment`

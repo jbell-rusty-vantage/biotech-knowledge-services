@@ -2,11 +2,11 @@
 id: "pred:PRODUCT_SAFETY_STATEMENT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PRODUCT_SAFETY_STATEMENT"]
 aliases: ["product safety statement"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:396784a91a4c3ca0a23417fdea4a60d47be1ef10c81aafe23b3ee53a84b40361"
+cardDigest: "sha256:43ec7dd6a97aa2dbfc5d5ffca5f6623a88fabbd1c02550569407eb43f050b9ba"
 ---
 # Predicate PRODUCT_SAFETY_STATEMENT
 

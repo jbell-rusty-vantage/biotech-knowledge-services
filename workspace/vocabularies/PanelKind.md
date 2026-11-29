@@ -2,11 +2,11 @@
 id: "enum:PanelKind"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L136-L145"]
 aliases: ["panel kind"]
 capabilities: ["get"]
-cardDigest: "sha256:4e4e1e67dceaeb64c84c05152c4d1af56db7dd9fff46df962a68f4b74b278e15"
+cardDigest: "sha256:f9854ccc364367e7166444883a3e6b771acfbe9f4695e9325813f0b1c22f24b5"
 ---
 # Enum PanelKind
 

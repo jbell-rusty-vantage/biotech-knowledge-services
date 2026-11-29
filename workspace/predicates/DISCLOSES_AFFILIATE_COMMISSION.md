@@ -2,11 +2,11 @@
 id: "pred:DISCLOSES_AFFILIATE_COMMISSION"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCLOSES_AFFILIATE_COMMISSION"]
 aliases: ["discloses affiliate commission"]
 capabilities: ["get"]
-cardDigest: "sha256:2605a841b4ee911a51468fe0902e2f3ee521ddefbbc7fab62c5c690adc89696f"
+cardDigest: "sha256:970ee307df098a78724e1790999d902fd34dd8a663286bf56e111927028260ab"
 ---
 # Predicate DISCLOSES_AFFILIATE_COMMISSION
 

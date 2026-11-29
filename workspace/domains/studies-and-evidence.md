@@ -2,11 +2,11 @@
 id: "dom:studies-and-evidence"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#studies-and-evidence"]
 aliases: ["studies-and-evidence","studies and evidence"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:b3b1d2ec982c01237a5005d9adee1ca36bdbd9a32fc0e976a078fe5ce1ee88aa"
+cardDigest: "sha256:12510f5007b5c64c9be3aa1300c334f09e37ce9595ebdbad16c18dcc3800cf81"
 ---
 # Domain: Clinical and preclinical evidence
 

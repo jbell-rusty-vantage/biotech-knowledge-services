@@ -150,7 +150,7 @@ describe("target and graph gates", () => {
     assert.equal(confirmGraph("abcd1234.databases.neo4j.io", aura, { BKS_BIOTECH_GRAPH_URI: aura }, { requireEnv: true }), "abcd1234.databases.neo4j.io");
   });
   it("graph: Biotech markers or empty; content without a marker needs --allow-unmarked-graph", () => {
-    assert.deepEqual(evaluateGraph({ nodes: 10, markers: [{ releaseId: "biotech-schema-v2.2.0" }] }), ["biotech-schema-v2.2.0"]);
+    assert.deepEqual(evaluateGraph({ nodes: 10, markers: [{ releaseId: "biotech-schema-v2.3.0" }] }), ["biotech-schema-v2.3.0"]);
     assert.deepEqual(evaluateGraph({ nodes: 0, markers: [] }), []);
     assert.throws(() => evaluateGraph({ nodes: 5, markers: [] }), refusal("GRAPH_UNMARKED"));
     assert.deepEqual(evaluateGraph({ nodes: 5, markers: [] }, { allowUnmarked: true }), []);
@@ -225,7 +225,7 @@ describe("plan and session gates (F1, F2, F4)", () => {
     assert.throws(() => checkDryRunReceipt(write({ ...base, graphHost: null }), ctx("aaaa1111.databases.neo4j.io")), refusal("WIPE_DRY_RUN_MISMATCH"));
     assert.equal(checkDryRunReceipt(write(base), ctx("AAAA1111.databases.neo4j.io")).inventoryDigest, base.inventoryDigest);
     assert.equal(checkDryRunReceipt(write({ ...base, flags: { skipGraph: false, allowUnmarkedGraph: false, allowSessions: false } }), ctx("aaaa1111.databases.neo4j.io")).inventoryDigest, base.inventoryDigest, "flag order is irrelevant");
-    const graph = (host) => [{ step: "graph", host, status: "would-delete", nodesBefore: 5, relationshipsBefore: 2, labels: { A: 5 }, markersBefore: ["biotech-schema-v2.2.0"] }];
+    const graph = (host) => [{ step: "graph", host, status: "would-delete", nodesBefore: 5, relationshipsBefore: 2, labels: { A: 5 }, markersBefore: ["biotech-schema-v2.3.0"] }];
     assert.notEqual(inventoryDigest(graph("aaaa1111.databases.neo4j.io")), inventoryDigest(graph("bbbb2222.databases.neo4j.io")));
     assert.equal(inventoryDigest(graph("aaaa1111.databases.neo4j.io")), inventoryDigest(graph("AAAA1111.databases.neo4j.io")));
     rmSync(dir, { recursive: true, force: true });
@@ -256,8 +256,8 @@ describe("pins", () => {
     assert.throws(() => componentCli(empty), refusal("TOOL_MISSING"));
     rmSync(empty, { recursive: true, force: true });
   });
-  it("ships biotech-schema-v2.2.0 for the graph release", () => {
-    assert.equal(PINS.bks.releaseId, "biotech-schema-v2.2.0");
+  it("ships biotech-schema-v2.3.0 for the graph release", () => {
+    assert.equal(PINS.bks.releaseId, "biotech-schema-v2.3.0");
   });
 });
 
@@ -590,7 +590,7 @@ describe(`real installer in remote-reinstall mode${withGraph ? " with the local 
         const graph = receipt.steps.find((s) => s.step === "graph");
         assert.equal(graph.status, "would-delete");
         assert.equal(graph.labels.Compound, 1);
-        assert.ok(graph.markersBefore.includes("biotech-schema-v2.2.0"));
+        assert.ok(graph.markersBefore.includes("biotech-schema-v2.3.0"));
       }
       assert.match(readFileSync(receipt.summaryPath, "utf8"), /lock_timeout: 5 s/);
       for (const s of ["knowledge_verification", "capability_search", "mission_control"]) assert.ok(await schemaPresent(s), s);
@@ -683,7 +683,7 @@ describe(`real installer in remote-reinstall mode${withGraph ? " with the local 
       assert.equal(fresh.body.changed, true);
       assert.ok(fresh.body.steps.includes("graph-release:applied"));
       const markers = await graphSession("MATCH (m:KsReleaseMarker) RETURN m.releaseId AS releaseId");
-      assert.deepEqual(markers.map((m) => m.releaseId), ["biotech-schema-v2.2.0"]);
+      assert.deepEqual(markers.map((m) => m.releaseId), ["biotech-schema-v2.3.0"]);
       const receipt = JSON.parse(readFileSync(join(dir, "install-3", "install-receipt.json"), "utf8"));
       assert.equal(receipt.target.postgres.identity.status, "evidence");
       assert.equal(receipt.pins.missionControl.version, "1.9.0");

@@ -2,11 +2,11 @@
 id: "pred:WORSENS_TARGET"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#WORSENS_TARGET"]
 aliases: ["worsens target"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:9958a1a3546a038c8ee2a933b37ba9f398b49d32f57ff6f0112cb027364b2782"
+cardDigest: "sha256:5c980fd8f3c7cda1081b49c1dcb283409a353b611c00007b938763488cddc1fa"
 ---
 # Predicate WORSENS_TARGET
 

@@ -2,11 +2,11 @@
 id: "pred:AWARD_AMOUNT_FISCAL_YEAR"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#AWARD_AMOUNT_FISCAL_YEAR"]
 aliases: ["award amount fiscal year"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:03b19cafa28d6c902bad9cd9dd60a0f91e82c2ac544a117a50f4434e27fcac1e"
+cardDigest: "sha256:af3cc9cf5780f5c2b5a1a80728f2a4ddd947662b33352ad9f0327efb12891e8f"
 ---
 # Predicate AWARD_AMOUNT_FISCAL_YEAR
 

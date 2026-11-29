@@ -2,11 +2,11 @@
 id: "node:SourceLocator"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L631-L669","release:registers/node-register.yaml#SourceLocator","release:workspace-inputs/identity-rules.yaml#SourceLocator"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L633-L671","release:registers/node-register.yaml#SourceLocator","release:workspace-inputs/identity-rules.yaml#SourceLocator"]
 aliases: ["source locator","locator","sourcelocator","node:FigurePanel","node:MediaAnnotation","node:Mention","node:ProductLabelRegion","FigurePanel","MediaAnnotation","Mention","ProductLabelRegion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:c15f554b3ec9eae4fc6cd14c5cf13d7042501e56260a46c7bfbdeca4ec983a40"
+cardDigest: "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314"
 ---
 # SourceLocator
 
@@ -33,43 +33,43 @@ Purpose: reproducible selector for the exact span, cell, page region, JSON point
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L635 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L636 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L637 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L638 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L637 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L639 |
-| `selectorKind` | [SelectorKind](../vocabularies/SelectorKind.md) | yes | create+update |  | kernel.graphql:L642 |
-| `selectorDigest` | `String!` | yes | create+update | sha256:<hex> over the canonical JSON of the verification.v1 selector; identity with the snapshot. | kernel.graphql:L644 |
-| `selectorJson` | `String!` | yes | create+update | Canonical JSON of the full verification.v1 selector (offset basis, normalization, table cell, JSON pointer, bbox); `basis` (projection id@version) is… | kernel.graphql:L646 |
-| `exact` | `String` |  | create+update | Verbatim selected text (TextQuoteSelector.exact) when textual. | kernel.graphql:L648 |
-| `prefix` | `String` |  | create+update |  | kernel.graphql:L649 |
-| `suffix` | `String` |  | create+update |  | kernel.graphql:L650 |
-| `quoteHash` | `String` |  | create+update | sha256:<hex> of exact after normalization. | kernel.graphql:L652 |
-| `startOffset` | `Int` |  | create+update |  | kernel.graphql:L653 |
-| `endOffset` | `Int` |  | create+update |  | kernel.graphql:L654 |
-| `page` | `Int` |  | create+update | 1-based page (PDF_TEXT, BOUNDING_BOX). | kernel.graphql:L656 |
-| `mediaStartSeconds` | `Float` |  | create+update | Media time on the captured rendition's own timeline (MEDIA_TIMECODE). | kernel.graphql:L658 |
-| `mediaEndSeconds` | `Float` |  | create+update |  | kernel.graphql:L659 |
-| `speakerLabelInSource` | `String` |  | create+update | Speaker label printed beside the span (what the source printed, not attribution). | kernel.graphql:L661 |
-| `reanchorsLocatorUid` | `String` |  | create+update | uid of the older-snapshot locator this one re-finds (exact or fuzzy, in reanchorMatch). | kernel.graphql:L663 |
-| `reanchorMatch` | `String` |  | create+update |  | kernel.graphql:L664 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L639 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L641 |
+| `selectorKind` | [SelectorKind](../vocabularies/SelectorKind.md) | yes | create+update |  | kernel.graphql:L644 |
+| `selectorDigest` | `String!` | yes | create+update | sha256:<hex> over the canonical JSON of the verification.v1 selector; identity with the snapshot. | kernel.graphql:L646 |
+| `selectorJson` | `String!` | yes | create+update | Canonical JSON of the full verification.v1 selector (offset basis, normalization, table cell, JSON pointer, bbox); `basis` (projection id@version) is… | kernel.graphql:L648 |
+| `exact` | `String` |  | create+update | Verbatim selected text (TextQuoteSelector.exact) when textual. | kernel.graphql:L650 |
+| `prefix` | `String` |  | create+update |  | kernel.graphql:L651 |
+| `suffix` | `String` |  | create+update |  | kernel.graphql:L652 |
+| `quoteHash` | `String` |  | create+update | sha256:<hex> of exact after normalization. | kernel.graphql:L654 |
+| `startOffset` | `Int` |  | create+update |  | kernel.graphql:L655 |
+| `endOffset` | `Int` |  | create+update |  | kernel.graphql:L656 |
+| `page` | `Int` |  | create+update | 1-based page (PDF_TEXT, BOUNDING_BOX). | kernel.graphql:L658 |
+| `mediaStartSeconds` | `Float` |  | create+update | Media time on the captured rendition's own timeline (MEDIA_TIMECODE). | kernel.graphql:L660 |
+| `mediaEndSeconds` | `Float` |  | create+update |  | kernel.graphql:L661 |
+| `speakerLabelInSource` | `String` |  | create+update | Speaker label printed beside the span (what the source printed, not attribution). | kernel.graphql:L663 |
+| `reanchorsLocatorUid` | `String` |  | create+update | uid of the older-snapshot locator this one re-finds (exact or fuzzy, in reanchorMatch). | kernel.graphql:L665 |
+| `reanchorMatch` | `String` |  | create+update |  | kernel.graphql:L666 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L640 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L641 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L642 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L643 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L638 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L640 |
 
 ## Outgoing relationships (1)
 
@@ -165,6 +165,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L631-L669`
+- `release:sdl/modules/kernel.graphql#L633-L671`
 - `release:registers/node-register.yaml#SourceLocator`
 - `release:workspace-inputs/identity-rules.yaml#SourceLocator`

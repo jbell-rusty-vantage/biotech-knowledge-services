@@ -2,11 +2,11 @@
 id: "task:trace-answer-to-source"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#trace-answer-to-source"]
 aliases: ["trace-answer-to-source","trace answer to source"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:a653643fd076197172e0469b9c112b603d40b5b6e8d56100a4bb239dfc393045"
+cardDigest: "sha256:76ff9ed6967713c1853afc3a0532c17d0b1d97ff02bbc2521338a54ada525f68"
 ---
 # Task: Trace an assertion to its source span and adjudication
 

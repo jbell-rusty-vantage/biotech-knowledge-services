@@ -1,0 +1,42 @@
+"""
+Purpose: one reported score of one ModelVersion on one BenchmarkVersion under one metric and subset. Insert-only (the D4
+ReferenceIntervalVersion precedent). Who reported it is the asserter of its Assertions, never a field: self-reported is
+asserter ∈ the model's DEVELOPED_BY organizations, challenge-organizer is asserter ∈ ORGANIZES_BENCHMARK, else third party
+(computed at query time).
+Identity rule (ID-21): payloadHash over (model version uid, benchmark version uid, metricKey, subsetText, value, unitCode).
+uid token: `evaluation-result`.
+Questions: Q-D14-04.
+"""
+type EvaluationResult implements Entity & Subjectable
+  @node(labels: ["EvaluationResult", "Entity"])
+  @query(aggregate: false)
+  @mutation(operations: []) {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  lastWriterRunId: String
+  createdAt: DateTime
+  updatedAt: DateTime
+  "Key into the versioned metric table (PR-12), e.g. rmsd-lt-2a-success, lddt-pli, spearman, pds."
+  metricKey: String!
+  value: Float!
+  "UCUM code or '1' for dimensionless scores."
+  unitCode: String
+  dispersionKind: DispersionKind
+  lowerBound: Float
+  upperBound: Float
+  higherIsBetter: Boolean
+  "Subset or slice as stated (similarity bin 0-30, held-out targets, all)."
+  subsetText: String @filterable(byValue: false, byAggregate: false) @sortable(byValue: false)
+  "sha256:<hex> identity digest (ID-21)."
+  payloadHash: String!
+  """class: asserted (R-26: links independently identified records; part of the result's identity); cardinality: exactly_one; questions: Q-D14-04."""
+  model: [ModelVersion!]!
+    @relationship(type: "RESULT_OF_MODEL", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted (R-26); cardinality: exactly_one; questions: Q-D14-04."""
+  benchmark: [BenchmarkVersion!]!
+    @relationship(type: "RESULT_ON_BENCHMARK", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+}

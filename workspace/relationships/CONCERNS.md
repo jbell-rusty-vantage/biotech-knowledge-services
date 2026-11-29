@@ -2,11 +2,11 @@
 id: "rel:CONCERNS"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#CONCERNS","release:rules/temporal-rules.yaml#CONCERNS","release:sdl/modules/D8.graphql#L645-L689 (Patent)","release:sdl/modules/D8.graphql#L372-L439 (RegulatoryRecord)"]
 aliases: ["concerns","rel:INSPECTED_FACILITY","rel:LICENSE_COVERS","rel:SUBMISSION_ABOUT","INSPECTED_FACILITY","LICENSE_COVERS","SUBMISSION_ABOUT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:47f1b3a7f04962a75ca72c3e386a138a4e81cc99426de4dafd42b607f6f2056a"
+cardDigest: "sha256:25b4c62bf0425a6c16f7b5064c8723ce3318fc98d208b8e41dd43d090c9d83fa"
 ---
 # Relationship CONCERNS
 

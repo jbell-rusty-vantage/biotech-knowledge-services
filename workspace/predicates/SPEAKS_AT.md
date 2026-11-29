@@ -2,11 +2,11 @@
 id: "pred:SPEAKS_AT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SPEAKS_AT"]
 aliases: ["speaks at"]
 capabilities: ["get"]
-cardDigest: "sha256:b5bef540fe06e6b3f8f0f834a8946f10ce738608023a4fc41976041ae8cefe20"
+cardDigest: "sha256:792815bfb7383eab2f49d1c9ab5044d4e4dc5f3e8d0a204d1cbb353b67568403"
 ---
 # Predicate SPEAKS_AT
 

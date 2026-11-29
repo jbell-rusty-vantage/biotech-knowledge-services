@@ -2,11 +2,11 @@
 id: "node:AlgorithmVersion"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L475-L520","release:registers/node-register.yaml#AlgorithmVersion","release:workspace-inputs/identity-rules.yaml#AlgorithmVersion"]
 aliases: ["algorithm version","algorithm-version","algorithmversion","node:Algorithm","node:FirmwareVersion","Algorithm","FirmwareVersion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:83b8b5167027126e4ec6281663df67b8ccddfe5159d6ecd62a5ace371daed110"
+cardDigest: "sha256:18bc0c2da4525b6e2248d1b3f6f2f35586689019d16fb40048f1b8896a77c18e"
 ---
 # AlgorithmVersion
 
@@ -100,7 +100,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [PERFORMED_WITH_VERSION](../relationships/PERFORMED_WITH_VERSION.md) | [LabTest](LabTest.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | LabTest.algorithmVersions (OUT) | `edge.assert` |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (15)
+## Legal predicates (16)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -112,6 +112,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |
 | [FIELD_NOT_REPORTED](../predicates/FIELD_NOT_REPORTED.md) | subject | literal | literal | K |
 | [HAS_IDENTIFIER](../predicates/HAS_IDENTIFIER.md) | subject | authorizing | typed-edge | K |
+| [IMPLEMENTS_MODEL](../predicates/IMPLEMENTS_MODEL.md) | subject | relationship | assertion-only | D14 |
 | [IMPLEMENTS_PUBLICATION](../predicates/IMPLEMENTS_PUBLICATION.md) | subject | relationship | assertion-only | D4 |
 | [INPUT_FEATURE_COUNT](../predicates/INPUT_FEATURE_COUNT.md) | subject | field | field | D4 |
 | [INPUT_PLATFORMS](../predicates/INPUT_PLATFORMS.md) | subject | field | field | D4 |

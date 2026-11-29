@@ -2,11 +2,11 @@
 id: "node:SourceSnapshot"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L580-L622","release:registers/node-register.yaml#SourceSnapshot","release:workspace-inputs/identity-rules.yaml#SourceSnapshot"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L582-L624","release:registers/node-register.yaml#SourceSnapshot","release:workspace-inputs/identity-rules.yaml#SourceSnapshot"]
 aliases: ["source snapshot","snapshot","sourcesnapshot","node:SourceRevisionEvent","SourceRevisionEvent"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:72eb7b3ac5bfb5d65826602e18cc414ec4f1c5e61dd9040665a8b90e466e719e"
+cardDigest: "sha256:314f61e85a61c59d5f9fdd6f04eac7336ebb0f48acf083efc9524ed00f4dd56e"
 ---
 # SourceSnapshot
 
@@ -33,42 +33,42 @@ Purpose: immutable capture of a Source at a retrieval time (verification.v1 Veri
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L584 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L585 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L586 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L587 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | kernel.graphql:L586 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L588 |
-| `retrievedAt` | `DateTime!` | yes | create+update | When BellLabs fetched the bytes. | kernel.graphql:L592 |
-| `observedAt` | `DateTime` |  | create+update | When the content is known to have been displayed (archive capture time for a late source). | kernel.graphql:L594 |
-| `publishedAt` | `DateTime` |  | create+update | Issuer's date for this version. | kernel.graphql:L596 |
-| `contentHash` | `String!` | yes | create+update | sha256:<hex> of the captured artifact (verification.v1 contentArtifact digest); snapshot identity. | kernel.graphql:L598 |
-| `contentHashBasis` | `String!` | yes | create+update | Input of contentHash (R-35): RAW_BYTES \| CANONICAL_PROJECTION (a registered projection id@version over stored raw bytes) \| TOOL_RENDITION (Firecrawl… | kernel.graphql:L600 |
-| `canonicalProjectionHash` | `String` |  | create+update | sha256:<hex> of the canonical projection artifact when the verifier registered one; change detection across snapshots, not identity (R-37). | kernel.graphql:L602 |
-| `captureMethod` | `String` |  | create+update | verification.v1 captureMethod and version, e.g. firecrawl-scrape/2. | kernel.graphql:L604 |
-| `captureCompleteness` | `String` |  | create+update | COMPLETE \| PARTIAL_EXCERPT \| UNKNOWN; partial captures never support absence claims. | kernel.graphql:L606 |
-| `storageUri` | `String` |  | create+update | Durable object-store key of the bytes (internal; R-37). | kernel.graphql:L608 |
-| `archiveUri` | `String` |  | create+update | External archive copy (web archive URI). | kernel.graphql:L610 |
-| `mimeType` | `String` |  | create+update |  | kernel.graphql:L611 |
-| `language` | `String` |  | create+update | BCP 47 language tag. | kernel.graphql:L613 |
-| `revisionKind` | [SourceRevisionKind](../vocabularies/SourceRevisionKind.md) |  | create+update | Publisher revision this snapshot records, if any (capture cache; the authority is the REVISES episode or HAS_REVISION_STATUS Assertion, R-44). | kernel.graphql:L615 |
-| `revisesSnapshotUid` | `String` |  | create+update | uid of the earlier snapshot this one revises (retraction notice, new version). | kernel.graphql:L617 |
+| `name` | `String` |  | create+update |  | kernel.graphql:L588 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L590 |
+| `retrievedAt` | `DateTime!` | yes | create+update | When BellLabs fetched the bytes. | kernel.graphql:L594 |
+| `observedAt` | `DateTime` |  | create+update | When the content is known to have been displayed (archive capture time for a late source). | kernel.graphql:L596 |
+| `publishedAt` | `DateTime` |  | create+update | Issuer's date for this version. | kernel.graphql:L598 |
+| `contentHash` | `String!` | yes | create+update | sha256:<hex> of the captured artifact (verification.v1 contentArtifact digest); snapshot identity. | kernel.graphql:L600 |
+| `contentHashBasis` | `String!` | yes | create+update | Input of contentHash (R-35): RAW_BYTES \| CANONICAL_PROJECTION (a registered projection id@version over stored raw bytes) \| TOOL_RENDITION (Firecrawl… | kernel.graphql:L602 |
+| `canonicalProjectionHash` | `String` |  | create+update | sha256:<hex> of the canonical projection artifact when the verifier registered one; change detection across snapshots, not identity (R-37). | kernel.graphql:L604 |
+| `captureMethod` | `String` |  | create+update | verification.v1 captureMethod and version, e.g. firecrawl-scrape/2. | kernel.graphql:L606 |
+| `captureCompleteness` | `String` |  | create+update | COMPLETE \| PARTIAL_EXCERPT \| UNKNOWN; partial captures never support absence claims. | kernel.graphql:L608 |
+| `storageUri` | `String` |  | create+update | Durable object-store key of the bytes (internal; R-37). | kernel.graphql:L610 |
+| `archiveUri` | `String` |  | create+update | External archive copy (web archive URI). | kernel.graphql:L612 |
+| `mimeType` | `String` |  | create+update |  | kernel.graphql:L613 |
+| `language` | `String` |  | create+update | BCP 47 language tag. | kernel.graphql:L615 |
+| `revisionKind` | [SourceRevisionKind](../vocabularies/SourceRevisionKind.md) |  | create+update | Publisher revision this snapshot records, if any (capture cache; the authority is the REVISES episode or HAS_REVISION_STATUS Assertion, R-44). | kernel.graphql:L617 |
+| `revisesSnapshotUid` | `String` |  | create+update | uid of the earlier snapshot this one revises (retraction notice, new version). | kernel.graphql:L619 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L589 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L590 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L591 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L592 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L587 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L589 |
 
 ## Outgoing relationships (2)
 
@@ -154,6 +154,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L580-L622`
+- `release:sdl/modules/kernel.graphql#L582-L624`
 - `release:registers/node-register.yaml#SourceSnapshot`
 - `release:workspace-inputs/identity-rules.yaml#SourceSnapshot`

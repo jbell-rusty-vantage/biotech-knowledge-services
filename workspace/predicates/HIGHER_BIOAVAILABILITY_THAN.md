@@ -2,11 +2,11 @@
 id: "pred:HIGHER_BIOAVAILABILITY_THAN"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HIGHER_BIOAVAILABILITY_THAN"]
 aliases: ["higher bioavailability than"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:b1da1d72415fdeec1f22d2bcedb5757ac7bcebc02e2ab8c13024156b34ab82f5"
+cardDigest: "sha256:f9a011c9206078e32784c13635dc19ab9b283f9ab70b25d533408f1a3325a99c"
 ---
 # Predicate HIGHER_BIOAVAILABILITY_THAN
 

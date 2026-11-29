@@ -2,11 +2,11 @@
 id: "node:Person"
 kind: "node"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L355-L390","release:registers/node-register.yaml#Person","release:workspace-inputs/identity-rules.yaml#Person"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L359-L394","release:registers/node-register.yaml#Person","release:workspace-inputs/identity-rules.yaml#Person"]
 aliases: ["person"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:4de17bd51b7e5e41b56280e2727e242f4b2e4582d5d389c011e0c8e7dd26061a"
+cardDigest: "sha256:6af183520aae280193c5efd36293bdea8e2a0eff281b154ecce8e27a2431cda7"
 ---
 # Person
 
@@ -33,34 +33,34 @@ Purpose: a natural person who is a public actor in sourced material — officer,
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D7.graphql:L359 |
-| `uid` | `String!` | yes | create+update |  | D7.graphql:L360 |
+| `id` | `ID!` | yes | create+update |  | D7.graphql:L363 |
+| `uid` | `String!` | yes | create+update |  | D7.graphql:L364 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D7.graphql:L361 |
-| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L363 |
-| `publicActorBasis` | [PublicActorBasis](../vocabularies/PublicActorBasis.md)[] |  | create+update | Why this person is a public actor (privacy gate; Q-D7-18, Q-D7-24 filter on it). | D7.graphql:L367 |
-| `credentialsVerbatim` | `String` |  | create+update | Post-nominal credentials as printed (MD, PhD, RD); display and filter only, never a role fact. | D7.graphql:L369 |
-| `description` | `String` |  | create+update | Display headline; facts in it are not queryable until asserted. | D7.graphql:L371 |
-| `influenceScore` | `Float` |  | create+update | Discourse projection cache (R-49, Q-D9-19): influence score of this person over the retelling graph (PageRank class), graph-wide, under influenceMeth… | D7.graphql:L373 |
-| `influenceMethodVersion` | `String` |  | create+update | Method version of the influence cache, e.g. d9-influence/pagerank-v1 (R-45 condition 3). | D7.graphql:L375 |
-| `influenceDerivedAt` | `DateTime` |  | create+update | When the PROJECTION Activity derived the influence cache (R-45 condition 3). | D7.graphql:L377 |
+| `name` | `String` |  | create+update |  | D7.graphql:L365 |
+| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L367 |
+| `publicActorBasis` | [PublicActorBasis](../vocabularies/PublicActorBasis.md)[] |  | create+update | Why this person is a public actor (privacy gate; Q-D7-18, Q-D7-24 filter on it). | D7.graphql:L371 |
+| `credentialsVerbatim` | `String` |  | create+update | Post-nominal credentials as printed (MD, PhD, RD); display and filter only, never a role fact. | D7.graphql:L373 |
+| `description` | `String` |  | create+update | Display headline; facts in it are not queryable until asserted. | D7.graphql:L375 |
+| `influenceScore` | `Float` |  | create+update | Discourse projection cache (R-49, Q-D9-19): influence score of this person over the retelling graph (PageRank class), graph-wide, under influenceMeth… | D7.graphql:L377 |
+| `influenceMethodVersion` | `String` |  | create+update | Method version of the influence cache, e.g. d9-influence/pagerank-v1 (R-45 condition 3). | D7.graphql:L379 |
+| `influenceDerivedAt` | `DateTime` |  | create+update | When the PROJECTION Activity derived the influence cache (R-45 condition 3). | D7.graphql:L381 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L364 |
-| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L365 |
+| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L368 |
+| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L369 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L362 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L366 |
 
 ## Outgoing relationships (6)
 
@@ -75,7 +75,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 | [RECEIVES_VALUE_FROM](../relationships/RECEIVES_VALUE_FROM.md) | [Organization](Organization.md) | asserted | episode | [ValueEdgeProperties](../edge-properties/ValueEdgeProperties.md) | Person.receivesValueFrom (OUT) | `edge.assert` |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 
-## Incoming relationships (13)
+## Incoming relationships (14)
 
 Stored direction is source -> this type. A field marked `(IN)` is the inverse GraphQL view of the stored edge.
 
@@ -88,6 +88,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [ASSESSES](../relationships/ASSESSES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ReportItem](ReportItem.md) | structural | recorded-only |  | ReportItem.about (OUT) | planner-emitted (kernel plumbing) |
 | [ASSOCIATES](../relationships/ASSOCIATES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Association](Association.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Association.members (OUT) | read-only |
 | [AWARDED_TO](../relationships/AWARDED_TO.md) | [Award](Award.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | Award.recipientPersons (OUT) | `edge.assert` |
+| [DEVELOPED_BY](../relationships/DEVELOPED_BY.md) | [ModelVersion](ModelVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ModelVersion.developerPeople (OUT) | `edge.assert` |
 | [HAS_OBJECT](../relationships/HAS_OBJECT.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Assertion](Assertion.md) | structural | recorded-only |  | Assertion.object (OUT) | planner-emitted (kernel plumbing) |
 | [HAS_STUDY_ROLE](../relationships/HAS_STUDY_ROLE.md) | [Study](Study.md) | asserted | episode | [StudyRoleEdgeProperties](../edge-properties/StudyRoleEdgeProperties.md) | Study.roles (OUT) | `edge.assert` |
 | [HAS_SUBJECT](../relationships/HAS_SUBJECT.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Assertion](Assertion.md) | structural | recorded-only |  | Assertion.subject (OUT) | planner-emitted (kernel plumbing) |
@@ -95,7 +96,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [MENTIONS](../relationships/MENTIONS.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Chunk](Chunk.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (18)
+## Legal predicates (19)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -104,6 +105,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [APPEARS_IN](../predicates/APPEARS_IN.md) | subject | authorizing | typed-edge | D9 |
 | [AUTHORED_BY](../predicates/AUTHORED_BY.md) | object | relationship | assertion-only | D3 |
 | [AWARDED_TO](../predicates/AWARDED_TO.md) | object | authorizing | typed-edge | D7 |
+| [DEVELOPED_BY](../predicates/DEVELOPED_BY.md) | object | authorizing | typed-edge | D14 |
 | [DISCLOSES_INTEREST](../predicates/DISCLOSES_INTEREST.md) | subject | relationship | assertion-only | D9 |
 | [DISCLOSES_INTERESTS_OF](../predicates/DISCLOSES_INTERESTS_OF.md) | object | relationship | assertion-only | K |
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |
@@ -171,6 +173,10 @@ Predicates whose registered subject or object type is this type or an interface 
 - `RECEIVES_VALUE_FROM` does NOT imply `RECOMMENDS_USE`
 - `HOLDS_STAKE` does NOT imply `OWNS_BRAND`
 - `OPERATED_BY` does NOT imply `OWNS_BRAND`
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
+- `HOLDS_STAKE` does NOT imply `DEVELOPED_BY`
+- `HOLDS_STAKE` does NOT imply `MODEL_DISTRIBUTED_BY`
+- `DATA_PROVIDED_BY` does NOT imply `DEVELOPED_BY`
 
 ## Tasks
 
@@ -185,6 +191,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D7.graphql#L355-L390`
+- `release:sdl/modules/D7.graphql#L359-L394`
 - `release:registers/node-register.yaml#Person`
 - `release:workspace-inputs/identity-rules.yaml#Person`

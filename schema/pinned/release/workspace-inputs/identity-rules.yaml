@@ -9,6 +9,13 @@ defaults:
   uidSlugFrom: name
   fulltextIsCandidateOnly: true
   identifierNormalization:
+    HUGGINGFACE_REPO: as-is
+    GITHUB_REPO: lowercase
+    ARXIV: as-is
+    SWHID: as-is
+    BIOIMAGE_IO: as-is
+    CELLXGENE_COLLECTION: lowercase
+    SEQUENCE_DIGEST: as-is
     APPLE_PODCAST: digits
     ASIN: uppercase
     AWARD_NUMBER: as-is
@@ -123,6 +130,13 @@ defaults:
     YOUTUBE_CHANNEL: as-is
     YOUTUBE_VIDEO: as-is
 registerNormalization:
+  HUGGINGFACE_REPO: verbatim-v1
+  GITHUB_REPO: lower-v1
+  ARXIV: arxiv-v1
+  SWHID: verbatim-v1
+  BIOIMAGE_IO: verbatim-v1
+  CELLXGENE_COLLECTION: lower-v1
+  SEQUENCE_DIGEST: sequence-digest-v1
   APPLE_PODCAST: digits-v1
   ASIN: upper-v1
   AWARD_NUMBER: award-number-v1
@@ -237,6 +251,45 @@ registerNormalization:
   YOUTUBE_CHANNEL: verbatim-v1
   YOUTUBE_VIDEO: verbatim-v1
 types:
+  ModelVersion:
+    identityKeys:
+      - (familyKey, artifactKind, issuer, versionLabel)
+      - else (familyKey, artifactKind, issuer, versionPinnedAt) with versionBasis
+    identifierSchemes:
+      - HUGGINGFACE_REPO
+      - GITHUB_REPO
+      - SWHID
+      - BIOIMAGE_IO
+    activeIdentifierSchemes: []
+    nameProperties:
+      - name
+  DataAssetVersion:
+    identityKeys:
+      - (datasetKey, versionLabel)
+      - else (datasetKey, snapshotAt)
+    identifierSchemes:
+      - DOI
+      - HUGGINGFACE_REPO
+      - CELLXGENE_COLLECTION
+    activeIdentifierSchemes:
+      - DOI
+    nameProperties:
+      - name
+  BenchmarkVersion:
+    identityKeys:
+      - (benchmarkKey, editionLabel, splitDefinitionDigest)
+    identifierSchemes:
+      - GITHUB_REPO
+    activeIdentifierSchemes: []
+    nameProperties:
+      - name
+  EvaluationResult:
+    identityKeys:
+      - payloadHash over (model version uid, benchmark version uid, metricKey, subsetText, value, unitCode)
+    identifierSchemes: []
+    activeIdentifierSchemes: []
+    nameProperties:
+      - name
   Activity:
     identityKeys:
       - externalRunSystem
@@ -711,6 +764,7 @@ types:
       - ENSEMBL_GENE
       - WIKIDATA
       - CHEMBL
+      - SEQUENCE_DIGEST
     activeIdentifierSchemes:
       - UNIPROT
       - HGNC
@@ -895,6 +949,7 @@ types:
       - PMID
       - PMCID
       - OPENALEX
+      - ARXIV
     activeIdentifierSchemes:
       - DOI
       - PMID

@@ -2,11 +2,11 @@
 id: "edge:StructuralEdgeProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L114-L117"]
 aliases: ["structural edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:016134bf1b59759d9ac1df780edfa7452ffc81d562354d063597b088733b9cfc"
+cardDigest: "sha256:8e53180bdfcc3d3781ed187d442dbe4e3494f40af37b27d2aeb22cc43c175db7"
 ---
 # Edge properties StructuralEdgeProperties
 
@@ -16,7 +16,7 @@ Structural edge (recorded time only): internal shape of one captured or composed
 | --- | --- |
 | id | `edge:StructuralEdgeProperties` · raw SDL [sdl:StructuralEdgeProperties](../sdl/StructuralEdgeProperties.graphql) |
 | module | [K](../modules/K.md) |
-| used by relationship types | [BLOCKED_BY](../relationships/BLOCKED_BY.md), [CHUNK_OF](../relationships/CHUNK_OF.md), [HAS_ANALYTE](../relationships/HAS_ANALYTE.md), [HAS_ARM](../relationships/HAS_ARM.md), [HAS_COMPONENT](../relationships/HAS_COMPONENT.md), [HAS_ITEM](../relationships/HAS_ITEM.md), [HAS_LOCATOR](../relationships/HAS_LOCATOR.md), [HAS_OFFER](../relationships/HAS_OFFER.md), [HAS_OUTCOME](../relationships/HAS_OUTCOME.md), [HAS_PACKAGE](../relationships/HAS_PACKAGE.md), [HAS_POPULATION](../relationships/HAS_POPULATION.md), [HAS_SNAPSHOT](../relationships/HAS_SNAPSHOT.md), [HAS_STEP](../relationships/HAS_STEP.md), [HAS_VARIANT](../relationships/HAS_VARIANT.md), [INTERVAL_FOR](../relationships/INTERVAL_FOR.md), [IN_STUDY_ARM](../relationships/IN_STUDY_ARM.md), [OBSERVED_IN_CONTEXT](../relationships/OBSERVED_IN_CONTEXT.md), [OCCURS_IN](../relationships/OCCURS_IN.md), [OUTPUTS_METRIC](../relationships/OUTPUTS_METRIC.md), [PUBLISHES](../relationships/PUBLISHES.md), [QUANTIFIES](../relationships/QUANTIFIES.md), [REQUIRES_INPUT_METRIC](../relationships/REQUIRES_INPUT_METRIC.md), [RESULT_FOR](../relationships/RESULT_FOR.md), [RESULT_FOR_ARM](../relationships/RESULT_FOR_ARM.md), [STEP_USES](../relationships/STEP_USES.md), [USES_CRITERION](../relationships/USES_CRITERION.md) |
+| used by relationship types | [BLOCKED_BY](../relationships/BLOCKED_BY.md), [CHUNK_OF](../relationships/CHUNK_OF.md), [EVALUATES_ON](../relationships/EVALUATES_ON.md), [HAS_ANALYTE](../relationships/HAS_ANALYTE.md), [HAS_ARM](../relationships/HAS_ARM.md), [HAS_COMPONENT](../relationships/HAS_COMPONENT.md), [HAS_ITEM](../relationships/HAS_ITEM.md), [HAS_LOCATOR](../relationships/HAS_LOCATOR.md), [HAS_OFFER](../relationships/HAS_OFFER.md), [HAS_OUTCOME](../relationships/HAS_OUTCOME.md), [HAS_PACKAGE](../relationships/HAS_PACKAGE.md), [HAS_POPULATION](../relationships/HAS_POPULATION.md), [HAS_SNAPSHOT](../relationships/HAS_SNAPSHOT.md), [HAS_STEP](../relationships/HAS_STEP.md), [HAS_VARIANT](../relationships/HAS_VARIANT.md), [INTERVAL_FOR](../relationships/INTERVAL_FOR.md), [IN_STUDY_ARM](../relationships/IN_STUDY_ARM.md), [OBSERVED_IN_CONTEXT](../relationships/OBSERVED_IN_CONTEXT.md), [OCCURS_IN](../relationships/OCCURS_IN.md), [OUTPUTS_METRIC](../relationships/OUTPUTS_METRIC.md), [PUBLISHES](../relationships/PUBLISHES.md), [QUANTIFIES](../relationships/QUANTIFIES.md), [REQUIRES_INPUT_METRIC](../relationships/REQUIRES_INPUT_METRIC.md), [RESULT_FOR](../relationships/RESULT_FOR.md), [RESULT_FOR_ARM](../relationships/RESULT_FOR_ARM.md), [STEP_USES](../relationships/STEP_USES.md), [USES_CRITERION](../relationships/USES_CRITERION.md) |
 | set by the executor | `lastWriterRunId` |
 
 ## Properties (2)
@@ -26,7 +26,7 @@ Structural edge (recorded time only): internal shape of one captured or composed
 | `orderIndex` | `Int` |  | create+update |  | kernel.graphql:L115 |
 | `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L116 |
 
-## Declared on (30 fields)
+## Declared on (31 fields)
 
 - [Source](../nodes/Source.md).`snapshots` ([HAS_SNAPSHOT](../relationships/HAS_SNAPSHOT.md))
 - [SourceSnapshot](../nodes/SourceSnapshot.md).`source` ([HAS_SNAPSHOT](../relationships/HAS_SNAPSHOT.md))
@@ -58,6 +58,7 @@ Structural edge (recorded time only): internal shape of one captured or composed
 - [ReportItem](../nodes/ReportItem.md).`report` ([HAS_ITEM](../relationships/HAS_ITEM.md))
 - [ReportItem](../nodes/ReportItem.md).`blockedBy` ([BLOCKED_BY](../relationships/BLOCKED_BY.md))
 - [ReportItem](../nodes/ReportItem.md).`blockedByAssessments` ([BLOCKED_BY](../relationships/BLOCKED_BY.md))
+- [BenchmarkVersion](../nodes/BenchmarkVersion.md).`evaluatesOn` ([EVALUATES_ON](../relationships/EVALUATES_ON.md))
 
 ## Source definition
 

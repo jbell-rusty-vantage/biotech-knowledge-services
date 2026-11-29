@@ -2,11 +2,11 @@
 id: "enum:MetricScale"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L97-L102"]
 aliases: ["metric scale"]
 capabilities: ["get"]
-cardDigest: "sha256:32e126c1648b11f073c4b37d5bda9fa556d1e9b2745c30196a84b3f8a8243de9"
+cardDigest: "sha256:cede9738ce8374b190fa5a46cd921d2bbf21773aed586e0ea352e68f86c429bf"
 ---
 # Enum MetricScale
 

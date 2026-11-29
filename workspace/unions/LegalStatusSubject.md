@@ -2,11 +2,11 @@
 id: "union:LegalStatusSubject"
 kind: "union"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L339-L339"]
 aliases: ["legal status subject"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:74c05fd93b43e6cad9e6b7f59fe43cc162156927bf9917d6c1edd63a4836814b"
+cardDigest: "sha256:eaf6660b12bc0375d8e0d0621489801e2b70c27b9b30f212c2a28320ed9771c7"
 ---
 # Union LegalStatusSubject
 

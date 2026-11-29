@@ -2,11 +2,11 @@
 id: "rel:INVOLVES"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#INVOLVES","release:rules/temporal-rules.yaml#INVOLVES","release:sdl/modules/D13.graphql#L224-L312 (Event)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#INVOLVES","release:rules/temporal-rules.yaml#INVOLVES","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["involves","rel:HOSTS_EVENT","HOSTS_EVENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:b953f9219897d0d939845b94a59c6d503b99dc1282cc0792dc5a5f3668aab9c7"
+cardDigest: "sha256:a7fb6ac371dcb4c58bcc3bbf21dea5c52c4206385eeca5adf2489cb54d635916"
 ---
 # Relationship INVOLVES
 
@@ -63,7 +63,7 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 ## Forbidden implications
 
-(none)
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
 
 ## Tasks
 
@@ -78,4 +78,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#INVOLVES`
 - `release:rules/temporal-rules.yaml#INVOLVES`
-- `release:sdl/modules/D13.graphql#L224-L312 (Event)`
+- `release:sdl/modules/D13.graphql#L238-L326 (Event)`

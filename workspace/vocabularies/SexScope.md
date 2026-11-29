@@ -2,11 +2,11 @@
 id: "enum:SexScope"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L192-L197"]
 aliases: ["sex scope"]
 capabilities: ["get"]
-cardDigest: "sha256:245c6d50089946f8d5c2aa4c7e6428c28eb510071ea6cf0dc4e4ee5813662abc"
+cardDigest: "sha256:809a2a452c820d7519c5a7ee95df9aa017313ce27ceb5b87f7f920a3421e2b87"
 ---
 # Enum SexScope
 

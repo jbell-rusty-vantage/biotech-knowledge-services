@@ -2,11 +2,11 @@
 id: "enum:ClaimDisposition"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L481-L485"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L483-L487"]
 aliases: ["claim disposition"]
 capabilities: ["get"]
-cardDigest: "sha256:45d08a5b0c83b93daafe837b8c5d90910559380805b1e97b77426b4c99acc39d"
+cardDigest: "sha256:1978265c1d18bda703878ea68c64c385f93a86ea9465a02d72244b6df4e7c7be"
 ---
 # Enum ClaimDisposition
 

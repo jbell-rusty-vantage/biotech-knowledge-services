@@ -91,7 +91,7 @@ const view = { view: TemporalView.default({}) };
 
 export const IdentifierRef = z.strictObject({ scheme: z.string().min(1).max(60), value: z.string().min(1).max(400), issuer: z.string().max(200).optional() });
 
-export const TypedOperation = z.discriminatedUnion("op", [
+const CoreTypedOperation = z.discriminatedUnion("op", [
   /** Identity resolution: uid > identifier (scheme, issuer, normalized value; open HAS_IDENTIFIER episode) > exact name; fulltext only as candidates. */
   z.strictObject({
     opId: OpId,
@@ -127,6 +127,11 @@ export const TypedOperation = z.discriminatedUnion("op", [
   z.strictObject({ opId: OpId, op: z.literal("association"), anchorUid: Uid, expansion: z.strictObject({ ontology: z.literal("MONDO"), artifact: ArtifactRef.optional() }).optional(), limit: z.number().int().min(1).max(200).default(50) }),
   /** Status records of a subject with the release status non-implication policy (MD-D10-05) attached. */
   z.strictObject({ opId: OpId, op: z.literal("status"), uid: Uid, limit: z.number().int().min(1).max(200).default(50), ...view }),
+]);
+export const TypedOperation = z.discriminatedUnion("op", [
+  ...CoreTypedOperation.options,
+  z.strictObject({ opId: OpId, op: z.literal("documentEvidence"), entityUid: Uid, assertionUid: Uid,
+    snapshotHash: Digest, limit: z.number().int().min(1).max(20).default(10) }),
 ]);
 export type TypedOperation = z.infer<typeof TypedOperation>;
 
@@ -316,7 +321,7 @@ export const MarkerOperation = z
   });
 export type MarkerOperation = z.infer<typeof MarkerOperation>;
 
-export const TypedOperationV3 = z.union([TypedOperation, MarkerOperation]);
+export const TypedOperationV3 = z.union([CoreTypedOperation, MarkerOperation]);
 export type TypedOperationV3 = z.infer<typeof TypedOperationV3>;
 
 export const ReadIntentV3 = z.strictObject({

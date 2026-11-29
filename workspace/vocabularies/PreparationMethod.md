@@ -2,11 +2,11 @@
 id: "enum:PreparationMethod"
 kind: "enum"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D12.graphql#L62-L84"]
 aliases: ["preparation method"]
 capabilities: ["get"]
-cardDigest: "sha256:230676cd47712360d6ffa326521e94822caab083d960c7b7500483166dccc2d1"
+cardDigest: "sha256:6be6124dfd2193189db1a4d1cc507b1a177774e89c1c0b74fb53f2200e6f6773"
 ---
 # Enum PreparationMethod
 

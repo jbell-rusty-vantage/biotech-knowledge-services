@@ -2,11 +2,11 @@
 id: "enum:RegulatoryRecordKind"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L34-L60"]
 aliases: ["regulatory record kind"]
 capabilities: ["get"]
-cardDigest: "sha256:4c442eba1065c8a1009d35484198437bc9b35ef184796e1d3f7a8716d84fe0af"
+cardDigest: "sha256:12d7396421abbdebbe34a7773699e992421f423e8f6bbf806db70cba2272cc7d"
 ---
 # Enum RegulatoryRecordKind
 

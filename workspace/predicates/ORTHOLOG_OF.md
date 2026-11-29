@@ -2,11 +2,11 @@
 id: "pred:ORTHOLOG_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ORTHOLOG_OF"]
 aliases: ["ortholog of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:b86a8693d179f3c78bcf20d832edae2c428dd616ef19e95a13431e83370b21b4"
+cardDigest: "sha256:d4f2a773f31792abc65f25c9972dccfa531f987201a64c7e4b397477f7a86db1"
 ---
 # Predicate ORTHOLOG_OF
 

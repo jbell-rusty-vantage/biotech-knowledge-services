@@ -2,11 +2,11 @@
 id: "union:DeclaredComponentTarget"
 kind: "union"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L81-L81"]
 aliases: ["declared component target"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:594af474d465b2f528ae004f0bf21394a7aaa5c52b7a9366192a86e4ad8572f1"
+cardDigest: "sha256:4ffbbad1669528f6dc319575be59e59e8c18e2e288c9a7159a80865c945f0176"
 ---
 # Union DeclaredComponentTarget
 

@@ -2,11 +2,11 @@
 id: "edge:MechanismReferenceProperties"
 kind: "edge-properties"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L180-L189"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L182-L191"]
 aliases: ["mechanism reference properties"]
 capabilities: ["get"]
-cardDigest: "sha256:dd49ad2302ce6735efe2b6212d946516f4a53045bf2771aea6d4fb12466a4ff6"
+cardDigest: "sha256:6988acdb75dd7fed9043a6f77c53a24e24fce3155f8a826298540a0e1f5b16a9"
 ---
 # Edge properties MechanismReferenceProperties
 
@@ -23,14 +23,14 @@ Asserted reference statement (PART_OF_MECHANISM, PARTICIPATES_IN), recorded time
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `relationshipUid` | `String!` | yes | create+update |  | D2.graphql:L181 |
-| `assertionUid` | `String!` | yes | create+update |  | D2.graphql:L182 |
-| `recordedFrom` | `DateTime!` | yes | create+update |  | D2.graphql:L183 |
-| `recordedTo` | `DateTime` |  | create+update |  | D2.graphql:L184 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L185 |
-| `referenceScheme` | [MechanismReferenceScheme](../vocabularies/MechanismReferenceScheme.md) |  | create+update |  | D2.graphql:L186 |
-| `referenceRelease` | `String` |  | create+update |  | D2.graphql:L187 |
-| `participantRole` | [ParticipantRole](../vocabularies/ParticipantRole.md) |  | create+update |  | D2.graphql:L188 |
+| `relationshipUid` | `String!` | yes | create+update |  | D2.graphql:L183 |
+| `assertionUid` | `String!` | yes | create+update |  | D2.graphql:L184 |
+| `recordedFrom` | `DateTime!` | yes | create+update |  | D2.graphql:L185 |
+| `recordedTo` | `DateTime` |  | create+update |  | D2.graphql:L186 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L187 |
+| `referenceScheme` | [MechanismReferenceScheme](../vocabularies/MechanismReferenceScheme.md) |  | create+update |  | D2.graphql:L188 |
+| `referenceRelease` | `String` |  | create+update |  | D2.graphql:L189 |
+| `participantRole` | [ParticipantRole](../vocabularies/ParticipantRole.md) |  | create+update |  | D2.graphql:L190 |
 
 ## Declared on (3 fields)
 
@@ -40,4 +40,4 @@ Asserted reference statement (PART_OF_MECHANISM, PARTICIPATES_IN), recorded time
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L180-L189`
+- `release:sdl/modules/D2.graphql#L182-L191`

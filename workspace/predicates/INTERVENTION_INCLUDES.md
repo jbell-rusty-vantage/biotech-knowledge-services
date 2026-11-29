@@ -2,11 +2,11 @@
 id: "pred:INTERVENTION_INCLUDES"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INTERVENTION_INCLUDES"]
 aliases: ["intervention includes"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:db894d8d6cb46a9fcef2def3f58dc2a3da321e868f6c7f654a2a135535d39503"
+cardDigest: "sha256:e750705fc04836b7f1ac6f5f6379f41a140abe4199d0b1e4dfc81c6014944c19"
 ---
 # Predicate INTERVENTION_INCLUDES
 

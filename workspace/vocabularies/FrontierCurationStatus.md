@@ -2,11 +2,11 @@
 id: "enum:FrontierCurationStatus"
 kind: "enum"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D13.graphql#L148-L153"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D13.graphql#L162-L167"]
 aliases: ["frontier curation status"]
 capabilities: ["get"]
-cardDigest: "sha256:313b6b36b7425208331339a2fff7e277e33f374ac710f690af147984efd1b0a3"
+cardDigest: "sha256:98bff7a3ef8462da0f60c3b9c2ff1524c8d2eb6eda003bf8791cc0a11c291bb8"
 ---
 # Enum FrontierCurationStatus
 

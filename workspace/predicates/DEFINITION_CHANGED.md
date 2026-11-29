@@ -2,11 +2,11 @@
 id: "pred:DEFINITION_CHANGED"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DEFINITION_CHANGED"]
 aliases: ["definition changed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:7216f403ce675c6e79de88f2abbcf4fee33d5c5c2676e22f7f9dad7c7a36729f"
+cardDigest: "sha256:ef166437086b634b1fcf3a7eb8288744c89e775c4436839dff98f998146588dc"
 ---
 # Predicate DEFINITION_CHANGED
 

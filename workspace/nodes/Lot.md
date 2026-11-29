@@ -2,11 +2,11 @@
 id: "node:Lot"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L495-L516","release:registers/node-register.yaml#Lot","release:workspace-inputs/identity-rules.yaml#Lot"]
 aliases: ["lot","node:ProductLot","ProductLot"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:267f002a07fffec0bbd16183a4db0e3b46f0c3212c0d2b685ef5eba0d9569e02"
+cardDigest: "sha256:e0421e1d859dfab8ba13a80822d72f6503180d9838dbf5933734d1d1216375b4"
 ---
 # Lot
 

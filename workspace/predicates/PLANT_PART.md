@@ -2,11 +2,11 @@
 id: "pred:PLANT_PART"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PLANT_PART"]
 aliases: ["plant part"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:81ba4d8df8930665e8170aee91b144283e4d728fed39ef049f7cf6e57e959391"
+cardDigest: "sha256:9f94e27259d72ec6db6986e7b9610d0bf4a8d98cbf6e664e3906bd96dfe0ad1c"
 ---
 # Predicate PLANT_PART
 

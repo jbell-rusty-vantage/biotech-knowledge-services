@@ -1,0 +1,87 @@
+"""
+Purpose: one fixed realization of a computational model used in biology or drug discovery: a released checkpoint
+(Boltz-2, Evo 2 40B), a reimplementation (OpenFold3 of AlphaFold 3), a federated fine-tune, a hosted service pinned by
+observation date (AlphaFold Server), or an agent system (Kosmos, Biomni). The family is a property (familyKey), not a
+node (D4 AlgorithmVersion precedent, ID-10). Claims about the model (parameter count, hit rates, licence terms, training
+compute, biosafety measures) are Assertions with evidence, not fields; the fields below are filterable caches or payload
+the defining source states.
+Identity rule (ID-17): (familyKey, artifactKind, issuer, versionLabel) when a label exists; else (familyKey, artifactKind,
+issuer, versionPinnedAt) with versionBasis saying why. Distinct weights are a distinct version; a mirror or re-host stays
+distinct until an accepted EQUIVALENCE Assessment; a hosted endpoint's version is never inferred from its URL.
+uid token: `model-version`.
+Questions: Q-D14-01, Q-D14-02, Q-D14-03, Q-D14-04, Q-D14-10, Q-D14-11, Q-D14-12, Q-D14-14, Q-D14-15.
+"""
+type ModelVersion implements Entity & Subjectable
+  @node(labels: ["ModelVersion", "Entity"])
+  @query(aggregate: false)
+  @mutation(operations: []) {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  lastWriterRunId: String
+  createdAt: DateTime
+  updatedAt: DateTime
+  "Family name as sources write it (AlphaFold, ESM, Boltz, Evo, Chai)."
+  modelFamily: String!
+  "Normalized family slug (alphafold, esm, boltz); questions group and filter by family."
+  familyKey: String!
+  artifactKind: ModelArtifactKind!
+  "Version label as published ('3', '2', '40B', 'v1.1', 'Preview 2')."
+  versionLabel: String
+  "Reused D4 enum: why this version is pinned (vendor string, publication, unversioned service endpoint, unlabeled change)."
+  versionBasis: AlgorithmVersionBasis!
+  "Source-stated release or change date that pins this version (payload, not query validity)."
+  versionPinnedAt: Date
+  inputModalities: [BioModality!]
+  outputModalities: [BioModality!]
+  tasks: [ModelTask!]
+  architectureFamily: ArchitectureFamily
+  "Architecture as the source describes it ('Pairformer + diffusion module', 'StripedHyena 2')."
+  architectureText: String @filterable(byValue: false, byAggregate: false) @sortable(byValue: false)
+  "Payload copy of the current PARAMETER_COUNT Assertion of the defining source; its basis (with or without embeddings, ensemble sum) stays on the Assertion."
+  parameterCountStated: Float
+  "Training-data cutoff the defining source states (structure models: PDB release date cutoff). First-class for leakage analysis (PR-12)."
+  trainingDataCutoff: Date
+  trainingDataCutoffPrecision: TimePrecision @filterable(byValue: false, byAggregate: false) @sortable(byValue: false)
+  "Latest observed weights access; the history is TERMS_STATED Assertions (ID-18)."
+  weightsAccess: WeightsAccess
+  "Checked-and-not-reported fields (PR-05)."
+  notReported: [ModelField!]
+  """class: asserted; cardinality: many (developing organizations as stated; lead vs co-developer is the Assertion qualifier developerRole=; recorded time only); questions: Q-D14-01, Q-D14-03, Q-D14-06."""
+  developerOrganizations: [Organization!]!
+    @relationship(type: "DEVELOPED_BY", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted; cardinality: many (named individual developers or principal investigators; public actors only); questions: Q-D14-01."""
+  developerPeople: [Person!]!
+    @relationship(type: "DEVELOPED_BY", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted; cardinality: zero_or_more (this version → the version it was derived from; the kind is the Assertion qualifier derivationKind=: FINE_TUNE, DISTILLATION, SUCCESSOR, REIMPLEMENTATION, QUANTIZATION, FEDERATED_FINE_TUNE); questions: Q-D14-03, Q-D14-12."""
+  derivedFrom: [ModelVersion!]!
+    @relationship(type: "DERIVED_FROM_MODEL", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted; cardinality: many (episode: an agent system or pipeline → the base model it calls, which changes over time); questions: Q-D14-10."""
+  builtOn: [ModelVersion!]!
+    @relationship(type: "BUILT_ON_MODEL", direction: OUT, properties: "AssertedEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted; cardinality: many (training inputs; dataRole= PRETRAINING | FINE_TUNING | DISTILLATION_SOURCE and contributionMode= DIRECT | FEDERATED are Assertion qualifiers); questions: Q-D14-03, Q-D14-05."""
+  trainedOn: [DataAssetVersion!]!
+    @relationship(type: "TRAINED_ON", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted; cardinality: many (episode: a platform, catalog or federated network that distributes this version: BioNeMo, TuneLab, a model hub organization); questions: Q-D14-06, Q-D14-11."""
+  distributors: [Organization!]!
+    @relationship(type: "MODEL_DISTRIBUTED_BY", direction: OUT, properties: "AssertedEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted (projectionGate SUPPORT, PR-14); cardinality: many (D1 ChemicalSubstance → this version; declared here with direction IN so D1 spends no field; the stage is the Assertion qualifier contributionStage=, one Assertion per stage); questions: Q-D14-02."""
+  designedSubstances: [ChemicalSubstance!]!
+    @relationship(type: "DESIGNED_WITH_MODEL", direction: IN, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted (projectionGate SUPPORT, PR-14); cardinality: many (D2 MolecularEntity, e.g. a DESIGNED_PROTEIN binder, → this version; direction IN); questions: Q-D14-02."""
+  designedMolecularEntities: [MolecularEntity!]!
+    @relationship(type: "DESIGNED_WITH_MODEL", direction: IN, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+  """class: asserted (projectionGate SUPPORT, PR-14); cardinality: many (D5 Intervention → this version; direction IN); questions: Q-D14-02."""
+  designedInterventions: [Intervention!]!
+    @relationship(type: "DESIGNED_WITH_MODEL", direction: IN, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
+    @filterable(byValue: true, byAggregate: false)
+}

@@ -2,11 +2,11 @@
 id: "pred:REPORTS_CONCLUSION"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_CONCLUSION"]
 aliases: ["reports conclusion"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f50f39950a1a814e84a88d924d21b4b252948b12ef8bd2c3ca3efd1f68c92eab"
+cardDigest: "sha256:14bd1067d4a60918fcd140e004d66398c466ed0dd34bdcc80f745e20479c97a0"
 ---
 # Predicate REPORTS_CONCLUSION
 

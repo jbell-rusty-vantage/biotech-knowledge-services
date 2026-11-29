@@ -750,9 +750,11 @@ schemes:
       - D7.Award
       - D9.MediaWork
       - K.Source
+      - D14.DataAssetVersion
     domains:
       - D3
       - D9
+      - D14
     authorityRoutes:
       - crossref-rest (3)
       - europepmc-fulltext-jats (3)
@@ -5398,6 +5400,225 @@ schemes:
       reasons:
         - "no exercised capture route: no fixture uses the scheme"
         - best authority route readiness 1 < 2
+  - code: HUGGINGFACE_REPO
+    name: Hugging Face Hub repository id (owner/name)
+    authority: Hugging Face (huggingface.co)
+    pattern: '^[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*$'
+    normalization:
+      rule: verbatim-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: owner/name as published; the commit revision is kept on the Source, not the identifier
+    checkDigit: null
+    resolver: https://huggingface.co/{value}
+    bridges: []
+    usedByNodeTypes:
+      - D14.ModelVersion
+      - D14.DataAssetVersion
+    domains:
+      - D14
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: HUGGINGFACE_REPO (Hugging Face Hub repository id (owner/name))
+      issuer: Hugging Face (huggingface.co)
+      normalization: verbatim-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
+  - code: GITHUB_REPO
+    name: GitHub repository (owner/repo)
+    authority: GitHub
+    pattern: '^[a-z0-9-]+/[a-z0-9._-]+$'
+    normalization:
+      rule: lower-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: lower case owner/repo (GitHub resolves case-insensitively); tags and commits stay on the Source
+    checkDigit: null
+    resolver: https://github.com/{value}
+    bridges: []
+    usedByNodeTypes:
+      - D14.ModelVersion
+      - D14.BenchmarkVersion
+    domains:
+      - D14
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: GITHUB_REPO (GitHub repository (owner/repo))
+      issuer: GitHub
+      normalization: lower-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
+  - code: ARXIV
+    name: arXiv identifier (versionless)
+    authority: arXiv (Cornell University)
+    pattern: '^([0-9]{4}\.[0-9]{4,5}|[a-z-]+(\.[A-Z]{2})?/[0-9]{7})$'
+    normalization:
+      rule: arxiv-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: versionless id; the vN suffix stays on the Source
+    checkDigit: null
+    resolver: https://arxiv.org/abs/{value}
+    bridges: []
+    usedByNodeTypes:
+      - D3.Publication
+    domains:
+      - D3
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: ARXIV (arXiv identifier (versionless))
+      issuer: arXiv (Cornell University)
+      normalization: arxiv-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
+  - code: SWHID
+    name: Software Heritage persistent identifier
+    authority: Software Heritage
+    pattern: '^swh:1:(cnt|dir|rev|rel|snp):[0-9a-f]{40}$'
+    normalization:
+      rule: verbatim-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: as published
+    checkDigit: null
+    resolver: https://archive.softwareheritage.org/{value}
+    bridges: []
+    usedByNodeTypes:
+      - D14.ModelVersion
+    domains:
+      - D14
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: SWHID (Software Heritage persistent identifier)
+      issuer: Software Heritage
+      normalization: verbatim-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
+  - code: BIOIMAGE_IO
+    name: BioImage Model Zoo resource id
+    authority: BioImage Model Zoo (bioimage.io)
+    pattern: null
+    normalization:
+      rule: verbatim-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: as published
+    checkDigit: null
+    resolver: null
+    bridges: []
+    usedByNodeTypes:
+      - D14.ModelVersion
+    domains:
+      - D14
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: BIOIMAGE_IO (BioImage Model Zoo resource id)
+      issuer: BioImage Model Zoo (bioimage.io)
+      normalization: verbatim-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
+  - code: CELLXGENE_COLLECTION
+    name: CZ CELLxGENE collection id
+    authority: Chan Zuckerberg Initiative
+    pattern: '^[0-9a-f-]{36}$'
+    normalization:
+      rule: lower-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: lower-case UUID
+    checkDigit: null
+    resolver: null
+    bridges: []
+    usedByNodeTypes:
+      - D14.DataAssetVersion
+    domains:
+      - D14
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: CELLXGENE_COLLECTION (CZ CELLxGENE collection id)
+      issuer: Chan Zuckerberg Initiative
+      normalization: lower-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
+  - code: SEQUENCE_DIGEST
+    name: BellLabs canonical sequence digest
+    authority: BellLabs
+    pattern: '^sha256:[0-9a-f]{64}$'
+    normalization:
+      rule: sequence-digest-v1
+      ruleOrigin: D14 (R-BC1 (biotech-schema-v2.3.0))
+      text: sha256 over the canonical upper-case IUPAC sequence (chains joined by ':' in published chain order); identity of a designed protein without a registry accession (ID-22)
+    checkDigit: null
+    resolver: null
+    bridges: []
+    usedByNodeTypes:
+      - D2.MolecularEntity
+    domains:
+      - D2
+    authorityRoutes: []
+    bestRouteReadiness: 0
+    status: requested
+    registeredBy: D14
+    requestedBy: R-BC1 (biotech-schema-v2.3.0)
+    sources:
+      - docs/plans/bio-computation-2026-11/PROPOSAL.md section 5
+    writeStatus: disabled
+    activation:
+      namespace: SEQUENCE_DIGEST (BellLabs canonical sequence digest)
+      issuer: BellLabs
+      normalization: sequence-digest-v1
+      uniqueness: "R-42: one (scheme, issuer, normalized value) identifies at most one Subjectable"
+      rights: public-identifier
+      exercisedRoute: null
+      decision: "ID-02 / KN-06: requested; disabled until a capture route is exercised"
 bridgeTable:
   - id: B01
     from:

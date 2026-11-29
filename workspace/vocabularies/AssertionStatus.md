@@ -2,11 +2,11 @@
 id: "enum:AssertionStatus"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L204-L212"]
 aliases: ["assertion status"]
 capabilities: ["get"]
-cardDigest: "sha256:288a88086db15c5c8f41f5025e2434178b86a057cd074f4a83009800a30342b2"
+cardDigest: "sha256:806b0def699c4f28a30a0ff27fd26df6944f70debe6a435d509c98b3b106dd85"
 ---
 # Enum AssertionStatus
 

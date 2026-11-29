@@ -2,11 +2,11 @@
 id: "rel:HOLDS_STAKE"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#HOLDS_STAKE","release:rules/temporal-rules.yaml#HOLDS_STAKE","release:sdl/modules/D7.graphql#L308-L340 (Organization)","release:sdl/modules/D7.graphql#L355-L390 (Person)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#HOLDS_STAKE","release:rules/temporal-rules.yaml#HOLDS_STAKE","release:sdl/modules/D7.graphql#L312-L344 (Organization)","release:sdl/modules/D7.graphql#L359-L394 (Person)"]
 aliases: ["holds stake","rel:HOLDS_EQUITY_IN","rel:INVESTED_IN","HOLDS_EQUITY_IN","INVESTED_IN"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:c0c9dedbda5887f2dffc946759310ab87c431a5558bc505b50ce5a337781d58d"
+cardDigest: "sha256:16d6e9344a422eb88d83b74c4269ee8275da85643541885d61022c24ce38098c"
 ---
 # Relationship HOLDS_STAKE
 
@@ -60,6 +60,8 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 ## Forbidden implications
 
 - `HOLDS_STAKE` does NOT imply `OWNS_BRAND`
+- `HOLDS_STAKE` does NOT imply `DEVELOPED_BY`
+- `HOLDS_STAKE` does NOT imply `MODEL_DISTRIBUTED_BY`
 
 ## Tasks
 
@@ -75,5 +77,5 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HOLDS_STAKE`
 - `release:rules/temporal-rules.yaml#HOLDS_STAKE`
-- `release:sdl/modules/D7.graphql#L308-L340 (Organization)`
-- `release:sdl/modules/D7.graphql#L355-L390 (Person)`
+- `release:sdl/modules/D7.graphql#L312-L344 (Organization)`
+- `release:sdl/modules/D7.graphql#L359-L394 (Person)`

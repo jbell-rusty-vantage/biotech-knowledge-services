@@ -2,11 +2,11 @@
 id: "edge:FoodContentProperties"
 kind: "edge-properties"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D12.graphql#L41-L55"]
 aliases: ["food content properties"]
 capabilities: ["get"]
-cardDigest: "sha256:53982d376533dbe5051b1f1bc69e5bcdaeab54b75da173d9359fa9ef48cdf92f"
+cardDigest: "sha256:6d0318dd67ae07ddd0bc4b2d48f43f39bb93c8dbcf2e1d3fd45c804e2c58ed2b"
 ---
 # Edge properties FoodContentProperties
 

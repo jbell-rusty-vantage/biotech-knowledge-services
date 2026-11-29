@@ -2,11 +2,11 @@
 id: "pred:REALIZES_SUBSTANCE"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REALIZES_SUBSTANCE"]
 aliases: ["realizes substance"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:0b89874f05df308e2518dff2ceeb16830fd1f1e41495ab117db93cb49c19c4dc"
+cardDigest: "sha256:1aabccfeab687f9979fcd02143d66ff561eeec94f6bbd5ce14ab302587c6208b"
 ---
 # Predicate REALIZES_SUBSTANCE
 

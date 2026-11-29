@@ -2,11 +2,11 @@
 id: "pred:HOLDS_STAKE"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HOLDS_STAKE"]
 aliases: ["holds stake","HOLDS_EQUITY_IN","holds equity in"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:91589f33b1ff0948c928fe985102cd8d86edbb53d27ee1373225941b571eb3cc"
+cardDigest: "sha256:42fbc6ba65359e49d87800e4de2303b1fdca960db89e69f3c7b7c4274e60996f"
 ---
 # Predicate HOLDS_STAKE
 

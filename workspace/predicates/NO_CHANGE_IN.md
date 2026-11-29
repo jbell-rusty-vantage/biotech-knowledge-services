@@ -2,11 +2,11 @@
 id: "pred:NO_CHANGE_IN"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#NO_CHANGE_IN"]
 aliases: ["no change in"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:001a7e4188242f609dfe600c0423950356927683063283a1e44a1a3250f0b892"
+cardDigest: "sha256:85d08fddfc7a397972a45b465f4c833e3871e7cceb42f0d6d18489a6d73ade4c"
 ---
 # Predicate NO_CHANGE_IN
 

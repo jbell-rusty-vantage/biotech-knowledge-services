@@ -2,11 +2,11 @@
 id: "pred:REPORTS_REPORT_COUNT"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_REPORT_COUNT"]
 aliases: ["reports report count"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:20fc3da82ab48b73f2fff5be8e5544de3965c9d714b388ab0e61b8030762565a"
+cardDigest: "sha256:d362c12ef26a8d9c049981cb385ea92adb42492ecb6cc73cbb72f866984ec856"
 ---
 # Predicate REPORTS_REPORT_COUNT
 

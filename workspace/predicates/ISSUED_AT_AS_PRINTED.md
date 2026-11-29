@@ -2,11 +2,11 @@
 id: "pred:ISSUED_AT_AS_PRINTED"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ISSUED_AT_AS_PRINTED"]
 aliases: ["issued at as printed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:8c63cccccbf2c7babc89a8fa30d4cd7d3865453acb29fbac2f082ce2d40d8b5f"
+cardDigest: "sha256:8a2f95e8b934b04d54c8b4221982be161ef7858aa2e4c724bfc449c977dac62a"
 ---
 # Predicate ISSUED_AT_AS_PRINTED
 

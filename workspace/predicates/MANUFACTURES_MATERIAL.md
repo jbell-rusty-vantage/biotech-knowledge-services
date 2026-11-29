@@ -2,11 +2,11 @@
 id: "pred:MANUFACTURES_MATERIAL"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MANUFACTURES_MATERIAL"]
 aliases: ["manufactures material"]
 capabilities: ["get"]
-cardDigest: "sha256:c4bb2ffefc70fd4015d6630130a436ba03789002109ddb4214565e92dcc16399"
+cardDigest: "sha256:22c1b2e667eb9e8a11e1cbf1817fbd163fbfd537ad7379bb89844b485687046d"
 ---
 # Predicate MANUFACTURES_MATERIAL
 

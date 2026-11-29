@@ -2,11 +2,11 @@
 id: "node:MechanismEvidenceContext"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L343-L396","release:registers/node-register.yaml#MechanismEvidenceContext","release:workspace-inputs/identity-rules.yaml#MechanismEvidenceContext"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L345-L398","release:registers/node-register.yaml#MechanismEvidenceContext","release:workspace-inputs/identity-rules.yaml#MechanismEvidenceContext"]
 aliases: ["mechanism evidence context","mech-context","mechanismevidencecontext","node:AnatomicalContext","node:Organ","node:Species","AnatomicalContext","Organ","Species"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:b9929508740674b0a38e90cbfdc4e1adb34dec60a2f252b6253e78d9a87567d5"
+cardDigest: "sha256:2d221fb736d10e9edc3f56957941c89be8f344e223a43be4dd7a6bb07b4de6a2"
 ---
 # MechanismEvidenceContext
 
@@ -33,47 +33,47 @@ Purpose: the per-context qualifier of mechanism findings (round 0003 M3): one ex
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D2.graphql:L347 |
-| `uid` | `String!` | yes | create+update |  | D2.graphql:L348 |
+| `id` | `ID!` | yes | create+update |  | D2.graphql:L349 |
+| `uid` | `String!` | yes | create+update |  | D2.graphql:L350 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D2.graphql:L349 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L351 |
-| `contextKey` | `String` |  | create+update |  | D2.graphql:L354 |
-| `groupLabel` | `String` |  | create+update | Verbatim group label from the source (e.g. 'NR 1 g/day, vastus lateralis biopsy'). | D2.graphql:L356 |
-| `setting` | [MechanismSetting](../vocabularies/MechanismSetting.md) |  | create+update |  | D2.graphql:L357 |
-| `organism` | [ModelOrganism](../vocabularies/ModelOrganism.md) |  | create+update |  | D2.graphql:L358 |
-| `ncbiTaxonId` | `String` |  | create+update |  | D2.graphql:L359 |
-| `strainOrLine` | `String` |  | create+update | Strain, line or cell line as the source names it (UM-HET3, C57BL/6JRj, HEK293). | D2.graphql:L361 |
-| `sexScope` | [SexScope](../vocabularies/SexScope.md) |  | create+update | Sex composition of the measured group (D3 enum SexScope: ALL \| FEMALE \| MALE \| NOT_REPORTED). | D2.graphql:L363 |
-| `ageDescriptor` | `String` |  | create+update | Verbatim age description (e.g. '75 ± 5 y', '8 months at start'). | D2.graphql:L365 |
-| `sampleSize` | `Int` |  | create+update |  | D2.graphql:L366 |
-| `compartmentKind` | [CompartmentKind](../vocabularies/CompartmentKind.md) |  | create+update |  | D2.graphql:L367 |
-| `compartmentOntologyId` | `String` |  | create+update | UBERON / CL / Cellosaurus id; equality with D4 Metric.systemOntologyId is the cross-domain compartment check (Q-D2-04). | D2.graphql:L369 |
-| `compartmentLabel` | `String` |  | create+update |  | D2.graphql:L370 |
-| `geneticManipulation` | [GeneticManipulation](../vocabularies/GeneticManipulation.md) |  | create+update |  | D2.graphql:L371 |
-| `exposureAmount` | `Float` |  | create+update | Unregistered contexts only (registered groups: D3 InterventionComponent.quantity). | D2.graphql:L373 |
-| `exposureUnitCode` | `String` |  | create+update | UCUM unit of exposureAmount. | D2.graphql:L375 |
-| `exposureBasis` | [AmountBasis](../vocabularies/AmountBasis.md) |  | create+update | D6 enum AmountBasis (PER_DAY, PER_KG_BODY_WEIGHT_PER_DAY, PER_KG_DIET, SINGLE_DOSE, MEDIUM_CONCENTRATION …; R-58); never inferred across bases. | D2.graphql:L377 |
-| `route` | [AdministrationRoute](../vocabularies/AdministrationRoute.md) |  | create+update | D3 enum AdministrationRoute. | D2.graphql:L379 |
-| `exposureDurationIso` | `String` |  | create+update | ISO 8601 duration (P21D, P12W). | D2.graphql:L381 |
-| `assayText` | `String` |  | create+update | Verbatim assay / method text (western blot pan-acetylation, LC-MS/MS targeted metabolomics) until a question needs a D4 AssayVersion edge. | D2.graphql:L383 |
+| `name` | `String` |  | create+update |  | D2.graphql:L351 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L353 |
+| `contextKey` | `String` |  | create+update |  | D2.graphql:L356 |
+| `groupLabel` | `String` |  | create+update | Verbatim group label from the source (e.g. 'NR 1 g/day, vastus lateralis biopsy'). | D2.graphql:L358 |
+| `setting` | [MechanismSetting](../vocabularies/MechanismSetting.md) |  | create+update |  | D2.graphql:L359 |
+| `organism` | [ModelOrganism](../vocabularies/ModelOrganism.md) |  | create+update |  | D2.graphql:L360 |
+| `ncbiTaxonId` | `String` |  | create+update |  | D2.graphql:L361 |
+| `strainOrLine` | `String` |  | create+update | Strain, line or cell line as the source names it (UM-HET3, C57BL/6JRj, HEK293). | D2.graphql:L363 |
+| `sexScope` | [SexScope](../vocabularies/SexScope.md) |  | create+update | Sex composition of the measured group (D3 enum SexScope: ALL \| FEMALE \| MALE \| NOT_REPORTED). | D2.graphql:L365 |
+| `ageDescriptor` | `String` |  | create+update | Verbatim age description (e.g. '75 ± 5 y', '8 months at start'). | D2.graphql:L367 |
+| `sampleSize` | `Int` |  | create+update |  | D2.graphql:L368 |
+| `compartmentKind` | [CompartmentKind](../vocabularies/CompartmentKind.md) |  | create+update |  | D2.graphql:L369 |
+| `compartmentOntologyId` | `String` |  | create+update | UBERON / CL / Cellosaurus id; equality with D4 Metric.systemOntologyId is the cross-domain compartment check (Q-D2-04). | D2.graphql:L371 |
+| `compartmentLabel` | `String` |  | create+update |  | D2.graphql:L372 |
+| `geneticManipulation` | [GeneticManipulation](../vocabularies/GeneticManipulation.md) |  | create+update |  | D2.graphql:L373 |
+| `exposureAmount` | `Float` |  | create+update | Unregistered contexts only (registered groups: D3 InterventionComponent.quantity). | D2.graphql:L375 |
+| `exposureUnitCode` | `String` |  | create+update | UCUM unit of exposureAmount. | D2.graphql:L377 |
+| `exposureBasis` | [AmountBasis](../vocabularies/AmountBasis.md) |  | create+update | D6 enum AmountBasis (PER_DAY, PER_KG_BODY_WEIGHT_PER_DAY, PER_KG_DIET, SINGLE_DOSE, MEDIUM_CONCENTRATION …; R-58); never inferred across bases. | D2.graphql:L379 |
+| `route` | [AdministrationRoute](../vocabularies/AdministrationRoute.md) |  | create+update | D3 enum AdministrationRoute. | D2.graphql:L381 |
+| `exposureDurationIso` | `String` |  | create+update | ISO 8601 duration (P21D, P12W). | D2.graphql:L383 |
+| `assayText` | `String` |  | create+update | Verbatim assay / method text (western blot pan-acetylation, LC-MS/MS targeted metabolomics) until a question needs a D4 AssayVersion edge. | D2.graphql:L385 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L352 |
-| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L353 |
+| `createdAt` | `DateTime` |  | create+update |  | D2.graphql:L354 |
+| `updatedAt` | `DateTime` |  | create+update |  | D2.graphql:L355 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L350 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D2.graphql:L352 |
 
 ## Outgoing relationships (5)
 
@@ -146,6 +146,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L343-L396`
+- `release:sdl/modules/D2.graphql#L345-L398`
 - `release:registers/node-register.yaml#MechanismEvidenceContext`
 - `release:workspace-inputs/identity-rules.yaml#MechanismEvidenceContext`

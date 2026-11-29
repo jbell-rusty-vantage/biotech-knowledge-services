@@ -2,11 +2,11 @@
 id: "node:Study"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L426-L478","release:registers/node-register.yaml#Study","release:workspace-inputs/identity-rules.yaml#Study"]
 aliases: ["study","node:Dataset","node:TrialRegistration","Dataset","TrialRegistration"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:3ad2e15edc9108fbefee524581238104c67763628444bad37d97918eec2b91e3"
+cardDigest: "sha256:f6201fdf486f09f835954fbac6a01b29a8fecc6e3843b99f849799c86b4c39ad"
 ---
 # Study
 

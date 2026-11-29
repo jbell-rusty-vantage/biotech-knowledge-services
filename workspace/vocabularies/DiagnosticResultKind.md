@@ -2,11 +2,11 @@
 id: "enum:DiagnosticResultKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L82-L86"]
 aliases: ["diagnostic result kind"]
 capabilities: ["get"]
-cardDigest: "sha256:33ed17b6cea226835f6a21e07180b7bbd8b87ab26ca62dfa1c536384a1e3696e"
+cardDigest: "sha256:56507f20742c8ffa6594c99b613823e20c2ac67f5ca18f1fc9c3b2e2ce24c4ec"
 ---
 # Enum DiagnosticResultKind
 

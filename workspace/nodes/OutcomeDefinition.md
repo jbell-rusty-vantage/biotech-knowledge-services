@@ -2,11 +2,11 @@
 id: "node:OutcomeDefinition"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L707-L734","release:registers/node-register.yaml#OutcomeDefinition","release:workspace-inputs/identity-rules.yaml#OutcomeDefinition"]
 aliases: ["outcome definition","outcome-definition","outcomedefinition"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:6ac7e3a985d9b30ff10c037f7f61606d5345b022a4841f9b2e84db4c21ea62cf"
+cardDigest: "sha256:e979157ce5ed36479a447ec273b2a3baac7ad8d571c7fe4c19f9ddd07a9ff1f8"
 ---
 # OutcomeDefinition
 

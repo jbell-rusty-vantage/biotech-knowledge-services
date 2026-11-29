@@ -2,11 +2,11 @@
 id: "pred:DIRECTLY_ACTIVATES"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DIRECTLY_ACTIVATES"]
 aliases: ["directly activates"]
 capabilities: ["get"]
-cardDigest: "sha256:fcc1af8abc18fb1bf9ebb4f5ce8c2ba989bdce3aaf773285fd698b83e3c4cf9f"
+cardDigest: "sha256:3a41d8e57aab2735c8b89983bfa664f9a4247aaddf917ef1c5822d3d304b53e9"
 ---
 # Predicate DIRECTLY_ACTIVATES
 

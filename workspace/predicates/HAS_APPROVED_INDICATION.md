@@ -2,11 +2,11 @@
 id: "pred:HAS_APPROVED_INDICATION"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_APPROVED_INDICATION"]
 aliases: ["has approved indication","INDICATED_FOR","indicated for"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:a201d77e0efaaf5ac08fa6fa134648132c8b4036cec1eda8ed2aac9600d085b5"
+cardDigest: "sha256:f39c9bd96ddba6bcabc6391cc89a23806788ea85e89f1aec71a872175fa2cb81"
 ---
 # Predicate HAS_APPROVED_INDICATION
 

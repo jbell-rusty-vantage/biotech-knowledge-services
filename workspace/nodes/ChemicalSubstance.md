@@ -2,11 +2,11 @@
 id: "node:ChemicalSubstance"
 kind: "node"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D1.graphql#L256-L285","release:registers/node-register.yaml#ChemicalSubstance","release:workspace-inputs/identity-rules.yaml#ChemicalSubstance"]
 aliases: ["chemical substance","substance","chemicalsubstance"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:8886c4271d9b8b0eba9ed670d4d2685595df1a30cb0069f1c22f72af8363a4ea"
+cardDigest: "sha256:509a7991be3e48244b821e07c96a676960dcfa7c464410d3111082cdc7e06606"
 ---
 # ChemicalSubstance
 
@@ -66,7 +66,7 @@ Purpose: a chemical substance at the granularity of its FDA GSRS substance recor
 | --- | --- | --- | --- | --- | --- |
 | `searchText` | `String` |  | create+update | Normalized preferred name, synonyms and label spellings joined for the fulltext index d1_identity_fulltext (Q-D1-26). | D1.graphql:L276 |
 
-## Outgoing relationships (6)
+## Outgoing relationships (7)
 
 Stored direction is this type -> target. Interface and union targets are collapsed; expand with `bks-schema neighbors node:ChemicalSubstance --direction out --expand`.
 
@@ -74,6 +74,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 | --- | --- | --- | --- | --- | --- | --- |
 | [AFFECTS_MECHANISM](../relationships/AFFECTS_MECHANISM.md) | [Mechanism](Mechanism.md) | derived | recorded-only | [MechanismProjectionProperties](../edge-properties/MechanismProjectionProperties.md) | Mechanism.affectedBy (IN) | read-only |
 | [COUNTS_TOWARD_NUTRIENT](../relationships/COUNTS_TOWARD_NUTRIENT.md) | [Constituent](Constituent.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ChemicalSubstance.nutrients (OUT) | `edge.assert` |
+| [DESIGNED_WITH_MODEL](../relationships/DESIGNED_WITH_MODEL.md) | [ModelVersion](ModelVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ModelVersion.designedSubstances (IN) | `edge.assert` |
 | [HAS_ACTIVE_MOIETY](../relationships/HAS_ACTIVE_MOIETY.md) | [ChemicalSubstance](ChemicalSubstance.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ChemicalSubstance.activeMoieties (OUT) | `edge.assert` |
 | [HAS_IDENTIFIER](../relationships/HAS_IDENTIFIER.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Identifier](Identifier.md) | asserted | episode | [IdentifierLinkProperties](../edge-properties/IdentifierLinkProperties.md) | Identifier.identifies (IN) | `identifier.attach` |
 | [PARTICIPATES_IN](../relationships/PARTICIPATES_IN.md) | [Mechanism](Mechanism.md) | asserted | recorded-only | [MechanismReferenceProperties](../edge-properties/MechanismReferenceProperties.md) | Mechanism.metaboliteParticipants (IN) | `edge.assert` |
@@ -105,7 +106,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [STATUS_OF](../relationships/STATUS_OF.md) | [LegalStatus](LegalStatus.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | LegalStatus.statusOf (OUT) | `edge.assert` |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (44)
+## Legal predicates (45)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -123,6 +124,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [DECLARATION_STOICHIOMETRY_CHECK](../predicates/DECLARATION_STOICHIOMETRY_CHECK.md) | object | computation | computation | D6 |
 | [DECREASES_ACTIVITY_OF](../predicates/DECREASES_ACTIVITY_OF.md) | subject | relationship | assertion-only | D2 |
 | [DECREASES_LEVEL_OF](../predicates/DECREASES_LEVEL_OF.md) | object | relationship | assertion-only | D2 |
+| [DESIGNED_WITH_MODEL](../predicates/DESIGNED_WITH_MODEL.md) | subject | authorizing | typed-edge | D14 |
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |
 | [FOOD_CONTAINS](../predicates/FOOD_CONTAINS.md) | object | authorizing | typed-edge | D12 |
 | [FORMS_DURING_PREPARATION](../predicates/FORMS_DURING_PREPARATION.md) | subject | relationship | assertion-only | D1 |
@@ -202,6 +204,9 @@ Predicates whose registered subject or object type is this type or an interface 
 - `CONTENT_SPONSORED_BY` does NOT imply `RECOMMENDS_USE`
 - `MEASURED_CONTENT_IN_PRODUCT` does NOT imply `DECLARES_COMPONENT`
 - `LICENSED_TO` does NOT imply `STATUS_OF`
+- `DESIGNED_WITH_MODEL` does NOT imply `HAS_APPROVED_INDICATION`
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
+- `USES_MODEL` does NOT imply `DESIGNED_WITH_MODEL`
 
 ## Tasks
 

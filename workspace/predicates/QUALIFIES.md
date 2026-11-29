@@ -2,11 +2,11 @@
 id: "pred:QUALIFIES"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#QUALIFIES"]
 aliases: ["qualifies"]
 capabilities: ["get"]
-cardDigest: "sha256:de569679392c957b3a730589180af1d02f0fe09ffaf4aaab4007b159a511a249"
+cardDigest: "sha256:c3ad99983a89fdd66cac139ea20cd864783dcc227d3f5aea17a2b91360498949"
 ---
 # Predicate QUALIFIES
 

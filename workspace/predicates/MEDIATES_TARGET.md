@@ -2,11 +2,11 @@
 id: "pred:MEDIATES_TARGET"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEDIATES_TARGET"]
 aliases: ["mediates target"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:a066eaf645a0e09a5f6615b479f8fa437a03af63ab972c6e7df5b9db1b04cd80"
+cardDigest: "sha256:97c6ba0ce7b6dd8334373d6d2c1535243925a38c664dff97fa24a9aaa10d166e"
 ---
 # Predicate MEDIATES_TARGET
 

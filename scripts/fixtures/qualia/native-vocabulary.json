@@ -1,8 +1,8 @@
 {
   "schemaVersion": "qualia-native-vocabulary.v1",
-  "releaseId": "biotech-schema-v2.2.0",
-  "schemaReleaseDigest": "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74",
-  "schemaDigest": "sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576",
+  "releaseId": "biotech-schema-v2.3.0",
+  "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+  "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
   "rules": [
     "Navigation generated from the verified pinned release; not evidence about any Qualia entity.",
     "Choose a predicate only when its meaning, subject, object, literal and qualifiers match actual evidence.",
@@ -539,6 +539,7 @@
           "required": true,
           "description": "",
           "enumValues": [
+            "AI_CONTRIBUTION",
             "APPLICABILITY",
             "BREAKTHROUGH_JUDGMENT",
             "COMPARABILITY",
@@ -1723,6 +1724,7 @@
             "ACADEMIC_OR_RESEARCH_INSTITUTE",
             "BIOTECH_OR_PHARMA",
             "CLINIC_OR_HEALTHCARE_PROVIDER",
+            "COMPUTE_OR_CLOUD_PROVIDER",
             "CONTRACT_SERVICE_PROVIDER",
             "DIAGNOSTICS_OR_DEVICE",
             "FOOD_OR_BEVERAGE",
@@ -1733,6 +1735,7 @@
             "OTHER",
             "RETAILER_OR_MARKETPLACE",
             "SUPPLEMENT_OR_CONSUMER_HEALTH",
+            "TECHNOLOGY_OR_AI_DEVELOPER",
             "TESTING_OR_CERTIFICATION_BODY",
             "TRADE_OR_PROFESSIONAL_ASSOCIATION"
           ]
@@ -3503,6 +3506,24 @@
       "requiredQualifiers": [],
       "field": null
     },
+    "BUSINESS_MODEL_STATED": {
+      "status": "registered",
+      "kind": "literal",
+      "subjectTypes": [
+        "Organization"
+      ],
+      "objectTypes": [],
+      "valueFields": [
+        "valueString"
+      ],
+      "qualifiers": [
+        "businessModel"
+      ],
+      "requiredQualifiers": [
+        "businessModel"
+      ],
+      "field": null
+    },
     "CALCULATED_DAILY_MAX_INTAKE": {
       "status": "registered",
       "kind": "computation",
@@ -3840,6 +3861,26 @@
       "valueFields": [],
       "qualifiers": [],
       "requiredQualifiers": [],
+      "field": null
+    },
+    "DESIGNED_WITH_MODEL": {
+      "status": "registered",
+      "kind": "authorizing",
+      "subjectTypes": [
+        "ChemicalSubstance",
+        "Intervention",
+        "MolecularEntity"
+      ],
+      "objectTypes": [
+        "ModelVersion"
+      ],
+      "valueFields": [],
+      "qualifiers": [
+        "contributionStage"
+      ],
+      "requiredQualifiers": [
+        "contributionStage"
+      ],
       "field": null
     },
     "DEVELOPS_THERAPY_TARGETING": {
@@ -4341,6 +4382,26 @@
       ],
       "valueFields": [],
       "qualifiers": [],
+      "requiredQualifiers": [],
+      "field": null
+    },
+    "HIT_RATE_CLAIMED": {
+      "status": "registered",
+      "kind": "literal",
+      "subjectTypes": [
+        "ModelVersion",
+        "Organization"
+      ],
+      "objectTypes": [],
+      "valueFields": [
+        "valueNumber"
+      ],
+      "qualifiers": [
+        "assayKind",
+        "denominatorText",
+        "targetCount",
+        "thresholdText"
+      ],
       "requiredQualifiers": [],
       "field": null
     },
@@ -5012,6 +5073,20 @@
         "Organization"
       ],
       "objectTypes": [],
+      "valueFields": [],
+      "qualifiers": [],
+      "requiredQualifiers": [],
+      "field": null
+    },
+    "ORGANIZES_BENCHMARK": {
+      "status": "registered",
+      "kind": "relationship",
+      "subjectTypes": [
+        "Organization"
+      ],
+      "objectTypes": [
+        "BenchmarkVersion"
+      ],
       "valueFields": [],
       "qualifiers": [],
       "requiredQualifiers": [],
@@ -5708,6 +5783,38 @@
       "requiredQualifiers": [],
       "field": null
     },
+    "USES_MODEL": {
+      "status": "registered",
+      "kind": "relationship",
+      "subjectTypes": [
+        "Organization"
+      ],
+      "objectTypes": [
+        "ModelVersion"
+      ],
+      "valueFields": [],
+      "qualifiers": [],
+      "requiredQualifiers": [],
+      "field": null
+    },
+    "VALUATION_AMOUNT": {
+      "status": "registered",
+      "kind": "literal",
+      "subjectTypes": [
+        "Organization"
+      ],
+      "objectTypes": [],
+      "valueFields": [
+        "valueNumber"
+      ],
+      "qualifiers": [
+        "valuationBasis"
+      ],
+      "requiredQualifiers": [
+        "valuationBasis"
+      ],
+      "field": null
+    },
     "WARNING_LETTERS_SENT": {
       "status": "registered",
       "kind": "literal",
@@ -5758,6 +5865,7 @@
         "Assertion|AlgorithmVersion",
         "Assertion|AssayVersion",
         "Assertion|Award",
+        "Assertion|BenchmarkVersion",
         "Assertion|Biomarker",
         "Assertion|Brand",
         "Assertion|CertificationListing",
@@ -5766,9 +5874,11 @@
         "Assertion|Claim",
         "Assertion|Condition",
         "Assertion|Constituent",
+        "Assertion|DataAssetVersion",
         "Assertion|DecisionCriterion",
         "Assertion|Device",
         "Assertion|DietaryPattern",
+        "Assertion|EvaluationResult",
         "Assertion|Event",
         "Assertion|FoodCategory",
         "Assertion|FoodItem",
@@ -5784,6 +5894,7 @@
         "Assertion|MediaWork",
         "Assertion|MerchantListing",
         "Assertion|Metric",
+        "Assertion|ModelVersion",
         "Assertion|MolecularEntity",
         "Assertion|Offer",
         "Assertion|Organization",
@@ -5821,6 +5932,7 @@
         "Activity|AlgorithmVersion",
         "Activity|AssayVersion",
         "Activity|Award",
+        "Activity|BenchmarkVersion",
         "Activity|Biomarker",
         "Activity|Brand",
         "Activity|CertificationListing",
@@ -5829,9 +5941,11 @@
         "Activity|Claim",
         "Activity|Condition",
         "Activity|Constituent",
+        "Activity|DataAssetVersion",
         "Activity|DecisionCriterion",
         "Activity|Device",
         "Activity|DietaryPattern",
+        "Activity|EvaluationResult",
         "Activity|Event",
         "Activity|FoodCategory",
         "Activity|FoodItem",
@@ -5847,6 +5961,7 @@
         "Activity|MediaWork",
         "Activity|MerchantListing",
         "Activity|Metric",
+        "Activity|ModelVersion",
         "Activity|MolecularEntity",
         "Activity|Offer",
         "Activity|Organization",
@@ -5878,6 +5993,7 @@
         "Assessment|AlgorithmVersion",
         "Assessment|AssayVersion",
         "Assessment|Award",
+        "Assessment|BenchmarkVersion",
         "Assessment|Biomarker",
         "Assessment|Brand",
         "Assessment|CertificationListing",
@@ -5886,9 +6002,11 @@
         "Assessment|Claim",
         "Assessment|Condition",
         "Assessment|Constituent",
+        "Assessment|DataAssetVersion",
         "Assessment|DecisionCriterion",
         "Assessment|Device",
         "Assessment|DietaryPattern",
+        "Assessment|EvaluationResult",
         "Assessment|Event",
         "Assessment|FoodCategory",
         "Assessment|FoodItem",
@@ -5904,6 +6022,7 @@
         "Assessment|MediaWork",
         "Assessment|MerchantListing",
         "Assessment|Metric",
+        "Assessment|ModelVersion",
         "Assessment|MolecularEntity",
         "Assessment|Offer",
         "Assessment|Organization",
@@ -5934,6 +6053,7 @@
         "ReportItem|AlgorithmVersion",
         "ReportItem|AssayVersion",
         "ReportItem|Award",
+        "ReportItem|BenchmarkVersion",
         "ReportItem|Biomarker",
         "ReportItem|Brand",
         "ReportItem|CertificationListing",
@@ -5942,9 +6062,11 @@
         "ReportItem|Claim",
         "ReportItem|Condition",
         "ReportItem|Constituent",
+        "ReportItem|DataAssetVersion",
         "ReportItem|DecisionCriterion",
         "ReportItem|Device",
         "ReportItem|DietaryPattern",
+        "ReportItem|EvaluationResult",
         "ReportItem|Event",
         "ReportItem|FoodCategory",
         "ReportItem|FoodItem",
@@ -5960,6 +6082,7 @@
         "ReportItem|MediaWork",
         "ReportItem|MerchantListing",
         "ReportItem|Metric",
+        "ReportItem|ModelVersion",
         "ReportItem|MolecularEntity",
         "ReportItem|Offer",
         "ReportItem|Organization",
@@ -5990,6 +6113,7 @@
         "Report|AlgorithmVersion",
         "Report|AssayVersion",
         "Report|Award",
+        "Report|BenchmarkVersion",
         "Report|Biomarker",
         "Report|Brand",
         "Report|CertificationListing",
@@ -5998,9 +6122,11 @@
         "Report|Claim",
         "Report|Condition",
         "Report|Constituent",
+        "Report|DataAssetVersion",
         "Report|DecisionCriterion",
         "Report|Device",
         "Report|DietaryPattern",
+        "Report|EvaluationResult",
         "Report|Event",
         "Report|FoodCategory",
         "Report|FoodItem",
@@ -6016,6 +6142,7 @@
         "Report|MediaWork",
         "Report|MerchantListing",
         "Report|Metric",
+        "Report|ModelVersion",
         "Report|MolecularEntity",
         "Report|Offer",
         "Report|Organization",
@@ -6130,6 +6257,7 @@
         "Assertion|AlgorithmVersion",
         "Assertion|AssayVersion",
         "Assertion|Award",
+        "Assertion|BenchmarkVersion",
         "Assertion|Biomarker",
         "Assertion|Brand",
         "Assertion|CertificationListing",
@@ -6138,9 +6266,11 @@
         "Assertion|Claim",
         "Assertion|Condition",
         "Assertion|Constituent",
+        "Assertion|DataAssetVersion",
         "Assertion|DecisionCriterion",
         "Assertion|Device",
         "Assertion|DietaryPattern",
+        "Assertion|EvaluationResult",
         "Assertion|Event",
         "Assertion|FoodCategory",
         "Assertion|FoodItem",
@@ -6156,6 +6286,7 @@
         "Assertion|MediaWork",
         "Assertion|MerchantListing",
         "Assertion|Metric",
+        "Assertion|ModelVersion",
         "Assertion|MolecularEntity",
         "Assertion|Offer",
         "Assertion|Organization",
@@ -6235,6 +6366,7 @@
         "Assertion|AlgorithmVersion",
         "Assertion|AssayVersion",
         "Assertion|Award",
+        "Assertion|BenchmarkVersion",
         "Assertion|Biomarker",
         "Assertion|Brand",
         "Assertion|CertificationListing",
@@ -6243,9 +6375,11 @@
         "Assertion|Claim",
         "Assertion|Condition",
         "Assertion|Constituent",
+        "Assertion|DataAssetVersion",
         "Assertion|DecisionCriterion",
         "Assertion|Device",
         "Assertion|DietaryPattern",
+        "Assertion|EvaluationResult",
         "Assertion|Event",
         "Assertion|FoodCategory",
         "Assertion|FoodItem",
@@ -6261,6 +6395,7 @@
         "Assertion|MediaWork",
         "Assertion|MerchantListing",
         "Assertion|Metric",
+        "Assertion|ModelVersion",
         "Assertion|MolecularEntity",
         "Assertion|Offer",
         "Assertion|Organization",
@@ -6460,6 +6595,7 @@
         "Assessment|Activity",
         "Association|Activity",
         "Award|Activity",
+        "BenchmarkVersion|Activity",
         "Biomarker|Activity",
         "Brand|Activity",
         "CaptureAttempt|Activity",
@@ -6470,9 +6606,11 @@
         "Claim|Activity",
         "Condition|Activity",
         "Constituent|Activity",
+        "DataAssetVersion|Activity",
         "DecisionCriterion|Activity",
         "Device|Activity",
         "DietaryPattern|Activity",
+        "EvaluationResult|Activity",
         "Event|Activity",
         "FoodCategory|Activity",
         "FoodItem|Activity",
@@ -6490,6 +6628,7 @@
         "MediaWork|Activity",
         "MerchantListing|Activity",
         "Metric|Activity",
+        "ModelVersion|Activity",
         "MolecularEntity|Activity",
         "Offer|Activity",
         "Organization|Activity",

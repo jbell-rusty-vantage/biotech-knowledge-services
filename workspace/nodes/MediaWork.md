@@ -2,11 +2,11 @@
 id: "node:MediaWork"
 kind: "node"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L233-L283","release:registers/node-register.yaml#MediaWork","release:workspace-inputs/identity-rules.yaml#MediaWork"]
 aliases: ["media work","media-work","mediawork","node:Document","node:Episode","node:MediaAsset","node:MediaRightsRecord","Document","Episode","MediaAsset","MediaRightsRecord"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:fe12e2b8900e98e676fb60f7acb29a1399e106fee460a11bf631cbacc86cebda"
+cardDigest: "sha256:e754aea7bfd24c8ea78b62783dfaaa78472939f3b6dd5b67573f521706e8b7e2"
 ---
 # MediaWork
 

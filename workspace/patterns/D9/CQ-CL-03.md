@@ -2,11 +2,11 @@
 id: "pattern:D9/CQ-CL-03"
 kind: "pattern"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:query-catalog/catalog.json#D9/CQ-CL-03"]
 aliases: ["d9/cq-cl-03","CQ-CL-03"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:e42b586d5b45d909ad4a31224f3167ed9687c863c02f837bffbee6ceb5203854"
+cardDigest: "sha256:0a06f25ed549179952905b7ed0a173efb00e8aee7c94ccb90fbdb291eae98d6d"
 ---
 # Pattern D9/CQ-CL-03
 

@@ -2,11 +2,11 @@
 id: "pred:REFLECTS_MECHANISM"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REFLECTS_MECHANISM"]
 aliases: ["reflects mechanism"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:eebbe050eb68be6165296ae80b00405cc1da425be22c7b969e7d763c8de0a40a"
+cardDigest: "sha256:d35a71b5dc76cc284fabb4608d5bfdf1732e0c1f11d58c4e1d8e622ac27534f7"
 ---
 # Predicate REFLECTS_MECHANISM
 

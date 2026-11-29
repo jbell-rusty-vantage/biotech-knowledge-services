@@ -3,6 +3,7 @@
  * plan custody / forgery refusal, partial-policy closure, witness verification, canonical URI identity, qualifier
  * grammar, KN-15 / OD-08 adjudication mapping, OD-17 contact stripping and the FU-03 fixture migration matrix.
  */
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -466,5 +467,61 @@ describe("WR-19 temporal precondition: a cited snapshot cannot be retrieved afte
     await expect(applyV2(null as never, deps, req, { principal: PRINCIPALS.writer, now: () => new Date(Date.parse(T0) - 1000) })).rejects.toMatchObject({ code: "BKS_STALE_PRECONDITION" });
     // At the instant itself the temporal rule passes; the request then fails later on the (deliberately invalid) witness.
     await expect(applyV2(null as never, deps, req, { principal: PRINCIPALS.writer, now: () => new Date(T0) })).rejects.not.toMatchObject({ code: "BKS_STALE_PRECONDITION" });
+  });
+});
+
+describe("biotech-schema-v2.3.0 identifier normalization (R-BC1)", () => {
+  const norm = (code: string, raw: string) => schema.normalizeIdentifier(schema.schemes.get(code)!, raw);
+  it("lower-v1, arxiv-v1 and sequence-digest-v1", () => {
+    expect(schema.schemes.get("GITHUB_REPO")!.rule).toBe("lower-v1");
+    expect(norm("GITHUB_REPO", " Jwohlwend/Boltz ")).toBe("jwohlwend/boltz");
+    expect(norm("CELLXGENE_COLLECTION", "0B9D8A04-BB9D-44DA-AA27-705BB65B54EB")).toBe("0b9d8a04-bb9d-44da-aa27-705bb65b54eb");
+    expect(norm("ARXIV", "arXiv:2405.04517v2")).toBe("2405.04517");
+    expect(norm("ARXIV", "https://arxiv.org/abs/2405.04517v1")).toBe("2405.04517");
+    expect(norm("ARXIV", "https://arxiv.org/pdf/2405.04517v3.pdf")).toBe("2405.04517");
+    expect(norm("ARXIV", "math.GT/0309136")).toBe("math.GT/0309136");
+    const hex = "AB".repeat(32);
+    expect(norm("SEQUENCE_DIGEST", `SHA256:${hex}`)).toBe(`sha256:${hex.toLowerCase()}`);
+    expect(norm("SEQUENCE_DIGEST", hex)).toBe(`sha256:${hex.toLowerCase()}`);
+  });
+});
+
+describe("document-chunk projection", () => {
+  const snapshotUid = "hu:snapshot:927668e3413d62e4471f";
+  const snapshotHash = `sha256:${"3".repeat(64)}`;
+  const textVersionHash = `sha256:${"b".repeat(64)}`;
+  const seed = {
+    [`node:${snapshotUid}`]: { labels: ["SourceSnapshot"], updatedAt: null, props: { contentHash: snapshotHash } },
+    "node:hu:locator:6288e7588f9cac5b10fb": { labels: ["SourceLocator"], updatedAt: null, props: {} },
+  };
+  const intent = (chunkHash = snapshotHash, text = "berberine HbA1c") => ({
+    schemaVersion: "biotech-knowledge-intent.v2",
+    intentId: "chunk-projection-test",
+    pins: { schemaReleaseDigest: R, policyVersion: "bks-admission-policy/v1" },
+    context: { actor: { kind: "agent", id: "chunk-test" }, activityKind: "PROJECTION", run: { system: "projection", runId: "chunk-test-1" } },
+    basis: { creationOnly: { reason: "chunk projection test" } },
+    subjects: [
+      { ref: "snapshot", uid: snapshotUid, nodeType: "SourceSnapshot", mode: "resolved" },
+      { ref: "locator", uid: "hu:locator:6288e7588f9cac5b10fb", nodeType: "SourceLocator", mode: "resolved" },
+    ],
+    proposals: [
+      { proposalId: "chunk-0", kind: "projection.write", projection: { target: "document-chunk", snapshotRef: "snapshot", snapshotHash: chunkHash, textVersionHash, textBasis: "PDF_TEXT_LAYER", extractorVersion: "x/1", normalizationVersion: "NFC/v1", chunkerVersion: "newline-window-1200-codepoints/v1", chunkIndex: 14, startOffset: 100, endOffset: 100 + Array.from(text).length, text } },
+    ],
+  });
+  const chunker = { ...PRINCIPALS.projector, grants: ["projection.write", "projection.chunk.local"] };
+  it("mints the chunk identity (snapshot, textVersionHash, chunkerVersion, chunkIndex) and writes CHUNK_OF", () => {
+    const { plan } = offline(intent(), chunker, T0, seed);
+    const p = plan.proposals.find((x) => x.proposalId === "chunk-0")!;
+    expect(p.disposition, JSON.stringify(p.reasons)).toBe("admitted");
+    expect(plan.outcome).toBe("applicable");
+    expect(p.mints.chunk).toBe(`hu:chunk:${createHash("sha256").update(canonicalize([snapshotUid, textVersionHash, "newline-window-1200-codepoints/v1", 14])).digest("hex").slice(0, 24)}`);
+    expect(plan.effects.relationships.some((r) => r.type === "CHUNK_OF" && r.toUid === snapshotUid)).toBe(true);
+  });
+  it("requires projection.chunk.local, matching offsets and the snapshot's content hash", () => {
+    expect(offline(intent(), PRINCIPALS.projector, T0, seed).plan.proposals[0]!.reasons.join(" ")).toMatch(/projection\.chunk\.local/);
+    expect(offline(intent(`sha256:${"4".repeat(64)}`), chunker, T0, seed).plan.proposals[0]!.reasons.join(" ")).toMatch(/SNAPSHOT_HASH_MISMATCH/);
+    const bad = intent();
+    (bad.proposals[0]!.projection as { endOffset: number }).endOffset += 1;
+    expect(offline(bad, chunker, T0, seed).plan.proposals[0]!.reasons.join(" ")).toMatch(/code points/);
   });
 });

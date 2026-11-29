@@ -2,11 +2,11 @@
 id: "enum:ConditionKind"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L145-L150"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L147-L152"]
 aliases: ["condition kind"]
 capabilities: ["get"]
-cardDigest: "sha256:06ffa738b6fd8af6fe2fe1691ea907465e24a299b4a1138553e09ee6c063aad0"
+cardDigest: "sha256:edb479a5adf5d1c24584d523b8983ee41781766e92792a30356e2776adc0ca99"
 ---
 # Enum ConditionKind
 

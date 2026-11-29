@@ -2,11 +2,11 @@
 id: "rel:HAS_REGISTRATION_VERSION"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_REGISTRATION_VERSION","release:rules/temporal-rules.yaml#HAS_REGISTRATION_VERSION","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
 aliases: ["has registration version","rel:REGISTERED_AS","REGISTERED_AS"]
 capabilities: ["get","neighbors","slice","find","propose:state.attach"]
-cardDigest: "sha256:eb9a01b18c94325b949ad7d778f6d4de6802c9e54033b6a949f3d01e6862fc9a"
+cardDigest: "sha256:c5a5d6d8ba79cc26670cd91cb6e22a53d7e1370971fd8c36455a74870a87294f"
 ---
 # Relationship HAS_REGISTRATION_VERSION
 

@@ -2,11 +2,11 @@
 id: "pred:DISCLOSES_SUPPORT_FROM"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCLOSES_SUPPORT_FROM"]
 aliases: ["discloses support from"]
 capabilities: ["get"]
-cardDigest: "sha256:7006b523b9af4a861f356f065f259f665956456a2af8efbcd83a65d5d19e02fe"
+cardDigest: "sha256:a2a9012b1be147c2546f9b7fe06776bf95ea0f1f27f3b06cdd4a00357c15b2d9"
 ---
 # Predicate DISCLOSES_SUPPORT_FROM
 

@@ -2,11 +2,11 @@
 id: "enum:RegulatoryRecordOutcome"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L115-L147"]
 aliases: ["regulatory record outcome"]
 capabilities: ["get"]
-cardDigest: "sha256:2b803db0bd6d289035fa0e9706b36b5af1d2b8510fd52309696188a22021f4ea"
+cardDigest: "sha256:4618fdd19b07e383573a7c9562fcf0eb09995056e96ee1e6693e2a0d4af22ba6"
 ---
 # Enum RegulatoryRecordOutcome
 

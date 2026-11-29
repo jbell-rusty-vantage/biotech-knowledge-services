@@ -2,11 +2,11 @@
 id: "pred:RECOMMENDS_AGAINST"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECOMMENDS_AGAINST"]
 aliases: ["recommends against"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:ff0de558eaed1af3344d5b82b43c590cf0fca8f2df47f1add9711790853201d7"
+cardDigest: "sha256:af8bdbc5d39c1c9a1068ad67e37a76b8d6f7752722dea6b52a69626c426baf00"
 ---
 # Predicate RECOMMENDS_AGAINST
 

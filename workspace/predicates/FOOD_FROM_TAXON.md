@@ -2,11 +2,11 @@
 id: "pred:FOOD_FROM_TAXON"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FOOD_FROM_TAXON"]
 aliases: ["food from taxon"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:5d28e2744e056a024337539dff546c1ee1c3d497982317daf977dcd8cc92daea"
+cardDigest: "sha256:5833f7e46d7bddab82b330a5f59ab11811705a91130d62510c668a0710bee48b"
 ---
 # Predicate FOOD_FROM_TAXON
 

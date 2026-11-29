@@ -2,11 +2,11 @@
 id: "enum:PurchaseMode"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L238-L245"]
 aliases: ["purchase mode"]
 capabilities: ["get"]
-cardDigest: "sha256:8d71f5f450c431f4c1e5b228ac94f163876683f30b5946683ecf06cf5181f0f3"
+cardDigest: "sha256:419dfaa7ce41ca04b7dfc7fe0855378d2b2d3463656ba14437d5c06d219063f6"
 ---
 # Enum PurchaseMode
 

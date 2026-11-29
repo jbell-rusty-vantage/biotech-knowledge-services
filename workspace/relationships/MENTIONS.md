@@ -2,11 +2,11 @@
 id: "rel:MENTIONS"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#MENTIONS","release:rules/temporal-rules.yaml#MENTIONS","release:sdl/modules/D9.graphql#L298-L354 (Chunk)"]
 aliases: ["mentions","rel:MENTIONS_ENTITY","MENTIONS_ENTITY"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:b349017377e3f18e1e51f222602e99ffe0b60f5aa07507e653be1d72d42180c3"
+cardDigest: "sha256:10b59dd2c2102ca88866c917eb0b8be1ba04dd665d5ed7064ed20eb4d2e535ac"
 ---
 # Relationship MENTIONS
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:b349017377e3f18e1e51f222602e99ffe0b60f5aa07507e653be1d72d421
 | cardinality | many |
 | temporal | **recorded-only** |
 | projection gate | (none) |
-| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (56 members, kernel-traversal) |
+| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (60 members, kernel-traversal) |
 | registered | yes (relationship register) |
 | required indexes | `rel_MENTIONS_writer` |
 | write with | read-only |
@@ -33,13 +33,13 @@ cardDigest: "sha256:b349017377e3f18e1e51f222602e99ffe0b60f5aa07507e653be1d72d421
 - Fields in the stored direction (OUT): `Chunk.mentions (OUT)`
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): (none)
 
-## Endpoints (1 declared, 56 concrete pairs)
+## Endpoints (1 declared, 60 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:MENTIONS --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [Chunk](../nodes/Chunk.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [Chunk](../nodes/Chunk.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 
 ## Authorization and evidence
 

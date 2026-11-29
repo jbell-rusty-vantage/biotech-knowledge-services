@@ -2,11 +2,11 @@
 id: "pred:DOSE_EQUIVALENT_TO"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DOSE_EQUIVALENT_TO"]
 aliases: ["dose equivalent to"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:74dd314a1cbcc6dd76acda4ed5ec7d93a4d9d29717c6b61a135ba1d16bcc145c"
+cardDigest: "sha256:6947aa4b295cb91740764a88df14c728f3c8887faf88d6d70884366283f73c9b"
 ---
 # Predicate DOSE_EQUIVALENT_TO
 

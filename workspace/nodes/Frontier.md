@@ -2,11 +2,11 @@
 id: "node:Frontier"
 kind: "node"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D13.graphql#L332-L366","release:registers/node-register.yaml#Frontier","release:workspace-inputs/identity-rules.yaml#Frontier"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D13.graphql#L346-L380","release:registers/node-register.yaml#Frontier","release:workspace-inputs/identity-rules.yaml#Frontier"]
 aliases: ["frontier"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:deff25ae77043a51ae0d6a107966fb45ed5242c18240ce3911d84a0b35d4bdc7"
+cardDigest: "sha256:34ae834079a0b5496e202a3079149aeb84cdc9df7c4f399bda98720e423e15d6"
 ---
 # Frontier
 
@@ -33,38 +33,38 @@ Purpose: one curated research or therapeutic frontier — a field-level goal the
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D13.graphql:L336 |
-| `uid` | `String!` | yes | create+update |  | D13.graphql:L337 |
+| `id` | `ID!` | yes | create+update |  | D13.graphql:L350 |
+| `uid` | `String!` | yes | create+update |  | D13.graphql:L351 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D13.graphql:L338 |
-| `lastWriterRunId` | `String` |  | create+update |  | D13.graphql:L340 |
-| `key` | `String!` | yes | create+update | Stable vocabulary key (frontier:<slug>); unique. | D13.graphql:L344 |
-| `definition` | `String!` | yes | create+update | One paragraph: the goal, phrased as a capability not yet reliably achieved. | D13.graphql:L346 |
-| `level` | `Int!` | yes | create+update | 1 = theme, 2 = frontier (two levels only). | D13.graphql:L348 |
-| `parentKey` | `String` |  | create+update | Key of the level-1 theme; null at level 1. | D13.graphql:L350 |
-| `granularity` | [FrontierGranularity](../vocabularies/FrontierGranularity.md) | yes | create+update |  | D13.graphql:L351 |
-| `synonyms` | `[String!]` |  | create+update | Feeds the fulltext index FrontierSearch(name, synonyms, definition) used to entity-link frontier phrases. | D13.graphql:L353 |
-| `targetKeys` | `[String!]` |  | create+update | D5 target keys (packets/D5/vocab-targets.yaml) this frontier is relevant to; Q-D13-09 filters with IN. | D13.graphql:L355 |
-| `curationStatus` | [FrontierCurationStatus](../vocabularies/FrontierCurationStatus.md) | yes | create+update |  | D13.graphql:L356 |
-| `replacedBy` | `String` |  | create+update | Successor key when DEPRECATED. | D13.graphql:L358 |
-| `vocabVersion` | `String!` | yes | create+update | vocab-frontiers.yaml version at creation or last edit. | D13.graphql:L360 |
+| `name` | `String` |  | create+update |  | D13.graphql:L352 |
+| `lastWriterRunId` | `String` |  | create+update |  | D13.graphql:L354 |
+| `key` | `String!` | yes | create+update | Stable vocabulary key (frontier:<slug>); unique. | D13.graphql:L358 |
+| `definition` | `String!` | yes | create+update | One paragraph: the goal, phrased as a capability not yet reliably achieved. | D13.graphql:L360 |
+| `level` | `Int!` | yes | create+update | 1 = theme, 2 = frontier (two levels only). | D13.graphql:L362 |
+| `parentKey` | `String` |  | create+update | Key of the level-1 theme; null at level 1. | D13.graphql:L364 |
+| `granularity` | [FrontierGranularity](../vocabularies/FrontierGranularity.md) | yes | create+update |  | D13.graphql:L365 |
+| `synonyms` | `[String!]` |  | create+update | Feeds the fulltext index FrontierSearch(name, synonyms, definition) used to entity-link frontier phrases. | D13.graphql:L367 |
+| `targetKeys` | `[String!]` |  | create+update | D5 target keys (packets/D5/vocab-targets.yaml) this frontier is relevant to; Q-D13-09 filters with IN. | D13.graphql:L369 |
+| `curationStatus` | [FrontierCurationStatus](../vocabularies/FrontierCurationStatus.md) | yes | create+update |  | D13.graphql:L370 |
+| `replacedBy` | `String` |  | create+update | Successor key when DEPRECATED. | D13.graphql:L372 |
+| `vocabVersion` | `String!` | yes | create+update | vocab-frontiers.yaml version at creation or last edit. | D13.graphql:L374 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D13.graphql:L341 |
-| `updatedAt` | `DateTime` |  | create+update |  | D13.graphql:L342 |
+| `createdAt` | `DateTime` |  | create+update |  | D13.graphql:L355 |
+| `updatedAt` | `DateTime` |  | create+update |  | D13.graphql:L356 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D13.graphql:L339 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D13.graphql:L353 |
 
 ## Outgoing relationships (2)
 
@@ -150,6 +150,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D13.graphql#L332-L366`
+- `release:sdl/modules/D13.graphql#L346-L380`
 - `release:registers/node-register.yaml#Frontier`
 - `release:workspace-inputs/identity-rules.yaml#Frontier`

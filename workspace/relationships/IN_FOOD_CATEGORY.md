@@ -2,11 +2,11 @@
 id: "rel:IN_FOOD_CATEGORY"
 kind: "relationship"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#IN_FOOD_CATEGORY","release:rules/temporal-rules.yaml#IN_FOOD_CATEGORY","release:sdl/modules/D12.graphql#L228-L255 (FoodCategory)","release:sdl/modules/D12.graphql#L165-L210 (FoodItem)"]
 aliases: ["in food category"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:58e871dd5e967acde05f1d3a4c5072974fe80048d531ac045e1e52e0de29fe13"
+cardDigest: "sha256:fcbf387197270173f723c91e3e771f857c3b61379efed86087f4d3c6859d6fb8"
 ---
 # Relationship IN_FOOD_CATEGORY
 

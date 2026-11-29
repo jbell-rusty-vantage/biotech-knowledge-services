@@ -2,11 +2,11 @@
 id: "pred:INPUT_PLATFORMS"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INPUT_PLATFORMS"]
 aliases: ["input platforms","AlgorithmVersion.inputPlatforms","algorithmversion.inputplatforms"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:b5932ada31b684e119c7b131612255d3d2ac82ab9900130329244d180ed4b410"
+cardDigest: "sha256:2cfe1f7abe48ff806c6be646121c171f8050b6204df74229738eb1c46c9071ef"
 ---
 # Predicate INPUT_PLATFORMS
 

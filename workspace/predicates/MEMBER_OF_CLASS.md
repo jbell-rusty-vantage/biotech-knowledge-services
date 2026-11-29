@@ -2,11 +2,11 @@
 id: "pred:MEMBER_OF_CLASS"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEMBER_OF_CLASS"]
 aliases: ["member of class"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:0e3787aa8ce29d2f72495f4cf2801c0c7e2e61e73888a037558945d2be83051a"
+cardDigest: "sha256:36ff4ba5b32a1f340c5261f138f0bf55c394ec43baa06cc3e7528ce0afab624e"
 ---
 # Predicate MEMBER_OF_CLASS
 

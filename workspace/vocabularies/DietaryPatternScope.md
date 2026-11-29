@@ -2,11 +2,11 @@
 id: "enum:DietaryPatternScope"
 kind: "enum"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D12.graphql#L131-L137"]
 aliases: ["dietary pattern scope"]
 capabilities: ["get"]
-cardDigest: "sha256:abed482fcfdfeb194215943d284c8ad83d6395de931d19d799a7e0f6ab1ba11d"
+cardDigest: "sha256:02e2dda0416c9001e57ac6a3975f14d659b0224755e271cb4815d59386f628a3"
 ---
 # Enum DietaryPatternScope
 

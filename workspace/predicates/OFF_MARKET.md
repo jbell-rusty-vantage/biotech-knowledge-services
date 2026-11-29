@@ -2,11 +2,11 @@
 id: "pred:OFF_MARKET"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFF_MARKET"]
 aliases: ["off market"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:33918407d0b7794a6dd648790c2028b2f932056af206c9a3fdfb1655768d2dd3"
+cardDigest: "sha256:45be416de09aa5ed42a45e75b8cfc81483f4cc03c42d5b44ccad8424950c4181"
 ---
 # Predicate OFF_MARKET
 

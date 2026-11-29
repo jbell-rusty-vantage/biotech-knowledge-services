@@ -2,11 +2,11 @@
 id: "task:decide-update-or-create"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#decide-update-or-create"]
 aliases: ["decide-update-or-create","decide update or create"]
 capabilities: ["get","slice","propose:node.upsert","propose:identifier.attach","propose:mention.stage","propose:assessment.record"]
-cardDigest: "sha256:5624bff0576c2c557ba44fa29933fb40aafa9a912340722fab010e2d048a90c3"
+cardDigest: "sha256:90c121a4dc52cfcced5f66a57807213d5abf908a47700b6b6dd20c18d1e14498"
 ---
 # Task: Should I update an existing node or create a new one?
 

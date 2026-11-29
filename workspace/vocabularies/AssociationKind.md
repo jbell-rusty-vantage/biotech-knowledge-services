@@ -2,11 +2,11 @@
 id: "enum:AssociationKind"
 kind: "enum"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L86-L92"]
 aliases: ["association kind"]
 capabilities: ["get"]
-cardDigest: "sha256:5aa823731af57093fada599dd2347773901d7bd9d7fa26c1865f85beebf0356e"
+cardDigest: "sha256:e05dc1fd9ab90e7d6ce3fa86af08a3a9751765fc4be90778b11641ec73bdbb19"
 ---
 # Enum AssociationKind
 

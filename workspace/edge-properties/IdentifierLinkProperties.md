@@ -2,11 +2,11 @@
 id: "edge:IdentifierLinkProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L138-L151"]
 aliases: ["identifier link properties"]
 capabilities: ["get"]
-cardDigest: "sha256:5b72b10f54c92e7eaf0b65fd4d44fef3ae073318f2c1a5d845b2758dd35eacd9"
+cardDigest: "sha256:066993f4b35d3c7d9df1ae501740aab337c9c6e737c054b6604b9da0112e0c86"
 ---
 # Edge properties IdentifierLinkProperties
 

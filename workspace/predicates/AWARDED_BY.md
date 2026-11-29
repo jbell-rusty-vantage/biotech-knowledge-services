@@ -2,11 +2,11 @@
 id: "pred:AWARDED_BY"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#AWARDED_BY"]
 aliases: ["awarded by"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:e0520e3fa1fc7f30e8292a0bdaeac827b6825c1cea2934f2eaa112181c0913c5"
+cardDigest: "sha256:82a37ccb1f8dd9d017cbfb9059ec9088ad3cb9e3cdb48d4094d7e0117de478e3"
 ---
 # Predicate AWARDED_BY
 

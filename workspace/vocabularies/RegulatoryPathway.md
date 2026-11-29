@@ -2,11 +2,11 @@
 id: "enum:RegulatoryPathway"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L78-L112"]
 aliases: ["regulatory pathway"]
 capabilities: ["get"]
-cardDigest: "sha256:cf621749c4989eda915f7b7a26e0c5773ca68139367f036bf3bd788f0b519871"
+cardDigest: "sha256:35663392c5865a73c29d8404dca500f709e9f0082d9f8d940a556602ce056b5b"
 ---
 # Enum RegulatoryPathway
 

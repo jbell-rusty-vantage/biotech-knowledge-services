@@ -2,11 +2,11 @@
 id: "edge:ComponentLineProperties"
 kind: "edge-properties"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L53-L74"]
 aliases: ["component line properties"]
 capabilities: ["get"]
-cardDigest: "sha256:b2a97f4eb40cbcbd234c4e78df4e5f4c839d918e5c81e1ec067adf8839cf74f7"
+cardDigest: "sha256:752b756f46f06890b354caf4d11403df5ba2b01d6edb1d6634015ab82256dfbe"
 ---
 # Edge properties ComponentLineProperties
 

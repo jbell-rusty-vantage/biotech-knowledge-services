@@ -2,11 +2,11 @@
 id: "node:Device"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L583-L606","release:registers/node-register.yaml#Device","release:workspace-inputs/identity-rules.yaml#Device"]
 aliases: ["device","node:Modality","node:Sensor","node:ToolOrInstrument","Modality","Sensor","ToolOrInstrument"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:7d6b6feec1db8aa824e5bbe7f642729275e85792005994a3731d78b99637f4cb"
+cardDigest: "sha256:4a25fe5fad472e377099ee9978efb1d00b69092da183500bbd4848893bdfca9b"
 ---
 # Device
 
@@ -90,7 +90,7 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [RUNS_ON_DEVICE](../relationships/RUNS_ON_DEVICE.md) | [AlgorithmVersion](AlgorithmVersion.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | AlgorithmVersion.devices (OUT) | `edge.assert` |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (11)
+## Legal predicates (12)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -101,6 +101,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [DISCLAIMS_DIAGNOSTIC_USE](../predicates/DISCLAIMS_DIAGNOSTIC_USE.md) | subject | literal | literal | D4 |
 | [EVENT_ABOUT](../predicates/EVENT_ABOUT.md) | object | relationship | assertion-only | D13 |
 | [HAS_IDENTIFIER](../predicates/HAS_IDENTIFIER.md) | subject | authorizing | typed-edge | K |
+| [IMPLEMENTS_MODEL](../predicates/IMPLEMENTS_MODEL.md) | subject | relationship | assertion-only | D14 |
 | [INTENDED_FOR_TARGET](../predicates/INTENDED_FOR_TARGET.md) | subject | relationship | assertion-only | D5 |
 | [INTERFERES_WITH](../predicates/INTERFERES_WITH.md) | subject | literal | literal | D4 |
 | [MEASURED_ON_INSTRUMENT](../predicates/MEASURED_ON_INSTRUMENT.md) | object | relationship | assertion-only | D4 |

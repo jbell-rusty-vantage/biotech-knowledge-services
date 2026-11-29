@@ -2,11 +2,11 @@
 id: "pred:FIELD_NOT_REPORTED"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FIELD_NOT_REPORTED"]
 aliases: ["field not reported"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:e71d38fe996f51e6c0c30d7a3b6792dad9b426810ea0a5ffcb9bfbcbe625db8f"
+cardDigest: "sha256:d26d2ec81da8e44ce986f3f23cc9d46ce9828a3a718d6def6cc99eb5188be146"
 ---
 # Predicate FIELD_NOT_REPORTED
 

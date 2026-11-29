@@ -2,11 +2,11 @@
 id: "rel:PATTERN_COMPONENT"
 kind: "relationship"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#PATTERN_COMPONENT","release:rules/temporal-rules.yaml#PATTERN_COMPONENT","release:sdl/modules/D12.graphql#L278-L309 (DietaryPattern)"]
 aliases: ["pattern component"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:3880e5991e9a6052f7f44dd87f046a3bc30ff017ad778962a639b0a93c199c42"
+cardDigest: "sha256:1b08f36e4937905da60e4014a7c6b6d03bffad145ee4138cd7f5003df82075e3"
 ---
 # Relationship PATTERN_COMPONENT
 

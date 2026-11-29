@@ -2,11 +2,11 @@
 id: "enum:CadenceUnit"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L125-L131"]
 aliases: ["cadence unit"]
 capabilities: ["get"]
-cardDigest: "sha256:57f4d213ce003100e37f1894caa75519739ff5bf74a518de98129f681c157b05"
+cardDigest: "sha256:d6211a153a065bab08108d6ef1c5c2b5eedb66b9e4535da9464d6c5561bed12d"
 ---
 # Enum CadenceUnit
 

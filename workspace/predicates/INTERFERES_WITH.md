@@ -2,11 +2,11 @@
 id: "pred:INTERFERES_WITH"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INTERFERES_WITH"]
 aliases: ["interferes with"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:3adb5441b2e4026570f316aa612ada09bb10a6a4efd131bd5358cd6a7da24691"
+cardDigest: "sha256:9a0d69bd53f20b000a8f706793c748d8855fdf822a07c0e7e897d86f52e722e4"
 ---
 # Predicate INTERFERES_WITH
 

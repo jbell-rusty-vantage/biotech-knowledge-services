@@ -2,11 +2,11 @@
 id: "node:ReportItem"
 kind: "node"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L187-L247","release:registers/node-register.yaml#ReportItem","release:workspace-inputs/identity-rules.yaml#ReportItem"]
 aliases: ["report item","report-item","reportitem"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:596812d6a7e25062c73495b37e67e059d09c615fa56efba35ac222b6a9f86376"
+cardDigest: "sha256:62030d8a057f16fc6363c86c9b6d325dc38fbb8924155c68c39525d8c31e4254"
 ---
 # ReportItem
 
@@ -76,7 +76,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | structural | recorded-only |  | ReportItem.about (OUT) | planner-emitted (kernel plumbing) |
+| [ASSESSES](../relationships/ASSESSES.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | structural | recorded-only |  | ReportItem.about (OUT) | planner-emitted (kernel plumbing) |
 | [BLOCKED_BY](../relationships/BLOCKED_BY.md) | [Assessment](Assessment.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ReportItem.blockedByAssessments (OUT) | `edge.structural` |
 | [BLOCKED_BY](../relationships/BLOCKED_BY.md) | [UseConstraint](UseConstraint.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ReportItem.blockedBy (OUT) | `edge.structural` |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assertion](Assertion.md) | structural | recorded-only |  | ReportItem.citesAssertions (OUT) | planner-emitted (kernel plumbing) |

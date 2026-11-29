@@ -2,11 +2,11 @@
 id: "pred:SUPPLIED_INGREDIENT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#SUPPLIED_INGREDIENT"]
 aliases: ["supplied ingredient"]
 capabilities: ["get"]
-cardDigest: "sha256:e271603d9fb169475c1dd0721cc8c05b0e2217720834d0a1fc61b017c300c265"
+cardDigest: "sha256:d0df477af6943a8f3cd778232dd7476c94bf459673437a5de6c8160741dd56f5"
 ---
 # Predicate SUPPLIED_INGREDIENT
 

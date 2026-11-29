@@ -2,11 +2,11 @@
 id: "pred:RECORDING_OF"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECORDING_OF"]
 aliases: ["recording of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:3ab90eadb7b38f819aa20c9f2a9e49ea3f8c7777597b3ecf5260ba507c53061e"
+cardDigest: "sha256:1d9350dac471dab071fdee37afe7b6689e1bb353f1d6d5e4d88cab7664500afc"
 ---
 # Predicate RECORDING_OF
 

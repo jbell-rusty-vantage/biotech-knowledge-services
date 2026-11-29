@@ -2,11 +2,11 @@
 id: "node:Organization"
 kind: "node"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D7.graphql#L308-L340","release:registers/node-register.yaml#Organization","release:workspace-inputs/identity-rules.yaml#Organization"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D7.graphql#L312-L344","release:registers/node-register.yaml#Organization","release:workspace-inputs/identity-rules.yaml#Organization"]
 aliases: ["organization","org","node:LegalEntity","node:OrganizationSnapshot","node:RegulatoryAgency","node:TestingLaboratory","LegalEntity","OrganizationSnapshot","RegulatoryAgency","TestingLaboratory"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:de39dd7e3c04e9ab0cbe1fced5ce2490821c67cbe7697e6bffa25e6072c89fd9"
+cardDigest: "sha256:435a255ec0596083e6080781ed6cd102cac3faf76fc81531d9dea78e801e1369"
 ---
 # Organization
 
@@ -33,35 +33,35 @@ Purpose: an organized body as an enduring identity — company, legal entity, co
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D7.graphql:L312 |
-| `uid` | `String!` | yes | create+update |  | D7.graphql:L313 |
-| `legalName` | `String` |  | create+update | Current registered legal name (display projection of the latest LEGAL_NAME Assertion); null when not a LEGAL_ENTITY. | D7.graphql:L324 |
+| `id` | `ID!` | yes | create+update |  | D7.graphql:L316 |
+| `uid` | `String!` | yes | create+update |  | D7.graphql:L317 |
+| `legalName` | `String` |  | create+update | Current registered legal name (display projection of the latest LEGAL_NAME Assertion); null when not a LEGAL_ENTITY. | D7.graphql:L328 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D7.graphql:L314 |
-| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L316 |
-| `entityKind` | [OrganizationEntityKind](../vocabularies/OrganizationEntityKind.md) | yes | create+update | LEGAL_ENTITY, CORPORATE_GROUP, DIVISION_OR_UNIT, PUBLIC_BODY (Q-D7-01, Q-D7-14, Q-D7-19 filter on it). | D7.graphql:L320 |
-| `organizationKind` | [OrganizationKind](../vocabularies/OrganizationKind.md) |  | create+update | Coarse kind for filtering (Q-D7-11, Q-D7-13, Q-D7-22); never a role. | D7.graphql:L322 |
-| `legalFormVerbatim` | `String` |  | create+update | Legal form as printed (Delaware corporation, LLC, Limited, S.A., P.A.). | D7.graphql:L326 |
-| `jurisdiction` | `String` |  | create+update | ISO 3166-1/-2 code of formation (LEGAL_ENTITY) or of authority (PUBLIC_BODY). | D7.graphql:L328 |
-| `status` | [OrganizationStatus](../vocabularies/OrganizationStatus.md) |  | create+update | Registry or self-declared status (projection of the latest ORGANIZATION_STATUS Assertion). | D7.graphql:L330 |
-| `description` | `String` |  | create+update |  | D7.graphql:L331 |
+| `name` | `String` |  | create+update |  | D7.graphql:L318 |
+| `lastWriterRunId` | `String` |  | create+update |  | D7.graphql:L320 |
+| `entityKind` | [OrganizationEntityKind](../vocabularies/OrganizationEntityKind.md) | yes | create+update | LEGAL_ENTITY, CORPORATE_GROUP, DIVISION_OR_UNIT, PUBLIC_BODY (Q-D7-01, Q-D7-14, Q-D7-19 filter on it). | D7.graphql:L324 |
+| `organizationKind` | [OrganizationKind](../vocabularies/OrganizationKind.md) |  | create+update | Coarse kind for filtering (Q-D7-11, Q-D7-13, Q-D7-22); never a role. | D7.graphql:L326 |
+| `legalFormVerbatim` | `String` |  | create+update | Legal form as printed (Delaware corporation, LLC, Limited, S.A., P.A.). | D7.graphql:L330 |
+| `jurisdiction` | `String` |  | create+update | ISO 3166-1/-2 code of formation (LEGAL_ENTITY) or of authority (PUBLIC_BODY). | D7.graphql:L332 |
+| `status` | [OrganizationStatus](../vocabularies/OrganizationStatus.md) |  | create+update | Registry or self-declared status (projection of the latest ORGANIZATION_STATUS Assertion). | D7.graphql:L334 |
+| `description` | `String` |  | create+update |  | D7.graphql:L335 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L317 |
-| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L318 |
+| `createdAt` | `DateTime` |  | create+update |  | D7.graphql:L321 |
+| `updatedAt` | `DateTime` |  | create+update |  | D7.graphql:L322 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L315 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D7.graphql:L319 |
 
 ## Outgoing relationships (5)
 
@@ -75,7 +75,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 | [PARENT_OF](../relationships/PARENT_OF.md) | [Organization](Organization.md) | asserted | episode | [ControlEdgeProperties](../edge-properties/ControlEdgeProperties.md) | Organization.subsidiaries (OUT) | `edge.assert` |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 
-## Incoming relationships (27)
+## Incoming relationships (30)
 
 Stored direction is source -> this type. A field marked `(IN)` is the inverse GraphQL view of the stored edge.
 
@@ -92,6 +92,8 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [AWARDED_BY](../relationships/AWARDED_BY.md) | [Award](Award.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | Award.funders (OUT) | `edge.assert` |
 | [AWARDED_TO](../relationships/AWARDED_TO.md) | [Award](Award.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | Award.recipientOrganizations (OUT) | `edge.assert` |
 | [CONTENT_SPONSORED_BY](../relationships/CONTENT_SPONSORED_BY.md) (via [ContentSponsor](../unions/ContentSponsor.md)) | [MediaWork](MediaWork.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | MediaWork.sponsors (OUT) | `edge.assert` |
+| [DATA_PROVIDED_BY](../relationships/DATA_PROVIDED_BY.md) | [DataAssetVersion](DataAssetVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | DataAssetVersion.providers (OUT) | `edge.assert` |
+| [DEVELOPED_BY](../relationships/DEVELOPED_BY.md) | [ModelVersion](ModelVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | ModelVersion.developerOrganizations (OUT) | `edge.assert` |
 | [HAS_OBJECT](../relationships/HAS_OBJECT.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Assertion](Assertion.md) | structural | recorded-only |  | Assertion.object (OUT) | planner-emitted (kernel plumbing) |
 | [HAS_STUDY_ROLE](../relationships/HAS_STUDY_ROLE.md) | [Study](Study.md) | asserted | episode | [StudyRoleEdgeProperties](../edge-properties/StudyRoleEdgeProperties.md) | Study.roles (OUT) | `edge.assert` |
 | [HAS_SUBJECT](../relationships/HAS_SUBJECT.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Assertion](Assertion.md) | structural | recorded-only |  | Assertion.subject (OUT) | planner-emitted (kernel plumbing) |
@@ -103,13 +105,14 @@ Stored direction is source -> this type. A field marked `(IN)` is the inverse Gr
 | [ISSUED_BY](../relationships/ISSUED_BY.md) | [RegulatoryRecord](RegulatoryRecord.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | RegulatoryRecord.issuedBy (OUT) | `edge.assert` |
 | [LICENSED_TO](../relationships/LICENSED_TO.md) | [Patent](Patent.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | Patent.licensees (OUT) | `edge.assert` |
 | [MENTIONS](../relationships/MENTIONS.md) (via [Subjectable](../interfaces/Subjectable.md)) | [Chunk](Chunk.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
+| [MODEL_DISTRIBUTED_BY](../relationships/MODEL_DISTRIBUTED_BY.md) | [ModelVersion](ModelVersion.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | ModelVersion.distributors (OUT) | `edge.assert` |
 | [NAMES_RESPONSIBLE_PARTY](../relationships/NAMES_RESPONSIBLE_PARTY.md) | [LabelVersion](LabelVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | LabelVersion.responsibleParty (OUT) | `edge.assert` |
 | [PERFORMED_BY_LAB](../relationships/PERFORMED_BY_LAB.md) | [AssayVersion](AssayVersion.md) | asserted | recorded-only | [AssertedRecordedProperties](../edge-properties/AssertedRecordedProperties.md) | AssayVersion.performingLab (OUT) | `edge.assert` |
 | [RECEIVES_VALUE_FROM](../relationships/RECEIVES_VALUE_FROM.md) | [Person](Person.md) | asserted | episode | [ValueEdgeProperties](../edge-properties/ValueEdgeProperties.md) | Person.receivesValueFrom (OUT) | `edge.assert` |
 | [SELLER_OF_RECORD](../relationships/SELLER_OF_RECORD.md) | [Offer](Offer.md) | asserted | episode | [AssertedEdgeProperties](../edge-properties/AssertedEdgeProperties.md) | Offer.sellerOfRecord (OUT) | `edge.assert` |
 | [STEP_USES](../relationships/STEP_USES.md) (via [Subjectable](../interfaces/Subjectable.md)) | [ProtocolStep](ProtocolStep.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | ProtocolStep.uses (OUT) | `edge.structural` |
 
-## Legal predicates (53)
+## Legal predicates (61)
 
 Predicates whose registered subject or object type is this type or an interface it implements. `typed-edge`: the fact is a stored relationship authorized by an Assertion with that predicate; `assertion-only`: no typed edge, the fact is `(s)<-[:HAS_SUBJECT]-(a:Assertion {predicate})-[:HAS_OBJECT]->(o)`.
 
@@ -121,9 +124,12 @@ Predicates whose registered subject or object type is this type or an interface 
 | [AWARDED_BY](../predicates/AWARDED_BY.md) | object | authorizing | typed-edge | D7 |
 | [AWARDED_TO](../predicates/AWARDED_TO.md) | object | authorizing | typed-edge | D7 |
 | [BEARS_SEAL](../predicates/BEARS_SEAL.md) | object | relationship | assertion-only | D6 |
+| [BUSINESS_MODEL_STATED](../predicates/BUSINESS_MODEL_STATED.md) | subject | literal | literal | D14 |
 | [COMMISSIONED_TEST](../predicates/COMMISSIONED_TEST.md) | subject | relationship | assertion-only | D7 |
 | [CONTENT_SPONSORED_BY](../predicates/CONTENT_SPONSORED_BY.md) | object | authorizing | typed-edge | D9 |
 | [CONTRACT_MANUFACTURES_FOR](../predicates/CONTRACT_MANUFACTURES_FOR.md) | subject+object | relationship | assertion-only | D7 |
+| [DATA_PROVIDED_BY](../predicates/DATA_PROVIDED_BY.md) | object | authorizing | typed-edge | D14 |
+| [DEVELOPED_BY](../predicates/DEVELOPED_BY.md) | object | authorizing | typed-edge | D14 |
 | [DEVELOPED_WITH](../predicates/DEVELOPED_WITH.md) | object | relationship | assertion-only | D4 |
 | [DEVELOPS_THERAPY_TARGETING](../predicates/DEVELOPS_THERAPY_TARGETING.md) | subject | relationship | assertion-only | D7 |
 | [DISCLOSES_INTEREST](../predicates/DISCLOSES_INTEREST.md) | subject+object | relationship | assertion-only | D9 |
@@ -136,6 +142,7 @@ Predicates whose registered subject or object type is this type or an interface 
 | [HAS_CAPABILITY_STAGE](../predicates/HAS_CAPABILITY_STAGE.md) | subject | literal | literal | D7 |
 | [HAS_IDENTIFIER](../predicates/HAS_IDENTIFIER.md) | subject | authorizing | typed-edge | K |
 | [HAS_STUDY_ROLE](../predicates/HAS_STUDY_ROLE.md) | object | authorizing | typed-edge | D3 |
+| [HIT_RATE_CLAIMED](../predicates/HIT_RATE_CLAIMED.md) | subject | literal | literal | D14 |
 | [HOLDS_ROLE](../predicates/HOLDS_ROLE.md) | object | authorizing | typed-edge | D7 |
 | [HOLDS_STAKE](../predicates/HOLDS_STAKE.md) | subject+object | authorizing | typed-edge | D7 |
 | [HOSTED_BY](../predicates/HOSTED_BY.md) | object | relationship | assertion-only | D6 |
@@ -148,11 +155,13 @@ Predicates whose registered subject or object type is this type or an interface 
 | [MANUFACTURES](../predicates/MANUFACTURES.md) | subject | relationship | assertion-only | D7 |
 | [MATERIAL_CONNECTION_NOT_ADEQUATELY_DISCLOSED](../predicates/MATERIAL_CONNECTION_NOT_ADEQUATELY_DISCLOSED.md) | subject | literal | literal | D7 |
 | [MATERIAL_PROVIDED_BY](../predicates/MATERIAL_PROVIDED_BY.md) | object | relationship | assertion-only | D3 |
+| [MODEL_DISTRIBUTED_BY](../predicates/MODEL_DISTRIBUTED_BY.md) | object | authorizing | typed-edge | D14 |
 | [NAMES_RESPONSIBLE_PARTY](../predicates/NAMES_RESPONSIBLE_PARTY.md) | object | authorizing | typed-edge | D6 |
 | [NOMINATES_DIRECTOR](../predicates/NOMINATES_DIRECTOR.md) | subject | relationship | assertion-only | D7 |
 | [OFFERS_INTERVENTION](../predicates/OFFERS_INTERVENTION.md) | subject | relationship | assertion-only | D6 |
 | [OPERATED_BY](../predicates/OPERATED_BY.md) | object | relationship | assertion-only | D9 |
 | [ORGANIZATION_STATUS](../predicates/ORGANIZATION_STATUS.md) | subject | literal | literal | D7 |
+| [ORGANIZES_BENCHMARK](../predicates/ORGANIZES_BENCHMARK.md) | subject | relationship | assertion-only | D14 |
 | [OWNS_BRAND](../predicates/OWNS_BRAND.md) | subject | authorizing | typed-edge | D7 |
 | [PARENT_OF](../predicates/PARENT_OF.md) | subject+object | authorizing | typed-edge | D7 |
 | [PERFORMED_BY_LAB](../predicates/PERFORMED_BY_LAB.md) | object | authorizing | typed-edge | D4 |
@@ -167,6 +176,8 @@ Predicates whose registered subject or object type is this type or an interface 
 | [STOREFRONT_CATALOG_ITEM_COUNT](../predicates/STOREFRONT_CATALOG_ITEM_COUNT.md) | subject | literal | literal | D7 |
 | [SUCCEEDED_BY](../predicates/SUCCEEDED_BY.md) | subject+object | relationship | assertion-only | D6 |
 | [SUPPLIES_MATERIAL](../predicates/SUPPLIES_MATERIAL.md) | subject | relationship | assertion-only | D7 |
+| [USES_MODEL](../predicates/USES_MODEL.md) | subject | relationship | assertion-only | D14 |
+| [VALUATION_AMOUNT](../predicates/VALUATION_AMOUNT.md) | subject | literal | literal | D14 |
 | [WARNING_LETTERS_SENT](../predicates/WARNING_LETTERS_SENT.md) | subject | literal | literal | D7 |
 
 ## Evidence path
@@ -223,6 +234,12 @@ Predicates whose registered subject or object type is this type or an interface 
 - `OPERATED_BY` does NOT imply `OWNS_BRAND`
 - `LISTING_FOR` does NOT imply `SELLER_OF_RECORD`
 - `LICENSED_TO` does NOT imply `STATUS_OF`
+- `INVOLVES` does NOT imply `DESIGNED_WITH_MODEL`
+- `HOLDS_STAKE` does NOT imply `DEVELOPED_BY`
+- `HOLDS_STAKE` does NOT imply `MODEL_DISTRIBUTED_BY`
+- `DATA_PROVIDED_BY` does NOT imply `DEVELOPED_BY`
+- `RESULT_OF_MODEL` does NOT imply `HIT_RATE_CLAIMED`
+- `USES_MODEL` does NOT imply `DESIGNED_WITH_MODEL`
 
 ## Tasks
 
@@ -243,6 +260,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D7.graphql#L308-L340`
+- `release:sdl/modules/D7.graphql#L312-L344`
 - `release:registers/node-register.yaml#Organization`
 - `release:workspace-inputs/identity-rules.yaml#Organization`

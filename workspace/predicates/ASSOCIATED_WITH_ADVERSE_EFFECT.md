@@ -2,11 +2,11 @@
 id: "pred:ASSOCIATED_WITH_ADVERSE_EFFECT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ASSOCIATED_WITH_ADVERSE_EFFECT"]
 aliases: ["associated with adverse effect"]
 capabilities: ["get"]
-cardDigest: "sha256:b39042400754387ac702d4b3e8b30b382f4b6e405df2ba56c3c2c7538b7b3027"
+cardDigest: "sha256:e28568932feecbb9b292c2f910af3cfbcafaccd02a015ad1089e219906394b1d"
 ---
 # Predicate ASSOCIATED_WITH_ADVERSE_EFFECT
 

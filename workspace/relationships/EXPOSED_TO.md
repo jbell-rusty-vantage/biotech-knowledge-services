@@ -2,11 +2,11 @@
 id: "rel:EXPOSED_TO"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#EXPOSED_TO","release:rules/temporal-rules.yaml#EXPOSED_TO","release:sdl/modules/D2.graphql#L343-L396 (MechanismEvidenceContext)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#EXPOSED_TO","release:rules/temporal-rules.yaml#EXPOSED_TO","release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)"]
 aliases: ["exposed to"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:988e23cee5d427f3afb3ba74b4c86c7fcc461c51d0dc7ab04ddb225c7e91416f"
+cardDigest: "sha256:d3a4d2f0520aab6bb883142fefb07fdc507a6894a2ea853dc4b9123af27979f4"
 ---
 # Relationship EXPOSED_TO
 
@@ -74,4 +74,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#EXPOSED_TO`
 - `release:rules/temporal-rules.yaml#EXPOSED_TO`
-- `release:sdl/modules/D2.graphql#L343-L396 (MechanismEvidenceContext)`
+- `release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)`

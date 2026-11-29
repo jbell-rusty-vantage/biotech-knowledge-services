@@ -2,11 +2,11 @@
 id: "pred:CLASSIFIES_CITATION_STANCE"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CLASSIFIES_CITATION_STANCE"]
 aliases: ["classifies citation stance"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:8ad1f1511da0defa32f7233ff7bcee71e83009bcf7c335ac05e6b24257da8cfd"
+cardDigest: "sha256:63432a415f28505ec1a56fad9ac6c29d63539ac869b98264d3acd1c3b81e5cf7"
 ---
 # Predicate CLASSIFIES_CITATION_STANCE
 

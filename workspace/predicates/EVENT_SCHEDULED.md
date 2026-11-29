@@ -2,11 +2,11 @@
 id: "pred:EVENT_SCHEDULED"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#EVENT_SCHEDULED"]
 aliases: ["event scheduled"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:d6923f474047316060abc3052bc8913124bb70a83f70386082b7ed20eeb296e8"
+cardDigest: "sha256:9ec7e37633452149451166ebc7e2c840ef2da4411dbb3a80519f87a1ef807afa"
 ---
 # Predicate EVENT_SCHEDULED
 

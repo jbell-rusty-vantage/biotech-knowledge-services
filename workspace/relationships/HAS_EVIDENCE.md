@@ -2,11 +2,11 @@
 id: "rel:HAS_EVIDENCE"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_EVIDENCE","release:rules/temporal-rules.yaml#HAS_EVIDENCE","release:sdl/modules/kernel.graphql#L815-L865 (Adjudication)","release:sdl/modules/kernel.graphql#L708-L803 (Assertion)","release:sdl/modules/kernel.graphql#L953-L1030 (Assessment)","release:sdl/modules/kernel.graphql#L1048-L1124 (Report)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_EVIDENCE","release:rules/temporal-rules.yaml#HAS_EVIDENCE","release:sdl/modules/kernel.graphql#L817-L867 (Adjudication)","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)","release:sdl/modules/kernel.graphql#L1050-L1126 (Report)"]
 aliases: ["has evidence","rel:CONTRADICTED_BY","rel:SUPPORTED_BY","rel:SUPPORTED_BY_CHUNK","rel:USES_THRESHOLD_SOURCE","CONTRADICTED_BY","SUPPORTED_BY","SUPPORTED_BY_CHUNK","USES_THRESHOLD_SOURCE"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:293428f9f13d9018e557654bae887a03b3439543f0e65631d54eacdc31788628"
+cardDigest: "sha256:d7fe105c65bd6fdbb7eb86a1854594f59ff17780fbc01d1d69cbab9c5ab7ffb7"
 ---
 # Relationship HAS_EVIDENCE
 
@@ -102,7 +102,7 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_EVIDENCE`
 - `release:rules/temporal-rules.yaml#HAS_EVIDENCE`
-- `release:sdl/modules/kernel.graphql#L815-L865 (Adjudication)`
-- `release:sdl/modules/kernel.graphql#L708-L803 (Assertion)`
-- `release:sdl/modules/kernel.graphql#L953-L1030 (Assessment)`
-- `release:sdl/modules/kernel.graphql#L1048-L1124 (Report)`
+- `release:sdl/modules/kernel.graphql#L817-L867 (Adjudication)`
+- `release:sdl/modules/kernel.graphql#L710-L805 (Assertion)`
+- `release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)`
+- `release:sdl/modules/kernel.graphql#L1050-L1126 (Report)`

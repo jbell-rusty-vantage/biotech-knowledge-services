@@ -2,11 +2,11 @@
 id: "enum:CollectionMode"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D4.graphql#L120-L130"]
 aliases: ["collection mode"]
 capabilities: ["get"]
-cardDigest: "sha256:6fcedff570a5392822235c155c3a2a39a8297d44ec8ce5eef65f260548568d9f"
+cardDigest: "sha256:2ce63f55ea613f88c2e1222b80cc5e4f339c0cafbe147bb1be07aa95d170cffc"
 ---
 # Enum CollectionMode
 

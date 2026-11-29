@@ -2,11 +2,11 @@
 id: "enum:CriterionDirection"
 kind: "enum"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L42-L47"]
 aliases: ["criterion direction"]
 capabilities: ["get"]
-cardDigest: "sha256:31dcb924f47e411ef104fc53df22a619e7150cc7d443b19e783f343ce5f0afc6"
+cardDigest: "sha256:d9f980eea87e588ead5f0b94736d944bc9495412ca390af7094662a69f3d6191"
 ---
 # Enum CriterionDirection
 

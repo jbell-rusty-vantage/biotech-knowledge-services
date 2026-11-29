@@ -2,15 +2,15 @@
 id: "dom:substances-and-biology"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#substances-and-biology"]
 aliases: ["substances-and-biology","substances and biology"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:72ccaece9ea28be428325ed6cb80f3ae71865299c51544fa153a1eced76b499a"
+cardDigest: "sha256:e4cba7c47595fdbfd0a37b768d481da8c678736626e84acf7b1b2ec020fcff53"
 ---
 # Domain: Substances, materials, mechanisms and biology
 
-Id `dom:substances-and-biology` · modules [D1](../modules/D1.md), [D2](../modules/D2.md) · 9 node types · 8 internal relationship types · seams to 6 other domains.
+Id `dom:substances-and-biology` · modules [D1](../modules/D1.md), [D2](../modules/D2.md) · 9 node types · 8 internal relationship types · seams to 7 other domains.
 
 Chemical substances (identity by structure), ingredient materials (branded, botanical, microbial, extracts), taxa and strains, constituents and nutrients; mechanisms (pathways, processes, hallmarks), molecular entities, conditions, outcomes and the measured-versus-inferred MechanismEvidenceContext.
 
@@ -64,6 +64,10 @@ A salt is its own ChemicalSubstance (HAS_ACTIVE_MOIETY); a physical or branded f
 | [REALIZES_SUBSTANCE](../relationships/REALIZES_SUBSTANCE.md) | asserted | recorded-only | IngredientMaterial → ChemicalSubstance |
 
 ## Seams to other domains
+
+### → [computational-biology](computational-biology.md) (1)
+
+- [DESIGNED_WITH_MODEL](../relationships/DESIGNED_WITH_MODEL.md) · asserted · ChemicalSubstance|MolecularEntity|Intervention → ModelVersion
 
 ### → [diagnostics-and-devices](diagnostics-and-devices.md) (2)
 

@@ -2,11 +2,11 @@
 id: "rel:RESULT_FOR"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#RESULT_FOR","release:rules/temporal-rules.yaml#RESULT_FOR","release:sdl/modules/D3.graphql#L752-L811 (StudyResult)"]
 aliases: ["result for"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:54783b98296a8d95cfec51c88585f219e5a7e0bce0333757b4859cf1446c570b"
+cardDigest: "sha256:b852eae41b1aa3a8e4334b77e696bc2e980d683b32caa0af3bd000e7004d4d4e"
 ---
 # Relationship RESULT_FOR
 

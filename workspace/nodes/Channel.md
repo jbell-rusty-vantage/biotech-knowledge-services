@@ -2,11 +2,11 @@
 id: "node:Channel"
 kind: "node"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L179-L211","release:registers/node-register.yaml#Channel","release:workspace-inputs/identity-rules.yaml#Channel"]
 aliases: ["channel","node:Community","node:Conference","node:Platform","node:Series","Community","Conference","Platform","Series"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:6d92d44a75bcffb7d5cd6ffbe0e353aeb510170e22298f54d54ebf75be2bed49"
+cardDigest: "sha256:4528b5a26ee7f272943ea4090410282511bf1e502ef8e7ab3a7b1a03a8d12173"
 ---
 # Channel
 

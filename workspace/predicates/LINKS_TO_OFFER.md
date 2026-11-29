@@ -2,11 +2,11 @@
 id: "pred:LINKS_TO_OFFER"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#LINKS_TO_OFFER"]
 aliases: ["links to offer"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c448ac34162af1de23eb7665a96c4ae2277094aead12b1978272f73c13a626ad"
+cardDigest: "sha256:ab39a9250f6ef281fae6ad32cefd7a26c6655132eccbd5945f6dd4b4866a6e43"
 ---
 # Predicate LINKS_TO_OFFER
 

@@ -2,11 +2,11 @@
 id: "rel:DERIVED_FROM"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#DERIVED_FROM","release:rules/temporal-rules.yaml#DERIVED_FROM","release:sdl/modules/kernel.graphql#L708-L803 (Assertion)","release:sdl/modules/kernel.graphql#L953-L1030 (Assessment)","release:sdl/modules/D10.graphql#L271-L314 (Association)","release:sdl/modules/kernel.graphql#L1048-L1124 (Report)","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#DERIVED_FROM","release:rules/temporal-rules.yaml#DERIVED_FROM","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)","release:sdl/modules/D10.graphql#L271-L314 (Association)","release:sdl/modules/kernel.graphql#L1050-L1126 (Report)","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
 aliases: ["derived from","rel:CITES_ASSERTION","rel:CITES_ASSESSMENT","rel:CONSIDERS_ASSESSMENT","rel:DERIVED_FROM_ASSERTION","rel:INCLUDES_RESULT","rel:TRIGGERED_BY","CITES_ASSERTION","CITES_ASSESSMENT","CONSIDERS_ASSESSMENT","DERIVED_FROM_ASSERTION","INCLUDES_RESULT","TRIGGERED_BY"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:957b68f136ef4da803881d032426f25f949c181415c1e4f90ef9dc961453846b"
+cardDigest: "sha256:d7201e5b351a2316bfd52d353717bcb89d5514ddcc7627844ff2f01c97af1ca9"
 ---
 # Relationship DERIVED_FROM
 
@@ -105,8 +105,8 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#DERIVED_FROM`
 - `release:rules/temporal-rules.yaml#DERIVED_FROM`
-- `release:sdl/modules/kernel.graphql#L708-L803 (Assertion)`
-- `release:sdl/modules/kernel.graphql#L953-L1030 (Assessment)`
+- `release:sdl/modules/kernel.graphql#L710-L805 (Assertion)`
+- `release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)`
 - `release:sdl/modules/D10.graphql#L271-L314 (Association)`
-- `release:sdl/modules/kernel.graphql#L1048-L1124 (Report)`
+- `release:sdl/modules/kernel.graphql#L1050-L1126 (Report)`
 - `release:sdl/modules/D10.graphql#L187-L247 (ReportItem)`

@@ -2,11 +2,11 @@
 id: "rel:AWARDED_BY"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#AWARDED_BY","release:rules/temporal-rules.yaml#AWARDED_BY","release:sdl/modules/D7.graphql#L434-L471 (Award)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#AWARDED_BY","release:rules/temporal-rules.yaml#AWARDED_BY","release:sdl/modules/D7.graphql#L438-L475 (Award)"]
 aliases: ["awarded by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:a554d68a2fee2bd6f7bcb6a43b5d360c626bdd1b586ff244c5c152a748770b87"
+cardDigest: "sha256:320aa00ed84424cd75f6384ffdc0c81cd1c7040c4ff550c2641c75a776046e24"
 ---
 # Relationship AWARDED_BY
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#AWARDED_BY`
 - `release:rules/temporal-rules.yaml#AWARDED_BY`
-- `release:sdl/modules/D7.graphql#L434-L471 (Award)`
+- `release:sdl/modules/D7.graphql#L438-L475 (Award)`

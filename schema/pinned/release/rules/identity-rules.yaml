@@ -74,7 +74,67 @@ rules:
   - id: ID-16
     decision: EX-03
     rule: Every capture attempt has a canonical request digest over method, normalized URI, body digest and behavior-affecting non-secret headers; secrets are referenced by credential identity/version, never by value.
+  - id: ID-17
+    decision: R-BC1
+    rule: "ModelVersion identity is (familyKey, artifactKind, issuer, versionLabel) when a label exists, else (familyKey, artifactKind, issuer, versionPinnedAt) with versionBasis. Distinct weights are a distinct version; a mirror or re-host stays distinct until an accepted EQUIVALENCE Assessment (as ID-10); a hosted endpoint's version is never inferred from its URL, and an evidenced silent change mints a new version with versionBasis CHANGE_EVENT_UNLABELED."
+  - id: ID-18
+    decision: R-BC1
+    rule: Terms attach to one version and one component (code, weights, data, outputs, service) as dated TERMS_STATED Assertions; never to a family, and never inherited along DERIVED_FROM_MODEL.
+  - id: ID-19
+    decision: R-BC1
+    rule: DataAssetVersion identity is (datasetKey, versionLabel), or (datasetKey, snapshotAt) for a living database; one DOI per version; a federated contribution never mints a data asset whose contents are captured.
+  - id: ID-20
+    decision: R-BC1
+    rule: BenchmarkVersion identity is (benchmarkKey, editionLabel, splitDefinitionDigest); changed metric definitions or splits mint a new version.
+  - id: ID-21
+    decision: R-BC1
+    rule: EvaluationResult payloadHash covers (model version uid, benchmark version uid, metricKey, subsetText, value, unitCode); the reporter is the asserter, never a field; two reporters of one number are two Assertions on one result.
+  - id: ID-22
+    decision: R-BC1
+    rule: A program code name (ISM001-055) resolves to its ChemicalSubstance through kernel RESOLUTION with time-aware aliases (as ID-15); a designed protein without a registry accession is a MolecularEntity (entityKind DESIGNED_PROTEIN) identified by SEQUENCE_DIGEST.
 types:
+  ModelVersion:
+    module: D14
+    uidToken: model-version
+    uidPattern: hu:model-version:<opaque>
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    identityKeys:
+      - (familyKey, artifactKind, issuer, versionLabel)
+      - else (familyKey, artifactKind, issuer, versionPinnedAt) with versionBasis
+    identifierSchemes:
+      - HUGGINGFACE_REPO
+      - GITHUB_REPO
+      - SWHID
+      - BIOIMAGE_IO
+  DataAssetVersion:
+    module: D14
+    uidToken: data-asset-version
+    uidPattern: hu:data-asset-version:<opaque>
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    identityKeys:
+      - (datasetKey, versionLabel)
+      - else (datasetKey, snapshotAt)
+    identifierSchemes:
+      - DOI
+      - HUGGINGFACE_REPO
+      - CELLXGENE_COLLECTION
+  BenchmarkVersion:
+    module: D14
+    uidToken: benchmark-version
+    uidPattern: hu:benchmark-version:<opaque>
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    identityKeys:
+      - (benchmarkKey, editionLabel, splitDefinitionDigest)
+    identifierSchemes:
+      - GITHUB_REPO
+  EvaluationResult:
+    module: D14
+    uidToken: evaluation-result
+    uidPattern: hu:evaluation-result:<opaque>
+    archetype: Entity & Subjectable (versioned state; insert-only)
+    identityKeys:
+      - payloadHash over (model version uid, benchmark version uid, metricKey, subsetText, value, unitCode)
+    identifierSchemes: []
   Activity:
     module: K
     uidToken: activity
@@ -590,6 +650,7 @@ types:
       - ENSEMBL_GENE
       - WIKIDATA
       - CHEMBL
+      - SEQUENCE_DIGEST
   Offer:
     module: D6
     uidToken: offer
@@ -774,6 +835,7 @@ types:
       - PMID
       - PMCID
       - OPENALEX
+      - ARXIV
   QualityResult:
     module: D8
     uidToken: quality-result

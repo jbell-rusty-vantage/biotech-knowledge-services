@@ -2,11 +2,11 @@
 id: "pred:FORMS_DURING_PREPARATION"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#FORMS_DURING_PREPARATION"]
 aliases: ["forms during preparation"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:abf6c5ef2bb4023d1f09916e102ab30d5e346744cfbe71b4a6f81383d93253c2"
+cardDigest: "sha256:449893989ebb21a148d4cbc32bf4d07a8c52a2acc8466aad500ebc6007716013"
 ---
 # Predicate FORMS_DURING_PREPARATION
 

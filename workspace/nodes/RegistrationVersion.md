@@ -2,11 +2,11 @@
 id: "node:RegistrationVersion"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L498-L552","release:registers/node-register.yaml#RegistrationVersion","release:workspace-inputs/identity-rules.yaml#RegistrationVersion"]
 aliases: ["registration version","registration-version","registrationversion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:492c27457f612ed64c73db041cb28f7f2f2c91a61c3e45d9db21dbf9f141d956"
+cardDigest: "sha256:7f1f3293e11512e4080f536272ba2ee98816d116e218340e64f949ce5ca0c9a6"
 ---
 # RegistrationVersion
 

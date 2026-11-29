@@ -2,11 +2,11 @@
 id: "enum:CertaintyLevel"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L378-L384"]
 aliases: ["certainty level"]
 capabilities: ["get"]
-cardDigest: "sha256:f907dac840faebfaa9a6ca204e5650fe8b95b0ae02b5c10da6551f3bdaf3c1cd"
+cardDigest: "sha256:ec0398d1b618ff226ce10e0faabc52c15837e728c9eac2bac1106d4cef0942e7"
 ---
 # Enum CertaintyLevel
 

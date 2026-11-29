@@ -2,11 +2,11 @@
 id: "vocab:capture-methods"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/capture-methods.yaml"]
 aliases: ["capture-methods","capture methods"]
 capabilities: ["get"]
-cardDigest: "sha256:aeb53e5d22860a63d931fd38e75158484424283389120b4b5a758b7df5a23025"
+cardDigest: "sha256:20ba9e47537c0977a04baa77c620d7815afc3ca2a9224a761b9634d156f005ac"
 ---
 # Vocabulary capture-methods
 

@@ -2,11 +2,11 @@
 id: "rel:HAS_OUTCOME"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_OUTCOME","release:rules/temporal-rules.yaml#HAS_OUTCOME","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
 aliases: ["has outcome","rel:DEFINES_OUTCOME","DEFINES_OUTCOME"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:c916e95e223ec6ff40a19413ee3f7844d05dba8364afb6255a03dc9f350d1538"
+cardDigest: "sha256:c6088162bb8b2f4ef6fe0c27c399d88348f4ffb8970058e40236ec1a69c668b9"
 ---
 # Relationship HAS_OUTCOME
 

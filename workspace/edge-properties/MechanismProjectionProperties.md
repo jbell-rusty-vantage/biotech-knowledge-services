@@ -2,11 +2,11 @@
 id: "edge:MechanismProjectionProperties"
 kind: "edge-properties"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L212-L229"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L214-L231"]
 aliases: ["mechanism projection properties"]
 capabilities: ["get"]
-cardDigest: "sha256:f529ea81c255d25eccdbed1f59cd323121807fe8dd294b7a7b9f9986a6756436"
+cardDigest: "sha256:930b26e3f7e59431119d5d2c0749773884bfa7a5a2898df50bf2f70a6db5cfef"
 ---
 # Edge properties MechanismProjectionProperties
 
@@ -23,20 +23,20 @@ Derived mechanism projection (AFFECTS_MECHANISM), recorded time only, read-only,
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `projectionOfAssertionUid` | `String` |  | create+update |  | D2.graphql:L213 |
-| `derivationRule` | `String` |  | create+update |  | D2.graphql:L214 |
-| `derivedFromAssertionUids` | `[String!]` |  | create+update |  | D2.graphql:L215 |
-| `derivedFromAssessmentUids` | `[String!]` |  | create+update |  | D2.graphql:L216 |
-| `score` | `Float` |  | create+update |  | D2.graphql:L217 |
-| `derivedAt` | `DateTime` |  | create+update |  | D2.graphql:L218 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L219 |
-| `direction` | [EstimateDirection](../vocabularies/EstimateDirection.md) |  | create+update |  | D2.graphql:L220 |
-| `bestBasis` | [BasisKind](../vocabularies/BasisKind.md) |  | create+update | Strongest kernel BasisKind among the inputs, ranked by the one published kernel basis order (BasisKind docstring; R-25). | D2.graphql:L222 |
-| `highestSetting` | [MechanismSetting](../vocabularies/MechanismSetting.md) |  | create+update |  | D2.graphql:L223 |
-| `humanMeasured` | `Boolean` |  | create+update |  | D2.graphql:L224 |
-| `nContexts` | `Int` |  | create+update |  | D2.graphql:L225 |
-| `nHumanContexts` | `Int` |  | create+update |  | D2.graphql:L226 |
-| `viaParticipant` | `Boolean` |  | create+update | True when the input assertions name a MolecularEntity or D1 metabolite that PARTICIPATES_IN the mechanism, not the mechanism itself. | D2.graphql:L228 |
+| `projectionOfAssertionUid` | `String` |  | create+update |  | D2.graphql:L215 |
+| `derivationRule` | `String` |  | create+update |  | D2.graphql:L216 |
+| `derivedFromAssertionUids` | `[String!]` |  | create+update |  | D2.graphql:L217 |
+| `derivedFromAssessmentUids` | `[String!]` |  | create+update |  | D2.graphql:L218 |
+| `score` | `Float` |  | create+update |  | D2.graphql:L219 |
+| `derivedAt` | `DateTime` |  | create+update |  | D2.graphql:L220 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L221 |
+| `direction` | [EstimateDirection](../vocabularies/EstimateDirection.md) |  | create+update |  | D2.graphql:L222 |
+| `bestBasis` | [BasisKind](../vocabularies/BasisKind.md) |  | create+update | Strongest kernel BasisKind among the inputs, ranked by the one published kernel basis order (BasisKind docstring; R-25). | D2.graphql:L224 |
+| `highestSetting` | [MechanismSetting](../vocabularies/MechanismSetting.md) |  | create+update |  | D2.graphql:L225 |
+| `humanMeasured` | `Boolean` |  | create+update |  | D2.graphql:L226 |
+| `nContexts` | `Int` |  | create+update |  | D2.graphql:L227 |
+| `nHumanContexts` | `Int` |  | create+update |  | D2.graphql:L228 |
+| `viaParticipant` | `Boolean` |  | create+update | True when the input assertions name a MolecularEntity or D1 metabolite that PARTICIPATES_IN the mechanism, not the mechanism itself. | D2.graphql:L230 |
 
 ## Declared on (1 fields)
 
@@ -44,4 +44,4 @@ Derived mechanism projection (AFFECTS_MECHANISM), recorded time only, read-only,
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L212-L229`
+- `release:sdl/modules/D2.graphql#L214-L231`

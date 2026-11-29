@@ -2,11 +2,11 @@
 id: "rel:ASSERTED_BY"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#ASSERTED_BY","release:rules/temporal-rules.yaml#ASSERTED_BY","release:sdl/modules/kernel.graphql#L708-L803 (Assertion)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#ASSERTED_BY","release:rules/temporal-rules.yaml#ASSERTED_BY","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)"]
 aliases: ["asserted by"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:118a72868786f91af0c826ee0d81a69102720d4ddec886ff146e0dbedf280439"
+cardDigest: "sha256:4b2c2e69fa1466a68928f31f4ff01d8309a08ca1f1d6a376b6d3a4a8f1cb1925"
 ---
 # Relationship ASSERTED_BY
 
@@ -22,7 +22,7 @@ cardDigest: "sha256:118a72868786f91af0c826ee0d81a69102720d4ddec886ff146e0dbedf28
 | cardinality | exactly_one per Assertion (D7 Person or Organization, K Agent, D3 Publication or D9 MediaWork for a multi-author work's own voice (R-15), D9 Channel ACCOUNT; executor-validated, P20) |
 | temporal | **recorded-only** |
 | projection gate | (none) |
-| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (56 members, kernel-traversal) |
+| interface endpoints | to [Subjectable](../interfaces/Subjectable.md) (60 members, kernel-traversal) |
 | registered | yes (relationship register) |
 | required indexes | (none) |
 | write with | planner-emitted (kernel plumbing) — emitted by the planner as part of other proposals |
@@ -33,13 +33,13 @@ cardDigest: "sha256:118a72868786f91af0c826ee0d81a69102720d4ddec886ff146e0dbedf28
 - Fields in the stored direction (OUT): `Assertion.assertedBy (OUT)`
 - Inverse GraphQL fields (IN; read the stored edge backwards, never a second edge): (none)
 
-## Endpoints (1 declared, 56 concrete pairs)
+## Endpoints (1 declared, 60 concrete pairs)
 
 Interface and union endpoints are not expanded here; expand with `bks-schema neighbors rel:ASSERTED_BY --expand`.
 
 | from | to | concrete pairs |
 | --- | --- | --- |
-| [Assertion](../nodes/Assertion.md) | [Subjectable](../interfaces/Subjectable.md) | 56 |
+| [Assertion](../nodes/Assertion.md) | [Subjectable](../interfaces/Subjectable.md) | 60 |
 
 ## Authorization and evidence
 
@@ -92,4 +92,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#ASSERTED_BY`
 - `release:rules/temporal-rules.yaml#ASSERTED_BY`
-- `release:sdl/modules/kernel.graphql#L708-L803 (Assertion)`
+- `release:sdl/modules/kernel.graphql#L710-L805 (Assertion)`

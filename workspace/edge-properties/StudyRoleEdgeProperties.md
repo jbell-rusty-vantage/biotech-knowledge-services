@@ -2,11 +2,11 @@
 id: "edge:StudyRoleEdgeProperties"
 kind: "edge-properties"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L354-L367"]
 aliases: ["study role edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:f3d3bfabe69452b4f11c4e8e715f24eb8482044f1e0c0010dbd3431983282d50"
+cardDigest: "sha256:4531fa281fb91cdf1d23086c9ac95dc1824649d5666a6e2830f9c8b81d89bea2"
 ---
 # Edge properties StudyRoleEdgeProperties
 

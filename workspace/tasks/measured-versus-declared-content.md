@@ -2,11 +2,11 @@
 id: "task:measured-versus-declared-content"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#measured-versus-declared-content"]
 aliases: ["measured-versus-declared-content","measured versus declared content"]
 capabilities: ["get","slice","propose:node.upsert","propose:edge.assert","propose:assertion.relate","propose:assessment.record"]
-cardDigest: "sha256:87f810d182019586ccd0ad2c69c6f2348b53c4762e6bdb46cf15beae9b6a5b7e"
+cardDigest: "sha256:dc7a8a0f32b7566528b727fe9286462be117d9bcec54d49a99d647caec5adad6"
 ---
 # Task: Compare measured content of a sold product with its label declaration (OD-10 option A)
 

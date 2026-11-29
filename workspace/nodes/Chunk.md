@@ -2,11 +2,11 @@
 id: "node:Chunk"
 kind: "node"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L298-L354","release:registers/node-register.yaml#Chunk","release:workspace-inputs/identity-rules.yaml#Chunk"]
 aliases: ["chunk","node:DocumentTextVersion","node:Segmentation","DocumentTextVersion","Segmentation"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:5eb2f473ac2e2a03ad27c549c90b9bb0fec6ecf2787495a78ff80db211d30205"
+cardDigest: "sha256:88d2cfcf9d7219f64ebca781ddd4375f4abc52fa3d06e67efa8fef2eb4de9c11"
 ---
 # Chunk
 
@@ -88,7 +88,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 | --- | --- | --- | --- | --- | --- | --- |
 | [CHUNK_OF](../relationships/CHUNK_OF.md) | [SourceSnapshot](SourceSnapshot.md) | structural | recorded-only | [StructuralEdgeProperties](../edge-properties/StructuralEdgeProperties.md) | Chunk.snapshot (OUT) | `edge.structural` |
 | [COVERS_LOCATOR](../relationships/COVERS_LOCATOR.md) | [SourceLocator](SourceLocator.md) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.locators (OUT) | read-only |
-| [MENTIONS](../relationships/MENTIONS.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
+| [MENTIONS](../relationships/MENTIONS.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Chunk.mentions (OUT) | read-only |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 
 ## Incoming relationships (0)

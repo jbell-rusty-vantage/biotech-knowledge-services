@@ -2,11 +2,11 @@
 id: "pred:REPORTED_MARKET_MOVE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTED_MARKET_MOVE"]
 aliases: ["reported market move"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:4efbf13772c99cf816ffa8d66af648c8a2b403895eb49d635919ce518584655c"
+cardDigest: "sha256:fe515864ef6eafe32e0403c6b95293a9991068240f94306740a287e9220a82da"
 ---
 # Predicate REPORTED_MARKET_MOVE
 

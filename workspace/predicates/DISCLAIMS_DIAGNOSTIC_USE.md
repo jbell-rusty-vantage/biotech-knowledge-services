@@ -2,11 +2,11 @@
 id: "pred:DISCLAIMS_DIAGNOSTIC_USE"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCLAIMS_DIAGNOSTIC_USE"]
 aliases: ["disclaims diagnostic use"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:34476aedf4b5bb302f106d2a5d9ac6300cb613cadf408c9a8b12d3ec84a5f949"
+cardDigest: "sha256:c0e785d46c5e64ea367627b91fc9497fd151c3decfa554be5d613a00ceb5aacc"
 ---
 # Predicate DISCLAIMS_DIAGNOSTIC_USE
 

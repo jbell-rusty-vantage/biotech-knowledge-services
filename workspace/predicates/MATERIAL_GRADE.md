@@ -2,11 +2,11 @@
 id: "pred:MATERIAL_GRADE"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MATERIAL_GRADE"]
 aliases: ["material grade"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:38dcbb6e79d99135fd78b601ee90412c31d713a563c677a4fbb51b06ac714f33"
+cardDigest: "sha256:49b48dd5a780f7dcbd550d5c50be55dba4c6f32ba9494a234991da2e71d51059"
 ---
 # Predicate MATERIAL_GRADE
 

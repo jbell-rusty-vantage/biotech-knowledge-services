@@ -2,15 +2,15 @@
 id: "migration:v1-node-types"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:migration/v1-map.yaml#nodeTypes"]
 aliases: ["v1-node-types","v1 node types"]
 capabilities: ["get"]
-cardDigest: "sha256:55c0aa8a12c12e921a9ecb04ad9c357b5166880558e511145df178a529598d9a"
+cardDigest: "sha256:e9b656e901b913d3b2e3f84767bb98b07da2f2fa64d35e63f9ec342fa77b5a3d"
 ---
 # v1 node types
 
-Navigation only: how a v1-proposal name maps to release biotech-schema-v2.2.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
+Navigation only: how a v1-proposal name maps to release biotech-schema-v2.3.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
 
 | v1 | disposition | v2 | ruling | note |
 | --- | --- | --- | --- | --- |

@@ -2,11 +2,11 @@
 id: "rel:INCLUDES_TEST"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#INCLUDES_TEST","release:rules/temporal-rules.yaml#INCLUDES_TEST","release:sdl/modules/D4.graphql#L379-L418 (LabTest)"]
 aliases: ["includes test","rel:INCLUDES_LABTEST","INCLUDES_LABTEST"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:fe953cb3242e990fe73e2756f2804bccfcb5a91b2a61061227e677884f8eee96"
+cardDigest: "sha256:1200a2f9e127e2ab3d469e7ed40fb591fdf5b446bc68d8bff7b2d5f3ea711028"
 ---
 # Relationship INCLUDES_TEST
 

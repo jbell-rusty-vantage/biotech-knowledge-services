@@ -2,11 +2,11 @@
 id: "node:StudyArm"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L569-L595","release:registers/node-register.yaml#StudyArm","release:workspace-inputs/identity-rules.yaml#StudyArm"]
 aliases: ["study arm","study-arm","studyarm","node:StudyIntervention","StudyIntervention"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:a25d59af0366eb6ae7d0b6dda2c41269c58908acf231ddb16916b43738b21044"
+cardDigest: "sha256:04e2c08f73dfd3ecc44475f2b236217bc019fbe869db56cd6aafd6351ffc61ad"
 ---
 # StudyArm
 

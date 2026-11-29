@@ -2,11 +2,11 @@
 id: "pred:COVERS"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#COVERS"]
 aliases: ["covers"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:82a20c42b9c7cb30ed7078b10b2e82a3512797787c53e2373c8c8b8578ba6d65"
+cardDigest: "sha256:1c6b146a61d5bc3fa3b13d766b80b6b291b40fc0f01fb3bef4095659d2729eed"
 ---
 # Predicate COVERS
 

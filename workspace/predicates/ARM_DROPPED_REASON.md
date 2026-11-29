@@ -2,11 +2,11 @@
 id: "pred:ARM_DROPPED_REASON"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ARM_DROPPED_REASON"]
 aliases: ["arm dropped reason"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:278ebd03d55d9107997e7640ec469ce09118c9cd351c586decfbbcbbf2933d2a"
+cardDigest: "sha256:4a81b8f96d90d08fb4af41c61e31cf7327e2a5c4f31231ac4a440f18da07c1ff"
 ---
 # Predicate ARM_DROPPED_REASON
 

@@ -2,11 +2,11 @@
 id: "rel:COUNTS_TOWARD_NUTRIENT"
 kind: "relationship"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#COUNTS_TOWARD_NUTRIENT","release:rules/temporal-rules.yaml#COUNTS_TOWARD_NUTRIENT","release:sdl/modules/D1.graphql#L256-L285 (ChemicalSubstance)"]
 aliases: ["counts toward nutrient"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:03814e51132d4199b6068928ddb80335006d0fef841ffa5c17c54155862ab980"
+cardDigest: "sha256:91f434d11ef2b0de2a36fa64f8a4513a18c9962be03606cf34b4fd4d8c50efef"
 ---
 # Relationship COUNTS_TOWARD_NUTRIENT
 

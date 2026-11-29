@@ -2,11 +2,11 @@
 id: "rel:PERFORMED_BY_LAB"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#PERFORMED_BY_LAB","release:rules/temporal-rules.yaml#PERFORMED_BY_LAB","release:sdl/modules/D4.graphql#L431-L463 (AssayVersion)"]
 aliases: ["performed by lab","rel:ASSAY_OPERATED_BY","ASSAY_OPERATED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:a0c8bc8298a04263fef9b183b4d9c6f1987a746127f8a4cea677924dbcc040c3"
+cardDigest: "sha256:6214a63adb60370c7abb09bbd03ef5e6f486be74bfdffea001e9ec9146069870"
 ---
 # Relationship PERFORMED_BY_LAB
 

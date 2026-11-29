@@ -1,15 +1,15 @@
 # BellLabs biotech knowledge schema — agent workspace (v2)
 
-Generated from the pinned release **biotech-schema-v2.2.0** (`schema/pinned/release/sdl/assembled.graphql`).
+Generated from the pinned release **biotech-schema-v2.3.0** (`schema/pinned/release/sdl/assembled.graphql`).
 
 | identity | value |
 | --- | --- |
-| schemaDigest | `sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576` |
-| schemaReleaseDigest | `sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74` |
-| queryCatalogDigest | `sha256:39c7a9d3a3f13f2c8e287bb42ea528c060a2cfc8ebe01d8a4a79abcbe27896b6` |
+| schemaDigest | `sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb` |
+| schemaReleaseDigest | `sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1` |
+| queryCatalogDigest | `sha256:f1f3ad89c31a2260e43d748994644f1cfb9d9d3b7fb3629b0a06ddcd6911a1d1` |
 | workspaceFingerprint | see `manifest.json` (`bks-schema manifest`) |
 
-69 node types, 106 relationship types, 374 predicates, 15 assessment kinds, 195 enums, 14 modules (K, D1–D13), 11 domains, 157 query templates for 454 questions.
+73 node types, 116 relationship types, 395 predicates, 16 assessment kinds, 205 enums, 15 modules (K, D1–D13), 12 domains, 157 query templates for 454 questions.
 
 ## Workflow
 
@@ -100,6 +100,7 @@ Search top 10 (max 50, query ≤ 2000 characters); traversal depth 1 (max 5), ad
 | [Sources, media, discourse and capture tooling](domains/sources-documents-and-media.md) | `dom:sources-documents-and-media` | [D9](modules/D9.md), [D11](modules/D11.md) | 4 | Channels (podcasts, video channels, accounts, event series), media works and the text chunks retrieval reads; discourse metrics; capture at… |
 | [Derived knowledge, reports, rankings and recommendations](domains/derived-knowledge-and-reports.md) | `dom:derived-knowledge-and-reports` | [D10](modules/D10.md) | 3 | Versioned decision criteria, report items of published reports, and regenerable associations; how BellLabs derives and publishes knowledge… |
 | [Frontiers, breakthroughs and events](domains/frontiers-and-events.md) | `dom:frontiers-and-events` | [D13](modules/D13.md) | 2 | Events (trial readouts, approvals, recalls, funding, retractions) with their own clocks, and the research frontiers they move; leads-to and… |
+| [Computational biology, AI models and evaluations](domains/computational-biology.md) | `dom:computational-biology` | [D14](modules/D14.md) | 4 | The artifact layer of the AI-for-biology economy: model versions (checkpoints, hosted services, agent systems), the data assets they are tr… |
 
 ## Tasks
 

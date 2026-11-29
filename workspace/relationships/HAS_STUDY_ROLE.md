@@ -2,11 +2,11 @@
 id: "rel:HAS_STUDY_ROLE"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_STUDY_ROLE","release:rules/temporal-rules.yaml#HAS_STUDY_ROLE","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
 aliases: ["has study role","rel:INVESTIGATED_BY","rel:OPERATED_BY","rel:SPONSORED_BY","INVESTIGATED_BY","OPERATED_BY","SPONSORED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:ce48ec37ff2321b453f593cc9f661c1ff5a1daa7b8f41f6ea71cc42c8aaeb7f5"
+cardDigest: "sha256:365570c57a91586fc032ab73c8717f8ed8d44620eb4919d6564bac99261e80c1"
 ---
 # Relationship HAS_STUDY_ROLE
 

@@ -2,11 +2,11 @@
 id: "enum:OutcomeKind"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L153-L160"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L155-L162"]
 aliases: ["outcome kind"]
 capabilities: ["get"]
-cardDigest: "sha256:6d2ab523a61b4c74e1b667bf9efd7208c9e79abda407d0f7177ec964ae594822"
+cardDigest: "sha256:ededab28fb94fb909b3ec32def6cdb3c1db567e9fdde847a04edcc7da57f0aca"
 ---
 # Enum OutcomeKind
 

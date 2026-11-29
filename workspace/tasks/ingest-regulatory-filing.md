@@ -2,11 +2,11 @@
 id: "task:ingest-regulatory-filing"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#ingest-regulatory-filing"]
 aliases: ["ingest-regulatory-filing","ingest regulatory filing"]
 capabilities: ["get","slice","propose:node.upsert","propose:edge.assert","propose:identifier.attach","propose:assertion.literal"]
-cardDigest: "sha256:5251bb5bb3940de671e00a5ae1a2751969266a9d9825419791b2edf1989d5153"
+cardDigest: "sha256:21e16c97886b9dfd4dd4495aa54db6fff012a3e79d863837f2ed900e8432fd2b"
 ---
 # Task: Ingest a regulatory record (filing, letter, recall, inspection) and the status it establishes
 

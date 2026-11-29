@@ -2,11 +2,11 @@
 id: "asmt:VETTING"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/assessments.yaml#VETTING"]
 aliases: ["vetting","d12.claim-threshold-comparison"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:4ed85a489c40f47f1dc577e8765fc4775d78d18a701077555a4c2c120fbb2eb3"
+cardDigest: "sha256:ee28c9b37743ee2110eb0c7dd8a63a4a10a748b23ea3574208adbf8181e25abf"
 ---
 # Assessment kind VETTING
 

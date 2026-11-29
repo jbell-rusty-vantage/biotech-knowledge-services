@@ -2,15 +2,15 @@
 id: "migration:unmapped-edges"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:migration/v1-map.yaml#unmappedEdges"]
 aliases: ["unmapped-edges","seven unmapped v1 edges"]
 capabilities: ["get"]
-cardDigest: "sha256:a90347053cb14b08c970c12e2a71a4e225b409aae9344a12c9b5702fb692ce02"
+cardDigest: "sha256:4d0d2cdb6481641efc1ea8b26d08c2d18f9c365966c6fca9d6eedddfc9bf9454"
 ---
 # Seven unmapped v1 edges
 
-Navigation only: how a v1-proposal name maps to release biotech-schema-v2.2.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
+Navigation only: how a v1-proposal name maps to release biotech-schema-v2.3.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
 
 Handled by DECISIONS (`decisions/DECISIONS.md`, "Seven unmapped legacy relationships"); policy for any v1-shaped import.
 

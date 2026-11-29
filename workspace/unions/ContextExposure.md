@@ -2,11 +2,11 @@
 id: "union:ContextExposure"
 kind: "union"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L239-L239"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L241-L241"]
 aliases: ["context exposure"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:0c180001f564d079ef036713d6a9437e7dd5e28bbbb3d7e9a3a9acd9750cca30"
+cardDigest: "sha256:9e17f122c30e58122f4dcfdaf73c062dd7eea5fb938565808cec9e1fba0ecf87"
 ---
 # Union ContextExposure
 

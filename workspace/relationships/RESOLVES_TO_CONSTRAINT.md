@@ -2,11 +2,11 @@
 id: "rel:RESOLVES_TO_CONSTRAINT"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#RESOLVES_TO_CONSTRAINT","release:rules/temporal-rules.yaml#RESOLVES_TO_CONSTRAINT","release:sdl/modules/D5.graphql#L499-L535 (UseConstraint)"]
 aliases: ["resolves to constraint"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:5029d4bbf6a0db0dfaf0d94bfd7ab20cb11ff8f48ba42050402d1ebbf81e1a86"
+cardDigest: "sha256:41eb2714d6804827da13eab8e7680a945dd79a8e9778a44f22c158c630791412"
 ---
 # Relationship RESOLVES_TO_CONSTRAINT
 

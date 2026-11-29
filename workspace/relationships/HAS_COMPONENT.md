@@ -2,11 +2,11 @@
 id: "rel:HAS_COMPONENT"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_COMPONENT","release:rules/temporal-rules.yaml#HAS_COMPONENT","release:sdl/modules/D3.graphql#L569-L595 (StudyArm)"]
 aliases: ["has component","rel:ASSIGNS_INTERVENTION","rel:HAS_INTERVENTION_COMPONENT","ASSIGNS_INTERVENTION","HAS_INTERVENTION_COMPONENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:a36d458babe3fd1443fbadcf851620ae18783a4ad7503a1a6be60e3f8783a1ad"
+cardDigest: "sha256:b052288c40dc1707ce66b8c204e6b037d5aa6e4ff07d1ad5923042b1b4b05b31"
 ---
 # Relationship HAS_COMPONENT
 

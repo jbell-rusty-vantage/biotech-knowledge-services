@@ -2,11 +2,11 @@
 id: "asmt:RESOLUTION"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/assessments.yaml#RESOLUTION"]
 aliases: ["resolution","d1.common-name-resolution","d1.label-string-resolution","d1.mass-basis-resolution","d1.mention-resolution","d1.strain-resolution","d11.authority-identity-check","d11.text-mining-proposal","d3.registry-id-resolution","d4.measurement-name-resolution","d6.seller-account-to-organization","d7.organization-resolution","d7.person-resolution","d8.cited-identifier-resolution"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:f79713c8f9f1e8e2b2661cb58b5823a1f7381fa8ad9e8c7a2db2aadc35aa20d8"
+cardDigest: "sha256:ff18c3aa290bc505514a2c6ae55943ef91f99115c033c68e8c1e6cca282c8d7a"
 ---
 # Assessment kind RESOLUTION
 

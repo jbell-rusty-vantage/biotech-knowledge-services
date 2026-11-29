@@ -2,15 +2,15 @@
 id: "dom:actors-and-institutions"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/domains.yaml#actors-and-institutions"]
 aliases: ["actors-and-institutions","actors and institutions"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:9f6c67010794f2c12a742857c15512f90b88a03834e12a23acb107b72d2c82d5"
+cardDigest: "sha256:4f8128df387e2f57262ae1c46f94970649012329e5b7a1a1793bf0283d94f56b"
 ---
 # Domain: Organizations, people and money
 
-Id `dom:actors-and-institutions` · modules [D7](../modules/D7.md) · 4 node types · 7 internal relationship types · seams to 6 other domains.
+Id `dom:actors-and-institutions` · modules [D7](../modules/D7.md) · 4 node types · 7 internal relationship types · seams to 7 other domains.
 
 Organizations (legal entities, groups), people (public actors only), brands and awards; roles, stakes, control, brand ownership and financial interests as asserted, time-bounded edges.
 
@@ -53,6 +53,12 @@ No family relationships or private contact details. A role never implies a recom
 | [RECEIVES_VALUE_FROM](../relationships/RECEIVES_VALUE_FROM.md) | asserted | episode | Person → Organization |
 
 ## Seams to other domains
+
+### → [computational-biology](computational-biology.md) (3)
+
+- [DATA_PROVIDED_BY](../relationships/DATA_PROVIDED_BY.md) · asserted · DataAssetVersion → Organization
+- [DEVELOPED_BY](../relationships/DEVELOPED_BY.md) · asserted · ModelVersion → Organization|Person
+- [MODEL_DISTRIBUTED_BY](../relationships/MODEL_DISTRIBUTED_BY.md) · asserted · ModelVersion → Organization
 
 ### → [diagnostics-and-devices](diagnostics-and-devices.md) (1)
 

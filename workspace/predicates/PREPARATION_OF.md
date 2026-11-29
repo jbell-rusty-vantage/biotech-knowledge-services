@@ -2,11 +2,11 @@
 id: "pred:PREPARATION_OF"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PREPARATION_OF"]
 aliases: ["preparation of"]
 capabilities: ["get"]
-cardDigest: "sha256:2e861003b3c000f947d2f1306d5b0da50dbd9a8c6a91294796a5332e42b39596"
+cardDigest: "sha256:7ff5458503a352525cdaac2f448f23777dc84dd04e52c3ea1860650db210e566"
 ---
 # Predicate PREPARATION_OF
 

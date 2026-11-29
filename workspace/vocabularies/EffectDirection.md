@@ -2,11 +2,11 @@
 id: "enum:EffectDirection"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L498-L504"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L500-L506"]
 aliases: ["effect direction"]
 capabilities: ["get"]
-cardDigest: "sha256:c1994954a05c393dc4b138e7f8bf58d0303e92b8b81eb59c4d354616fbb44f32"
+cardDigest: "sha256:b0b96150661999a1a461179a083f7148e666e825b51af0e4611660ad206aed56"
 ---
 # Enum EffectDirection
 

@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_LIST"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_LIST"]
 aliases: ["offer price list"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c9616e5e527149482c74354868473cc4a166b192987fcdffbb7fa49f33b00acc"
+cardDigest: "sha256:adeb41176e6b9cc872d8edff79170e704f43205715f5f9cd79c7b35946f7504d"
 ---
 # Predicate OFFER_PRICE_LIST
 

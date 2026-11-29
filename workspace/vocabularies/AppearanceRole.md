@@ -2,11 +2,11 @@
 id: "enum:AppearanceRole"
 kind: "enum"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L103-L114"]
 aliases: ["appearance role"]
 capabilities: ["get"]
-cardDigest: "sha256:13fb0c027f97a3b025aab677dc0f26bb624ae5d2c56175cfa0e2808fdf2b30ec"
+cardDigest: "sha256:cb238118ce1b993d5b7d8de07023959fc84b76913643557da493eed4040f5724"
 ---
 # Enum AppearanceRole
 

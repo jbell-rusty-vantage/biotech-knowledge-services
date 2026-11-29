@@ -2,11 +2,11 @@
 id: "enum:UseConstraintKind"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L192-L205"]
 aliases: ["use constraint kind"]
 capabilities: ["get"]
-cardDigest: "sha256:2d96e2df8080c6ab9d42d67878647929018a347e9f696f92e376715820888f86"
+cardDigest: "sha256:4b2d2a2c2c991f7dec259166ee38a49b650c5b23a5ea24ef91c294f8a4e05b8b"
 ---
 # Enum UseConstraintKind
 

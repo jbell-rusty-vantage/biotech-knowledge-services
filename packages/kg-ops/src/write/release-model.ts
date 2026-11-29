@@ -360,6 +360,13 @@ export class WriteSchema {
     if (rule === "orcid-v1") return v.replace(/^https?:\/\/orcid\.org\//i, "").toUpperCase();
     if (rule === "uuid-lower-v1") return v.toLowerCase();
     if (rule === "casrn-v1") return v.replace(/\s+/g, "");
+    // biotech-schema-v2.3.0 (R-BC1, D14): GITHUB_REPO / CELLXGENE_COLLECTION, versionless ARXIV, SEQUENCE_DIGEST.
+    if (rule === "lower-v1") return v.toLowerCase();
+    if (rule === "arxiv-v1") return v.replace(/^https?:\/\/(www\.)?arxiv\.org\/(abs|pdf)\//i, "").replace(/^arxiv:/i, "").replace(/\.pdf$/i, "").replace(/v\d+$/, "");
+    if (rule === "sequence-digest-v1") {
+      const d = v.toLowerCase();
+      return /^[0-9a-f]{64}$/.test(d) ? `sha256:${d}` : d;
+    }
     if (/digits/.test(rule)) return v.replace(/\D/g, "");
     if (/upper/.test(rule)) return v.toUpperCase().replace(/\s+/g, "");
     return v;

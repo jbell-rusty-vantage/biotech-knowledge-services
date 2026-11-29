@@ -2,11 +2,11 @@
 id: "pred:CALCULATED_SERVING_MASS_TOTAL"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CALCULATED_SERVING_MASS_TOTAL"]
 aliases: ["calculated serving mass total"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:b2065cc27f4e898323f156d18af815807294ee702e43857db6f5eb8428a364e8"
+cardDigest: "sha256:73ea214839d37ae3bb41d2c8fc319b3a99ee76b196493f8390d9a06c6ca0b449"
 ---
 # Predicate CALCULATED_SERVING_MASS_TOTAL
 

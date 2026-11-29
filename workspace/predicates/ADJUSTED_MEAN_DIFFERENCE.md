@@ -2,11 +2,11 @@
 id: "pred:ADJUSTED_MEAN_DIFFERENCE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ADJUSTED_MEAN_DIFFERENCE"]
 aliases: ["adjusted mean difference"]
 capabilities: ["get"]
-cardDigest: "sha256:d3a15ec6f7b83e6d623f20ad6b2b06c457a61a1bc6874348f50df3b6dfb6c033"
+cardDigest: "sha256:2d87fc1b59d0e029d6e6aadb2db80c803d445a588211929e7192b2854d341adb"
 ---
 # Predicate ADJUSTED_MEAN_DIFFERENCE
 

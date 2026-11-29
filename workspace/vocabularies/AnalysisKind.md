@@ -2,11 +2,11 @@
 id: "enum:AnalysisKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L240-L247"]
 aliases: ["analysis kind"]
 capabilities: ["get"]
-cardDigest: "sha256:899a372ed3b9846459b47eb4eceb71238ef0099bcd4d4b803c99eaffa883d483"
+cardDigest: "sha256:4be99860bccb3fae426b4c838ef8e651199bfaedf1adb510a48d2cf4e6a75c94"
 ---
 # Enum AnalysisKind
 

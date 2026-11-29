@@ -2,11 +2,11 @@
 id: "pred:EVENT_EFFECTIVE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#EVENT_EFFECTIVE"]
 aliases: ["event effective"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:e8574bb1548b025f43d86faa98fe6f92a15458184142e4d8aab1916b2965b5db"
+cardDigest: "sha256:0426bd87c6f6b1858022d2c2804b460eaa3714201e8069470f16ca896869db0e"
 ---
 # Predicate EVENT_EFFECTIVE
 

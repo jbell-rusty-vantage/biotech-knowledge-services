@@ -2,11 +2,11 @@
 id: "enum:PopulationGroup"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D5.graphql#L141-L157"]
 aliases: ["population group"]
 capabilities: ["get"]
-cardDigest: "sha256:b6c1bbe4ec28b82fa688fa4096ce920b3b779347cd3000ffba6305de0c4053d6"
+cardDigest: "sha256:e5c547154bd6d41d1eb80761994a7f9abb574914a008479ccbac563998ab9eb2"
 ---
 # Enum PopulationGroup
 

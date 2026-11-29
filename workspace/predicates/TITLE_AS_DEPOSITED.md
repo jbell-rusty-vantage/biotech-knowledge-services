@@ -2,11 +2,11 @@
 id: "pred:TITLE_AS_DEPOSITED"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#TITLE_AS_DEPOSITED"]
 aliases: ["title as deposited"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:22c24dfc6406a34e5dad77bdbc7e20917149fb7cb0948ce64fb28ef178835a16"
+cardDigest: "sha256:f4f5a577f904da2d8d17c96139f798893561e1430e4f00bab439ef31f3035273"
 ---
 # Predicate TITLE_AS_DEPOSITED
 

@@ -2,11 +2,11 @@
 id: "pred:LOT_OF"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#LOT_OF"]
 aliases: ["lot of"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:3a22127c4aec8af2a78b379fa54a6fe8aee8d906b028883b9308ea1c9b2b65ea"
+cardDigest: "sha256:a461ae265d53063ea47610c7112549650555343b4e25813f7a05b09ffcc03626"
 ---
 # Predicate LOT_OF
 

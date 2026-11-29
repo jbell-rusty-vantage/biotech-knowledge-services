@@ -2,11 +2,11 @@
 id: "rel:PARTICIPATES_IN"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#PARTICIPATES_IN","release:rules/temporal-rules.yaml#PARTICIPATES_IN","release:sdl/modules/D2.graphql#L255-L288 (Mechanism)","release:sdl/modules/D2.graphql#L300-L323 (MolecularEntity)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#PARTICIPATES_IN","release:rules/temporal-rules.yaml#PARTICIPATES_IN","release:sdl/modules/D2.graphql#L257-L290 (Mechanism)","release:sdl/modules/D2.graphql#L302-L325 (MolecularEntity)"]
 aliases: ["participates in"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:166cb9e0ef8d04c05c6e767045b3de38e64da6fc57b61420f75dc2a0f985c3c9"
+cardDigest: "sha256:d98c5f51464b50fa5c2a404786a605871a51775c611dcf49cb1b8a2ad634c253"
 ---
 # Relationship PARTICIPATES_IN
 
@@ -73,5 +73,5 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#PARTICIPATES_IN`
 - `release:rules/temporal-rules.yaml#PARTICIPATES_IN`
-- `release:sdl/modules/D2.graphql#L255-L288 (Mechanism)`
-- `release:sdl/modules/D2.graphql#L300-L323 (MolecularEntity)`
+- `release:sdl/modules/D2.graphql#L257-L290 (Mechanism)`
+- `release:sdl/modules/D2.graphql#L302-L325 (MolecularEntity)`

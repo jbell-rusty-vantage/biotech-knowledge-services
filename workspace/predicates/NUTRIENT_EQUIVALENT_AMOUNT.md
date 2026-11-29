@@ -2,11 +2,11 @@
 id: "pred:NUTRIENT_EQUIVALENT_AMOUNT"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#NUTRIENT_EQUIVALENT_AMOUNT"]
 aliases: ["nutrient equivalent amount"]
 capabilities: ["get"]
-cardDigest: "sha256:6da7d87d919b4b573c025d37803f6bcff7c790ed6aef70d0fea39d77fc0e3971"
+cardDigest: "sha256:9aa2389fc2172271efe4db99f949ea527b6cb1923f9041483c52bbfa1361fcd1"
 ---
 # Predicate NUTRIENT_EQUIVALENT_AMOUNT
 

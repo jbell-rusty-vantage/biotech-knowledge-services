@@ -90,7 +90,7 @@ export const PINS = Object.freeze({
     readerVersion: "mission-control-runtime/1",
     writerVersion: "mission-control-runtime/1",
   },
-  bks: { releaseId: "biotech-schema-v2.2.0", schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74", ddlDigest: "sha256:f0622dba117bd16236e575546764bd49444b604e95893eef665d1e796199ddb3" },
+  bks: { releaseId: "biotech-schema-v2.3.0", schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1", ddlDigest: "sha256:dd8aba1de426dd625dfa284a99861c433059a096ed9179f8cb6210ee8b1b9789" },
 });
 // Executor configuration by NAME (Sprint V E-KS, D2, D1). Presence is checked; values are never printed.
 export const EXECUTOR_ENV = Object.freeze({

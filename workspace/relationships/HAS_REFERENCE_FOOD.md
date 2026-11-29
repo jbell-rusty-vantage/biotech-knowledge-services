@@ -2,11 +2,11 @@
 id: "rel:HAS_REFERENCE_FOOD"
 kind: "relationship"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_REFERENCE_FOOD","release:rules/temporal-rules.yaml#HAS_REFERENCE_FOOD","release:sdl/modules/D12.graphql#L165-L210 (FoodItem)"]
 aliases: ["has reference food"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:034f287e3fc71f8c3ab878cd85d285850d3939c469802641742c67c494c8ab48"
+cardDigest: "sha256:528f2d9c0052a6e3255c14014a81ddd342a8aafa82186c8704ded24071d1330f"
 ---
 # Relationship HAS_REFERENCE_FOOD
 

@@ -2,11 +2,11 @@
 id: "union:ContentSponsor"
 kind: "union"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L157-L157"]
 aliases: ["content sponsor"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:82fff767080dd1700a1ff84b4517fee010278250cc4c4e4c6d2f8fa87049bacc"
+cardDigest: "sha256:ed5f81b014a5a7e61bde52f97e3435d81e83c83cd469494d6ae3b96c7da30c22"
 ---
 # Union ContentSponsor
 

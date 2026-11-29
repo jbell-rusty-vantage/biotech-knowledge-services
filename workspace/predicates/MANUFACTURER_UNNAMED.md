@@ -2,11 +2,11 @@
 id: "pred:MANUFACTURER_UNNAMED"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MANUFACTURER_UNNAMED"]
 aliases: ["manufacturer unnamed","CONTRACT_MANUFACTURING_UNNAMED","MANUFACTURER_STATEMENT","contract manufacturing unnamed","manufacturer statement"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:ed34e2f5bccb54b410d98b01fe6837db1e767cc1f74c891cf20aa2df2f5d7c1d"
+cardDigest: "sha256:a65672b7d21fbb78f7f89b8318f2ff4ab6104cca211403b5a84d22ec13a915af"
 ---
 # Predicate MANUFACTURER_UNNAMED
 

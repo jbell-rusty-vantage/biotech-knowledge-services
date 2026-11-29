@@ -2,13 +2,13 @@
 
 /** The exact server build this client was generated against (INTERFACES section 1 identities). */
 export const compatibility = {
-  "releaseId": "biotech-schema-v2.2.0",
+  "releaseId": "biotech-schema-v2.3.0",
   "sourceMode": "release",
-  "schemaDigest": "sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576",
-  "schemaReleaseDigest": "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74",
-  "productProjectionDigest": "sha256:6e687b2a3081d9092d34db4f29ae2b9d82c0143459ce0e639be5162b326780c0",
-  "executableGraphqlDigest": "sha256:0ae100d2ec9624c1128b8f71939d3de2703dd7688cb6015ee7eea67f71d1a784",
-  "operationRegistryDigest": "sha256:9e7895a0c8ca16b20828b65eccf21e54507fb5980b093d63f223ffcf75ee7fa7",
+  "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
+  "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+  "productProjectionDigest": "sha256:068cf659d44a860707aaa56e0df8e85412398a06ae55cf0c5fce5163257ff95c",
+  "executableGraphqlDigest": "sha256:7ff6b6716acf2d22e0e66e998b9a976a8ef54386459e686df7c8efe533144f93",
+  "operationRegistryDigest": "sha256:5137a60a5237b5e1fb1bd4487d57b7dd06bb4ae3576f0cc73ab7f6f60d891bb3",
   "operations": {
     "AssertionEvidenceTrace": {
       "id": "sha256:8ff08a5bb3edeee4e25b4d26771955801ac2d11340af385b231e4aabe8a83684",

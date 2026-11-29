@@ -2,11 +2,11 @@
 id: "pred:CHARACTERIZES_EVIDENCE_STRENGTH"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CHARACTERIZES_EVIDENCE_STRENGTH"]
 aliases: ["characterizes evidence strength"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2e3a054f44d674a6bfe9b467f6d18ce04c4ddc96bb1f31bd8ab5805f4d80c0b6"
+cardDigest: "sha256:d65d8db7a5cadabbda187356d05874a049350e3dadbf446ad1dbe1e699b448bc"
 ---
 # Predicate CHARACTERIZES_EVIDENCE_STRENGTH
 

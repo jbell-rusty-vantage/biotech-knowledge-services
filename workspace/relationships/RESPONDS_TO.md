@@ -2,11 +2,11 @@
 id: "rel:RESPONDS_TO"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#RESPONDS_TO","release:rules/temporal-rules.yaml#RESPONDS_TO","release:sdl/modules/D13.graphql#L224-L312 (Event)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#RESPONDS_TO","release:rules/temporal-rules.yaml#RESPONDS_TO","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["responds to"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:906c8bf9726d02ae6e527a62560c9f94e7a3a1f225eaf4cf96e24652dbbb0dbd"
+cardDigest: "sha256:34d6397e0f2eee6ebae7d8f28669b239a5c85e5b3f2ba7fab93c2f40e33d4188"
 ---
 # Relationship RESPONDS_TO
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#RESPONDS_TO`
 - `release:rules/temporal-rules.yaml#RESPONDS_TO`
-- `release:sdl/modules/D13.graphql#L224-L312 (Event)`
+- `release:sdl/modules/D13.graphql#L238-L326 (Event)`

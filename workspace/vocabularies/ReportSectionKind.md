@@ -2,11 +2,11 @@
 id: "enum:ReportSectionKind"
 kind: "enum"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L56-L74"]
 aliases: ["report section kind"]
 capabilities: ["get"]
-cardDigest: "sha256:310d35c9893ba20fa5b54761f55856cf55af2f12e9f4d9a871700fdae0acc381"
+cardDigest: "sha256:f95d781429f37287abe46baeab652f050b9808c38072edeeaa5be41439fea76a"
 ---
 # Enum ReportSectionKind
 

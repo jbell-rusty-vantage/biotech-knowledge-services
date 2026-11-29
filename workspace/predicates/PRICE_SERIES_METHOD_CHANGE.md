@@ -2,11 +2,11 @@
 id: "pred:PRICE_SERIES_METHOD_CHANGE"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#PRICE_SERIES_METHOD_CHANGE"]
 aliases: ["price series method change"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f12e623e1644c832a14ba41100aba6ab3e53740d024c6986d8dd6f5d09711c8b"
+cardDigest: "sha256:8c48835ee2703afd339770b5cc2367bbb19f85c27dbbc0004f7bc31210f3c6f2"
 ---
 # Predicate PRICE_SERIES_METHOD_CHANGE
 

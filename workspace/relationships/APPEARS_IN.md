@@ -2,11 +2,11 @@
 id: "rel:APPEARS_IN"
 kind: "relationship"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#APPEARS_IN","release:rules/temporal-rules.yaml#APPEARS_IN","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)"]
 aliases: ["appears in","rel:ATTRIBUTES_TO","rel:SPEAKS_AT","ATTRIBUTES_TO","SPEAKS_AT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:c2a46bb994be74084682f96f02736ffee813b2c445950ab11a729fd75353fc97"
+cardDigest: "sha256:68a21049b874ecaba103f7daa9a2bee729c20d92a7dd73f1facd08109e23a78f"
 ---
 # Relationship APPEARS_IN
 

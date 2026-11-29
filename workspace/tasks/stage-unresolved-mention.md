@@ -2,11 +2,11 @@
 id: "task:stage-unresolved-mention"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#stage-unresolved-mention"]
 aliases: ["stage-unresolved-mention","stage unresolved mention"]
 capabilities: ["get","slice","propose:mention.stage","propose:assessment.record"]
-cardDigest: "sha256:cddca6cb9aec85bada4327fb25c5f03bf3636aa4699209eff7a5265a79cb000a"
+cardDigest: "sha256:36ae7de2299881726d35fc238c13760025038495b56e412b0a246f42254252c2"
 ---
 # Task: Stage something you found but cannot resolve or place
 

@@ -2,11 +2,11 @@
 id: "rel:ISSUED_BY"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#ISSUED_BY","release:rules/temporal-rules.yaml#ISSUED_BY","release:sdl/modules/D8.graphql#L598-L633 (CertificationListing)","release:sdl/modules/D8.graphql#L531-L588 (QualityResult)","release:sdl/modules/D8.graphql#L372-L439 (RegulatoryRecord)"]
 aliases: ["issued by","rel:COA_ISSUED_BY","rel:CONDUCTED_BY","COA_ISSUED_BY","CONDUCTED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:ee0d815ca6f93b9b30441666c79291fce4222e8cb834eeec8edf1aaf9d433ba6"
+cardDigest: "sha256:38ace1605c8887769f121d577e31d3079adbd5909599fc53e2f67fff3ec95d75"
 ---
 # Relationship ISSUED_BY
 

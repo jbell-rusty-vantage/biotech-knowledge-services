@@ -2,11 +2,11 @@
 id: "rel:PERFORMED_WITH_VERSION"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#PERFORMED_WITH_VERSION","release:rules/temporal-rules.yaml#PERFORMED_WITH_VERSION","release:sdl/modules/D4.graphql#L379-L418 (LabTest)"]
 aliases: ["performed with version","rel:PERFORMED_WITH_ASSAY_VERSION","PERFORMED_WITH_ASSAY_VERSION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:25d048386029e6fe986acbee63c62f5410f45281a57dc3793803e9076b45d687"
+cardDigest: "sha256:8bfd2c3fb3f1190a01f214a37ed810c6b73dc357a49f109d74345fd16098485a"
 ---
 # Relationship PERFORMED_WITH_VERSION
 

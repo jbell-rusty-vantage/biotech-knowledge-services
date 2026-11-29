@@ -2,11 +2,11 @@
 id: "enum:MechanismSetting"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L97-L106"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L99-L108"]
 aliases: ["mechanism setting"]
 capabilities: ["get"]
-cardDigest: "sha256:1dc3513278ffe03639c23a2539972e408d10e6fbef56bb209ec7a4d165946dfd"
+cardDigest: "sha256:a9e6c1cae47f1efe812d17cb98209593aafd843accdb76b1b73ddeb0adc332b8"
 ---
 # Enum MechanismSetting
 

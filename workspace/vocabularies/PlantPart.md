@@ -2,11 +2,11 @@
 id: "enum:PlantPart"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D1.graphql#L112-L127"]
 aliases: ["plant part"]
 capabilities: ["get"]
-cardDigest: "sha256:62d8e0c28f793f8622e20ae62c90d61912e15706c92a45916a5b57a74143e964"
+cardDigest: "sha256:46a031a40a0f8ff0b034485ec5f77b8222924c1b9bf7d6e56be9e18d6cd400f7"
 ---
 # Enum PlantPart
 

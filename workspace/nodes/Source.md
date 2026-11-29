@@ -2,11 +2,11 @@
 id: "node:Source"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/kernel.graphql#L546-L570","release:registers/node-register.yaml#Source","release:workspace-inputs/identity-rules.yaml#Source"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/kernel.graphql#L548-L572","release:registers/node-register.yaml#Source","release:workspace-inputs/identity-rules.yaml#Source"]
 aliases: ["source","node:CertificateOfAnalysis","node:Document","node:LotTestSummary","node:MediaVariant","CertificateOfAnalysis","Document","LotTestSummary","MediaVariant"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:ce42c383ed134a319a1c2b75a91a7edec8aeac964cf12bdd130f2b3e7eb9c710"
+cardDigest: "sha256:b3d0c6c50049bb605d9b38e79760c69ac13ebe7d308ede6223b737b3b57acf59"
 ---
 # Source
 
@@ -33,32 +33,32 @@ Purpose: stable identity of one retrieval endpoint (one normalized canonicalUri)
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | kernel.graphql:L550 |
-| `uid` | `String!` | yes | create+update |  | kernel.graphql:L551 |
-| `canonicalUri` | `String!` | yes | create+update | Normalized post-redirect endpoint; unique. | kernel.graphql:L559 |
+| `id` | `ID!` | yes | create+update |  | kernel.graphql:L552 |
+| `uid` | `String!` | yes | create+update |  | kernel.graphql:L553 |
+| `canonicalUri` | `String!` | yes | create+update | Normalized post-redirect endpoint; unique. | kernel.graphql:L561 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Title as displayed by the endpoint; presentation only. | kernel.graphql:L553 |
-| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L555 |
-| `sourceKind` | [SourceKind](../vocabularies/SourceKind.md) | yes | create+update | Capture-level kind (verification.v1). | kernel.graphql:L561 |
-| `genre` | `String` |  | create+update | Editorial genre (controlled string from the D9 source register: PEER_REVIEWED_PUBLICATION, TRIAL_REGISTRY_RECORD, PRESS_RELEASE, MARKETING_PAGE, PODC… | kernel.graphql:L563 |
-| `logicalIdentity` | `String` |  | create+update | verification.v1 VerificationSource.logicalIdentity when the verifier assigned one. | kernel.graphql:L565 |
+| `name` | `String` |  | create+update | Title as displayed by the endpoint; presentation only. | kernel.graphql:L555 |
+| `lastWriterRunId` | `String` |  | create+update |  | kernel.graphql:L557 |
+| `sourceKind` | [SourceKind](../vocabularies/SourceKind.md) | yes | create+update | Capture-level kind (verification.v1). | kernel.graphql:L563 |
+| `genre` | `String` |  | create+update | Editorial genre (controlled string from the D9 source register: PEER_REVIEWED_PUBLICATION, TRIAL_REGISTRY_RECORD, PRESS_RELEASE, MARKETING_PAGE, PODC… | kernel.graphql:L565 |
+| `logicalIdentity` | `String` |  | create+update | verification.v1 VerificationSource.logicalIdentity when the verifier assigned one. | kernel.graphql:L567 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L556 |
-| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L557 |
+| `createdAt` | `DateTime` |  | create+update |  | kernel.graphql:L558 |
+| `updatedAt` | `DateTime` |  | create+update |  | kernel.graphql:L559 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L554 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | kernel.graphql:L556 |
 
 ## Outgoing relationships (5)
 
@@ -170,6 +170,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/kernel.graphql#L546-L570`
+- `release:sdl/modules/kernel.graphql#L548-L572`
 - `release:registers/node-register.yaml#Source`
 - `release:workspace-inputs/identity-rules.yaml#Source`

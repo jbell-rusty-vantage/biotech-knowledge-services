@@ -2,11 +2,11 @@
 id: "rel:HAS_PACKAGE"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_PACKAGE","release:rules/temporal-rules.yaml#HAS_PACKAGE","release:sdl/modules/D6.graphql#L307-L328 (ProductVariant)"]
 aliases: ["has package","rel:HAS_PACKAGE_CONFIGURATION","HAS_PACKAGE_CONFIGURATION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:e8f2e0e9be405a5288f39a398d5327e727a7eb97d26c7b693ea56729adc938f7"
+cardDigest: "sha256:ffb652154604effee5653d044e4115ba6ee548766fe3125813c0d2196322195a"
 ---
 # Relationship HAS_PACKAGE
 

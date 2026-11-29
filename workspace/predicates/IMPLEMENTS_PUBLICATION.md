@@ -2,11 +2,11 @@
 id: "pred:IMPLEMENTS_PUBLICATION"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#IMPLEMENTS_PUBLICATION"]
 aliases: ["implements publication"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:03411080716e55f406626aede81d991ca5471fcb7da467b15e7eae56fdbd42fb"
+cardDigest: "sha256:592bfe9b048b0d869d39edcd9800ebf27e09caf89209bbeb034ba8dfbf92eeab"
 ---
 # Predicate IMPLEMENTS_PUBLICATION
 

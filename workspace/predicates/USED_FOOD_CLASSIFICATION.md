@@ -2,11 +2,11 @@
 id: "pred:USED_FOOD_CLASSIFICATION"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#USED_FOOD_CLASSIFICATION"]
 aliases: ["used food classification"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:d085bc3afc657b5bf39d1cfefa39f74b4e7ee68825896a36640a76392f2df05e"
+cardDigest: "sha256:f2a65e185d5a29730aec59c2695da8ff944633e1bedbb7968be11e8be8ee59bd"
 ---
 # Predicate USED_FOOD_CLASSIFICATION
 

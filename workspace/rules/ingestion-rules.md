@@ -2,11 +2,11 @@
 id: "rule:ingestion-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:workspace-inputs/ingestion-rules.yaml","release:validation/validation-params.json"]
 aliases: ["ingestion-rules","ingestion rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:83b982025eea28f85c89a656285c5401d5cd23989cd8b515c127d32524058249"
+cardDigest: "sha256:5c6eb6c5515f60ff7d05286d9125349802ac907f486e59db8bdb07ef5cc312b5"
 ---
 # Ingestion rules (enforced by the planner)
 
@@ -102,7 +102,7 @@ Pattern `hu:<token>:<opaque>`; tokens from `validation/validation-params.json#ui
 
 - Aliases are re-keyed before ingest (39 aliases); retired predicates are rejected (34); only active identifier schemes are written (52).
 
-## Forbidden implications (8)
+## Forbidden implications (17)
 
 A premise on the left never licenses the conclusion on the right.
 
@@ -114,3 +114,12 @@ A premise on the left never licenses the conclusion on the right.
 - `LISTING_FOR` ⇏ `SELLER_OF_RECORD` — hosting a listing never implies being the seller of record (pinned HOSTS_LISTING -> SELLS_PRODUCT)
 - `MEASURED_CONTENT_IN_PRODUCT` ⇏ `DECLARES_COMPONENT` — a lab measurement never becomes a label declaration (FX-05)
 - `LICENSED_TO` ⇏ `STATUS_OF` — licence validity never implies market presence or approval status (MD-D8-02, MD-D10-05)
+- `DESIGNED_WITH_MODEL` ⇏ `HAS_APPROVED_INDICATION` — computational origin is never evidence of benefit or approval (R-BC1, PR-14)
+- `INVOLVES` ⇏ `DESIGNED_WITH_MODEL` — taking part in a deal with an AI company says nothing about how a molecule was found (R-BC1, PR-14)
+- `HOLDS_STAKE` ⇏ `DEVELOPED_BY` — an investor is not a developer; investor, compute supplier, co-developer and distributor are distinct roles (R-BC1)
+- `HOLDS_STAKE` ⇏ `MODEL_DISTRIBUTED_BY` — a stake never implies distribution (R-BC1)
+- `DATA_PROVIDED_BY` ⇏ `DEVELOPED_BY` — contributing data, including to a federated model, is not building the model (R-BC1)
+- `TRAINED_ON` ⇏ `TERMS_STATED` — training use never establishes a licence to the data (R-BC1)
+- `DERIVED_FROM_MODEL` ⇏ `TERMS_STATED` — terms are never inherited along model lineage (ID-18)
+- `RESULT_OF_MODEL` ⇏ `HIT_RATE_CLAIMED` — an in-silico benchmark result is never a wet-lab or clinical result (R-BC1)
+- `USES_MODEL` ⇏ `DESIGNED_WITH_MODEL` — using a model is not evidence that a molecule was designed with it (R-BC1, PR-14)

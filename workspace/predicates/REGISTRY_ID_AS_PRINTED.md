@@ -2,11 +2,11 @@
 id: "pred:REGISTRY_ID_AS_PRINTED"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REGISTRY_ID_AS_PRINTED"]
 aliases: ["registry id as printed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f01a71217a8f53a196724cd38a1a9f9b3b46b672e32e8a4ddbd710734af621c9"
+cardDigest: "sha256:af6c06615afa12c537f2f30fe05e0a41ad215e965d399252589262f638434c3c"
 ---
 # Predicate REGISTRY_ID_AS_PRINTED
 

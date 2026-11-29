@@ -2,11 +2,11 @@
 id: "enum:MechanismReferenceScheme"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D2.graphql#L52-L58"]
 aliases: ["mechanism reference scheme"]
 capabilities: ["get"]
-cardDigest: "sha256:4b0da0e572bc08d62332db1fcb67cbfcd2e98ee6e84c22bfaf5e1b3c8ab0d212"
+cardDigest: "sha256:cd3a387a573942ed5243289af141f6a6afe485414ac8f599ac34de09523cfc30"
 ---
 # Enum MechanismReferenceScheme
 

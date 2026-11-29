@@ -2,11 +2,11 @@
 id: "pred:CONTAINS_UNDECLARED_SUBSTANCE"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTAINS_UNDECLARED_SUBSTANCE"]
 aliases: ["contains undeclared substance"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:a3d327f03cbb042e1288c3db3f76fd84e80e4045dade0e7d2c351c63885d52d3"
+cardDigest: "sha256:af0f38080b9b450c577663d56733f8e629a34685edac8b661a6c2b5e143c2067"
 ---
 # Predicate CONTAINS_UNDECLARED_SUBSTANCE
 

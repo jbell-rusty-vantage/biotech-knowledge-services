@@ -2,11 +2,11 @@
 id: "pred:CONTRACT_MANUFACTURES_FOR"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTRACT_MANUFACTURES_FOR"]
 aliases: ["contract manufactures for"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:65969bc025172f30a281ea1e248e16436b3b75e8440e8c6e3bdaf7691079b06a"
+cardDigest: "sha256:03114410d8ef36489ff4c0b94423f6033d1adfa97688a11aa8db284abc51421c"
 ---
 # Predicate CONTRACT_MANUFACTURES_FOR
 

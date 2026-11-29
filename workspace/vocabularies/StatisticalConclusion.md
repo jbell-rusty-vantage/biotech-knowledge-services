@@ -2,11 +2,11 @@
 id: "enum:StatisticalConclusion"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L256-L261"]
 aliases: ["statistical conclusion"]
 capabilities: ["get"]
-cardDigest: "sha256:d280f7debc936f92c66f95d66f578baf63f1adf9e1e24d6b8f0166fd70b69f6e"
+cardDigest: "sha256:7617af3215ae118582f525cdc56c659b69432039cf5e53ea13e98742ddc55731"
 ---
 # Enum StatisticalConclusion
 

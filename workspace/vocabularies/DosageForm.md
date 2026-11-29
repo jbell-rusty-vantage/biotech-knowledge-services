@@ -2,11 +2,11 @@
 id: "enum:DosageForm"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L105-L118"]
 aliases: ["dosage form"]
 capabilities: ["get"]
-cardDigest: "sha256:d46bac6bc945ebd73842d094aca8b6c13854e9476e915846a2baa0fb22ddd1f7"
+cardDigest: "sha256:1eccd7840ae471f4a3734e26d1acd4b637ad260cfcb34cd4425d0f2de44fa9c7"
 ---
 # Enum DosageForm
 

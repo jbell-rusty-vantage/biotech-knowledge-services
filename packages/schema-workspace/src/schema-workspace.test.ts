@@ -14,9 +14,9 @@ const ir = loadRelease().ir;
 const sidecars = loadSidecars();
 
 describe("parseSchema on the pinned release", () => {
-  it("finds every @node type and the 14 modules K, D1..D13 from the assembly manifest", () => {
-    expect(ir.nodes).toHaveLength(69);
-    expect(ir.fragments.map((f) => f.id)).toEqual(["K", ...Array.from({ length: 13 }, (_, i) => `D${i + 1}`)]);
+  it("finds every @node type and the 15 modules K, D1..D14 from the assembly manifest", () => {
+    expect(ir.nodes).toHaveLength(73);
+    expect(ir.fragments.map((f) => f.id)).toEqual(["K", ...Array.from({ length: 14 }, (_, i) => `D${i + 1}`)]);
     expect(ir.fragments.find((f) => f.id === "D6")?.title).toMatch(/consumer products/i);
   });
 
@@ -57,7 +57,7 @@ describe("parseSchema on the pinned release", () => {
 
   it("still parses an ad-hoc SDL without release inputs (banner fallback for bks-schema map --sdl)", () => {
     const adHoc = parseSchema(readPinnedSdl(), { params: readValidationParams() });
-    expect(adHoc.nodes).toHaveLength(69);
+    expect(adHoc.nodes).toHaveLength(73);
     expect(adHoc.release).toBeNull();
   });
 });

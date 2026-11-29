@@ -2,11 +2,11 @@
 id: "pred:AWARD_ACKNOWLEDGED_BY"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#AWARD_ACKNOWLEDGED_BY"]
 aliases: ["award acknowledged by"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c0cb089a5cb67c31c22661833ea220a74c44ad5d60585a509fa0ed2cc2d80d6c"
+cardDigest: "sha256:c54eee00a127520021b446f912e654c5032e1dea3758ff6626db1eab9cd78e10"
 ---
 # Predicate AWARD_ACKNOWLEDGED_BY
 

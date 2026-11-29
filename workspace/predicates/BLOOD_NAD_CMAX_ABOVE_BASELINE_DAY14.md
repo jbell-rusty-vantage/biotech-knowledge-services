@@ -2,11 +2,11 @@
 id: "pred:BLOOD_NAD_CMAX_ABOVE_BASELINE_DAY14"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#BLOOD_NAD_CMAX_ABOVE_BASELINE_DAY14"]
 aliases: ["blood nad cmax above baseline day14"]
 capabilities: ["get"]
-cardDigest: "sha256:2cd588ff995c1a70628ad529f92028454a60b9167be56ce588cdb539b34c1429"
+cardDigest: "sha256:8e37947e99dffd3e75dd0b757dff7f07f289d6aebf322f0bca3747b9c8258c44"
 ---
 # Predicate BLOOD_NAD_CMAX_ABOVE_BASELINE_DAY14
 

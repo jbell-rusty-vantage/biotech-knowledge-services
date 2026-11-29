@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_COUPON_ADJUSTED"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_COUPON_ADJUSTED"]
 aliases: ["offer price coupon adjusted"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:d252e40ed0fda669e1299102aaf7f5c82ca1a9c7d661f79836e4cd99ebb36d85"
+cardDigest: "sha256:63d903c28518f31f141e2236d73dec08d33cd4f871a3403065dc6f4a07872d1a"
 ---
 # Predicate OFFER_PRICE_COUPON_ADJUSTED
 

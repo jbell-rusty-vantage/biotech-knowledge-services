@@ -2,11 +2,11 @@
 id: "pred:RESPONDS_TO"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RESPONDS_TO"]
 aliases: ["responds to"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:62f63d999632790a8b18403dde532e0b34d64caa7f4da59cfaad1ae1732e8ddf"
+cardDigest: "sha256:66d450b27b9bf846e162dbe671c1ff470e901e16482d9ca2a1afead840429a4f"
 ---
 # Predicate RESPONDS_TO
 

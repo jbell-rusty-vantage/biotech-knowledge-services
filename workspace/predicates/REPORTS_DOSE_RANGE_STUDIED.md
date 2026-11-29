@@ -2,11 +2,11 @@
 id: "pred:REPORTS_DOSE_RANGE_STUDIED"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_DOSE_RANGE_STUDIED"]
 aliases: ["reports dose range studied"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2047c99d433a84ec02d1d6898556b66a22c078f3803c0bc4dd335788495ba973"
+cardDigest: "sha256:77ced4578c1fdb2ce96f0250da8e21457df9c64dcf1910f00b7c5ae3174e5c21"
 ---
 # Predicate REPORTS_DOSE_RANGE_STUDIED
 

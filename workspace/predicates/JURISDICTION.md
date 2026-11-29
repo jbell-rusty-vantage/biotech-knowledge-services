@@ -2,11 +2,11 @@
 id: "pred:JURISDICTION"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#JURISDICTION"]
 aliases: ["jurisdiction"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:475b46620374d81c641232050d0509cf874eb8d93721d4a346aa442228d89e09"
+cardDigest: "sha256:ef4e507acdc197866fa0ee6d202a09f222377a31ce35f98a16db4153bd005c22"
 ---
 # Predicate JURISDICTION
 

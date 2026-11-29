@@ -2,11 +2,11 @@
 id: "node:StudyPopulation"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D3.graphql#L656-L688","release:registers/node-register.yaml#StudyPopulation","release:workspace-inputs/identity-rules.yaml#StudyPopulation"]
 aliases: ["study population","study-population","studypopulation"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:65449616acb135484e76ee10ecddb32e2366022560fec0f5e67b109174e96dce"
+cardDigest: "sha256:05c0caccf45eea50feab94de18496ef83cf078e79f31ddfe71299cad3b6c2f8f"
 ---
 # StudyPopulation
 

@@ -2,11 +2,11 @@
 id: "rel:OCCURS_IN"
 kind: "relationship"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#OCCURS_IN","release:rules/temporal-rules.yaml#OCCURS_IN","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)"]
 aliases: ["occurs in","rel:OCCURS_IN_SEGMENT","OCCURS_IN_SEGMENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:f4ff14e42ce8ba56147228f047fc398cbb5d6f43e20db481fde54ac71d0f10b0"
+cardDigest: "sha256:b1f85a2585c08151e962d80e9d4a39ceb9c607084d0a01717aa4b91b3c3a819b"
 ---
 # Relationship OCCURS_IN
 

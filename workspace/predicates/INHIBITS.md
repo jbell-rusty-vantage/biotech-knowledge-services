@@ -2,11 +2,11 @@
 id: "pred:INHIBITS"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INHIBITS"]
 aliases: ["inhibits"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:3782f73d7c2b42013ceec9cae187190005befe8bd7197c57db1dc21bc875c820"
+cardDigest: "sha256:c097183545066e4ea723449e293b19a008ee4323f716d2bf1ae19d7f755e0502"
 ---
 # Predicate INHIBITS
 

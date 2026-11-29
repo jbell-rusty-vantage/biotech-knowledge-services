@@ -2,11 +2,11 @@
 id: "rel:CHUNK_OF"
 kind: "relationship"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#CHUNK_OF","release:rules/temporal-rules.yaml#CHUNK_OF","release:sdl/modules/D9.graphql#L298-L354 (Chunk)"]
 aliases: ["chunk of","rel:FROM_TEXT_VERSION","rel:HAS_CHUNK","rel:HAS_SEGMENTATION","rel:HAS_TEXT_VERSION","rel:TEXT_OF_SNAPSHOT","FROM_TEXT_VERSION","HAS_CHUNK","HAS_SEGMENTATION","HAS_TEXT_VERSION","TEXT_OF_SNAPSHOT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:51e0aba629e04c6a739257d4210210a3b7c073dcac2abe3ed673d84f71bc8d6c"
+cardDigest: "sha256:fe85b09f5fc49a11531e3381b4b7d84939ded0c6aaa21c872b6fca4afb0af63a"
 ---
 # Relationship CHUNK_OF
 

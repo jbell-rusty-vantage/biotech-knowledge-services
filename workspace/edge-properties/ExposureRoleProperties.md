@@ -2,11 +2,11 @@
 id: "edge:ExposureRoleProperties"
 kind: "edge-properties"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:sdl/modules/D2.graphql#L195-L199"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:sdl/modules/D2.graphql#L197-L201"]
 aliases: ["exposure role properties"]
 capabilities: ["get"]
-cardDigest: "sha256:7bf85c146876e59f9ba3f007f08da6bb3b6be1ebcc2752128709cbe19e54b9ab"
+cardDigest: "sha256:1206db9db47c50d807991902b7499807defb756e9a30114e60e7ba18c6433370"
 ---
 # Edge properties ExposureRoleProperties
 
@@ -23,9 +23,9 @@ Structural exposure attachment (EXPOSED_TO), recorded time only. Kernel Structur
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `orderIndex` | `Int` |  | create+update |  | D2.graphql:L196 |
-| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L197 |
-| `exposureRole` | [ExposureRole](../vocabularies/ExposureRole.md) | yes | create+update |  | D2.graphql:L198 |
+| `orderIndex` | `Int` |  | create+update |  | D2.graphql:L198 |
+| `lastWriterRunId` | `String` |  | create+update |  | D2.graphql:L199 |
+| `exposureRole` | [ExposureRole](../vocabularies/ExposureRole.md) | yes | create+update |  | D2.graphql:L200 |
 
 ## Declared on (1 fields)
 
@@ -33,4 +33,4 @@ Structural exposure attachment (EXPOSED_TO), recorded time only. Kernel Structur
 
 ## Source definition
 
-- `release:sdl/modules/D2.graphql#L195-L199`
+- `release:sdl/modules/D2.graphql#L197-L201`

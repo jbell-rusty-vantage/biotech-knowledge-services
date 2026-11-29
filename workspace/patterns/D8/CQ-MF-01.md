@@ -2,11 +2,11 @@
 id: "pattern:D8/CQ-MF-01"
 kind: "pattern"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:query-catalog/catalog.json#D8/CQ-MF-01"]
 aliases: ["d8/cq-mf-01","CQ-MF-01"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:0331c29ee36fb1f9c95b5afa168d58b4a588e815b78c393caa41b200e3fd3f1e"
+cardDigest: "sha256:4e55458db8c35b3d8bbb77b0685eedfe7643e04144111eba18f02bc1f4457aa6"
 ---
 # Pattern D8/CQ-MF-01
 

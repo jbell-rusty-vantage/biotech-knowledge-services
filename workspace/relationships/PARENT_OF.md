@@ -2,11 +2,11 @@
 id: "rel:PARENT_OF"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
-sourceRefs: ["release:registers/relationship-register.yaml#PARENT_OF","release:rules/temporal-rules.yaml#PARENT_OF","release:sdl/modules/D7.graphql#L308-L340 (Organization)"]
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+sourceRefs: ["release:registers/relationship-register.yaml#PARENT_OF","release:rules/temporal-rules.yaml#PARENT_OF","release:sdl/modules/D7.graphql#L312-L344 (Organization)"]
 aliases: ["parent of"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:0a1491cd404ee69b69713caf45c6667b606543ab7d6aae899fc5a00ded07c8f2"
+cardDigest: "sha256:126b774f62bda070c6094cbb035197c8fb1c490cfb7212c8bc53655fce7efb0c"
 ---
 # Relationship PARENT_OF
 
@@ -75,4 +75,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#PARENT_OF`
 - `release:rules/temporal-rules.yaml#PARENT_OF`
-- `release:sdl/modules/D7.graphql#L308-L340 (Organization)`
+- `release:sdl/modules/D7.graphql#L312-L344 (Organization)`

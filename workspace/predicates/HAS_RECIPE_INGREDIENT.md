@@ -2,11 +2,11 @@
 id: "pred:HAS_RECIPE_INGREDIENT"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_RECIPE_INGREDIENT"]
 aliases: ["has recipe ingredient","PREPARED_WITH","prepared with"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c33a604995ec873da44325fe7beba3a1af749b8057912e3a1f3ff67131774994"
+cardDigest: "sha256:03915dd618ff4d0a8ce087a023f4e5c4b3bec93aabb1304c9b081760e40f292d"
 ---
 # Predicate HAS_RECIPE_INGREDIENT
 

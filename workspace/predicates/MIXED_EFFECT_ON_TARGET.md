@@ -2,11 +2,11 @@
 id: "pred:MIXED_EFFECT_ON_TARGET"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MIXED_EFFECT_ON_TARGET"]
 aliases: ["mixed effect on target"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:f16f136d44f970d7580236d49bbfce47744bf220882cd53ea983180a2d3928a2"
+cardDigest: "sha256:345151a958f39b0cc2846bd5104f03347b0e6ffdaff29d90eb80cd5dbbabe8bf"
 ---
 # Predicate MIXED_EFFECT_ON_TARGET
 

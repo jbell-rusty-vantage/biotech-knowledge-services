@@ -2,11 +2,11 @@
 id: "pred:ON_FRONTIER"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ON_FRONTIER"]
 aliases: ["on frontier"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:4a350ab4d59d9a8eabfa1d0e9603c78d6f872b3c6c98ba06e9a236a8ae965dd5"
+cardDigest: "sha256:5909e4c36fe0082593faa89a903b48b578697ef8b87187a7bbfdedd0089db3c0"
 ---
 # Predicate ON_FRONTIER
 

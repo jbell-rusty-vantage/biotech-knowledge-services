@@ -2,11 +2,11 @@
 id: "pred:ASSIGNS_GRADE"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#ASSIGNS_GRADE"]
 aliases: ["assigns grade"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:51c19346d628c57e1eb376fa224780d866f16946115c71f3d5d8680bc13c5b8c"
+cardDigest: "sha256:112e1764867f19db410429729c6aa55f119097c1f8889a081fda14737a7c3947"
 ---
 # Predicate ASSIGNS_GRADE
 

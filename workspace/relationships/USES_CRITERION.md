@@ -2,11 +2,11 @@
 id: "rel:USES_CRITERION"
 kind: "relationship"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#USES_CRITERION","release:rules/temporal-rules.yaml#USES_CRITERION","release:sdl/modules/D10.graphql#L113-L167 (DecisionCriterion)"]
 aliases: ["uses criterion","rel:DECLARES_CRITERION","DECLARES_CRITERION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:92a9ec7ed7ce45b842b763dae4c6004fb96e9f22dc992a2094c2f6f6753e8b6a"
+cardDigest: "sha256:5f02bd527d1099f3c4a5ff81d44840bbda450e14848d9cee939f3cf2a467372e"
 ---
 # Relationship USES_CRITERION
 

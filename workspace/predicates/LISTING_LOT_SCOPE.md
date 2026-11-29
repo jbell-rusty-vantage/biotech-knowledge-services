@@ -2,11 +2,11 @@
 id: "pred:LISTING_LOT_SCOPE"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#LISTING_LOT_SCOPE"]
 aliases: ["listing lot scope"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:49980cd4e0bc31769e50ae6ff593262109c15f878d166599e6f287c2bd73e781"
+cardDigest: "sha256:246ab3d9b90e309dcc48c92b0f9f99c4d50dfbc58094341427dd714e0e0a0d77"
 ---
 # Predicate LISTING_LOT_SCOPE
 

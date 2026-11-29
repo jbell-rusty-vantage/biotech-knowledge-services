@@ -2,17 +2,17 @@
 id: "rule:projection-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:rules/projection-rules.yaml"]
 aliases: ["projection-rules","projection rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:2ac0117ce4a98612b47c530b104966a593e4d51a36ae3d4934f49772e7b0f90d"
+cardDigest: "sha256:0f143fa49303cda293c4c81bd0e2dbddb1e1e1607b086bbfce15f29c8f6ffd5f"
 ---
 # Projection rules
 
 Authority: `rules/projection-rules.yaml` of the pinned release.
 
-## Policies (11)
+## Policies (15)
 
 | id | decision | name | rule |
 | --- | --- | --- | --- |
@@ -27,15 +27,21 @@ Authority: `rules/projection-rules.yaml` of the pinned release.
 | `PR-09` | MD-D13-01 | frontier-anchors | Frontier anchors live in versioned frontier curation config keyed to Mechanism ids (frontiers.yaml); queries resolve the configured mapping and cite its version; no anchorMechanismKeys property. |
 | `PR-10` | OD-23 / FU-01 / FU-11 | materialization | Compute first; materialize only when repeated whole-graph work or a measured p95 > 200 ms justifies it, with semantic-equivalence and invalidation proof. Each retained cache has authority, method version, input digest and freshness policy. Per-frontier influence is a versioned D10 ranking Report, n… |
 | `PR-11` | OD-42 | hallmark-mapping-authority | A versioned curation Source is authoritative for hallmark mappings; a Report view cites that source and exact mapping version and is not a second authority. |
+| `PR-12` | R-BC1 | evaluation-comparability/v1 | Evaluation metric definitions are a versioned table (key, definition, direction, unit), not nodes (as PR-06 / PR-07). Results compare only within one BenchmarkVersion; a cross-model ranking is comparable only through a COMPARABILITY Assessment that weighs each ModelVersion.trainingDataCutoff agains… |
+| `PR-13` | R-BC1 | compute-figures/v1 | Compute figures keep precision (precision=) and basis; figures of different precision are never summed or ranked together, and a vendor figure is read with its SOURCE_AUTHORITY context. |
+| `PR-14` | R-BC1 | ai-contribution-gate/v1 | 'AI-discovered', 'AI-designed' and similar wording is a Claim (FIRST_OF_KIND_CLAIM or assertion text). DESIGNED_WITH_MODEL projects only from an Assertion naming contributionStage= with a SUPPORT Adjudication or an accepted AI_CONTRIBUTION Assessment; each stage is its own Assertion. |
+| `PR-15` | R-BC1 | deal-value-components/v1 | A deal's headline value is never stored. Totals are computed at query time from DEAL_AMOUNT components with their amountKind, and contingent amounts (MILESTONES_MAX) are reported apart from upfront and equity. |
 
-## Not-reported fields (7 types)
+## Not-reported fields (9 types)
 
 | type | module | field | values |
 | --- | --- | --- | --- |
 | [AlgorithmVersion](../nodes/AlgorithmVersion.md) | D4 | `notReported` | `METHOD_PRINCIPLE`, `INSTRUMENT_MODEL`, `REAGENT_KIT`, `SOFTWARE_VERSION`, `SPECIMEN`, `CALIBRATION_TRACEABILITY`, `PERFORMING_LAB`, `UNIT`, `MEASURAND_SYSTEM`, `METRIC_METHOD`, `VERSION_LABEL`, `INPUT_PLATFORM`, `INPUT_FEATURES`, `TRAINING_POPULATION`, `RELIABILITY`, `INTERVAL_DERIVATION`, `INTERVAL_PARTITION`, `EFFECTIVE_DATE`, `FIRMWARE_VERSION` |
 | [AssayVersion](../nodes/AssayVersion.md) | D4 | `notReported` | `METHOD_PRINCIPLE`, `INSTRUMENT_MODEL`, `REAGENT_KIT`, `SOFTWARE_VERSION`, `SPECIMEN`, `CALIBRATION_TRACEABILITY`, `PERFORMING_LAB`, `UNIT`, `MEASURAND_SYSTEM`, `METRIC_METHOD`, `VERSION_LABEL`, `INPUT_PLATFORM`, `INPUT_FEATURES`, `TRAINING_POPULATION`, `RELIABILITY`, `INTERVAL_DERIVATION`, `INTERVAL_PARTITION`, `EFFECTIVE_DATE`, `FIRMWARE_VERSION` |
+| [DataAssetVersion](../nodes/DataAssetVersion.md) | D14 | `notReported` | `VERSION_LABEL`, `PARAMETER_COUNT`, `TRAINING_DATA`, `TRAINING_DATA_CUTOFF`, `TRAINING_COMPUTE`, `WEIGHTS_TERMS`, `CODE_TERMS`, `DATA_TERMS`, `ARCHITECTURE`, `RECORD_COUNT`, `SNAPSHOT_DATE` |
 | [Device](../nodes/Device.md) | D4 | `notReported` | `METHOD_PRINCIPLE`, `INSTRUMENT_MODEL`, `REAGENT_KIT`, `SOFTWARE_VERSION`, `SPECIMEN`, `CALIBRATION_TRACEABILITY`, `PERFORMING_LAB`, `UNIT`, `MEASURAND_SYSTEM`, `METRIC_METHOD`, `VERSION_LABEL`, `INPUT_PLATFORM`, `INPUT_FEATURES`, `TRAINING_POPULATION`, `RELIABILITY`, `INTERVAL_DERIVATION`, `INTERVAL_PARTITION`, `EFFECTIVE_DATE`, `FIRMWARE_VERSION` |
 | [LabTest](../nodes/LabTest.md) | D4 | `notReported` | `METHOD_PRINCIPLE`, `INSTRUMENT_MODEL`, `REAGENT_KIT`, `SOFTWARE_VERSION`, `SPECIMEN`, `CALIBRATION_TRACEABILITY`, `PERFORMING_LAB`, `UNIT`, `MEASURAND_SYSTEM`, `METRIC_METHOD`, `VERSION_LABEL`, `INPUT_PLATFORM`, `INPUT_FEATURES`, `TRAINING_POPULATION`, `RELIABILITY`, `INTERVAL_DERIVATION`, `INTERVAL_PARTITION`, `EFFECTIVE_DATE`, `FIRMWARE_VERSION` |
 | [Metric](../nodes/Metric.md) | D4 | `notReported` | `METHOD_PRINCIPLE`, `INSTRUMENT_MODEL`, `REAGENT_KIT`, `SOFTWARE_VERSION`, `SPECIMEN`, `CALIBRATION_TRACEABILITY`, `PERFORMING_LAB`, `UNIT`, `MEASURAND_SYSTEM`, `METRIC_METHOD`, `VERSION_LABEL`, `INPUT_PLATFORM`, `INPUT_FEATURES`, `TRAINING_POPULATION`, `RELIABILITY`, `INTERVAL_DERIVATION`, `INTERVAL_PARTITION`, `EFFECTIVE_DATE`, `FIRMWARE_VERSION` |
+| [ModelVersion](../nodes/ModelVersion.md) | D14 | `notReported` | `VERSION_LABEL`, `PARAMETER_COUNT`, `TRAINING_DATA`, `TRAINING_DATA_CUTOFF`, `TRAINING_COMPUTE`, `WEIGHTS_TERMS`, `CODE_TERMS`, `DATA_TERMS`, `ARCHITECTURE`, `RECORD_COUNT`, `SNAPSHOT_DATE` |
 | [ProtocolStep](../nodes/ProtocolStep.md) | D5 | `notReportedFields` | field names of the type (strings) |
 | [ReferenceIntervalVersion](../nodes/ReferenceIntervalVersion.md) | D4 | `notReported` | `METHOD_PRINCIPLE`, `INSTRUMENT_MODEL`, `REAGENT_KIT`, `SOFTWARE_VERSION`, `SPECIMEN`, `CALIBRATION_TRACEABILITY`, `PERFORMING_LAB`, `UNIT`, `MEASURAND_SYSTEM`, `METRIC_METHOD`, `VERSION_LABEL`, `INPUT_PLATFORM`, `INPUT_FEATURES`, `TRAINING_POPULATION`, `RELIABILITY`, `INTERVAL_DERIVATION`, `INTERVAL_PARTITION`, `EFFECTIVE_DATE`, `FIRMWARE_VERSION` |

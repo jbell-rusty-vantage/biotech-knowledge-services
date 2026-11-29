@@ -2,11 +2,11 @@
 id: "enum:ViolationCategory"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L150-L164"]
 aliases: ["violation category"]
 capabilities: ["get"]
-cardDigest: "sha256:fc89944a1317cc91e1b998b64ee13fd8911dd7caf4dfb93adca381c60c816163"
+cardDigest: "sha256:a67024e4551ba852ce7d5944c6b0d50bfd7fcab9c8e97c0d77ff55164a65d2d4"
 ---
 # Enum ViolationCategory
 

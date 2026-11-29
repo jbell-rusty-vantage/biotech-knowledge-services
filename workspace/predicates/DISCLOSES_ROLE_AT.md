@@ -2,11 +2,11 @@
 id: "pred:DISCLOSES_ROLE_AT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCLOSES_ROLE_AT"]
 aliases: ["discloses role at"]
 capabilities: ["get"]
-cardDigest: "sha256:5a11e0404d0923aed004ad24aa820cdc0c3cf7a93d449fab32504573754e1c0b"
+cardDigest: "sha256:d73f0d2deddee5f196ba6381687124bbcb5fb83e19bdeeda1e8c39ae12e65e65"
 ---
 # Predicate DISCLOSES_ROLE_AT
 

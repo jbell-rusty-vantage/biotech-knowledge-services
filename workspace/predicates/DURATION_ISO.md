@@ -2,11 +2,11 @@
 id: "pred:DURATION_ISO"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DURATION_ISO"]
 aliases: ["duration iso"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:efcd2981b48f41b2bb70acaf18ac10b8c13425484681f3f5ad72362f080cc6f7"
+cardDigest: "sha256:e4273105944d3c29d2a905c0e1316e05e2744ab22b732bf2ef8758bda1b9dc86"
 ---
 # Predicate DURATION_ISO
 

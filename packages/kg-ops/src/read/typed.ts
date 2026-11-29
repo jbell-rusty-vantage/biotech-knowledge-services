@@ -186,6 +186,19 @@ RETURN {role: e.role, origin: e.origin, authority: e.authority, independence: e.
 ORDER BY edge.role, edge.origin, locator.uid LIMIT $lim`;
         return { opId: o.opId, op: o.op, steps: [{ statement, params: { ...vp, uid: o.uid, lim: neo4j.int(this.cap(o.limit)) }, rowCap: this.cap(o.limit) - 1, post: (rows) => rows.map((r) => ({ ...r, laterCaptures: [...((r.laterCaptures as Array<Record<string, unknown>>) ?? [])].sort(sortBy(["uid"])) })) }], annotations: { evidenceStates: { CURRENT: "the cited snapshot is the latest visible capture of its source", HISTORICAL: "a later capture of the same source exists; the citation is to an earlier version", REVISED: "a later capture records a publisher revision (retraction, erratum, ...)", UNKNOWN: "the snapshot or source is not visible or missing: evidence state unknown, not absent" } } };
       }
+      case "documentEvidence": {
+        const t = this.anchor(o.entityUid);
+        if (!t) return this.unknownType(o, o.entityUid);
+        const statement = `MATCH (entity:\`${t.primaryLabel}\` {uid: $entityUid}) WHERE ${this.vis("entity")}
+MATCH (entity)<-[:MENTIONS]-(chunk:Chunk)-[:CHUNK_OF]->(s:SourceSnapshot {contentHash: $snapshotHash}) WHERE ${this.vis("chunk")} AND ${this.vis("s")}
+MATCH (s)-[:HAS_LOCATOR]->(loc:SourceLocator)<-[:COVERS_LOCATOR]-(chunk) WHERE ${this.vis("loc")}
+MATCH (j:Adjudication)-[e:HAS_EVIDENCE]->(loc) WHERE ${this.vis("j")}
+MATCH (j)-[:ASSESSES]->(a:Assertion {uid: $assertionUid}) WHERE ${this.vis("a")}
+RETURN entity.uid AS entityUid, chunk.uid AS chunkUid, chunk.chunkIndex AS chunkIndex, chunk.textVersionHash AS textVersionHash, chunk.chunkerVersion AS chunkerVersion,
+  ${this.proj("loc", "SourceLocator")} AS locator, a.uid AS assertionUid, j.uid AS adjudicationUid, j.verdict AS verdict, e.role AS role, e.origin AS origin
+ORDER BY chunkIndex, locator.uid, adjudicationUid, role, origin LIMIT $lim`;
+        return { opId: o.opId, op: o.op, steps: [{ statement, params: { ...vp, entityUid: o.entityUid, assertionUid: o.assertionUid, snapshotHash: o.snapshotHash, lim: neo4j.int(this.cap(o.limit)) }, rowCap: this.cap(o.limit) - 1 }], annotations: { meaning: "chunks are retrieval projections, never evidence: the evidence is the Adjudication's HAS_EVIDENCE locator in the bound snapshot version" } };
+      }
       case "history": {
         const t = this.anchor(o.uid);
         if (!t) return this.unknownType(o, o.uid);

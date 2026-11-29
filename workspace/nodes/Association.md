@@ -2,11 +2,11 @@
 id: "node:Association"
 kind: "node"
 module: "D10"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D10.graphql#L271-L314","release:registers/node-register.yaml#Association","release:workspace-inputs/identity-rules.yaml#Association"]
 aliases: ["association"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:43480af196ec1ce14f05a343f74dc59b86e79092e33ff253ddae6b9aa31a7473"
+cardDigest: "sha256:b9593799f1fa0f406bb6928f00600efaddaca640832e16d9c9021de441974018"
 ---
 # Association
 
@@ -77,7 +77,7 @@ Stored direction is this type -> target. Interface and union targets are collaps
 
 | type | to | class | temporal | edge properties | declared on | write with |
 | --- | --- | --- | --- | --- | --- | --- |
-| [ASSOCIATES](../relationships/ASSOCIATES.md) | [Subjectable](../interfaces/Subjectable.md) (56 members) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Association.members (OUT) | read-only |
+| [ASSOCIATES](../relationships/ASSOCIATES.md) | [Subjectable](../interfaces/Subjectable.md) (60 members) | derived | recorded-only | [DerivedEdgeProperties](../edge-properties/DerivedEdgeProperties.md) | Association.members (OUT) | read-only |
 | [DERIVED_FROM](../relationships/DERIVED_FROM.md) | [Assertion](Assertion.md) | structural | recorded-only |  | Association.inputs (OUT) | planner-emitted (kernel plumbing) |
 | [WAS_GENERATED_BY](../relationships/WAS_GENERATED_BY.md) (via [Entity](../interfaces/Entity.md)) | [Activity](Activity.md) | structural | recorded-only |  | Activity.generated (IN) | planner-emitted (kernel plumbing) |
 

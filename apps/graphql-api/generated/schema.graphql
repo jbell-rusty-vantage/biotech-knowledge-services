@@ -136,6 +136,14 @@ type Query {
   events(where: EventWhere, limit: Int, offset: Int, sort: [EventSort!]): [Event!]!
   frontiersConnection(first: Int, after: String, where: FrontierWhere, sort: [FrontierSort!]): FrontiersConnection!
   frontiers(where: FrontierWhere, limit: Int, offset: Int, sort: [FrontierSort!]): [Frontier!]!
+  modelVersionsConnection(first: Int, after: String, where: ModelVersionWhere, sort: [ModelVersionSort!]): ModelVersionsConnection!
+  modelVersions(where: ModelVersionWhere, limit: Int, offset: Int, sort: [ModelVersionSort!]): [ModelVersion!]!
+  dataAssetVersionsConnection(first: Int, after: String, where: DataAssetVersionWhere, sort: [DataAssetVersionSort!]): DataAssetVersionsConnection!
+  dataAssetVersions(where: DataAssetVersionWhere, limit: Int, offset: Int, sort: [DataAssetVersionSort!]): [DataAssetVersion!]!
+  benchmarkVersionsConnection(first: Int, after: String, where: BenchmarkVersionWhere, sort: [BenchmarkVersionSort!]): BenchmarkVersionsConnection!
+  benchmarkVersions(where: BenchmarkVersionWhere, limit: Int, offset: Int, sort: [BenchmarkVersionSort!]): [BenchmarkVersion!]!
+  evaluationResultsConnection(first: Int, after: String, where: EvaluationResultWhere, sort: [EvaluationResultSort!]): EvaluationResultsConnection!
+  evaluationResults(where: EvaluationResultWhere, limit: Int, offset: Int, sort: [EvaluationResultSort!]): [EvaluationResult!]!
 }
 
 """A date, represented as a 'yyyy-mm-dd' string"""
@@ -362,6 +370,20 @@ enum AppearanceRole {
   READER
 }
 
+"""Coarse architecture family; the exact description is architectureText."""
+enum ArchitectureFamily {
+  TRANSFORMER_ENCODER
+  TRANSFORMER_DECODER
+  PAIRFORMER_OR_EVOFORMER
+  DIFFUSION
+  FLOW_MATCHING
+  STATE_SPACE_OR_HYBRID
+  GRAPH_NEURAL_NETWORK
+  VARIATIONAL_AUTOENCODER
+  LLM_WITH_TOOLS
+  OTHER
+}
+
 """Arm type as the stating source labels it."""
 enum ArmType {
   EXPERIMENTAL
@@ -414,6 +436,11 @@ enum AssessmentKind {
   COMPARABILITY
   EVENT_IMPACT
   BREAKTHROUGH_JUDGMENT
+
+  """
+  Whether located evidence supports a stated computational contribution stage (D14 DESIGNED_WITH_MODEL support gate, PR-14; biotech-schema-v2.3.0, R-BC1).
+  """
+  AI_CONTRIBUTION
   OTHER
 }
 
@@ -470,6 +497,16 @@ enum BasisKind {
   UNSTATED
 }
 
+"""Kind of benchmark edition."""
+enum BenchmarkKind {
+  STATIC_BENCHMARK
+  CHALLENGE_EDITION
+  LEADERBOARD_SNAPSHOT
+
+  """Prospective wet-lab or clinical validation set defined in advance."""
+  PROSPECTIVE_VALIDATION
+}
+
 """What kind of biological referent a Biomarker is."""
 enum BiomarkerKind {
   METABOLITE
@@ -480,6 +517,25 @@ enum BiomarkerKind {
   GLYCAN_PROFILE
   PHYSIOLOGICAL_SIGNAL
   COMPOSITE_AGING_INDEX
+  OTHER
+}
+
+"""Data modality of a model input or output or a data asset."""
+enum BioModality {
+  PROTEIN_SEQUENCE
+  PROTEIN_STRUCTURE
+  NUCLEIC_ACID_SEQUENCE
+  SMALL_MOLECULE
+  BIOMOLECULAR_COMPLEX
+  SINGLE_CELL_EXPRESSION
+  PERTURBATION_RESPONSE
+  FUNCTIONAL_GENOMICS_TRACK
+  HISTOPATHOLOGY_IMAGE
+  MEDICAL_IMAGE
+  CELL_IMAGE
+  CLINICAL_RECORD
+  BIOMEDICAL_TEXT
+  LAB_PROTOCOL
   OTHER
 }
 
@@ -801,6 +857,36 @@ enum CriterionKind {
   TIEBREAK
 }
 
+"""Access mode of a data asset (latest observed)."""
+enum DataAccessMode {
+  """CC0, CC-BY or similar."""
+  PUBLIC_OPEN
+
+  """Public by application (UK Biobank style)."""
+  PUBLIC_RESTRICTED
+
+  """
+  Data stays with contributors; only parameters move (AISB federated OpenFold3, TuneLab).
+  """
+  CONSORTIUM_FEDERATED
+  PROPRIETARY_LICENSED
+  PROPRIETARY_INTERNAL
+  NOT_REPORTED
+}
+
+"""Kind of data asset."""
+enum DataAssetKind {
+  SEQUENCE_CORPUS
+  STRUCTURE_SET
+  SINGLE_CELL_ATLAS
+  PERTURBATION_SCREEN
+  ASSAY_SET
+  IMAGE_SET
+  CLINICAL_COHORT
+  LITERATURE_CORPUS
+  OTHER
+}
+
 """Kind of device or instrument MODEL (absorbs pinned ToolOrInstrument)."""
 enum DeviceKind {
   WEARABLE_RING
@@ -973,6 +1059,10 @@ enum EntityImplementation {
   DietaryPattern
   Event
   Frontier
+  ModelVersion
+  DataAssetVersion
+  BenchmarkVersion
+  EvaluationResult
 }
 
 """
@@ -1034,6 +1124,14 @@ enum EventKind {
   PARTNERSHIP
   AWARD
   LEGAL_ACTION
+
+  """
+  Release of a D14 ModelVersion (EVENT_ABOUT the ModelVersion; biotech-schema-v2.3.0, R-BC1).
+  """
+  MODEL_RELEASE
+
+  """Release of a D14 DataAssetVersion (biotech-schema-v2.3.0, R-BC1)."""
+  DATA_RELEASE
   OTHER
 }
 
@@ -1079,6 +1177,27 @@ enum EventRole {
 
   """Presents data or a paper (conference speaker, presenting author)."""
   PRESENTER
+
+  """Grants rights in a license deal (biotech-schema-v2.3.0, R-BC1)."""
+  LICENSOR
+
+  """Receives rights in a license deal (biotech-schema-v2.3.0, R-BC1)."""
+  LICENSEE
+
+  """
+  Supplies compute in a partnership (biotech-schema-v2.3.0, R-BC1); never implied by INVESTOR.
+  """
+  COMPUTE_PROVIDER
+
+  """
+  Contributes data, including federated contributions (biotech-schema-v2.3.0, R-BC1).
+  """
+  DATA_CONTRIBUTOR
+
+  """
+  Provides a model or model access in a partnership (biotech-schema-v2.3.0, R-BC1).
+  """
+  MODEL_PROVIDER
 
   """
   Other party; the authorizing Assertion's qualifier roleText says what the source printed. Funder and recipient of an AWARD are not event roles: they are D7 Award AWARDED_BY / AWARDED_TO.
@@ -1617,6 +1736,45 @@ enum MetricScale {
   NARRATIVE
 }
 
+"""What kind of artifact a ModelVersion is."""
+enum ModelArtifactKind {
+  """Downloadable or gated weights with a fixed checkpoint."""
+  WEIGHTS_RELEASE
+
+  """
+  A hosted server, web tool or API whose model may change behind a stable URL (pinned by observation date).
+  """
+  HOSTED_SERVICE
+
+  """
+  An agent system that calls one or more base models and tools (BUILT_ON_MODEL).
+  """
+  AGENT_SYSTEM
+
+  """A multi-model pipeline published as one artifact."""
+  PIPELINE
+
+  """A model known only from its owner's statements (internal platform)."""
+  INTERNAL_ONLY
+}
+
+"""
+Fields a source was checked for and does not report (PR-05) on ModelVersion and DataAssetVersion.
+"""
+enum ModelField {
+  VERSION_LABEL
+  PARAMETER_COUNT
+  TRAINING_DATA
+  TRAINING_DATA_CUTOFF
+  TRAINING_COMPUTE
+  WEIGHTS_TERMS
+  CODE_TERMS
+  DATA_TERMS
+  ARCHITECTURE
+  RECORD_COUNT
+  SNAPSHOT_DATE
+}
+
 """
 Organism class of an evidence context or molecular entity (replaces the pinned Species node; exact taxon in ncbiTaxonId).
 """
@@ -1637,6 +1795,27 @@ enum ModelOrganism {
   NOT_APPLICABLE
 }
 
+"""Task a model performs (many-valued)."""
+enum ModelTask {
+  STRUCTURE_PREDICTION
+  CO_FOLDING
+  AFFINITY_PREDICTION
+  DOCKING_OR_POSE
+  FITNESS_OR_VARIANT_EFFECT
+  REPRESENTATION_LEARNING
+  SEQUENCE_GENERATION
+  CONDITIONAL_DESIGN
+  INVERSE_FOLDING
+  PERTURBATION_PREDICTION
+  REGULATORY_TRACK_PREDICTION
+  PROPERTY_OR_ADMET_PREDICTION
+  IMAGE_ANALYSIS
+  CLINICAL_PREDICTION
+  LITERATURE_OR_KNOWLEDGE
+  AGENTIC_RESEARCH
+  OTHER
+}
+
 """
 Kind of molecular entity. Endogenous small molecules (NAD+, NAAD) are not here: they are D1 ChemicalSubstances.
 """
@@ -1646,6 +1825,11 @@ enum MolecularEntityKind {
   PROTEIN_COMPLEX
   PROTEIN_FAMILY
   NCRNA
+
+  """
+  A computationally designed protein with no UniProt accession (identity by SEQUENCE_DIGEST, ID-22; biotech-schema-v2.3.0, R-BC1).
+  """
+  DESIGNED_PROTEIN
 }
 
 """Nutrient family (NUTRIENT constituents only)."""
@@ -1731,6 +1915,16 @@ enum OrganizationKind {
   NONPROFIT_OR_FOUNDATION
   GOVERNMENT_OR_REGULATOR
   TRADE_OR_PROFESSIONAL_ASSOCIATION
+
+  """
+  Builds AI or computational models as a main activity (biotech-schema-v2.3.0, R-BC1); its business model is a BUSINESS_MODEL_STATED Assertion, never a kind.
+  """
+  TECHNOLOGY_OR_AI_DEVELOPER
+
+  """
+  Supplies compute or cloud infrastructure (biotech-schema-v2.3.0, R-BC1).
+  """
+  COMPUTE_OR_CLOUD_PROVIDER
   OTHER
 }
 
@@ -2578,6 +2772,18 @@ enum SpeechAct {
   DENIES
 }
 
+"""How a benchmark edition splits evaluation data from training data."""
+enum SplitKind {
+  RANDOM
+  TIME
+  SEQUENCE_IDENTITY
+  SCAFFOLD
+  SIMILARITY_BINNED
+  HELD_OUT_PRIVATE
+  PROSPECTIVE
+  NOT_REPORTED
+}
+
 """
 Statutory band or disclosure threshold when the source gives no number (UK PSC bands; SEC 5 % table and 10 % owner thresholds).
 """
@@ -2765,6 +2971,10 @@ enum SubjectableImplementation {
   DietaryPattern
   Event
   Frontier
+  ModelVersion
+  DataAssetVersion
+  BenchmarkVersion
+  EvaluationResult
 }
 
 """
@@ -2955,6 +3165,19 @@ enum ViolationCategory {
   COMPOUNDING_INELIGIBLE_SUBSTANCE
   STERILITY
   OTHER
+}
+
+"""
+How the weights of a ModelVersion can be obtained (latest observed; history is TERMS_STATED).
+"""
+enum WeightsAccess {
+  OPEN_DOWNLOAD
+  GATED_DOWNLOAD
+  HOSTED_SERVICE_ONLY
+  API_ONLY
+  PARTNER_ONLY
+  INTERNAL_ONLY
+  NOT_REPORTED
 }
 
 """
@@ -3647,6 +3870,8 @@ The edge properties for the following fields:
 * FoodItem.categories
 * FoodItem.referencedByProducts
 * FoodCategory.memberProducts
+* ModelVersion.builtOn
+* ModelVersion.distributors
 """
 type AssertedEdgeProperties {
   relationshipUid: String!
@@ -3703,6 +3928,16 @@ The edge properties for the following fields:
 * Event.respondsTo
 * Event.regulatoryRecords
 * Frontier.studies
+* ModelVersion.developerOrganizations
+* ModelVersion.developerPeople
+* ModelVersion.derivedFrom
+* ModelVersion.trainedOn
+* ModelVersion.designedSubstances
+* ModelVersion.designedMolecularEntities
+* ModelVersion.designedInterventions
+* DataAssetVersion.providers
+* EvaluationResult.model
+* EvaluationResult.benchmark
 """
 type AssertedRecordedProperties {
   relationshipUid: String!
@@ -4431,6 +4666,82 @@ type AwardRecipientPersonsRelationship {
 
 type AwardsConnection {
   edges: [AwardEdge!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+"""
+Purpose: one edition of an evaluation with its split and metric definitions: PoseBusters v2, Runs N' Poses, ProteinGym
+substitutions, the CASP16 ligand category, the Virtual Cell Challenge 2025 and 2026 (separate versions because the 2026
+metrics were revised), BixBench and BixBench3. Metric keys point into the versioned metric table (PR-12), not nodes.
+Identity rule (ID-20): (benchmarkKey, editionLabel, splitDefinitionDigest); changed metric definitions or splits mint a new
+version. The organizer is the ORGANIZES_BENCHMARK Assertion (assertion-only).
+uid token: `benchmark-version`.
+Questions: Q-D14-04.
+"""
+type BenchmarkVersion implements Entity & Subjectable {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  createdAt: DateTime
+  updatedAt: DateTime
+  benchmarkFamily: String!
+
+  """
+  Normalized benchmark slug (posebusters, runs-n-poses, proteingym, virtual-cell-challenge).
+  """
+  benchmarkKey: String!
+  benchmarkKind: BenchmarkKind!
+
+  """Edition or version label ('v2', '2026', 'CASP16')."""
+  editionLabel: String
+  splitKind: SplitKind
+
+  """
+  Keys of the versioned metric table this edition defines (eval-metrics table, PR-12).
+  """
+  metricKeys: [String!]
+
+  """
+  sha256:<hex> over the canonical split definition the source publishes (part of identity).
+  """
+  splitDefinitionDigest: String
+
+  """Task as the benchmark states it."""
+  taskText: String
+
+  """
+  Date of the newest data the edition uses (for leakage checks against ModelVersion.trainingDataCutoff, PR-12).
+  """
+  dataAsOf: Date
+
+  """
+  class: structural; cardinality: many (the data assets the edition evaluates on); questions: Q-D14-04.
+  """
+  evaluatesOn(where: DataAssetVersionWhere, limit: Int, offset: Int, sort: [DataAssetVersionSort!]): [DataAssetVersion!]!
+  evaluatesOnConnection(where: BenchmarkVersionEvaluatesOnConnectionWhere, first: Int, after: String, sort: [BenchmarkVersionEvaluatesOnConnectionSort!]): BenchmarkVersionEvaluatesOnConnection!
+}
+
+type BenchmarkVersionEdge {
+  cursor: String!
+  node: BenchmarkVersion!
+}
+
+type BenchmarkVersionEvaluatesOnConnection {
+  edges: [BenchmarkVersionEvaluatesOnRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type BenchmarkVersionEvaluatesOnRelationship {
+  cursor: String!
+  node: DataAssetVersion!
+  properties: StructuralEdgeProperties!
+}
+
+type BenchmarkVersionsConnection {
+  edges: [BenchmarkVersionEdge!]!
   totalCount: Int!
   pageInfo: PageInfo!
 }
@@ -5305,6 +5616,76 @@ type ControlEdgeProperties {
   stakePercent: Float
 }
 
+"""
+Purpose: one release or dated snapshot of a dataset or database used as a model input or benchmark source: OpenGenome2,
+Tahoe-100M, a PDB snapshot, OpenProteinSet, or a proprietary pool recorded as such (contents never captured).
+Identity rule (ID-19): (datasetKey, versionLabel), or (datasetKey, snapshotAt) for a living database; one DOI per version.
+A federated contribution never mints a data asset whose contents are captured.
+uid token: `data-asset-version`.
+Questions: Q-D14-03, Q-D14-05.
+"""
+type DataAssetVersion implements Entity & Subjectable {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  createdAt: DateTime
+  updatedAt: DateTime
+
+  """Dataset name as sources write it (Tahoe-100M, OpenGenome2, PDB)."""
+  datasetFamily: String!
+
+  """Normalized dataset slug (tahoe-100m, opengenome2, pdb)."""
+  datasetKey: String!
+  assetKind: DataAssetKind!
+  modalities: [BioModality!]
+  versionLabel: String
+
+  """
+  Snapshot or release date the source states (living databases are pinned by it).
+  """
+  snapshotAt: Date
+
+  """
+  Payload copy of the stated record count; its unit is recordUnitText (cells, structures, nucleotides, experiments).
+  """
+  recordCountStated: Float
+  recordUnitText: String
+
+  """Latest observed access mode; terms history is TERMS_STATED Assertions."""
+  accessMode: DataAccessMode
+  notReported: [ModelField!]
+
+  """
+  class: asserted; cardinality: many (steward, contributor or generator; the role is the Assertion qualifier providerRole=); questions: Q-D14-05, Q-D14-06.
+  """
+  providers(where: OrganizationWhere, limit: Int, offset: Int, sort: [OrganizationSort!]): [Organization!]!
+  providersConnection(where: DataAssetVersionProvidersConnectionWhere, first: Int, after: String, sort: [DataAssetVersionProvidersConnectionSort!]): DataAssetVersionProvidersConnection!
+}
+
+type DataAssetVersionEdge {
+  cursor: String!
+  node: DataAssetVersion!
+}
+
+type DataAssetVersionProvidersConnection {
+  edges: [DataAssetVersionProvidersRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type DataAssetVersionProvidersRelationship {
+  cursor: String!
+  node: Organization!
+  properties: AssertedRecordedProperties!
+}
+
+type DataAssetVersionsConnection {
+  edges: [DataAssetVersionEdge!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
 type DecisionCriteriaConnection {
   edges: [DecisionCriterionEdge!]!
   totalCount: Int!
@@ -5608,6 +5989,90 @@ type DietaryPatternEdge {
 
 type DietaryPatternsConnection {
   edges: [DietaryPatternEdge!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+"""
+Purpose: one reported score of one ModelVersion on one BenchmarkVersion under one metric and subset. Insert-only (the D4
+ReferenceIntervalVersion precedent). Who reported it is the asserter of its Assertions, never a field: self-reported is
+asserter ∈ the model's DEVELOPED_BY organizations, challenge-organizer is asserter ∈ ORGANIZES_BENCHMARK, else third party
+(computed at query time).
+Identity rule (ID-21): payloadHash over (model version uid, benchmark version uid, metricKey, subsetText, value, unitCode).
+uid token: `evaluation-result`.
+Questions: Q-D14-04.
+"""
+type EvaluationResult implements Entity & Subjectable {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  createdAt: DateTime
+  updatedAt: DateTime
+
+  """
+  Key into the versioned metric table (PR-12), e.g. rmsd-lt-2a-success, lddt-pli, spearman, pds.
+  """
+  metricKey: String!
+  value: Float!
+
+  """UCUM code or '1' for dimensionless scores."""
+  unitCode: String
+  dispersionKind: DispersionKind
+  lowerBound: Float
+  upperBound: Float
+  higherIsBetter: Boolean
+
+  """
+  Subset or slice as stated (similarity bin 0-30, held-out targets, all).
+  """
+  subsetText: String
+
+  """sha256:<hex> identity digest (ID-21)."""
+  payloadHash: String!
+
+  """
+  class: asserted (R-26: links independently identified records; part of the result's identity); cardinality: exactly_one; questions: Q-D14-04.
+  """
+  model(where: ModelVersionWhere, limit: Int, offset: Int, sort: [ModelVersionSort!]): [ModelVersion!]!
+  modelConnection(where: EvaluationResultModelConnectionWhere, first: Int, after: String, sort: [EvaluationResultModelConnectionSort!]): EvaluationResultModelConnection!
+
+  """class: asserted (R-26); cardinality: exactly_one; questions: Q-D14-04."""
+  benchmark(where: BenchmarkVersionWhere, limit: Int, offset: Int, sort: [BenchmarkVersionSort!]): [BenchmarkVersion!]!
+  benchmarkConnection(where: EvaluationResultBenchmarkConnectionWhere, first: Int, after: String, sort: [EvaluationResultBenchmarkConnectionSort!]): EvaluationResultBenchmarkConnection!
+}
+
+type EvaluationResultBenchmarkConnection {
+  edges: [EvaluationResultBenchmarkRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type EvaluationResultBenchmarkRelationship {
+  cursor: String!
+  node: BenchmarkVersion!
+  properties: AssertedRecordedProperties!
+}
+
+type EvaluationResultEdge {
+  cursor: String!
+  node: EvaluationResult!
+}
+
+type EvaluationResultModelConnection {
+  edges: [EvaluationResultModelRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type EvaluationResultModelRelationship {
+  cursor: String!
+  node: ModelVersion!
+  properties: AssertedRecordedProperties!
+}
+
+type EvaluationResultsConnection {
+  edges: [EvaluationResultEdge!]!
   totalCount: Int!
   pageInfo: PageInfo!
 }
@@ -7648,6 +8113,251 @@ type MetricsConnection {
   edges: [MetricEdge!]!
   totalCount: Int!
   pageInfo: PageInfo!
+}
+
+"""
+Purpose: one fixed realization of a computational model used in biology or drug discovery: a released checkpoint
+(Boltz-2, Evo 2 40B), a reimplementation (OpenFold3 of AlphaFold 3), a federated fine-tune, a hosted service pinned by
+observation date (AlphaFold Server), or an agent system (Kosmos, Biomni). The family is a property (familyKey), not a
+node (D4 AlgorithmVersion precedent, ID-10). Claims about the model (parameter count, hit rates, licence terms, training
+compute, biosafety measures) are Assertions with evidence, not fields; the fields below are filterable caches or payload
+the defining source states.
+Identity rule (ID-17): (familyKey, artifactKind, issuer, versionLabel) when a label exists; else (familyKey, artifactKind,
+issuer, versionPinnedAt) with versionBasis saying why. Distinct weights are a distinct version; a mirror or re-host stays
+distinct until an accepted EQUIVALENCE Assessment; a hosted endpoint's version is never inferred from its URL.
+uid token: `model-version`.
+Questions: Q-D14-01, Q-D14-02, Q-D14-03, Q-D14-04, Q-D14-10, Q-D14-11, Q-D14-12, Q-D14-14, Q-D14-15.
+"""
+type ModelVersion implements Entity & Subjectable {
+  id: ID!
+  uid: String!
+  name: String
+  privacyClass: PrivacyClass
+  createdAt: DateTime
+  updatedAt: DateTime
+
+  """Family name as sources write it (AlphaFold, ESM, Boltz, Evo, Chai)."""
+  modelFamily: String!
+
+  """
+  Normalized family slug (alphafold, esm, boltz); questions group and filter by family.
+  """
+  familyKey: String!
+  artifactKind: ModelArtifactKind!
+
+  """Version label as published ('3', '2', '40B', 'v1.1', 'Preview 2')."""
+  versionLabel: String
+
+  """
+  Reused D4 enum: why this version is pinned (vendor string, publication, unversioned service endpoint, unlabeled change).
+  """
+  versionBasis: AlgorithmVersionBasis!
+
+  """
+  Source-stated release or change date that pins this version (payload, not query validity).
+  """
+  versionPinnedAt: Date
+  inputModalities: [BioModality!]
+  outputModalities: [BioModality!]
+  tasks: [ModelTask!]
+  architectureFamily: ArchitectureFamily
+
+  """
+  Architecture as the source describes it ('Pairformer + diffusion module', 'StripedHyena 2').
+  """
+  architectureText: String
+
+  """
+  Payload copy of the current PARAMETER_COUNT Assertion of the defining source; its basis (with or without embeddings, ensemble sum) stays on the Assertion.
+  """
+  parameterCountStated: Float
+
+  """
+  Training-data cutoff the defining source states (structure models: PDB release date cutoff). First-class for leakage analysis (PR-12).
+  """
+  trainingDataCutoff: Date
+  trainingDataCutoffPrecision: TimePrecision
+
+  """
+  Latest observed weights access; the history is TERMS_STATED Assertions (ID-18).
+  """
+  weightsAccess: WeightsAccess
+
+  """Checked-and-not-reported fields (PR-05)."""
+  notReported: [ModelField!]
+
+  """
+  class: asserted; cardinality: many (developing organizations as stated; lead vs co-developer is the Assertion qualifier developerRole=; recorded time only); questions: Q-D14-01, Q-D14-03, Q-D14-06.
+  """
+  developerOrganizations(where: OrganizationWhere, limit: Int, offset: Int, sort: [OrganizationSort!]): [Organization!]!
+  developerOrganizationsConnection(where: ModelVersionDeveloperOrganizationsConnectionWhere, first: Int, after: String, sort: [ModelVersionDeveloperOrganizationsConnectionSort!]): ModelVersionDeveloperOrganizationsConnection!
+
+  """
+  class: asserted; cardinality: many (named individual developers or principal investigators; public actors only); questions: Q-D14-01.
+  """
+  developerPeople(where: PersonWhere, limit: Int, offset: Int, sort: [PersonSort!]): [Person!]!
+  developerPeopleConnection(where: ModelVersionDeveloperPeopleConnectionWhere, first: Int, after: String, sort: [ModelVersionDeveloperPeopleConnectionSort!]): ModelVersionDeveloperPeopleConnection!
+
+  """
+  class: asserted; cardinality: zero_or_more (this version → the version it was derived from; the kind is the Assertion qualifier derivationKind=: FINE_TUNE, DISTILLATION, SUCCESSOR, REIMPLEMENTATION, QUANTIZATION, FEDERATED_FINE_TUNE); questions: Q-D14-03, Q-D14-12.
+  """
+  derivedFrom(where: ModelVersionWhere, limit: Int, offset: Int, sort: [ModelVersionSort!]): [ModelVersion!]!
+  derivedFromConnection(where: ModelVersionDerivedFromConnectionWhere, first: Int, after: String, sort: [ModelVersionDerivedFromConnectionSort!]): ModelVersionDerivedFromConnection!
+
+  """
+  class: asserted; cardinality: many (episode: an agent system or pipeline → the base model it calls, which changes over time); questions: Q-D14-10.
+  """
+  builtOn(where: ModelVersionWhere, limit: Int, offset: Int, sort: [ModelVersionSort!]): [ModelVersion!]!
+  builtOnConnection(where: ModelVersionBuiltOnConnectionWhere, first: Int, after: String, sort: [ModelVersionBuiltOnConnectionSort!]): ModelVersionBuiltOnConnection!
+
+  """
+  class: asserted; cardinality: many (training inputs; dataRole= PRETRAINING | FINE_TUNING | DISTILLATION_SOURCE and contributionMode= DIRECT | FEDERATED are Assertion qualifiers); questions: Q-D14-03, Q-D14-05.
+  """
+  trainedOn(where: DataAssetVersionWhere, limit: Int, offset: Int, sort: [DataAssetVersionSort!]): [DataAssetVersion!]!
+  trainedOnConnection(where: ModelVersionTrainedOnConnectionWhere, first: Int, after: String, sort: [ModelVersionTrainedOnConnectionSort!]): ModelVersionTrainedOnConnection!
+
+  """
+  class: asserted; cardinality: many (episode: a platform, catalog or federated network that distributes this version: BioNeMo, TuneLab, a model hub organization); questions: Q-D14-06, Q-D14-11.
+  """
+  distributors(where: OrganizationWhere, limit: Int, offset: Int, sort: [OrganizationSort!]): [Organization!]!
+  distributorsConnection(where: ModelVersionDistributorsConnectionWhere, first: Int, after: String, sort: [ModelVersionDistributorsConnectionSort!]): ModelVersionDistributorsConnection!
+
+  """
+  class: asserted (projectionGate SUPPORT, PR-14); cardinality: many (D1 ChemicalSubstance → this version; declared here with direction IN so D1 spends no field; the stage is the Assertion qualifier contributionStage=, one Assertion per stage); questions: Q-D14-02.
+  """
+  designedSubstances(where: ChemicalSubstanceWhere, limit: Int, offset: Int, sort: [ChemicalSubstanceSort!]): [ChemicalSubstance!]!
+  designedSubstancesConnection(where: ModelVersionDesignedSubstancesConnectionWhere, first: Int, after: String, sort: [ModelVersionDesignedSubstancesConnectionSort!]): ModelVersionDesignedSubstancesConnection!
+
+  """
+  class: asserted (projectionGate SUPPORT, PR-14); cardinality: many (D2 MolecularEntity, e.g. a DESIGNED_PROTEIN binder, → this version; direction IN); questions: Q-D14-02.
+  """
+  designedMolecularEntities(where: MolecularEntityWhere, limit: Int, offset: Int, sort: [MolecularEntitySort!]): [MolecularEntity!]!
+  designedMolecularEntitiesConnection(where: ModelVersionDesignedMolecularEntitiesConnectionWhere, first: Int, after: String, sort: [ModelVersionDesignedMolecularEntitiesConnectionSort!]): ModelVersionDesignedMolecularEntitiesConnection!
+
+  """
+  class: asserted (projectionGate SUPPORT, PR-14); cardinality: many (D5 Intervention → this version; direction IN); questions: Q-D14-02.
+  """
+  designedInterventions(where: InterventionWhere, limit: Int, offset: Int, sort: [InterventionSort!]): [Intervention!]!
+  designedInterventionsConnection(where: ModelVersionDesignedInterventionsConnectionWhere, first: Int, after: String, sort: [ModelVersionDesignedInterventionsConnectionSort!]): ModelVersionDesignedInterventionsConnection!
+}
+
+type ModelVersionBuiltOnConnection {
+  edges: [ModelVersionBuiltOnRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionBuiltOnRelationship {
+  cursor: String!
+  node: ModelVersion!
+  properties: AssertedEdgeProperties!
+}
+
+type ModelVersionDerivedFromConnection {
+  edges: [ModelVersionDerivedFromRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDerivedFromRelationship {
+  cursor: String!
+  node: ModelVersion!
+  properties: AssertedRecordedProperties!
+}
+
+type ModelVersionDesignedInterventionsConnection {
+  edges: [ModelVersionDesignedInterventionsRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDesignedInterventionsRelationship {
+  cursor: String!
+  node: Intervention!
+  properties: AssertedRecordedProperties!
+}
+
+type ModelVersionDesignedMolecularEntitiesConnection {
+  edges: [ModelVersionDesignedMolecularEntitiesRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDesignedMolecularEntitiesRelationship {
+  cursor: String!
+  node: MolecularEntity!
+  properties: AssertedRecordedProperties!
+}
+
+type ModelVersionDesignedSubstancesConnection {
+  edges: [ModelVersionDesignedSubstancesRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDesignedSubstancesRelationship {
+  cursor: String!
+  node: ChemicalSubstance!
+  properties: AssertedRecordedProperties!
+}
+
+type ModelVersionDeveloperOrganizationsConnection {
+  edges: [ModelVersionDeveloperOrganizationsRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDeveloperOrganizationsRelationship {
+  cursor: String!
+  node: Organization!
+  properties: AssertedRecordedProperties!
+}
+
+type ModelVersionDeveloperPeopleConnection {
+  edges: [ModelVersionDeveloperPeopleRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDeveloperPeopleRelationship {
+  cursor: String!
+  node: Person!
+  properties: AssertedRecordedProperties!
+}
+
+type ModelVersionDistributorsConnection {
+  edges: [ModelVersionDistributorsRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionDistributorsRelationship {
+  cursor: String!
+  node: Organization!
+  properties: AssertedEdgeProperties!
+}
+
+type ModelVersionEdge {
+  cursor: String!
+  node: ModelVersion!
+}
+
+type ModelVersionsConnection {
+  edges: [ModelVersionEdge!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionTrainedOnConnection {
+  edges: [ModelVersionTrainedOnRelationship!]!
+  totalCount: Int!
+  pageInfo: PageInfo!
+}
+
+type ModelVersionTrainedOnRelationship {
+  cursor: String!
+  node: DataAssetVersion!
+  properties: AssertedRecordedProperties!
 }
 
 type MolecularEntitiesConnection {
@@ -10087,6 +10797,7 @@ The edge properties for the following fields:
 * ReportItem.report
 * ReportItem.blockedBy
 * ReportItem.blockedByAssessments
+* BenchmarkVersion.evaluatesOn
 """
 type StructuralEdgeProperties {
   orderIndex: Int
@@ -12211,6 +12922,81 @@ input AwardWhere {
   recipientPersonsConnection: AwardRecipientPersonsConnectionFilters
 }
 
+input BenchmarkVersionEvaluatesOnConnectionFilters {
+  """
+  Return BenchmarkVersions where all of the related BenchmarkVersionEvaluatesOnConnections match this filter
+  """
+  all: BenchmarkVersionEvaluatesOnConnectionWhere
+
+  """
+  Return BenchmarkVersions where none of the related BenchmarkVersionEvaluatesOnConnections match this filter
+  """
+  none: BenchmarkVersionEvaluatesOnConnectionWhere
+
+  """
+  Return BenchmarkVersions where one of the related BenchmarkVersionEvaluatesOnConnections match this filter
+  """
+  single: BenchmarkVersionEvaluatesOnConnectionWhere
+
+  """
+  Return BenchmarkVersions where some of the related BenchmarkVersionEvaluatesOnConnections match this filter
+  """
+  some: BenchmarkVersionEvaluatesOnConnectionWhere
+}
+
+input BenchmarkVersionEvaluatesOnConnectionSort {
+  node: DataAssetVersionSort
+  edge: StructuralEdgePropertiesSort
+}
+
+input BenchmarkVersionEvaluatesOnConnectionWhere {
+  AND: [BenchmarkVersionEvaluatesOnConnectionWhere!]
+  OR: [BenchmarkVersionEvaluatesOnConnectionWhere!]
+  NOT: BenchmarkVersionEvaluatesOnConnectionWhere
+  node: DataAssetVersionWhere
+  edge: StructuralEdgePropertiesWhere
+}
+
+input BenchmarkVersionRelationshipFilters {
+  """
+  Filter type where all of the related BenchmarkVersions match this filter
+  """
+  all: BenchmarkVersionWhere
+
+  """
+  Filter type where none of the related BenchmarkVersions match this filter
+  """
+  none: BenchmarkVersionWhere
+
+  """
+  Filter type where one of the related BenchmarkVersions match this filter
+  """
+  single: BenchmarkVersionWhere
+
+  """
+  Filter type where some of the related BenchmarkVersions match this filter
+  """
+  some: BenchmarkVersionWhere
+}
+
+"""
+Fields to sort BenchmarkVersions by. The order in which sorts are applied is not guaranteed when specifying many fields in one BenchmarkVersionSort object.
+"""
+input BenchmarkVersionSort {
+  uid: SortDirection
+  privacyClass: SortDirection
+}
+
+input BenchmarkVersionWhere {
+  uid: StringScalarFilters
+  privacyClass: PrivacyClassEnumScalarFilters
+  OR: [BenchmarkVersionWhere!]
+  AND: [BenchmarkVersionWhere!]
+  NOT: BenchmarkVersionWhere
+  evaluatesOn: DataAssetVersionRelationshipFilters
+  evaluatesOnConnection: BenchmarkVersionEvaluatesOnConnectionFilters
+}
+
 input BiomarkerAnalyteEntitiesConnectionFilters {
   """
   Return Biomarkers where all of the related BiomarkerAnalyteEntitiesConnections match this filter
@@ -13139,6 +13925,81 @@ input ControlEdgePropertiesWhere {
   NOT: ControlEdgePropertiesWhere
 }
 
+input DataAssetVersionProvidersConnectionFilters {
+  """
+  Return DataAssetVersions where all of the related DataAssetVersionProvidersConnections match this filter
+  """
+  all: DataAssetVersionProvidersConnectionWhere
+
+  """
+  Return DataAssetVersions where none of the related DataAssetVersionProvidersConnections match this filter
+  """
+  none: DataAssetVersionProvidersConnectionWhere
+
+  """
+  Return DataAssetVersions where one of the related DataAssetVersionProvidersConnections match this filter
+  """
+  single: DataAssetVersionProvidersConnectionWhere
+
+  """
+  Return DataAssetVersions where some of the related DataAssetVersionProvidersConnections match this filter
+  """
+  some: DataAssetVersionProvidersConnectionWhere
+}
+
+input DataAssetVersionProvidersConnectionSort {
+  node: OrganizationSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input DataAssetVersionProvidersConnectionWhere {
+  AND: [DataAssetVersionProvidersConnectionWhere!]
+  OR: [DataAssetVersionProvidersConnectionWhere!]
+  NOT: DataAssetVersionProvidersConnectionWhere
+  node: OrganizationWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input DataAssetVersionRelationshipFilters {
+  """
+  Filter type where all of the related DataAssetVersions match this filter
+  """
+  all: DataAssetVersionWhere
+
+  """
+  Filter type where none of the related DataAssetVersions match this filter
+  """
+  none: DataAssetVersionWhere
+
+  """
+  Filter type where one of the related DataAssetVersions match this filter
+  """
+  single: DataAssetVersionWhere
+
+  """
+  Filter type where some of the related DataAssetVersions match this filter
+  """
+  some: DataAssetVersionWhere
+}
+
+"""
+Fields to sort DataAssetVersions by. The order in which sorts are applied is not guaranteed when specifying many fields in one DataAssetVersionSort object.
+"""
+input DataAssetVersionSort {
+  uid: SortDirection
+  privacyClass: SortDirection
+}
+
+input DataAssetVersionWhere {
+  uid: StringScalarFilters
+  privacyClass: PrivacyClassEnumScalarFilters
+  OR: [DataAssetVersionWhere!]
+  AND: [DataAssetVersionWhere!]
+  NOT: DataAssetVersionWhere
+  providers: OrganizationRelationshipFilters
+  providersConnection: DataAssetVersionProvidersConnectionFilters
+}
+
 """DateTime filters"""
 input DateTimeScalarFilters {
   eq: DateTime
@@ -13423,6 +14284,96 @@ input EntityWhere {
   AND: [EntityWhere!]
   NOT: EntityWhere
   typename: [EntityImplementation!]
+}
+
+input EvaluationResultBenchmarkConnectionFilters {
+  """
+  Return EvaluationResults where all of the related EvaluationResultBenchmarkConnections match this filter
+  """
+  all: EvaluationResultBenchmarkConnectionWhere
+
+  """
+  Return EvaluationResults where none of the related EvaluationResultBenchmarkConnections match this filter
+  """
+  none: EvaluationResultBenchmarkConnectionWhere
+
+  """
+  Return EvaluationResults where one of the related EvaluationResultBenchmarkConnections match this filter
+  """
+  single: EvaluationResultBenchmarkConnectionWhere
+
+  """
+  Return EvaluationResults where some of the related EvaluationResultBenchmarkConnections match this filter
+  """
+  some: EvaluationResultBenchmarkConnectionWhere
+}
+
+input EvaluationResultBenchmarkConnectionSort {
+  node: BenchmarkVersionSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input EvaluationResultBenchmarkConnectionWhere {
+  AND: [EvaluationResultBenchmarkConnectionWhere!]
+  OR: [EvaluationResultBenchmarkConnectionWhere!]
+  NOT: EvaluationResultBenchmarkConnectionWhere
+  node: BenchmarkVersionWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input EvaluationResultModelConnectionFilters {
+  """
+  Return EvaluationResults where all of the related EvaluationResultModelConnections match this filter
+  """
+  all: EvaluationResultModelConnectionWhere
+
+  """
+  Return EvaluationResults where none of the related EvaluationResultModelConnections match this filter
+  """
+  none: EvaluationResultModelConnectionWhere
+
+  """
+  Return EvaluationResults where one of the related EvaluationResultModelConnections match this filter
+  """
+  single: EvaluationResultModelConnectionWhere
+
+  """
+  Return EvaluationResults where some of the related EvaluationResultModelConnections match this filter
+  """
+  some: EvaluationResultModelConnectionWhere
+}
+
+input EvaluationResultModelConnectionSort {
+  node: ModelVersionSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input EvaluationResultModelConnectionWhere {
+  AND: [EvaluationResultModelConnectionWhere!]
+  OR: [EvaluationResultModelConnectionWhere!]
+  NOT: EvaluationResultModelConnectionWhere
+  node: ModelVersionWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+"""
+Fields to sort EvaluationResults by. The order in which sorts are applied is not guaranteed when specifying many fields in one EvaluationResultSort object.
+"""
+input EvaluationResultSort {
+  uid: SortDirection
+  privacyClass: SortDirection
+}
+
+input EvaluationResultWhere {
+  uid: StringScalarFilters
+  privacyClass: PrivacyClassEnumScalarFilters
+  OR: [EvaluationResultWhere!]
+  AND: [EvaluationResultWhere!]
+  NOT: EvaluationResultWhere
+  model: ModelVersionRelationshipFilters
+  modelConnection: EvaluationResultModelConnectionFilters
+  benchmark: BenchmarkVersionRelationshipFilters
+  benchmarkConnection: EvaluationResultBenchmarkConnectionFilters
 }
 
 input EventFrontiersConnectionFilters {
@@ -14394,6 +15345,20 @@ input InterventionComponentWhere {
   NOT: InterventionComponentWhere
   administers: AdministeredMaterialRelationshipFilters
   administersConnection: InterventionComponentAdministersConnectionFilters
+}
+
+input InterventionRelationshipFilters {
+  """Filter type where all of the related Interventions match this filter"""
+  all: InterventionWhere
+
+  """Filter type where none of the related Interventions match this filter"""
+  none: InterventionWhere
+
+  """Filter type where one of the related Interventions match this filter"""
+  single: InterventionWhere
+
+  """Filter type where some of the related Interventions match this filter"""
+  some: InterventionWhere
 }
 
 """
@@ -15733,6 +16698,369 @@ input MetricWhere {
   NOT: MetricWhere
   quantifies: BiomarkerRelationshipFilters
   quantifiesConnection: MetricQuantifiesConnectionFilters
+}
+
+input ModelVersionBuiltOnConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionBuiltOnConnections match this filter
+  """
+  all: ModelVersionBuiltOnConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionBuiltOnConnections match this filter
+  """
+  none: ModelVersionBuiltOnConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionBuiltOnConnections match this filter
+  """
+  single: ModelVersionBuiltOnConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionBuiltOnConnections match this filter
+  """
+  some: ModelVersionBuiltOnConnectionWhere
+}
+
+input ModelVersionBuiltOnConnectionSort {
+  node: ModelVersionSort
+  edge: AssertedEdgePropertiesSort
+}
+
+input ModelVersionBuiltOnConnectionWhere {
+  AND: [ModelVersionBuiltOnConnectionWhere!]
+  OR: [ModelVersionBuiltOnConnectionWhere!]
+  NOT: ModelVersionBuiltOnConnectionWhere
+  node: ModelVersionWhere
+  edge: AssertedEdgePropertiesWhere
+}
+
+input ModelVersionDerivedFromConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDerivedFromConnections match this filter
+  """
+  all: ModelVersionDerivedFromConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDerivedFromConnections match this filter
+  """
+  none: ModelVersionDerivedFromConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDerivedFromConnections match this filter
+  """
+  single: ModelVersionDerivedFromConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDerivedFromConnections match this filter
+  """
+  some: ModelVersionDerivedFromConnectionWhere
+}
+
+input ModelVersionDerivedFromConnectionSort {
+  node: ModelVersionSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionDerivedFromConnectionWhere {
+  AND: [ModelVersionDerivedFromConnectionWhere!]
+  OR: [ModelVersionDerivedFromConnectionWhere!]
+  NOT: ModelVersionDerivedFromConnectionWhere
+  node: ModelVersionWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionDesignedInterventionsConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDesignedInterventionsConnections match this filter
+  """
+  all: ModelVersionDesignedInterventionsConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDesignedInterventionsConnections match this filter
+  """
+  none: ModelVersionDesignedInterventionsConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDesignedInterventionsConnections match this filter
+  """
+  single: ModelVersionDesignedInterventionsConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDesignedInterventionsConnections match this filter
+  """
+  some: ModelVersionDesignedInterventionsConnectionWhere
+}
+
+input ModelVersionDesignedInterventionsConnectionSort {
+  node: InterventionSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionDesignedInterventionsConnectionWhere {
+  AND: [ModelVersionDesignedInterventionsConnectionWhere!]
+  OR: [ModelVersionDesignedInterventionsConnectionWhere!]
+  NOT: ModelVersionDesignedInterventionsConnectionWhere
+  node: InterventionWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionDesignedMolecularEntitiesConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDesignedMolecularEntitiesConnections match this filter
+  """
+  all: ModelVersionDesignedMolecularEntitiesConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDesignedMolecularEntitiesConnections match this filter
+  """
+  none: ModelVersionDesignedMolecularEntitiesConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDesignedMolecularEntitiesConnections match this filter
+  """
+  single: ModelVersionDesignedMolecularEntitiesConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDesignedMolecularEntitiesConnections match this filter
+  """
+  some: ModelVersionDesignedMolecularEntitiesConnectionWhere
+}
+
+input ModelVersionDesignedMolecularEntitiesConnectionSort {
+  node: MolecularEntitySort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionDesignedMolecularEntitiesConnectionWhere {
+  AND: [ModelVersionDesignedMolecularEntitiesConnectionWhere!]
+  OR: [ModelVersionDesignedMolecularEntitiesConnectionWhere!]
+  NOT: ModelVersionDesignedMolecularEntitiesConnectionWhere
+  node: MolecularEntityWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionDesignedSubstancesConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDesignedSubstancesConnections match this filter
+  """
+  all: ModelVersionDesignedSubstancesConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDesignedSubstancesConnections match this filter
+  """
+  none: ModelVersionDesignedSubstancesConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDesignedSubstancesConnections match this filter
+  """
+  single: ModelVersionDesignedSubstancesConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDesignedSubstancesConnections match this filter
+  """
+  some: ModelVersionDesignedSubstancesConnectionWhere
+}
+
+input ModelVersionDesignedSubstancesConnectionSort {
+  node: ChemicalSubstanceSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionDesignedSubstancesConnectionWhere {
+  AND: [ModelVersionDesignedSubstancesConnectionWhere!]
+  OR: [ModelVersionDesignedSubstancesConnectionWhere!]
+  NOT: ModelVersionDesignedSubstancesConnectionWhere
+  node: ChemicalSubstanceWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionDeveloperOrganizationsConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDeveloperOrganizationsConnections match this filter
+  """
+  all: ModelVersionDeveloperOrganizationsConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDeveloperOrganizationsConnections match this filter
+  """
+  none: ModelVersionDeveloperOrganizationsConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDeveloperOrganizationsConnections match this filter
+  """
+  single: ModelVersionDeveloperOrganizationsConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDeveloperOrganizationsConnections match this filter
+  """
+  some: ModelVersionDeveloperOrganizationsConnectionWhere
+}
+
+input ModelVersionDeveloperOrganizationsConnectionSort {
+  node: OrganizationSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionDeveloperOrganizationsConnectionWhere {
+  AND: [ModelVersionDeveloperOrganizationsConnectionWhere!]
+  OR: [ModelVersionDeveloperOrganizationsConnectionWhere!]
+  NOT: ModelVersionDeveloperOrganizationsConnectionWhere
+  node: OrganizationWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionDeveloperPeopleConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDeveloperPeopleConnections match this filter
+  """
+  all: ModelVersionDeveloperPeopleConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDeveloperPeopleConnections match this filter
+  """
+  none: ModelVersionDeveloperPeopleConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDeveloperPeopleConnections match this filter
+  """
+  single: ModelVersionDeveloperPeopleConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDeveloperPeopleConnections match this filter
+  """
+  some: ModelVersionDeveloperPeopleConnectionWhere
+}
+
+input ModelVersionDeveloperPeopleConnectionSort {
+  node: PersonSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionDeveloperPeopleConnectionWhere {
+  AND: [ModelVersionDeveloperPeopleConnectionWhere!]
+  OR: [ModelVersionDeveloperPeopleConnectionWhere!]
+  NOT: ModelVersionDeveloperPeopleConnectionWhere
+  node: PersonWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionDistributorsConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionDistributorsConnections match this filter
+  """
+  all: ModelVersionDistributorsConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionDistributorsConnections match this filter
+  """
+  none: ModelVersionDistributorsConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionDistributorsConnections match this filter
+  """
+  single: ModelVersionDistributorsConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionDistributorsConnections match this filter
+  """
+  some: ModelVersionDistributorsConnectionWhere
+}
+
+input ModelVersionDistributorsConnectionSort {
+  node: OrganizationSort
+  edge: AssertedEdgePropertiesSort
+}
+
+input ModelVersionDistributorsConnectionWhere {
+  AND: [ModelVersionDistributorsConnectionWhere!]
+  OR: [ModelVersionDistributorsConnectionWhere!]
+  NOT: ModelVersionDistributorsConnectionWhere
+  node: OrganizationWhere
+  edge: AssertedEdgePropertiesWhere
+}
+
+input ModelVersionRelationshipFilters {
+  """Filter type where all of the related ModelVersions match this filter"""
+  all: ModelVersionWhere
+
+  """Filter type where none of the related ModelVersions match this filter"""
+  none: ModelVersionWhere
+
+  """Filter type where one of the related ModelVersions match this filter"""
+  single: ModelVersionWhere
+
+  """Filter type where some of the related ModelVersions match this filter"""
+  some: ModelVersionWhere
+}
+
+"""
+Fields to sort ModelVersions by. The order in which sorts are applied is not guaranteed when specifying many fields in one ModelVersionSort object.
+"""
+input ModelVersionSort {
+  uid: SortDirection
+  privacyClass: SortDirection
+}
+
+input ModelVersionTrainedOnConnectionFilters {
+  """
+  Return ModelVersions where all of the related ModelVersionTrainedOnConnections match this filter
+  """
+  all: ModelVersionTrainedOnConnectionWhere
+
+  """
+  Return ModelVersions where none of the related ModelVersionTrainedOnConnections match this filter
+  """
+  none: ModelVersionTrainedOnConnectionWhere
+
+  """
+  Return ModelVersions where one of the related ModelVersionTrainedOnConnections match this filter
+  """
+  single: ModelVersionTrainedOnConnectionWhere
+
+  """
+  Return ModelVersions where some of the related ModelVersionTrainedOnConnections match this filter
+  """
+  some: ModelVersionTrainedOnConnectionWhere
+}
+
+input ModelVersionTrainedOnConnectionSort {
+  node: DataAssetVersionSort
+  edge: AssertedRecordedPropertiesSort
+}
+
+input ModelVersionTrainedOnConnectionWhere {
+  AND: [ModelVersionTrainedOnConnectionWhere!]
+  OR: [ModelVersionTrainedOnConnectionWhere!]
+  NOT: ModelVersionTrainedOnConnectionWhere
+  node: DataAssetVersionWhere
+  edge: AssertedRecordedPropertiesWhere
+}
+
+input ModelVersionWhere {
+  uid: StringScalarFilters
+  privacyClass: PrivacyClassEnumScalarFilters
+  OR: [ModelVersionWhere!]
+  AND: [ModelVersionWhere!]
+  NOT: ModelVersionWhere
+  developerOrganizations: OrganizationRelationshipFilters
+  developerOrganizationsConnection: ModelVersionDeveloperOrganizationsConnectionFilters
+  developerPeople: PersonRelationshipFilters
+  developerPeopleConnection: ModelVersionDeveloperPeopleConnectionFilters
+  derivedFrom: ModelVersionRelationshipFilters
+  derivedFromConnection: ModelVersionDerivedFromConnectionFilters
+  builtOn: ModelVersionRelationshipFilters
+  builtOnConnection: ModelVersionBuiltOnConnectionFilters
+  trainedOn: DataAssetVersionRelationshipFilters
+  trainedOnConnection: ModelVersionTrainedOnConnectionFilters
+  distributors: OrganizationRelationshipFilters
+  distributorsConnection: ModelVersionDistributorsConnectionFilters
+  designedSubstances: ChemicalSubstanceRelationshipFilters
+  designedSubstancesConnection: ModelVersionDesignedSubstancesConnectionFilters
+  designedMolecularEntities: MolecularEntityRelationshipFilters
+  designedMolecularEntitiesConnection: ModelVersionDesignedMolecularEntitiesConnectionFilters
+  designedInterventions: InterventionRelationshipFilters
+  designedInterventionsConnection: ModelVersionDesignedInterventionsConnectionFilters
 }
 
 input MolecularEntityParticipatesInConnectionFilters {

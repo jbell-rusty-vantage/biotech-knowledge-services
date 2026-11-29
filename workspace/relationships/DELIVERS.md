@@ -2,11 +2,11 @@
 id: "rel:DELIVERS"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#DELIVERS","release:rules/temporal-rules.yaml#DELIVERS","release:sdl/modules/D4.graphql#L583-L606 (Device)","release:sdl/modules/D4.graphql#L379-L418 (LabTest)"]
 aliases: ["delivers","rel:DELIVERS_LABTEST","rel:EMBODIES_MODEL","DELIVERS_LABTEST","EMBODIES_MODEL"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:60c96cf82911d1bd728f78e6a4a31e1d4af368343eadd6ebe12dec6c160adbc6"
+cardDigest: "sha256:f7076fd1bd9666e6a5645978d70348c4808a2a71340eb9217f689fcb5ac29dc0"
 ---
 # Relationship DELIVERS
 

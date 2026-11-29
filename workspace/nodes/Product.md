@@ -2,11 +2,11 @@
 id: "node:Product"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D6.graphql#L272-L297","release:registers/node-register.yaml#Product","release:workspace-inputs/identity-rules.yaml#Product"]
 aliases: ["product"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:e2c1fbcad105b7d932f70bf44207195202f132803d88bdd169a6128882c83720"
+cardDigest: "sha256:951c945afa16c2c2206ff4a6de67394888e56981ac745457763b7ac78a077027"
 ---
 # Product
 
@@ -181,6 +181,7 @@ Predicates whose registered subject or object type is this type or an interface 
 - `CONTENT_SPONSORED_BY` does NOT imply `RECOMMENDS_USE`
 - `MEASURED_CONTENT_IN_PRODUCT` does NOT imply `DECLARES_COMPONENT`
 - `LICENSED_TO` does NOT imply `STATUS_OF`
+- `DESIGNED_WITH_MODEL` does NOT imply `HAS_APPROVED_INDICATION`
 
 ## Tasks
 

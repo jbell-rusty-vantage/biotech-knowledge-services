@@ -2,17 +2,17 @@
 id: "enum:PrivacyClass"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L179-L182"]
 aliases: ["privacy class"]
 capabilities: ["get"]
-cardDigest: "sha256:d5867b1725e76af68cccc78045bdda62d4d5d7f586a39bd192d9ab256a8c47ad"
+cardDigest: "sha256:2597057ef43c6114874df91c7c98e744c20d40744a42ee13e355cfa016346f77"
 ---
 # Enum PrivacyClass
 
 Access class. There is no private-personal value; null is not public (fail closed).
 
-Id `enum:PrivacyClass` · module [K](../modules/K.md) · 2 values · used by 70 fields · raw SDL [sdl:PrivacyClass](../sdl/PrivacyClass.graphql)
+Id `enum:PrivacyClass` · module [K](../modules/K.md) · 2 values · used by 74 fields · raw SDL [sdl:PrivacyClass](../sdl/PrivacyClass.graphql)
 
 ## Values (2)
 
@@ -95,3 +95,7 @@ Any value not listed here is not allowed in this release.
 - [DietaryPattern](../nodes/DietaryPattern.md).`privacyClass`
 - [Event](../nodes/Event.md).`privacyClass`
 - [Frontier](../nodes/Frontier.md).`privacyClass`
+- [ModelVersion](../nodes/ModelVersion.md).`privacyClass`
+- [DataAssetVersion](../nodes/DataAssetVersion.md).`privacyClass`
+- [BenchmarkVersion](../nodes/BenchmarkVersion.md).`privacyClass`
+- [EvaluationResult](../nodes/EvaluationResult.md).`privacyClass`

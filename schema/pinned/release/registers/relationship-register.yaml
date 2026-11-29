@@ -3036,6 +3036,215 @@ relationships:
       - Event.regulatoryRecords (OUT); D8 RegulatoryRecord declares no inverse
     demotionCandidate: "R-07: first demotion candidate if step 7 runs over budget (questions are value 2/3)"
     rationale: "Promoted from predicate-only in the adversarial-review pass. D8's RegulatoryRecord already carries the regulator (ISSUED_BY), the addressee (ADDRESSED_TO), the record date (issuedAt), the jurisdiction and the act's kind; keeping INVOLVES REGULATOR / APPLICANT on the APPROVAL / REGULATORY_DESIGNATION / RECALL / ENFORCEMENT_ACTION Event repeated them. With a typed edge Q-D13-12 and Q-D13-14 reach the regulator in two hops (Event → record → ISSUED_BY) instead of three through an Assertion node, and the Event drops the duplicate role edges (packet-measured +5.1 KB printed and +4 input types, packets/D13/09-reasoning.md). R-66: a regulatory act is one D8 RegulatoryRecord plus at most one D13 Event linked by this edge; its date is one Assertion on one shared locator and the Event clocks are caches (R-45); D13 mints an Event only for a frontier timeline and never re-asserts a date a D3 or D8 record carries. D13 owns the occurrence (clocks, chains, frontier), D8 owns the record (OQ-D8-02)."
+  - module: D14
+    type: DEVELOPED_BY
+    class: asserted
+    from: ModelVersion
+    to: Organization
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-01
+      - Q-D14-03
+      - Q-D14-06
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Who builds what: the spine of every model narrative question. Lead vs co-developer is the Assertion qualifier developerRole= (M11(3)). Never implied by HOLDS_STAKE, DATA_PROVIDED_BY or MODEL_DISTRIBUTED_BY (forbidden implications)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: DEVELOPED_BY
+    class: asserted
+    from: ModelVersion
+    to: Person
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-01
+      - Q-D14-03
+      - Q-D14-06
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Who builds what: the spine of every model narrative question. Lead vs co-developer is the Assertion qualifier developerRole= (M11(3)). Never implied by HOLDS_STAKE, DATA_PROVIDED_BY or MODEL_DISTRIBUTED_BY (forbidden implications)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: DERIVED_FROM_MODEL
+    class: asserted
+    from: ModelVersion
+    to: ModelVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: zero_or_more
+    temporal: recorded-only
+    questions:
+      - Q-D14-03
+      - Q-D14-12
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Lineage (fine-tune, distillation, successor, reimplementation, quantization, federated fine-tune) as the qualifier derivationKind=; terms are never inherited along it (ID-18)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: BUILT_ON_MODEL
+    class: asserted
+    from: ModelVersion
+    to: ModelVersion
+    edgeProperties: AssertedEdgeProperties
+    cardinality: many
+    temporal: episode
+    questions:
+      - Q-D14-10
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Episode: agent systems and pipelines change the base model they call; the valid time says when a base model was in use."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: TRAINED_ON
+    class: asserted
+    from: ModelVersion
+    to: DataAssetVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-03
+      - Q-D14-05
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Data as economic input; dataRole= and contributionMode= are Assertion qualifiers. Training use never establishes a licence (forbidden implication)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: DATA_PROVIDED_BY
+    class: asserted
+    from: DataAssetVersion
+    to: Organization
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-05
+      - Q-D14-06
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Data moats and consortia; providerRole= (STEWARD, CONTRIBUTOR, GENERATOR) is an Assertion qualifier."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: MODEL_DISTRIBUTED_BY
+    class: asserted
+    from: ModelVersion
+    to: Organization
+    edgeProperties: AssertedEdgeProperties
+    cardinality: many
+    temporal: episode
+    questions:
+      - Q-D14-06
+      - Q-D14-11
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Episode: catalog, platform and federated-network listings (BioNeMo, TuneLab, a hub organization) start and end."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: EVALUATES_ON
+    class: structural
+    from: BenchmarkVersion
+    to: DataAssetVersion
+    edgeProperties: StructuralEdgeProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-04
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "Definitional: an edition is defined by the data it evaluates on."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: RESULT_OF_MODEL
+    class: asserted
+    from: EvaluationResult
+    to: ModelVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: exactly_one
+    temporal: recorded-only
+    questions:
+      - Q-D14-04
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "R-26: links two independently identified records; part of the result's identity (ID-21)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: RESULT_ON_BENCHMARK
+    class: asserted
+    from: EvaluationResult
+    to: BenchmarkVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: exactly_one
+    temporal: recorded-only
+    questions:
+      - Q-D14-04
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    rationale: "R-26: links two independently identified records; part of the result's identity (ID-21)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: DESIGNED_WITH_MODEL
+    class: asserted
+    from: ChemicalSubstance
+    to: ModelVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-02
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    projectionGate: SUPPORT
+    projectionGateNote: "PR-14: projected only from an Assertion naming contributionStage= with a SUPPORT Adjudication (DIRECTLY_SUPPORTED or SUPPORTED_WITH_QUALIFICATION) or an accepted AI_CONTRIBUTION Assessment; 'AI-designed' wording alone is a Claim and never projects."
+    rationale: "The AI-in-the-clinic bridge. Declared on ModelVersion with direction IN so D1, D2 and D5 spend no field. Required Assertion qualifier contributionStage=, one Assertion per stage (PR-14)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: DESIGNED_WITH_MODEL
+    class: asserted
+    from: MolecularEntity
+    to: ModelVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-02
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    projectionGate: SUPPORT
+    projectionGateNote: "PR-14: projected only from an Assertion naming contributionStage= with a SUPPORT Adjudication (DIRECTLY_SUPPORTED or SUPPORTED_WITH_QUALIFICATION) or an accepted AI_CONTRIBUTION Assessment; 'AI-designed' wording alone is a Claim and never projects."
+    rationale: "The AI-in-the-clinic bridge. Declared on ModelVersion with direction IN so D1, D2 and D5 spend no field. Required Assertion qualifier contributionStage=, one Assertion per stage (PR-14)."
+    release: R-BC1 (biotech-schema-v2.3.0)
+  - module: D14
+    type: DESIGNED_WITH_MODEL
+    class: asserted
+    from: Intervention
+    to: ModelVersion
+    edgeProperties: AssertedRecordedProperties
+    cardinality: many
+    temporal: recorded-only
+    questions:
+      - Q-D14-02
+    nestedOperations:
+      - CONNECT
+    aggregate: false
+    projectionGate: SUPPORT
+    projectionGateNote: "PR-14: projected only from an Assertion naming contributionStage= with a SUPPORT Adjudication (DIRECTLY_SUPPORTED or SUPPORTED_WITH_QUALIFICATION) or an accepted AI_CONTRIBUTION Assessment; 'AI-designed' wording alone is a Claim and never projects."
+    rationale: "The AI-in-the-clinic bridge. Declared on ModelVersion with direction IN so D1, D2 and D5 spend no field. Required Assertion qualifier contributionStage=, one Assertion per stage (PR-14)."
+    release: R-BC1 (biotech-schema-v2.3.0)
 predicateOnly:
   - module: K
     predicate: RATES_CLAIM

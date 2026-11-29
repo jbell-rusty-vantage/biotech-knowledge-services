@@ -2,11 +2,11 @@
 id: "pred:INSPECTION_WINDOW"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INSPECTION_WINDOW"]
 aliases: ["inspection window"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f136210a21c62fc8b3ba4383a47ab9bc74308e8caf1237f8ea8f84d0ba62b88b"
+cardDigest: "sha256:4ccf427b5875281058518d5d092791f593c6869e44be0fde5f89239b82379fa3"
 ---
 # Predicate INSPECTION_WINDOW
 

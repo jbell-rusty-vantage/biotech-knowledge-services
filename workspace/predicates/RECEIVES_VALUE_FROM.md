@@ -2,11 +2,11 @@
 id: "pred:RECEIVES_VALUE_FROM"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECEIVES_VALUE_FROM"]
 aliases: ["receives value from"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:dde352f7d5ef1df1963896e4985cffa4a153a8a74806e89c3914e49c6de5bf37"
+cardDigest: "sha256:c81fcc845d5e3551611299c9f9edc3a8e414e0266984727e66f9e8ac71522549"
 ---
 # Predicate RECEIVES_VALUE_FROM
 

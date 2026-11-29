@@ -2,11 +2,11 @@
 id: "pred:STOPPED_EARLY_REASON"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#STOPPED_EARLY_REASON"]
 aliases: ["stopped early reason"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:a18a3f0e8cd53c3091d617324c4158472782c82c32d00b1bd62847d31591e86d"
+cardDigest: "sha256:e128e1e086b360061fe7655278c743256180699fc41f264850137add7779674a"
 ---
 # Predicate STOPPED_EARLY_REASON
 

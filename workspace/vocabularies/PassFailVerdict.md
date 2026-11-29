@@ -2,11 +2,11 @@
 id: "enum:PassFailVerdict"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D8.graphql#L273-L278"]
 aliases: ["pass fail verdict"]
 capabilities: ["get"]
-cardDigest: "sha256:77a99cdcc1bcf96a5d8b986b319e6beb45ea22f5c5afda7139f8b45b5a5ef58a"
+cardDigest: "sha256:e7ee1d9842f30b6e6a522b363459bd1cb00d488d9799049dfacc930a4a1ebec1"
 ---
 # Enum PassFailVerdict
 

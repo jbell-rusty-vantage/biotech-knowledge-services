@@ -2,11 +2,11 @@
 id: "enum:SemanticVerdict"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L277-L293"]
 aliases: ["semantic verdict"]
 capabilities: ["get"]
-cardDigest: "sha256:da56f4f5fe149f84c2318afe3c066b2c617d02cbd82bfab7c58d6a8efed88c2a"
+cardDigest: "sha256:8249c45129829a7ce5af106d4aeaa35628b55ec66f9fd81172de26529205260f"
 ---
 # Enum SemanticVerdict
 

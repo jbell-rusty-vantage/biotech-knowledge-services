@@ -2,11 +2,11 @@
 id: "pred:REPORTS_EFFECT_SIZE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_EFFECT_SIZE"]
 aliases: ["reports effect size"]
 capabilities: ["get"]
-cardDigest: "sha256:b92dc06de532783e1855a4cbf638ea011bab016d523ef87b26b1bc2c94b633e1"
+cardDigest: "sha256:e2ebfb4c318b22870d9ae9957cc91b74a22fc0ea205acbca315d55d659d8d33b"
 ---
 # Predicate REPORTS_EFFECT_SIZE
 

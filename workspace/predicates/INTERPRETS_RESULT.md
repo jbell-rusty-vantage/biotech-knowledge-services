@@ -2,11 +2,11 @@
 id: "pred:INTERPRETS_RESULT"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#INTERPRETS_RESULT"]
 aliases: ["interprets result"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:05b8cf64dae84f1e40efd57b8ce6a7cd3d7ff51a5e0ab86fb40ea89e32e6db56"
+cardDigest: "sha256:a0717acf6b64564bc7a6b5c72b15616949759e1d359790c07945c3ca7bff7808"
 ---
 # Predicate INTERPRETS_RESULT
 

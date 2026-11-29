@@ -2,11 +2,11 @@
 id: "enum:TextBasis"
 kind: "enum"
 module: "D9"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:sdl/modules/D9.graphql#L117-L128"]
 aliases: ["text basis"]
 capabilities: ["get"]
-cardDigest: "sha256:5e1673339520310b7f9509e3e4c546accce9de48f6ede42524473d7cc4c90278"
+cardDigest: "sha256:fecf82650ece0b7b1c0ea49f4661f93f0934ecd37712509b1da1c56a9e89a99d"
 ---
 # Enum TextBasis
 

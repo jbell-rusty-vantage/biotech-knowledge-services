@@ -2,11 +2,11 @@
 id: "rel:HAS_LABEL_VERSION"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_LABEL_VERSION","release:rules/temporal-rules.yaml#HAS_LABEL_VERSION","release:sdl/modules/D6.graphql#L341-L366 (Package)"]
 aliases: ["has label version","rel:DECLARES_FORMULATION","rel:HAS_FORMULATION_VERSION","rel:LABEL_FOR","DECLARES_FORMULATION","HAS_FORMULATION_VERSION","LABEL_FOR"]
 capabilities: ["get","neighbors","slice","find","propose:state.attach","pattern"]
-cardDigest: "sha256:dc310e303fc67ecd680e1ee859c9f6889b95ab7e03a165a60cb80ac2afa83775"
+cardDigest: "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e"
 ---
 # Relationship HAS_LABEL_VERSION
 

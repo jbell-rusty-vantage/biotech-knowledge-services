@@ -2,11 +2,11 @@
 id: "pred:DECLARES_AMOUNT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECLARES_AMOUNT"]
 aliases: ["declares amount"]
 capabilities: ["get"]
-cardDigest: "sha256:4516a131f55ca2d15b4c5c712dfe05e7b2e8173d92181ff894b181448715fce1"
+cardDigest: "sha256:1890296c8f5f5145bab22387bef59640e79e5e61b66cc0ce67c3a7cfc5fbb03e"
 ---
 # Predicate DECLARES_AMOUNT
 

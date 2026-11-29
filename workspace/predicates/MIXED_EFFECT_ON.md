@@ -2,11 +2,11 @@
 id: "pred:MIXED_EFFECT_ON"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
 sourceRefs: ["release:vocabularies/predicates.yaml#MIXED_EFFECT_ON"]
 aliases: ["mixed effect on"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:12c9223f8c4c5ef3c368c4787d08e3c91b4a009860d64469b3c68ecc5f83aa63"
+cardDigest: "sha256:dd7e480f95d895ed8dd241d353661e0be1ec4e88afd7140b8e651cce78c86eed"
 ---
 # Predicate MIXED_EFFECT_ON
 
