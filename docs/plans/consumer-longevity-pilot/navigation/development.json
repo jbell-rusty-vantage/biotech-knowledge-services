@@ -1,0 +1,1557 @@
+{
+  "format": "bks-route-comparison.v1",
+  "fixtureSha256": "5fe32ef8b370df718d1b3ffd6dfcec01d1b2238d3556d6906c064390c1b0bfcc",
+  "routerSha256": "bedbb46c3cedc61eb8050808aef0ebdd2209a9a2b085eae813917636248fabe0",
+  "release": {
+    "releaseId": "biotech-schema-v2.3.0",
+    "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+    "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6"
+  },
+  "stats": {
+    "scored": 16,
+    "lexicalRecallAt10": 0.4271,
+    "structuredRecallAt10": 0.3594,
+    "featureRecallAt10": 0.7291666666666667,
+    "featureTargetHits": 40,
+    "targetCards": 54,
+    "anyTarget": 16,
+    "pairedDelta95": [
+      0.1354,
+      0.4844
+    ],
+    "medianDiscoveryTokens": 112.5,
+    "medianWarmMs": 2.580500000000029,
+    "medianContextBytes": 5325.5
+  },
+  "cases": [
+    {
+      "id": "S01",
+      "question": "Qualia Senolytic. Which label version establishes the ingredient form and the amount declared for this specific retail formulation?",
+      "gold": [
+        "task:ingest-product-label",
+        "node:ProductVariant",
+        "node:IngredientMaterial"
+      ],
+      "lexical": {
+        "id": "S01",
+        "category": "supplements",
+        "query": "Qualia Senolytic. Which label version establishes the ingredient form and the amount declared for this specific retail formulation?",
+        "gold": [
+          "task:ingest-product-label",
+          "node:ProductVariant",
+          "node:IngredientMaterial"
+        ],
+        "top": [
+          "node:LabelVersion",
+          "rel:DECLARES_COMPONENT",
+          "rel:HAS_LABEL_VERSION",
+          "edge:ComponentLineProperties",
+          "enum:AmountBasis",
+          "pred:LABEL_DECLARED_AMOUNT",
+          "node:IngredientMaterial",
+          "node:Assessment",
+          "node:Product",
+          "node:ProductVariant"
+        ],
+        "recallAt10": 0.6666666666666666,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 7,
+        "status": "ok",
+        "discoveryTokens": 281,
+        "elapsedMs": 113
+      },
+      "structured": {
+        "id": "S01",
+        "category": "supplements",
+        "query": "Qualia Senolytic. Which label version establishes the ingredient form and the amount declared for this specific retail formulation?",
+        "gold": [
+          "task:ingest-product-label",
+          "node:ProductVariant",
+          "node:IngredientMaterial"
+        ],
+        "top": [
+          "node:LabelVersion",
+          "rel:DECLARES_COMPONENT",
+          "rel:HAS_LABEL_VERSION",
+          "edge:ComponentLineProperties",
+          "enum:AmountBasis",
+          "pred:LABEL_DECLARED_AMOUNT",
+          "node:IngredientMaterial",
+          "node:Assessment"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 7,
+        "status": "ok",
+        "discoveryTokens": 281,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 7
+      },
+      "feature": {
+        "routes": [
+          "formulation"
+        ],
+        "top": [
+          "node:LabelVersion",
+          "task:ingest-product-label",
+          "dom:manufacturing-quality-regulatory-ip",
+          "node:ProductVariant",
+          "node:IngredientMaterial",
+          "node:SourceLocator",
+          "rel:DECLARES_COMPONENT",
+          "rel:HAS_LABEL_VERSION",
+          "edge:ComponentLineProperties",
+          "enum:AmountBasis"
+        ],
+        "found": [
+          "task:ingest-product-label",
+          "node:ProductVariant",
+          "node:IngredientMaterial"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 3.9377000000000635,
+        "discoveryTokens": 126,
+        "bytes": 5302
+      }
+    },
+    {
+      "id": "S02",
+      "question": "Qualia Senolytic. A named speaker recommends a formulation on a podcast. Where do we store who said it, the exact quote, any financial interest and the independent evidence verdict?",
+      "gold": [
+        "pred:RECOMMENDS_USE",
+        "task:interest-conflict-disclosure",
+        "task:claim-to-evidence-report",
+        "node:SourceLocator"
+      ],
+      "lexical": {
+        "id": "S02",
+        "category": "supplements",
+        "query": "Qualia Senolytic. A named speaker recommends a formulation on a podcast. Where do we store who said it, the exact quote, any financial interest and the independent evidence verdict?",
+        "gold": [
+          "pred:RECOMMENDS_USE",
+          "task:interest-conflict-disclosure",
+          "task:claim-to-evidence-report",
+          "node:SourceLocator"
+        ],
+        "top": [
+          "pattern:QP/P-09",
+          "pattern:D10/Q-D10-21",
+          "node:Claim",
+          "node:Assertion",
+          "rel:OCCURRENCE_OF",
+          "rel:DERIVED_FROM",
+          "task:ingest-podcast-claims",
+          "task:claim-to-evidence-report",
+          "node:Person",
+          "node:MediaWork"
+        ],
+        "recallAt10": 0.25,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 8,
+        "status": "ok",
+        "discoveryTokens": 415,
+        "elapsedMs": 32
+      },
+      "structured": {
+        "id": "S02",
+        "category": "supplements",
+        "query": "Qualia Senolytic. A named speaker recommends a formulation on a podcast. Where do we store who said it, the exact quote, any financial interest and the independent evidence verdict?",
+        "gold": [
+          "pred:RECOMMENDS_USE",
+          "task:interest-conflict-disclosure",
+          "task:claim-to-evidence-report",
+          "node:SourceLocator"
+        ],
+        "top": [
+          "pattern:QP/P-09",
+          "pattern:D10/Q-D10-21",
+          "node:Claim",
+          "node:Assertion",
+          "rel:OCCURRENCE_OF",
+          "rel:DERIVED_FROM",
+          "task:ingest-podcast-claims",
+          "task:claim-to-evidence-report",
+          "node:Person"
+        ],
+        "recallAt10": 0.25,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 8,
+        "status": "ok",
+        "discoveryTokens": 415,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 5
+      },
+      "feature": {
+        "routes": [],
+        "top": [
+          "pattern:QP/P-09",
+          "pattern:D10/Q-D10-21",
+          "node:Claim",
+          "node:Assertion",
+          "rel:OCCURRENCE_OF",
+          "rel:DERIVED_FROM",
+          "task:ingest-podcast-claims",
+          "task:claim-to-evidence-report",
+          "node:Person",
+          "node:MediaWork"
+        ],
+        "found": [
+          "task:claim-to-evidence-report"
+        ],
+        "unresolved": [],
+        "recall": 0.25,
+        "elapsedMs": 3.4540000000000646,
+        "discoveryTokens": 425,
+        "bytes": 4712
+      }
+    },
+    {
+      "id": "S03",
+      "question": "Mitopure. Can a trial of urolithin A support a claim about muscle performance for this marketed formulation and population?",
+      "gold": [
+        "asmt:APPLICABILITY",
+        "node:StudyPopulation",
+        "node:OutcomeDefinition",
+        "node:StudyResult"
+      ],
+      "lexical": {
+        "id": "S03",
+        "category": "supplements",
+        "query": "Mitopure. Can a trial of urolithin A support a claim about muscle performance for this marketed formulation and population?",
+        "gold": [
+          "asmt:APPLICABILITY",
+          "node:StudyPopulation",
+          "node:OutcomeDefinition",
+          "node:StudyResult"
+        ],
+        "top": [
+          "asmt:EVIDENCE_SYNTHESIS",
+          "pattern:QP/G-0",
+          "pattern:QP/P-11a",
+          "pattern:QP/P-11b",
+          "pattern:QP/P-03",
+          "node:Study",
+          "node:RegistrationVersion",
+          "node:StudyArm",
+          "node:InterventionComponent",
+          "node:StudyPopulation"
+        ],
+        "recallAt10": 0.25,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 10,
+        "status": "ok",
+        "discoveryTokens": 598,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "S03",
+        "category": "supplements",
+        "query": "Mitopure. Can a trial of urolithin A support a claim about muscle performance for this marketed formulation and population?",
+        "gold": [
+          "asmt:APPLICABILITY",
+          "node:StudyPopulation",
+          "node:OutcomeDefinition",
+          "node:StudyResult"
+        ],
+        "top": [
+          "asmt:EVIDENCE_SYNTHESIS",
+          "pattern:QP/G-0",
+          "pattern:QP/P-11a",
+          "pattern:QP/P-11b",
+          "pattern:QP/P-03",
+          "node:Study"
+        ],
+        "recallAt10": 0,
+        "hitAt10": 0,
+        "exactIdHit": 0,
+        "firstGoldRank": null,
+        "status": "ok",
+        "discoveryTokens": 352,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 4
+      },
+      "feature": {
+        "routes": [
+          "study-applicability"
+        ],
+        "top": [
+          "asmt:EVIDENCE_SYNTHESIS",
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:StudyArm",
+          "node:StudyPopulation",
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "node:Adjudication",
+          "pattern:QP/G-0"
+        ],
+        "found": [
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:StudyPopulation"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 2.85329999999999,
+        "discoveryTokens": 109,
+        "bytes": 5320
+      }
+    },
+    {
+      "id": "S04",
+      "question": "Mitopure. Which arm administered the studied material and what dose and follow-up distinguish a muscle performance endpoint from a mechanism?",
+      "gold": [
+        "node:StudyArm",
+        "rel:ADMINISTERS",
+        "node:OutcomeDefinition"
+      ],
+      "lexical": {
+        "id": "S04",
+        "category": "supplements",
+        "query": "Mitopure. Which arm administered the studied material and what dose and follow-up distinguish a muscle performance endpoint from a mechanism?",
+        "gold": [
+          "node:StudyArm",
+          "rel:ADMINISTERS",
+          "node:OutcomeDefinition"
+        ],
+        "top": [
+          "rel:ADMINISTERS",
+          "node:MechanismEvidenceContext",
+          "pred:REPORTS_DOSE_RANGE_STUDIED",
+          "node:InterventionComponent",
+          "asmt:OTHER",
+          "task:ingest-study-publication",
+          "pattern:QP/P-06b",
+          "pred:ARM_DAILY_DOSE",
+          "union:MechanismModulator",
+          "node:Intervention"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 42,
+        "elapsedMs": 3
+      },
+      "structured": {
+        "id": "S04",
+        "category": "supplements",
+        "query": "Mitopure. Which arm administered the studied material and what dose and follow-up distinguish a muscle performance endpoint from a mechanism?",
+        "gold": [
+          "node:StudyArm",
+          "rel:ADMINISTERS",
+          "node:OutcomeDefinition"
+        ],
+        "top": [
+          "rel:ADMINISTERS",
+          "node:MechanismEvidenceContext",
+          "pred:REPORTS_DOSE_RANGE_STUDIED",
+          "node:InterventionComponent",
+          "asmt:OTHER",
+          "task:ingest-study-publication",
+          "pattern:QP/P-06b"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 42,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 6
+      },
+      "feature": {
+        "routes": [
+          "study-applicability"
+        ],
+        "top": [
+          "rel:ADMINISTERS",
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:StudyArm",
+          "node:StudyPopulation",
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "node:Adjudication",
+          "node:MechanismEvidenceContext"
+        ],
+        "found": [
+          "rel:ADMINISTERS",
+          "node:OutcomeDefinition",
+          "node:StudyArm"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 3.169899999999984,
+        "discoveryTokens": 42,
+        "bytes": 5232
+      }
+    },
+    {
+      "id": "S05",
+      "question": "Tru Niagen. Resolve whether the named sponsor, label distributor and renamed organization represent the same entity and retain dated evidence.",
+      "gold": [
+        "task:ingest-organization-profile",
+        "node:Organization",
+        "asmt:RESOLUTION"
+      ],
+      "lexical": {
+        "id": "S05",
+        "category": "supplements",
+        "query": "Tru Niagen. Resolve whether the named sponsor, label distributor and renamed organization represent the same entity and retain dated evidence.",
+        "gold": [
+          "task:ingest-organization-profile",
+          "node:Organization",
+          "asmt:RESOLUTION"
+        ],
+        "top": [
+          "node:Brand",
+          "node:Product",
+          "node:Event",
+          "migration:legacy-map",
+          "node:Organization",
+          "node:RegistrationVersion",
+          "rel:OWNS_BRAND",
+          "rel:PARENT_OF",
+          "rel:HOLDS_STAKE",
+          "dom:actors-and-institutions"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 5,
+        "status": "ok",
+        "discoveryTokens": 272,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "S05",
+        "category": "supplements",
+        "query": "Tru Niagen. Resolve whether the named sponsor, label distributor and renamed organization represent the same entity and retain dated evidence.",
+        "gold": [
+          "task:ingest-organization-profile",
+          "node:Organization",
+          "asmt:RESOLUTION"
+        ],
+        "top": [
+          "node:Brand",
+          "node:Product",
+          "node:Event",
+          "migration:legacy-map",
+          "node:Organization",
+          "node:RegistrationVersion",
+          "rel:OWNS_BRAND",
+          "rel:PARENT_OF"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 5,
+        "status": "ok",
+        "discoveryTokens": 272,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 5
+      },
+      "feature": {
+        "routes": [],
+        "top": [
+          "node:Brand",
+          "node:Product",
+          "node:Event",
+          "migration:legacy-map",
+          "node:Organization",
+          "node:RegistrationVersion",
+          "rel:OWNS_BRAND",
+          "rel:PARENT_OF",
+          "rel:HOLDS_STAKE",
+          "dom:actors-and-institutions"
+        ],
+        "found": [
+          "node:Organization"
+        ],
+        "unresolved": [],
+        "recall": 0.3333333333333333,
+        "elapsedMs": 2.9931000000000267,
+        "discoveryTokens": 272,
+        "bytes": 4329
+      }
+    },
+    {
+      "id": "S06",
+      "question": "Tru Niagen. A trial reports a change in NAD. Where can we compare the measured endpoint with the broader longevity claim and record missing human outcomes?",
+      "gold": [
+        "node:StudyResult",
+        "node:OutcomeDefinition",
+        "asmt:APPLICABILITY",
+        "node:Adjudication"
+      ],
+      "lexical": {
+        "id": "S06",
+        "category": "supplements",
+        "query": "Tru Niagen. A trial reports a change in NAD. Where can we compare the measured endpoint with the broader longevity claim and record missing human outcomes?",
+        "gold": [
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "asmt:APPLICABILITY",
+          "node:Adjudication"
+        ],
+        "top": [
+          "asmt:OTHER",
+          "pattern:QP/P-12",
+          "node:LabTest",
+          "node:Outcome",
+          "node:Assessment",
+          "node:Event",
+          "node:MechanismEvidenceContext",
+          "pred:WITHIN_GROUP_CV_OF_NAD_CHANGE",
+          "node:Assertion",
+          "pattern:QP/P-05a"
+        ],
+        "recallAt10": 0,
+        "hitAt10": 0,
+        "exactIdHit": 0,
+        "firstGoldRank": null,
+        "status": "ok",
+        "discoveryTokens": 555,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "S06",
+        "category": "supplements",
+        "query": "Tru Niagen. A trial reports a change in NAD. Where can we compare the measured endpoint with the broader longevity claim and record missing human outcomes?",
+        "gold": [
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "asmt:APPLICABILITY",
+          "node:Adjudication"
+        ],
+        "top": [
+          "asmt:OTHER",
+          "pattern:QP/P-12",
+          "node:LabTest",
+          "node:Outcome",
+          "node:Assessment",
+          "node:Event",
+          "node:MechanismEvidenceContext",
+          "pred:WITHIN_GROUP_CV_OF_NAD_CHANGE",
+          "node:Assertion",
+          "pattern:QP/P-05a"
+        ],
+        "recallAt10": 0,
+        "hitAt10": 0,
+        "exactIdHit": 0,
+        "firstGoldRank": null,
+        "status": "ok",
+        "discoveryTokens": 555,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 4
+      },
+      "feature": {
+        "routes": [
+          "study-applicability"
+        ],
+        "top": [
+          "asmt:OTHER",
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:StudyArm",
+          "node:StudyPopulation",
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "node:Adjudication",
+          "pattern:QP/P-12"
+        ],
+        "found": [
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:Adjudication"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 2.9202999999999975,
+        "discoveryTokens": 112,
+        "bytes": 5331
+      }
+    },
+    {
+      "id": "S07",
+      "question": "Basis. How should we compare evidence about nicotinamide riboside alone with evidence about this combination product?",
+      "gold": [
+        "node:IngredientMaterial",
+        "node:ProductVariant",
+        "asmt:APPLICABILITY"
+      ],
+      "lexical": {
+        "id": "S07",
+        "category": "supplements",
+        "query": "Basis. How should we compare evidence about nicotinamide riboside alone with evidence about this combination product?",
+        "gold": [
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "asmt:APPLICABILITY"
+        ],
+        "top": [
+          "node:ChemicalSubstance",
+          "node:Constituent",
+          "rel:HAS_ACTIVE_MOIETY",
+          "rel:REALIZES_SUBSTANCE",
+          "rel:COUNTS_TOWARD_NUTRIENT",
+          "task:what-do-we-know-about-entity",
+          "node:MechanismEvidenceContext",
+          "node:FoodCategory",
+          "rel:ASSESSES",
+          "task:measured-versus-declared-content"
+        ],
+        "recallAt10": 0,
+        "hitAt10": 0,
+        "exactIdHit": 0,
+        "firstGoldRank": null,
+        "status": "ok",
+        "discoveryTokens": 497,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "S07",
+        "category": "supplements",
+        "query": "Basis. How should we compare evidence about nicotinamide riboside alone with evidence about this combination product?",
+        "gold": [
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "asmt:APPLICABILITY"
+        ],
+        "top": [
+          "node:ChemicalSubstance",
+          "node:Constituent",
+          "rel:HAS_ACTIVE_MOIETY",
+          "rel:REALIZES_SUBSTANCE",
+          "rel:COUNTS_TOWARD_NUTRIENT",
+          "task:what-do-we-know-about-entity",
+          "node:MechanismEvidenceContext",
+          "node:FoodCategory",
+          "rel:ASSESSES"
+        ],
+        "recallAt10": 0,
+        "hitAt10": 0,
+        "exactIdHit": 0,
+        "firstGoldRank": null,
+        "status": "ok",
+        "discoveryTokens": 427,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 4
+      },
+      "feature": {
+        "routes": [
+          "study-applicability"
+        ],
+        "top": [
+          "node:ChemicalSubstance",
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:StudyArm",
+          "node:StudyPopulation",
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "node:Adjudication",
+          "node:Constituent"
+        ],
+        "found": [
+          "asmt:APPLICABILITY",
+          "node:IngredientMaterial",
+          "node:ProductVariant"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 2.425000000000068,
+        "discoveryTokens": 118,
+        "bytes": 5392
+      }
+    },
+    {
+      "id": "S08",
+      "question": "Basis. Which records distinguish a case report, a controlled trial and a published synthesis and prevent counting the same cohort twice?",
+      "gold": [
+        "node:Publication",
+        "node:Study",
+        "asmt:EVIDENCE_SYNTHESIS"
+      ],
+      "lexical": {
+        "id": "S08",
+        "category": "supplements",
+        "query": "Basis. Which records distinguish a case report, a controlled trial and a published synthesis and prevent counting the same cohort twice?",
+        "gold": [
+          "node:Publication",
+          "node:Study",
+          "asmt:EVIDENCE_SYNTHESIS"
+        ],
+        "top": [
+          "pattern:QP/P-07",
+          "pred:STATED_CASE_COUNT",
+          "node:RegistrationVersion",
+          "node:Event",
+          "pattern:QP/P-11a",
+          "node:Study",
+          "enum:StudyKind",
+          "pattern:QP/P-02a",
+          "pattern:QP/P-02b",
+          "pattern:QP/P-02c"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 6,
+        "status": "ok",
+        "discoveryTokens": 327,
+        "elapsedMs": 5
+      },
+      "structured": {
+        "id": "S08",
+        "category": "supplements",
+        "query": "Basis. Which records distinguish a case report, a controlled trial and a published synthesis and prevent counting the same cohort twice?",
+        "gold": [
+          "node:Publication",
+          "node:Study",
+          "asmt:EVIDENCE_SYNTHESIS"
+        ],
+        "top": [
+          "pattern:QP/P-07",
+          "pred:STATED_CASE_COUNT",
+          "node:RegistrationVersion",
+          "node:Event",
+          "pattern:QP/P-11a",
+          "node:Study",
+          "enum:StudyKind",
+          "pattern:QP/P-02a",
+          "pattern:QP/P-02b",
+          "pattern:QP/P-02c"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 6,
+        "status": "ok",
+        "discoveryTokens": 327,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 5
+      },
+      "feature": {
+        "routes": [],
+        "top": [
+          "pattern:QP/P-07",
+          "pred:STATED_CASE_COUNT",
+          "node:RegistrationVersion",
+          "node:Event",
+          "pattern:QP/P-11a",
+          "node:Study",
+          "enum:StudyKind",
+          "pattern:QP/P-02a",
+          "pattern:QP/P-02b",
+          "pattern:QP/P-02c"
+        ],
+        "found": [
+          "node:Study"
+        ],
+        "unresolved": [],
+        "recall": 0.3333333333333333,
+        "elapsedMs": 2.5207000000000335,
+        "discoveryTokens": 337,
+        "bytes": 4529
+      }
+    },
+    {
+      "id": "D01",
+      "question": "TruAge. Which specimen and assay produced the measured signal and which reported proteins are inferred from it?",
+      "gold": [
+        "node:AssayVersion",
+        "node:Metric",
+        "rel:REQUIRES_INPUT_METRIC",
+        "node:AlgorithmVersion"
+      ],
+      "lexical": {
+        "id": "D01",
+        "category": "diagnostics",
+        "query": "TruAge. Which specimen and assay produced the measured signal and which reported proteins are inferred from it?",
+        "gold": [
+          "node:AssayVersion",
+          "node:Metric",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:AlgorithmVersion"
+        ],
+        "top": [
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "task:ingest-mechanism-evidence",
+          "node:LabTest",
+          "dom:diagnostics-and-devices",
+          "node:Biomarker",
+          "node:Metric",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "node:Mechanism"
+        ],
+        "recallAt10": 0.75,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 61,
+        "elapsedMs": 5
+      },
+      "structured": {
+        "id": "D01",
+        "category": "diagnostics",
+        "query": "TruAge. Which specimen and assay produced the measured signal and which reported proteins are inferred from it?",
+        "gold": [
+          "node:AssayVersion",
+          "node:Metric",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:AlgorithmVersion"
+        ],
+        "top": [
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "task:ingest-mechanism-evidence",
+          "node:LabTest",
+          "dom:diagnostics-and-devices"
+        ],
+        "recallAt10": 0.5,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 61,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 4
+      },
+      "feature": {
+        "routes": [
+          "test-output"
+        ],
+        "top": [
+          "node:AssayVersion",
+          "node:LabTest",
+          "node:Metric",
+          "node:AlgorithmVersion",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:SourceLocator",
+          "task:trace-answer-to-source",
+          "task:ingest-mechanism-evidence",
+          "dom:diagnostics-and-devices",
+          "node:Biomarker"
+        ],
+        "found": [
+          "node:AssayVersion",
+          "node:Metric",
+          "node:AlgorithmVersion",
+          "rel:REQUIRES_INPUT_METRIC"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 2.6403000000000247,
+        "discoveryTokens": 61,
+        "bytes": 5584
+      }
+    },
+    {
+      "id": "D02",
+      "question": "TruAge. Which evidence establishes equivalence between the published clock and the commercial implementation of this score?",
+      "gold": [
+        "node:AlgorithmVersion",
+        "asmt:EQUIVALENCE",
+        "node:SourceLocator"
+      ],
+      "lexical": {
+        "id": "D02",
+        "category": "diagnostics",
+        "query": "TruAge. Which evidence establishes equivalence between the published clock and the commercial implementation of this score?",
+        "gold": [
+          "node:AlgorithmVersion",
+          "asmt:EQUIVALENCE",
+          "node:SourceLocator"
+        ],
+        "top": [
+          "node:AlgorithmVersion",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "node:Event",
+          "asmt:EVIDENCE_SYNTHESIS",
+          "node:Assessment"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 63,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "D02",
+        "category": "diagnostics",
+        "query": "TruAge. Which evidence establishes equivalence between the published clock and the commercial implementation of this score?",
+        "gold": [
+          "node:AlgorithmVersion",
+          "asmt:EQUIVALENCE",
+          "node:SourceLocator"
+        ],
+        "top": [
+          "node:AlgorithmVersion",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "rel:OUTPUTS_METRIC",
+          "rel:REQUIRES_INPUT_METRIC",
+          "rel:QUANTIFIES"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 63,
+        "fromPath": 3,
+        "baseLimitUsed": 7,
+        "pathIntent": "wording",
+        "elapsedMs": 18
+      },
+      "feature": {
+        "routes": [
+          "test-output"
+        ],
+        "top": [
+          "node:AlgorithmVersion",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:Metric",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:SourceLocator",
+          "task:trace-answer-to-source",
+          "node:Biomarker",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC"
+        ],
+        "found": [
+          "node:AlgorithmVersion",
+          "node:SourceLocator"
+        ],
+        "unresolved": [],
+        "recall": 0.6666666666666666,
+        "elapsedMs": 2.4255000000000564,
+        "discoveryTokens": 63,
+        "bytes": 5379
+      }
+    },
+    {
+      "id": "D03",
+      "question": "SystemAge. Two similarly named biological-age methods have different authors and inputs. How do we keep both identities separate until matched?",
+      "gold": [
+        "node:AlgorithmVersion",
+        "asmt:RESOLUTION",
+        "asmt:EQUIVALENCE"
+      ],
+      "lexical": {
+        "id": "D03",
+        "category": "diagnostics",
+        "query": "SystemAge. Two similarly named biological-age methods have different authors and inputs. How do we keep both identities separate until matched?",
+        "gold": [
+          "node:AlgorithmVersion",
+          "asmt:RESOLUTION",
+          "asmt:EQUIVALENCE"
+        ],
+        "top": [
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "node:DecisionCriterion",
+          "node:Event",
+          "node:Person"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 5,
+        "status": "ok",
+        "discoveryTokens": 275,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "D03",
+        "category": "diagnostics",
+        "query": "SystemAge. Two similarly named biological-age methods have different authors and inputs. How do we keep both identities separate until matched?",
+        "gold": [
+          "node:AlgorithmVersion",
+          "asmt:RESOLUTION",
+          "asmt:EQUIVALENCE"
+        ],
+        "top": [
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "node:DecisionCriterion",
+          "node:Event"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 5,
+        "status": "ok",
+        "discoveryTokens": 275,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 4
+      },
+      "feature": {
+        "routes": [],
+        "top": [
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "node:DecisionCriterion",
+          "node:Event",
+          "node:Person"
+        ],
+        "found": [
+          "node:AlgorithmVersion"
+        ],
+        "unresolved": [],
+        "recall": 0.3333333333333333,
+        "elapsedMs": 2.5014999999999645,
+        "discoveryTokens": 275,
+        "bytes": 4637
+      }
+    },
+    {
+      "id": "D04",
+      "question": "SystemAge. A report describes precision. What evidence would distinguish repeatability of a test from association with a future health outcome?",
+      "gold": [
+        "node:AssayVersion",
+        "node:OutcomeDefinition",
+        "node:StudyResult",
+        "asmt:APPLICABILITY"
+      ],
+      "lexical": {
+        "id": "D04",
+        "category": "diagnostics",
+        "query": "SystemAge. A report describes precision. What evidence would distinguish repeatability of a test from association with a future health outcome?",
+        "gold": [
+          "node:AssayVersion",
+          "node:OutcomeDefinition",
+          "node:StudyResult",
+          "asmt:APPLICABILITY"
+        ],
+        "top": [
+          "node:Assertion",
+          "node:Association",
+          "pattern:QP/P-06a",
+          "pattern:QP/P-06b",
+          "pattern:QP/G-0",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:AlgorithmVersion"
+        ],
+        "recallAt10": 0.25,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 9,
+        "status": "ok",
+        "discoveryTokens": 511,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "D04",
+        "category": "diagnostics",
+        "query": "SystemAge. A report describes precision. What evidence would distinguish repeatability of a test from association with a future health outcome?",
+        "gold": [
+          "node:AssayVersion",
+          "node:OutcomeDefinition",
+          "node:StudyResult",
+          "asmt:APPLICABILITY"
+        ],
+        "top": [
+          "node:Assertion",
+          "node:Association",
+          "pattern:QP/P-06a",
+          "pattern:QP/P-06b",
+          "pattern:QP/G-0",
+          "node:Biomarker",
+          "node:Metric",
+          "rel:ASSESSES",
+          "rel:ASSOCIATES",
+          "rel:DERIVED_FROM"
+        ],
+        "recallAt10": 0,
+        "hitAt10": 0,
+        "exactIdHit": 0,
+        "firstGoldRank": null,
+        "status": "ok",
+        "discoveryTokens": 494,
+        "fromPath": 3,
+        "baseLimitUsed": 7,
+        "pathIntent": "named-types",
+        "elapsedMs": 8
+      },
+      "feature": {
+        "routes": [
+          "study-applicability"
+        ],
+        "top": [
+          "node:Assertion",
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition",
+          "node:StudyArm",
+          "node:StudyPopulation",
+          "node:IngredientMaterial",
+          "node:ProductVariant",
+          "node:Adjudication",
+          "node:Association"
+        ],
+        "found": [
+          "asmt:APPLICABILITY",
+          "node:StudyResult",
+          "node:OutcomeDefinition"
+        ],
+        "unresolved": [],
+        "recall": 0.75,
+        "elapsedMs": 2.463700000000017,
+        "discoveryTokens": 113,
+        "bytes": 5331
+      }
+    },
+    {
+      "id": "D05",
+      "question": "InsideTracker. Which quantities in a blood panel were directly measured and what inputs did the reported age score require?",
+      "gold": [
+        "node:LabTest",
+        "node:Metric",
+        "rel:REQUIRES_INPUT_METRIC",
+        "node:AlgorithmVersion"
+      ],
+      "lexical": {
+        "id": "D05",
+        "category": "diagnostics",
+        "query": "InsideTracker. Which quantities in a blood panel were directly measured and what inputs did the reported age score require?",
+        "gold": [
+          "node:LabTest",
+          "node:Metric",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:AlgorithmVersion"
+        ],
+        "top": [
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "rel:REQUIRES_INPUT_METRIC",
+          "pred:REQUIRES_INPUT_METRIC",
+          "pattern:QP/G-0"
+        ],
+        "recallAt10": 1,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 2,
+        "status": "ok",
+        "discoveryTokens": 100,
+        "elapsedMs": 6
+      },
+      "structured": {
+        "id": "D05",
+        "category": "diagnostics",
+        "query": "InsideTracker. Which quantities in a blood panel were directly measured and what inputs did the reported age score require?",
+        "gold": [
+          "node:LabTest",
+          "node:Metric",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:AlgorithmVersion"
+        ],
+        "top": [
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "rel:REQUIRES_INPUT_METRIC",
+          "pred:REQUIRES_INPUT_METRIC"
+        ],
+        "recallAt10": 1,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 2,
+        "status": "ok",
+        "discoveryTokens": 100,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 5
+      },
+      "feature": {
+        "routes": [
+          "test-output"
+        ],
+        "top": [
+          "node:Biomarker",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:Metric",
+          "node:AlgorithmVersion",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:SourceLocator",
+          "task:trace-answer-to-source",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC"
+        ],
+        "found": [
+          "node:LabTest",
+          "node:Metric",
+          "node:AlgorithmVersion",
+          "rel:REQUIRES_INPUT_METRIC"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 2.3097999999999956,
+        "discoveryTokens": 93,
+        "bytes": 5379
+      }
+    },
+    {
+      "id": "D06",
+      "question": "InsideTracker. Who recommended retesting, for which population and interval, and where can a reader find the statement?",
+      "gold": [
+        "pred:RECOMMENDS_RETEST_INTERVAL",
+        "node:SourceLocator",
+        "node:StudyPopulation"
+      ],
+      "lexical": {
+        "id": "D06",
+        "category": "diagnostics",
+        "query": "InsideTracker. Who recommended retesting, for which population and interval, and where can a reader find the statement?",
+        "gold": [
+          "pred:RECOMMENDS_RETEST_INTERVAL",
+          "node:SourceLocator",
+          "node:StudyPopulation"
+        ],
+        "top": [
+          "pred:RECOMMENDS_RETEST_INTERVAL",
+          "enum:MeasurementField",
+          "node:Assertion",
+          "node:Claim",
+          "rel:OCCURRENCE_OF",
+          "rel:DERIVED_FROM",
+          "task:ingest-podcast-claims",
+          "task:claim-to-evidence-report",
+          "pattern:QP/P-06b",
+          "node:Brand"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 37,
+        "elapsedMs": 3
+      },
+      "structured": {
+        "id": "D06",
+        "category": "diagnostics",
+        "query": "InsideTracker. Who recommended retesting, for which population and interval, and where can a reader find the statement?",
+        "gold": [
+          "pred:RECOMMENDS_RETEST_INTERVAL",
+          "node:SourceLocator",
+          "node:StudyPopulation"
+        ],
+        "top": [
+          "pred:RECOMMENDS_RETEST_INTERVAL",
+          "enum:MeasurementField",
+          "node:Assertion",
+          "node:Claim",
+          "rel:OCCURRENCE_OF",
+          "rel:DERIVED_FROM",
+          "task:ingest-podcast-claims",
+          "task:claim-to-evidence-report"
+        ],
+        "recallAt10": 0.3333333333333333,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 37,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 3
+      },
+      "feature": {
+        "routes": [],
+        "top": [
+          "pred:RECOMMENDS_RETEST_INTERVAL",
+          "enum:MeasurementField",
+          "node:Assertion",
+          "node:Claim",
+          "rel:OCCURRENCE_OF",
+          "rel:DERIVED_FROM",
+          "task:ingest-podcast-claims",
+          "task:claim-to-evidence-report",
+          "pattern:QP/P-06b",
+          "node:Brand"
+        ],
+        "found": [
+          "pred:RECOMMENDS_RETEST_INTERVAL"
+        ],
+        "unresolved": [],
+        "recall": 0.3333333333333333,
+        "elapsedMs": 2.096200000000067,
+        "discoveryTokens": 37,
+        "bytes": 4545
+      }
+    },
+    {
+      "id": "D07",
+      "question": "GlycanAge. Which version of the assay measured IgG glycans and which version of the algorithm turned those measurements into an age score?",
+      "gold": [
+        "node:AssayVersion",
+        "node:AlgorithmVersion",
+        "node:Metric"
+      ],
+      "lexical": {
+        "id": "D07",
+        "category": "diagnostics",
+        "query": "GlycanAge. Which version of the assay measured IgG glycans and which version of the algorithm turned those measurements into an age score?",
+        "gold": [
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:Metric"
+        ],
+        "top": [
+          "dom:diagnostics-and-devices",
+          "node:AlgorithmVersion",
+          "enum:AlgorithmKind",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC",
+          "mod:D4"
+        ],
+        "recallAt10": 1,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 2,
+        "status": "ok",
+        "discoveryTokens": 125,
+        "elapsedMs": 2
+      },
+      "structured": {
+        "id": "D07",
+        "category": "diagnostics",
+        "query": "GlycanAge. Which version of the assay measured IgG glycans and which version of the algorithm turned those measurements into an age score?",
+        "gold": [
+          "node:AssayVersion",
+          "node:AlgorithmVersion",
+          "node:Metric"
+        ],
+        "top": [
+          "dom:diagnostics-and-devices",
+          "node:AlgorithmVersion",
+          "enum:AlgorithmKind",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:ReferenceIntervalVersion",
+          "rel:MEASURES_METRIC"
+        ],
+        "recallAt10": 1,
+        "hitAt10": 1,
+        "exactIdHit": 0,
+        "firstGoldRank": 2,
+        "status": "ok",
+        "discoveryTokens": 125,
+        "fromPath": 0,
+        "baseLimitUsed": 10,
+        "pathIntent": "none",
+        "elapsedMs": 5
+      },
+      "feature": {
+        "routes": [
+          "test-output"
+        ],
+        "top": [
+          "dom:diagnostics-and-devices",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:Metric",
+          "node:AlgorithmVersion",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:SourceLocator",
+          "task:trace-answer-to-source",
+          "enum:AlgorithmKind",
+          "node:Biomarker"
+        ],
+        "found": [
+          "node:AssayVersion",
+          "node:Metric",
+          "node:AlgorithmVersion"
+        ],
+        "unresolved": [],
+        "recall": 1,
+        "elapsedMs": 2.3900000000001,
+        "discoveryTokens": 175,
+        "bytes": 5372
+      }
+    },
+    {
+      "id": "D08",
+      "question": "GlycanAge. Can a change between two reports be interpreted across assay versions, reference populations and intervals?",
+      "gold": [
+        "asmt:COMPARABILITY",
+        "node:ReferenceIntervalVersion",
+        "node:AssayVersion"
+      ],
+      "lexical": {
+        "id": "D08",
+        "category": "diagnostics",
+        "query": "GlycanAge. Can a change between two reports be interpreted across assay versions, reference populations and intervals?",
+        "gold": [
+          "asmt:COMPARABILITY",
+          "node:ReferenceIntervalVersion",
+          "node:AssayVersion"
+        ],
+        "top": [
+          "node:ReferenceIntervalVersion",
+          "node:AssayVersion",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AlgorithmVersion",
+          "rel:MEASURES_METRIC",
+          "rel:INTERVAL_FOR",
+          "dom:diagnostics-and-devices",
+          "pred:HAS_IDENTIFIER"
+        ],
+        "recallAt10": 0.6666666666666666,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 67,
+        "elapsedMs": 4
+      },
+      "structured": {
+        "id": "D08",
+        "category": "diagnostics",
+        "query": "GlycanAge. Can a change between two reports be interpreted across assay versions, reference populations and intervals?",
+        "gold": [
+          "asmt:COMPARABILITY",
+          "node:ReferenceIntervalVersion",
+          "node:AssayVersion"
+        ],
+        "top": [
+          "node:ReferenceIntervalVersion",
+          "node:AssayVersion",
+          "node:Biomarker",
+          "node:Metric",
+          "node:LabTest",
+          "node:AlgorithmVersion",
+          "rel:MEASURES_METRIC",
+          "rel:INTERVAL_FOR",
+          "rel:QUANTIFIES",
+          "rel:WAS_GENERATED_BY"
+        ],
+        "recallAt10": 0.6666666666666666,
+        "hitAt10": 1,
+        "exactIdHit": 1,
+        "firstGoldRank": 1,
+        "status": "ok",
+        "discoveryTokens": 67,
+        "fromPath": 3,
+        "baseLimitUsed": 7,
+        "pathIntent": "wording",
+        "elapsedMs": 12
+      },
+      "feature": {
+        "routes": [
+          "test-output"
+        ],
+        "top": [
+          "node:ReferenceIntervalVersion",
+          "node:LabTest",
+          "node:AssayVersion",
+          "node:Metric",
+          "node:AlgorithmVersion",
+          "rel:REQUIRES_INPUT_METRIC",
+          "node:SourceLocator",
+          "task:trace-answer-to-source",
+          "node:Biomarker",
+          "rel:MEASURES_METRIC"
+        ],
+        "found": [
+          "node:ReferenceIntervalVersion",
+          "node:AssayVersion"
+        ],
+        "unresolved": [],
+        "recall": 0.6666666666666666,
+        "elapsedMs": 3.0265000000000555,
+        "discoveryTokens": 67,
+        "bytes": 5379
+      }
+    }
+  ]
+}

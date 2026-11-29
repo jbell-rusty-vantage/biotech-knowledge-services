@@ -1,0 +1,263 @@
+{
+  "exportDigest": "sha256:c78d4112e6b3e4e214c56f849c25d6dfd45ef783e5a4469e0c8fa1300c90490a",
+  "edition": "5.26.31 Enterprise evaluation",
+  "username": "bks_dxr04_reader",
+  "denial": "Neo.ClientError.Security.Forbidden",
+  "explain": {
+    "accepted": true,
+    "reasons": [],
+    "policy": {
+      "policy": "bks-cypher-read-policy.v1",
+      "parser": {
+        "package": "@neo4j-cypher/language-support",
+        "version": "2.0.0-next.37",
+        "grammar": "CypherCmdParser (Cypher 5 + 25)"
+      },
+      "visibility": "bks-read-visibility.v1",
+      "facts": {
+        "statementDigest": "sha256:1ac51e32644bbc2467f6af23ff67ab863bd43369cf8a222bfd0d8bd361c1d627",
+        "cypherVersionPrefix": null,
+        "labels": [
+          "Assertion",
+          "SourceLocator",
+          "SourceSnapshot"
+        ],
+        "relationshipTypes": [
+          "HAS_EVIDENCE",
+          "HAS_LOCATOR"
+        ],
+        "functions": [],
+        "procedures": [],
+        "parameters": [
+          "assertionUid"
+        ],
+        "properties": [
+          "contentHash",
+          "page",
+          "role",
+          "uid"
+        ],
+        "hasFinalOrderBy": true,
+        "maxPathDepth": 0,
+        "nodeVariables": {
+          "a": [
+            "Assertion"
+          ],
+          "l": [
+            "SourceLocator"
+          ],
+          "s": [
+            "SourceSnapshot"
+          ]
+        }
+      }
+    },
+    "flags": [
+      "Expand(All)"
+    ]
+  },
+  "requests": {
+    "typed": {
+      "schemaVersion": "biotech-knowledge-read-intent.v2",
+      "pins": {
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+      },
+      "purpose": "Find the source witness on the restored final graph",
+      "bindingRef": "internal",
+      "limits": {
+        "timeoutMs": 5000,
+        "rowCap": 10
+      },
+      "consistency": {
+        "mode": "stable_revision"
+      },
+      "intentId": "navigation-typed",
+      "operations": [
+        {
+          "opId": "source",
+          "op": "evidence",
+          "uid": "hu:assertion:cbb4080f82759f2ee9e55c35",
+          "limit": 10
+        }
+      ]
+    },
+    "catalog": {
+      "schemaVersion": "biotech-cypher-read-intent.v1",
+      "pins": {
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+      },
+      "purpose": "Find the source witness on the restored final graph",
+      "bindingRef": "internal",
+      "limits": {
+        "timeoutMs": 5000,
+        "rowCap": 10
+      },
+      "consistency": {
+        "mode": "stable_revision"
+      },
+      "parameters": {
+        "assertionUid": "hu:assertion:cbb4080f82759f2ee9e55c35"
+      },
+      "intentId": "navigation-catalog",
+      "template": {
+        "id": "QP/P-04d",
+        "statementDigest": "sha256:64a9c63728c17585e1f86e14ad2f2aba135fca7309e1332a2bed80f40d98541f"
+      }
+    },
+    "authored": {
+      "schemaVersion": "biotech-cypher-read-intent.v1",
+      "pins": {
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+      },
+      "purpose": "Find the source witness on the restored final graph",
+      "bindingRef": "internal",
+      "limits": {
+        "timeoutMs": 5000,
+        "rowCap": 10
+      },
+      "consistency": {
+        "mode": "stable_revision"
+      },
+      "parameters": {
+        "assertionUid": "hu:assertion:cbb4080f82759f2ee9e55c35"
+      },
+      "intentId": "navigation-authored",
+      "statement": "MATCH (a:Assertion {uid:$assertionUid})-[e:HAS_EVIDENCE]->(l:SourceLocator)<-[:HAS_LOCATOR]-(s:SourceSnapshot) RETURN l.uid AS locatorUid, l.page AS page, e.role AS role, s.contentHash AS contentHash ORDER BY locatorUid LIMIT 10",
+      "parameterSchema": {
+        "assertionUid": {
+          "type": "string",
+          "pattern": "^hu:"
+        }
+      },
+      "resultSchema": {
+        "columns": [
+          {
+            "name": "locatorUid"
+          },
+          {
+            "name": "page"
+          },
+          {
+            "name": "role"
+          },
+          {
+            "name": "contentHash"
+          }
+        ]
+      },
+      "ordering": "statement"
+    }
+  },
+  "runs": [
+    {
+      "pass": 1,
+      "arm": "typed",
+      "status": "ok",
+      "reasons": [],
+      "rows": 1,
+      "latencyMs": 121,
+      "revision": 31,
+      "locator": "hu:locator:6288e7588f9cac5b10fb",
+      "page": 16,
+      "snapshot": "sha256:36f711f223ce567102e4f6cee09b6b7c3c6adafd9493eb2573aead36026e6260",
+      "role": "SUPPORTS",
+      "selectorOffsets": null,
+      "expectedLocator": true,
+      "digest": "sha256:cb044fb1039076629a5c260a4b7499bbf36fc3342db877ff49e3cc3a46daed86"
+    },
+    {
+      "pass": 1,
+      "arm": "catalog",
+      "status": "ok",
+      "reasons": [],
+      "rows": 1,
+      "latencyMs": 43,
+      "revision": 31,
+      "locator": "hu:locator:6288e7588f9cac5b10fb",
+      "page": null,
+      "snapshot": "sha256:36f711f223ce567102e4f6cee09b6b7c3c6adafd9493eb2573aead36026e6260",
+      "role": "SUPPORTS",
+      "selectorOffsets": {
+        "end": 16331,
+        "start": 16270,
+        "type": "TextPositionSelector"
+      },
+      "expectedLocator": true,
+      "digest": "sha256:444871c88e4e898514bc5cde1f69bdbfb0c63b91e8dd12a817ef8444b60c60e5"
+    },
+    {
+      "pass": 1,
+      "arm": "authored",
+      "status": "ok",
+      "reasons": [],
+      "rows": 1,
+      "latencyMs": 274,
+      "revision": 31,
+      "locator": "hu:locator:6288e7588f9cac5b10fb",
+      "page": 16,
+      "snapshot": "sha256:36f711f223ce567102e4f6cee09b6b7c3c6adafd9493eb2573aead36026e6260",
+      "role": "SUPPORTS",
+      "selectorOffsets": null,
+      "expectedLocator": true,
+      "digest": "sha256:b35f4ee17d2256fc83045c6cd0f3cf43d93707dc4a7e80c594bfbc5c565271de"
+    },
+    {
+      "pass": 2,
+      "arm": "typed",
+      "status": "ok",
+      "reasons": [],
+      "rows": 1,
+      "latencyMs": 51,
+      "revision": 31,
+      "locator": "hu:locator:6288e7588f9cac5b10fb",
+      "page": 16,
+      "snapshot": "sha256:36f711f223ce567102e4f6cee09b6b7c3c6adafd9493eb2573aead36026e6260",
+      "role": "SUPPORTS",
+      "selectorOffsets": null,
+      "expectedLocator": true,
+      "digest": "sha256:cb044fb1039076629a5c260a4b7499bbf36fc3342db877ff49e3cc3a46daed86"
+    },
+    {
+      "pass": 2,
+      "arm": "catalog",
+      "status": "ok",
+      "reasons": [],
+      "rows": 1,
+      "latencyMs": 42,
+      "revision": 31,
+      "locator": "hu:locator:6288e7588f9cac5b10fb",
+      "page": null,
+      "snapshot": "sha256:36f711f223ce567102e4f6cee09b6b7c3c6adafd9493eb2573aead36026e6260",
+      "role": "SUPPORTS",
+      "selectorOffsets": {
+        "end": 16331,
+        "start": 16270,
+        "type": "TextPositionSelector"
+      },
+      "expectedLocator": true,
+      "digest": "sha256:444871c88e4e898514bc5cde1f69bdbfb0c63b91e8dd12a817ef8444b60c60e5"
+    },
+    {
+      "pass": 2,
+      "arm": "authored",
+      "status": "ok",
+      "reasons": [],
+      "rows": 1,
+      "latencyMs": 247,
+      "revision": 31,
+      "locator": "hu:locator:6288e7588f9cac5b10fb",
+      "page": 16,
+      "snapshot": "sha256:36f711f223ce567102e4f6cee09b6b7c3c6adafd9493eb2573aead36026e6260",
+      "role": "SUPPORTS",
+      "selectorOffsets": null,
+      "expectedLocator": true,
+      "digest": "sha256:b35f4ee17d2256fc83045c6cd0f3cf43d93707dc4a7e80c594bfbc5c565271de"
+    }
+  ],
+  "checks": {
+    "allSameRevision": true,
+    "allWitnesses": true,
+    "directPage": true,
+    "templateSpan": true
+  }
+}

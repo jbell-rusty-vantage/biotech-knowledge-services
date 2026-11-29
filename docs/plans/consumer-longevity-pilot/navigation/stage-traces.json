@@ -1,0 +1,1250 @@
+{
+  "source": "Local BKS consumer-route, Codex harness",
+  "runs": [
+    {
+      "feature": "diagnostic",
+      "query": "Which test, assay and report row supports the vendor attribution in the HbA1c block?",
+      "stage": "preflight",
+      "elapsedMs": 144.30999999999995,
+      "route": {
+        "format": "bks-consumer-evidence-route.v1",
+        "stage": "preflight",
+        "action": "Request the edition and source fields for the matched routes.",
+        "release": "biotech-schema-v2.3.0",
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+        "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6",
+        "routes": [
+          "test-output",
+          "document-row"
+        ],
+        "status": "feature-match",
+        "unresolved": [],
+        "candidates": [
+          {
+            "id": "node:LabTest",
+            "digest": "sha256:7978e5e77e02f06a2ac19b0ae2cb19f32346d1b297fd181d171d5d2c7341597e",
+            "path": "nodes/LabTest.md",
+            "summary": "Purpose: the orderable or purchasable test as a laboratory or vendor offers it (Labcorp 001453 'Hemoglobin (Hb) A1c', Quest 496, Jinfiniti Intracellular NAD test, TruAge report).",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:AssayVersion",
+            "digest": "sha256:132eae4fba3e376b613a774380ee44880b74de9818a70fb143efb9cd408b0d0a",
+            "path": "nodes/AssayVersion.md",
+            "summary": "Purpose: how one laboratory ran one measurement procedure — performing lab (exactly one), method principle, instrument model, reagent kit, software version, specimen types, calibration traceability,…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:Metric",
+            "digest": "sha256:5b7b1a8429bc211b48d0942a3786c923091aae92bfeef0d89364782862ab33c3",
+            "path": "nodes/Metric.md",
+            "summary": "Purpose: the measurand or feature definition — what exactly a number is: LOINC 4548-4 (HbA1c mass fraction in blood), 'NAD+ in red blood cells (µM)', WHOOP 'hrv_rmssd_milli', Apple 'heartRateVariabil…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:AlgorithmVersion",
+            "digest": "sha256:18bc0c2da4525b6e2248d1b3f6f2f35586689019d16fb40048f1b8896a77c18e",
+            "path": "nodes/AlgorithmVersion.md",
+            "summary": "Purpose: one fixed realization of a clock, risk score, wearable score, signal-processing or firmware build: the publication reference version (DunedinPACE, Belsky 2022), a vendor implementation ('Dun…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "rel:REQUIRES_INPUT_METRIC",
+            "digest": "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb",
+            "path": "relationships/REQUIRES_INPUT_METRIC.md",
+            "summary": "structural; AlgorithmVersion -> Metric; recorded-only",
+            "source": "feature",
+            "proposalFamilies": [
+              "edge.structural"
+            ]
+          },
+          {
+            "id": "node:SourceLocator",
+            "digest": "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314",
+            "path": "nodes/SourceLocator.md",
+            "summary": "Purpose: reproducible selector for the exact span, cell, page region, JSON pointer or media time range of one SourceSnapshot (verification.v1 SourceFragment + selector), the only evidence currency of…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "task:trace-answer-to-source",
+            "digest": "sha256:76ff9ed6967713c1853afc3a0532c17d0b1d97ff02bbc2521338a54ada525f68",
+            "path": "tasks/trace-answer-to-source.md",
+            "summary": "The kernel TRACE (query catalog P-01); every sentence of an answer cites assertion uids and the trace reports gaps instead of hiding them.",
+            "source": "feature",
+            "proposalFamilies": []
+          },
+          {
+            "id": "node:SourceSnapshot",
+            "digest": "sha256:314f61e85a61c59d5f9fdd6f04eac7336ebb0f48acf083efc9524ed00f4dd56e",
+            "path": "nodes/SourceSnapshot.md",
+            "summary": "Purpose: immutable capture of a Source at a retrieval time (verification.v1 VerificationSourceCapture): the bytes that every claim must trace to.",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:ReferenceIntervalVersion",
+            "digest": "sha256:b67f4a248bf09ce7a2484f7a4eaf49b9120fb10270436b074beb503d0ded13a8",
+            "path": "nodes/ReferenceIntervalVersion.md",
+            "summary": "Purpose: one interval or limit a laboratory or vendor applies for one Metric on one AssayVersion and one population partition, with its kind (reference interval, decision limit, guideline target, ven…",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "dom:derived-knowledge-and-reports",
+            "digest": "sha256:e038ff8788aa218971eafeaf25e3367ff4fe71bd5e35f4fb46ba9a6e6d1ef935",
+            "path": "domains/derived-knowledge-and-reports.md",
+            "summary": "Versioned decision criteria, report items of published reports, and regenerable associations; how BellLabs derives and publishes knowledge from assertions and assessments without becoming a second so…",
+            "source": "lexical",
+            "proposalFamilies": []
+          }
+        ],
+        "joins": [
+          {
+            "id": "rel:DELIVERS",
+            "from": [
+              "Product"
+            ],
+            "to": [
+              "LabTest",
+              "Device"
+            ],
+            "digest": "sha256:f7076fd1bd9666e6a5645978d70348c4808a2a71340eb9217f689fcb5ac29dc0"
+          },
+          {
+            "id": "rel:INCLUDES_TEST",
+            "from": [
+              "LabTest"
+            ],
+            "to": [
+              "LabTest"
+            ],
+            "digest": "sha256:1200a2f9e127e2ab3d469e7ed40fb591fdf5b446bc68d8bff7b2d5f3ea711028"
+          },
+          {
+            "id": "rel:REQUIRES_INPUT_METRIC",
+            "from": [
+              "AlgorithmVersion"
+            ],
+            "to": [
+              "Metric"
+            ],
+            "digest": "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb"
+          },
+          {
+            "id": "rel:OUTPUTS_METRIC",
+            "from": [
+              "AlgorithmVersion"
+            ],
+            "to": [
+              "Metric"
+            ],
+            "digest": "sha256:3b7f65a3f774f494b39b019e78f05b33f16bb6f23ab3bd56252f759ebb73c618"
+          },
+          {
+            "id": "rel:HAS_LOCATOR",
+            "from": [
+              "SourceSnapshot"
+            ],
+            "to": [
+              "SourceLocator"
+            ],
+            "digest": "sha256:ad0da02aa136ed9ae8ab31af6bc4c00f12816eec719b047b93637f4f13d39c73"
+          },
+          {
+            "id": "rel:HAS_EVIDENCE",
+            "from": [
+              "Assertion",
+              "Adjudication",
+              "Assessment",
+              "Report"
+            ],
+            "to": [
+              "SourceLocator"
+            ],
+            "digest": "sha256:d7fe105c65bd6fdbb7eb86a1854594f59ff17780fbc01d1d69cbab9c5ab7ffb7"
+          },
+          {
+            "id": "rel:HAS_SNAPSHOT",
+            "from": [
+              "Source"
+            ],
+            "to": [
+              "SourceSnapshot"
+            ],
+            "digest": "sha256:6bb7db6460a3b13c76c9b22ef382ae4c52150f09996ffb9cd2b8ba4f45765bb9"
+          }
+        ],
+        "evidenceRequirements": [
+          "Resolve orderable test and edition, source table or block, header and row. Record measured, calculated, inferred or unknown with method evidence.",
+          "Use the snapshot, page or timecode, row header and exact supporting words; repeated wording alone is unresolved."
+        ],
+        "readPlan": {
+          "endpoint": "/kg/read",
+          "operations": [
+            "resolve",
+            "assertion",
+            "evidence"
+          ],
+          "bindingRef": "default",
+          "requires": [
+            "resolved subject UID",
+            "public source edition and locator"
+          ],
+          "rowCap": 10,
+          "timeoutMs": 4000,
+          "stopOn": [
+            "ambiguous subject",
+            "missing source",
+            "wrong edition or row"
+          ]
+        }
+      }
+    },
+    {
+      "feature": "diagnostic",
+      "query": "Which test, assay and report row supports the vendor attribution in the HbA1c block?",
+      "stage": "retrieval",
+      "elapsedMs": 41.884900000000016,
+      "route": {
+        "format": "bks-consumer-evidence-route.v1",
+        "stage": "retrieval",
+        "action": "Resolve a subject UID, read its visible assertions and independently match the source span.",
+        "release": "biotech-schema-v2.3.0",
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+        "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6",
+        "routes": [
+          "test-output",
+          "document-row"
+        ],
+        "status": "feature-match",
+        "unresolved": [],
+        "candidates": [
+          {
+            "id": "node:LabTest",
+            "digest": "sha256:7978e5e77e02f06a2ac19b0ae2cb19f32346d1b297fd181d171d5d2c7341597e",
+            "path": "nodes/LabTest.md",
+            "summary": "Purpose: the orderable or purchasable test as a laboratory or vendor offers it (Labcorp 001453 'Hemoglobin (Hb) A1c', Quest 496, Jinfiniti Intracellular NAD test, TruAge report).",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:AssayVersion",
+            "digest": "sha256:132eae4fba3e376b613a774380ee44880b74de9818a70fb143efb9cd408b0d0a",
+            "path": "nodes/AssayVersion.md",
+            "summary": "Purpose: how one laboratory ran one measurement procedure — performing lab (exactly one), method principle, instrument model, reagent kit, software version, specimen types, calibration traceability,…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:Metric",
+            "digest": "sha256:5b7b1a8429bc211b48d0942a3786c923091aae92bfeef0d89364782862ab33c3",
+            "path": "nodes/Metric.md",
+            "summary": "Purpose: the measurand or feature definition — what exactly a number is: LOINC 4548-4 (HbA1c mass fraction in blood), 'NAD+ in red blood cells (µM)', WHOOP 'hrv_rmssd_milli', Apple 'heartRateVariabil…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:AlgorithmVersion",
+            "digest": "sha256:18bc0c2da4525b6e2248d1b3f6f2f35586689019d16fb40048f1b8896a77c18e",
+            "path": "nodes/AlgorithmVersion.md",
+            "summary": "Purpose: one fixed realization of a clock, risk score, wearable score, signal-processing or firmware build: the publication reference version (DunedinPACE, Belsky 2022), a vendor implementation ('Dun…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "rel:REQUIRES_INPUT_METRIC",
+            "digest": "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb",
+            "path": "relationships/REQUIRES_INPUT_METRIC.md",
+            "summary": "structural; AlgorithmVersion -> Metric; recorded-only",
+            "source": "feature",
+            "proposalFamilies": [
+              "edge.structural"
+            ]
+          },
+          {
+            "id": "node:SourceLocator",
+            "digest": "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314",
+            "path": "nodes/SourceLocator.md",
+            "summary": "Purpose: reproducible selector for the exact span, cell, page region, JSON pointer or media time range of one SourceSnapshot (verification.v1 SourceFragment + selector), the only evidence currency of…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "task:trace-answer-to-source",
+            "digest": "sha256:76ff9ed6967713c1853afc3a0532c17d0b1d97ff02bbc2521338a54ada525f68",
+            "path": "tasks/trace-answer-to-source.md",
+            "summary": "The kernel TRACE (query catalog P-01); every sentence of an answer cites assertion uids and the trace reports gaps instead of hiding them.",
+            "source": "feature",
+            "proposalFamilies": []
+          },
+          {
+            "id": "node:SourceSnapshot",
+            "digest": "sha256:314f61e85a61c59d5f9fdd6f04eac7336ebb0f48acf083efc9524ed00f4dd56e",
+            "path": "nodes/SourceSnapshot.md",
+            "summary": "Purpose: immutable capture of a Source at a retrieval time (verification.v1 VerificationSourceCapture): the bytes that every claim must trace to.",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:ReferenceIntervalVersion",
+            "digest": "sha256:b67f4a248bf09ce7a2484f7a4eaf49b9120fb10270436b074beb503d0ded13a8",
+            "path": "nodes/ReferenceIntervalVersion.md",
+            "summary": "Purpose: one interval or limit a laboratory or vendor applies for one Metric on one AssayVersion and one population partition, with its kind (reference interval, decision limit, guideline target, ven…",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "dom:derived-knowledge-and-reports",
+            "digest": "sha256:e038ff8788aa218971eafeaf25e3367ff4fe71bd5e35f4fb46ba9a6e6d1ef935",
+            "path": "domains/derived-knowledge-and-reports.md",
+            "summary": "Versioned decision criteria, report items of published reports, and regenerable associations; how BellLabs derives and publishes knowledge from assertions and assessments without becoming a second so…",
+            "source": "lexical",
+            "proposalFamilies": []
+          }
+        ],
+        "joins": [
+          {
+            "id": "rel:DELIVERS",
+            "from": [
+              "Product"
+            ],
+            "to": [
+              "LabTest",
+              "Device"
+            ],
+            "digest": "sha256:f7076fd1bd9666e6a5645978d70348c4808a2a71340eb9217f689fcb5ac29dc0"
+          },
+          {
+            "id": "rel:INCLUDES_TEST",
+            "from": [
+              "LabTest"
+            ],
+            "to": [
+              "LabTest"
+            ],
+            "digest": "sha256:1200a2f9e127e2ab3d469e7ed40fb591fdf5b446bc68d8bff7b2d5f3ea711028"
+          },
+          {
+            "id": "rel:REQUIRES_INPUT_METRIC",
+            "from": [
+              "AlgorithmVersion"
+            ],
+            "to": [
+              "Metric"
+            ],
+            "digest": "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb"
+          },
+          {
+            "id": "rel:OUTPUTS_METRIC",
+            "from": [
+              "AlgorithmVersion"
+            ],
+            "to": [
+              "Metric"
+            ],
+            "digest": "sha256:3b7f65a3f774f494b39b019e78f05b33f16bb6f23ab3bd56252f759ebb73c618"
+          },
+          {
+            "id": "rel:HAS_LOCATOR",
+            "from": [
+              "SourceSnapshot"
+            ],
+            "to": [
+              "SourceLocator"
+            ],
+            "digest": "sha256:ad0da02aa136ed9ae8ab31af6bc4c00f12816eec719b047b93637f4f13d39c73"
+          },
+          {
+            "id": "rel:HAS_EVIDENCE",
+            "from": [
+              "Assertion",
+              "Adjudication",
+              "Assessment",
+              "Report"
+            ],
+            "to": [
+              "SourceLocator"
+            ],
+            "digest": "sha256:d7fe105c65bd6fdbb7eb86a1854594f59ff17780fbc01d1d69cbab9c5ab7ffb7"
+          },
+          {
+            "id": "rel:HAS_SNAPSHOT",
+            "from": [
+              "Source"
+            ],
+            "to": [
+              "SourceSnapshot"
+            ],
+            "digest": "sha256:6bb7db6460a3b13c76c9b22ef382ae4c52150f09996ffb9cd2b8ba4f45765bb9"
+          }
+        ],
+        "evidenceRequirements": [
+          "Resolve orderable test and edition, source table or block, header and row. Record measured, calculated, inferred or unknown with method evidence.",
+          "Use the snapshot, page or timecode, row header and exact supporting words; repeated wording alone is unresolved."
+        ],
+        "readPlan": {
+          "endpoint": "/kg/read",
+          "operations": [
+            "resolve",
+            "assertion",
+            "evidence"
+          ],
+          "bindingRef": "default",
+          "requires": [
+            "resolved subject UID",
+            "public source edition and locator"
+          ],
+          "rowCap": 10,
+          "timeoutMs": 4000,
+          "stopOn": [
+            "ambiguous subject",
+            "missing source",
+            "wrong edition or row"
+          ]
+        }
+      }
+    },
+    {
+      "feature": "diagnostic",
+      "query": "Which test, assay and report row supports the vendor attribution in the HbA1c block?",
+      "stage": "intent",
+      "elapsedMs": 6.564200000000028,
+      "route": {
+        "format": "bks-consumer-evidence-route.v1",
+        "stage": "intent",
+        "action": "Choose a proposal family from the verified card capabilities only after identity and evidence checks.",
+        "release": "biotech-schema-v2.3.0",
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+        "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6",
+        "routes": [
+          "test-output",
+          "document-row"
+        ],
+        "status": "feature-match",
+        "unresolved": [],
+        "candidates": [
+          {
+            "id": "node:LabTest",
+            "digest": "sha256:7978e5e77e02f06a2ac19b0ae2cb19f32346d1b297fd181d171d5d2c7341597e",
+            "path": "nodes/LabTest.md",
+            "summary": "Purpose: the orderable or purchasable test as a laboratory or vendor offers it (Labcorp 001453 'Hemoglobin (Hb) A1c', Quest 496, Jinfiniti Intracellular NAD test, TruAge report).",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:AssayVersion",
+            "digest": "sha256:132eae4fba3e376b613a774380ee44880b74de9818a70fb143efb9cd408b0d0a",
+            "path": "nodes/AssayVersion.md",
+            "summary": "Purpose: how one laboratory ran one measurement procedure — performing lab (exactly one), method principle, instrument model, reagent kit, software version, specimen types, calibration traceability,…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:Metric",
+            "digest": "sha256:5b7b1a8429bc211b48d0942a3786c923091aae92bfeef0d89364782862ab33c3",
+            "path": "nodes/Metric.md",
+            "summary": "Purpose: the measurand or feature definition — what exactly a number is: LOINC 4548-4 (HbA1c mass fraction in blood), 'NAD+ in red blood cells (µM)', WHOOP 'hrv_rmssd_milli', Apple 'heartRateVariabil…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:AlgorithmVersion",
+            "digest": "sha256:18bc0c2da4525b6e2248d1b3f6f2f35586689019d16fb40048f1b8896a77c18e",
+            "path": "nodes/AlgorithmVersion.md",
+            "summary": "Purpose: one fixed realization of a clock, risk score, wearable score, signal-processing or firmware build: the publication reference version (DunedinPACE, Belsky 2022), a vendor implementation ('Dun…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "rel:REQUIRES_INPUT_METRIC",
+            "digest": "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb",
+            "path": "relationships/REQUIRES_INPUT_METRIC.md",
+            "summary": "structural; AlgorithmVersion -> Metric; recorded-only",
+            "source": "feature",
+            "proposalFamilies": [
+              "edge.structural"
+            ]
+          },
+          {
+            "id": "node:SourceLocator",
+            "digest": "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314",
+            "path": "nodes/SourceLocator.md",
+            "summary": "Purpose: reproducible selector for the exact span, cell, page region, JSON pointer or media time range of one SourceSnapshot (verification.v1 SourceFragment + selector), the only evidence currency of…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "task:trace-answer-to-source",
+            "digest": "sha256:76ff9ed6967713c1853afc3a0532c17d0b1d97ff02bbc2521338a54ada525f68",
+            "path": "tasks/trace-answer-to-source.md",
+            "summary": "The kernel TRACE (query catalog P-01); every sentence of an answer cites assertion uids and the trace reports gaps instead of hiding them.",
+            "source": "feature",
+            "proposalFamilies": []
+          },
+          {
+            "id": "node:SourceSnapshot",
+            "digest": "sha256:314f61e85a61c59d5f9fdd6f04eac7336ebb0f48acf083efc9524ed00f4dd56e",
+            "path": "nodes/SourceSnapshot.md",
+            "summary": "Purpose: immutable capture of a Source at a retrieval time (verification.v1 VerificationSourceCapture): the bytes that every claim must trace to.",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:ReferenceIntervalVersion",
+            "digest": "sha256:b67f4a248bf09ce7a2484f7a4eaf49b9120fb10270436b074beb503d0ded13a8",
+            "path": "nodes/ReferenceIntervalVersion.md",
+            "summary": "Purpose: one interval or limit a laboratory or vendor applies for one Metric on one AssayVersion and one population partition, with its kind (reference interval, decision limit, guideline target, ven…",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "dom:derived-knowledge-and-reports",
+            "digest": "sha256:e038ff8788aa218971eafeaf25e3367ff4fe71bd5e35f4fb46ba9a6e6d1ef935",
+            "path": "domains/derived-knowledge-and-reports.md",
+            "summary": "Versioned decision criteria, report items of published reports, and regenerable associations; how BellLabs derives and publishes knowledge from assertions and assessments without becoming a second so…",
+            "source": "lexical",
+            "proposalFamilies": []
+          }
+        ],
+        "joins": [
+          {
+            "id": "rel:DELIVERS",
+            "from": [
+              "Product"
+            ],
+            "to": [
+              "LabTest",
+              "Device"
+            ],
+            "digest": "sha256:f7076fd1bd9666e6a5645978d70348c4808a2a71340eb9217f689fcb5ac29dc0"
+          },
+          {
+            "id": "rel:INCLUDES_TEST",
+            "from": [
+              "LabTest"
+            ],
+            "to": [
+              "LabTest"
+            ],
+            "digest": "sha256:1200a2f9e127e2ab3d469e7ed40fb591fdf5b446bc68d8bff7b2d5f3ea711028"
+          },
+          {
+            "id": "rel:REQUIRES_INPUT_METRIC",
+            "from": [
+              "AlgorithmVersion"
+            ],
+            "to": [
+              "Metric"
+            ],
+            "digest": "sha256:802cf2a8f7e401d42ad95c63a0db26f5673995459e74c0880b160b6b230e26bb"
+          },
+          {
+            "id": "rel:OUTPUTS_METRIC",
+            "from": [
+              "AlgorithmVersion"
+            ],
+            "to": [
+              "Metric"
+            ],
+            "digest": "sha256:3b7f65a3f774f494b39b019e78f05b33f16bb6f23ab3bd56252f759ebb73c618"
+          },
+          {
+            "id": "rel:HAS_LOCATOR",
+            "from": [
+              "SourceSnapshot"
+            ],
+            "to": [
+              "SourceLocator"
+            ],
+            "digest": "sha256:ad0da02aa136ed9ae8ab31af6bc4c00f12816eec719b047b93637f4f13d39c73"
+          },
+          {
+            "id": "rel:HAS_EVIDENCE",
+            "from": [
+              "Assertion",
+              "Adjudication",
+              "Assessment",
+              "Report"
+            ],
+            "to": [
+              "SourceLocator"
+            ],
+            "digest": "sha256:d7fe105c65bd6fdbb7eb86a1854594f59ff17780fbc01d1d69cbab9c5ab7ffb7"
+          },
+          {
+            "id": "rel:HAS_SNAPSHOT",
+            "from": [
+              "Source"
+            ],
+            "to": [
+              "SourceSnapshot"
+            ],
+            "digest": "sha256:6bb7db6460a3b13c76c9b22ef382ae4c52150f09996ffb9cd2b8ba4f45765bb9"
+          }
+        ],
+        "evidenceRequirements": [
+          "Resolve orderable test and edition, source table or block, header and row. Record measured, calculated, inferred or unknown with method evidence.",
+          "Use the snapshot, page or timecode, row header and exact supporting words; repeated wording alone is unresolved."
+        ],
+        "readPlan": {
+          "endpoint": "/kg/read",
+          "operations": [
+            "resolve",
+            "assertion",
+            "evidence"
+          ],
+          "bindingRef": "default",
+          "requires": [
+            "resolved subject UID",
+            "public source edition and locator"
+          ],
+          "rowCap": 10,
+          "timeoutMs": 4000,
+          "stopOn": [
+            "ambiguous subject",
+            "missing source",
+            "wrong edition or row"
+          ]
+        }
+      }
+    },
+    {
+      "feature": "supplement",
+      "query": "Which patent example and label version establish the material in this softgel formulation?",
+      "stage": "preflight",
+      "elapsedMs": 11.329799999999977,
+      "route": {
+        "format": "bks-consumer-evidence-route.v1",
+        "stage": "preflight",
+        "action": "Request the edition and source fields for the matched routes.",
+        "release": "biotech-schema-v2.3.0",
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+        "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6",
+        "routes": [
+          "formulation"
+        ],
+        "status": "feature-match",
+        "unresolved": [],
+        "candidates": [
+          {
+            "id": "node:LabelVersion",
+            "digest": "sha256:ffacda7f447f33258c0da8fb9db41f3577aea170f27f66260f5b1a87a115a32e",
+            "path": "nodes/LabelVersion.md",
+            "summary": "Purpose: one version of what a package's label (or a menu item's declaration) states — the panel, serving definition, directions with min/max daily servings, warnings, allergens, seals and the declar…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "task:ingest-product-label",
+            "digest": "sha256:564f1a196af2d3788cdbe6a5eecc677eac3bd6cf3fead466a242a2211b44b291",
+            "path": "tasks/ingest-product-label.md",
+            "summary": "One Product, one ProductVariant, one Package; the observed label content is a LabelVersion attached by a HAS_LABEL_VERSION episode; each label line is a DECLARES_COMPONENT edge to an IngredientMateri…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "edge.structural",
+              "edge.assert",
+              "assertion.literal",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "dom:manufacturing-quality-regulatory-ip",
+            "digest": "sha256:c9989d92f5a49632da48f87c65df3b19ec8e70130eb871d760b271f3a8c0cb6e",
+            "path": "domains/manufacturing-quality-regulatory-ip.md",
+            "summary": "Regulatory records (filings, letters, recalls, inspections, enforcement), legal status episodes, lots, quality results with their stated verdicts, certification listings and patents.",
+            "source": "feature",
+            "proposalFamilies": []
+          },
+          {
+            "id": "node:ProductVariant",
+            "digest": "sha256:fa30f4376bf08970c6e9bb51f3154f81b8a527078e18bd1d819539cfa93046d4",
+            "path": "nodes/ProductVariant.md",
+            "summary": "Purpose: a consumer-distinguishable realization of a Product — strength per unit, dosage form, flavor or jurisdiction (round-0001 Candidate B) — the level a study administers (D3 seam), a lot belongs…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:IngredientMaterial",
+            "digest": "sha256:8ca55553e1f551adbf0d0591b8b05c7a026feeed406f0a81f246459e262f6218",
+            "path": "nodes/IngredientMaterial.md",
+            "summary": "Purpose: the canonical identity of an actual material used as an ingredient or administered in a study — a supplier's grade of one substance, a branded material (NIAGEN: a crystal form of NR chloride…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:SourceLocator",
+            "digest": "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314",
+            "path": "nodes/SourceLocator.md",
+            "summary": "Purpose: reproducible selector for the exact span, cell, page region, JSON pointer or media time range of one SourceSnapshot (verification.v1 SourceFragment + selector), the only evidence currency of…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "rel:HAS_LABEL_VERSION",
+            "digest": "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e",
+            "path": "relationships/HAS_LABEL_VERSION.md",
+            "summary": "asserted; Package -> LabelVersion; episode, exclusive",
+            "source": "lexical",
+            "proposalFamilies": [
+              "state.attach"
+            ]
+          },
+          {
+            "id": "node:Product",
+            "digest": "sha256:951c945afa16c2c2206ff4a6de67394888e56981ac745457763b7ac78a077027",
+            "path": "nodes/Product.md",
+            "summary": "Purpose: the enduring marketed concept behind every variant, package and listing (\"Tru Niagen\", \"AG1\", \"Big Mac\"): what a brand presents, what marketing and target claims are made about (kernel Asser…",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:Package",
+            "digest": "sha256:95ccd051d7b62c34965122ec41813faaa03fc321b7501142bf07329c218274a5",
+            "path": "nodes/Package.md",
+            "summary": "Purpose: a sellable package configuration of one variant — container of N units or net quantity, multipack, kit, bundle, or one served portion of a prepared food.",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "dom:products-and-commerce",
+            "digest": "sha256:4fbd608dc83f9b5acfd2a70b3a87db5695531c3be893845eae6afc7e94aa81d8",
+            "path": "domains/products-and-commerce.md",
+            "summary": "The enduring Product, its variants and packages, label versions with their declared component lines, merchant listings and offers with the seller of record.",
+            "source": "lexical",
+            "proposalFamilies": []
+          }
+        ],
+        "joins": [
+          {
+            "id": "rel:HAS_VARIANT",
+            "from": [
+              "Product"
+            ],
+            "to": [
+              "ProductVariant"
+            ],
+            "digest": "sha256:70923f90f3d1661610c7e84839cc00493aeecd30ae1baaa5d75463174a2b5363"
+          },
+          {
+            "id": "rel:HAS_PACKAGE",
+            "from": [
+              "ProductVariant"
+            ],
+            "to": [
+              "Package"
+            ],
+            "digest": "sha256:ffb652154604effee5653d044e4115ba6ee548766fe3125813c0d2196322195a"
+          },
+          {
+            "id": "rel:HAS_LABEL_VERSION",
+            "from": [
+              "Package"
+            ],
+            "to": [
+              "LabelVersion"
+            ],
+            "digest": "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e"
+          },
+          {
+            "id": "rel:DECLARES_COMPONENT",
+            "from": [
+              "LabelVersion"
+            ],
+            "to": [
+              "IngredientMaterial",
+              "Constituent",
+              "FoodItem"
+            ],
+            "digest": "sha256:69ed211d18ae6c6f16acbb701ad96f8e20bd950985c18693d2f62e60efe74548"
+          }
+        ],
+        "evidenceRequirements": [
+          "Identify the dated edition and exact label or worked-example locator. Establish the commercial link separately."
+        ],
+        "readPlan": {
+          "endpoint": "/kg/read",
+          "operations": [
+            "resolve",
+            "assertion",
+            "evidence"
+          ],
+          "bindingRef": "default",
+          "requires": [
+            "resolved subject UID",
+            "public source edition and locator"
+          ],
+          "rowCap": 10,
+          "timeoutMs": 4000,
+          "stopOn": [
+            "ambiguous subject",
+            "missing source",
+            "wrong edition or row"
+          ]
+        }
+      }
+    },
+    {
+      "feature": "supplement",
+      "query": "Which patent example and label version establish the material in this softgel formulation?",
+      "stage": "retrieval",
+      "elapsedMs": 9.729900000000043,
+      "route": {
+        "format": "bks-consumer-evidence-route.v1",
+        "stage": "retrieval",
+        "action": "Resolve a subject UID, read its visible assertions and independently match the source span.",
+        "release": "biotech-schema-v2.3.0",
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+        "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6",
+        "routes": [
+          "formulation"
+        ],
+        "status": "feature-match",
+        "unresolved": [],
+        "candidates": [
+          {
+            "id": "node:LabelVersion",
+            "digest": "sha256:ffacda7f447f33258c0da8fb9db41f3577aea170f27f66260f5b1a87a115a32e",
+            "path": "nodes/LabelVersion.md",
+            "summary": "Purpose: one version of what a package's label (or a menu item's declaration) states — the panel, serving definition, directions with min/max daily servings, warnings, allergens, seals and the declar…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "task:ingest-product-label",
+            "digest": "sha256:564f1a196af2d3788cdbe6a5eecc677eac3bd6cf3fead466a242a2211b44b291",
+            "path": "tasks/ingest-product-label.md",
+            "summary": "One Product, one ProductVariant, one Package; the observed label content is a LabelVersion attached by a HAS_LABEL_VERSION episode; each label line is a DECLARES_COMPONENT edge to an IngredientMateri…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "edge.structural",
+              "edge.assert",
+              "assertion.literal",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "dom:manufacturing-quality-regulatory-ip",
+            "digest": "sha256:c9989d92f5a49632da48f87c65df3b19ec8e70130eb871d760b271f3a8c0cb6e",
+            "path": "domains/manufacturing-quality-regulatory-ip.md",
+            "summary": "Regulatory records (filings, letters, recalls, inspections, enforcement), legal status episodes, lots, quality results with their stated verdicts, certification listings and patents.",
+            "source": "feature",
+            "proposalFamilies": []
+          },
+          {
+            "id": "node:ProductVariant",
+            "digest": "sha256:fa30f4376bf08970c6e9bb51f3154f81b8a527078e18bd1d819539cfa93046d4",
+            "path": "nodes/ProductVariant.md",
+            "summary": "Purpose: a consumer-distinguishable realization of a Product — strength per unit, dosage form, flavor or jurisdiction (round-0001 Candidate B) — the level a study administers (D3 seam), a lot belongs…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:IngredientMaterial",
+            "digest": "sha256:8ca55553e1f551adbf0d0591b8b05c7a026feeed406f0a81f246459e262f6218",
+            "path": "nodes/IngredientMaterial.md",
+            "summary": "Purpose: the canonical identity of an actual material used as an ingredient or administered in a study — a supplier's grade of one substance, a branded material (NIAGEN: a crystal form of NR chloride…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:SourceLocator",
+            "digest": "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314",
+            "path": "nodes/SourceLocator.md",
+            "summary": "Purpose: reproducible selector for the exact span, cell, page region, JSON pointer or media time range of one SourceSnapshot (verification.v1 SourceFragment + selector), the only evidence currency of…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "rel:HAS_LABEL_VERSION",
+            "digest": "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e",
+            "path": "relationships/HAS_LABEL_VERSION.md",
+            "summary": "asserted; Package -> LabelVersion; episode, exclusive",
+            "source": "lexical",
+            "proposalFamilies": [
+              "state.attach"
+            ]
+          },
+          {
+            "id": "node:Product",
+            "digest": "sha256:951c945afa16c2c2206ff4a6de67394888e56981ac745457763b7ac78a077027",
+            "path": "nodes/Product.md",
+            "summary": "Purpose: the enduring marketed concept behind every variant, package and listing (\"Tru Niagen\", \"AG1\", \"Big Mac\"): what a brand presents, what marketing and target claims are made about (kernel Asser…",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:Package",
+            "digest": "sha256:95ccd051d7b62c34965122ec41813faaa03fc321b7501142bf07329c218274a5",
+            "path": "nodes/Package.md",
+            "summary": "Purpose: a sellable package configuration of one variant — container of N units or net quantity, multipack, kit, bundle, or one served portion of a prepared food.",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "dom:products-and-commerce",
+            "digest": "sha256:4fbd608dc83f9b5acfd2a70b3a87db5695531c3be893845eae6afc7e94aa81d8",
+            "path": "domains/products-and-commerce.md",
+            "summary": "The enduring Product, its variants and packages, label versions with their declared component lines, merchant listings and offers with the seller of record.",
+            "source": "lexical",
+            "proposalFamilies": []
+          }
+        ],
+        "joins": [
+          {
+            "id": "rel:HAS_VARIANT",
+            "from": [
+              "Product"
+            ],
+            "to": [
+              "ProductVariant"
+            ],
+            "digest": "sha256:70923f90f3d1661610c7e84839cc00493aeecd30ae1baaa5d75463174a2b5363"
+          },
+          {
+            "id": "rel:HAS_PACKAGE",
+            "from": [
+              "ProductVariant"
+            ],
+            "to": [
+              "Package"
+            ],
+            "digest": "sha256:ffb652154604effee5653d044e4115ba6ee548766fe3125813c0d2196322195a"
+          },
+          {
+            "id": "rel:HAS_LABEL_VERSION",
+            "from": [
+              "Package"
+            ],
+            "to": [
+              "LabelVersion"
+            ],
+            "digest": "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e"
+          },
+          {
+            "id": "rel:DECLARES_COMPONENT",
+            "from": [
+              "LabelVersion"
+            ],
+            "to": [
+              "IngredientMaterial",
+              "Constituent",
+              "FoodItem"
+            ],
+            "digest": "sha256:69ed211d18ae6c6f16acbb701ad96f8e20bd950985c18693d2f62e60efe74548"
+          }
+        ],
+        "evidenceRequirements": [
+          "Identify the dated edition and exact label or worked-example locator. Establish the commercial link separately."
+        ],
+        "readPlan": {
+          "endpoint": "/kg/read",
+          "operations": [
+            "resolve",
+            "assertion",
+            "evidence"
+          ],
+          "bindingRef": "default",
+          "requires": [
+            "resolved subject UID",
+            "public source edition and locator"
+          ],
+          "rowCap": 10,
+          "timeoutMs": 4000,
+          "stopOn": [
+            "ambiguous subject",
+            "missing source",
+            "wrong edition or row"
+          ]
+        }
+      }
+    },
+    {
+      "feature": "supplement",
+      "query": "Which patent example and label version establish the material in this softgel formulation?",
+      "stage": "intent",
+      "elapsedMs": 8.984000000000151,
+      "route": {
+        "format": "bks-consumer-evidence-route.v1",
+        "stage": "intent",
+        "action": "Choose a proposal family from the verified card capabilities only after identity and evidence checks.",
+        "release": "biotech-schema-v2.3.0",
+        "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1",
+        "workspaceFingerprint": "sha256:41b16f4b9b57b25d4b13cdcb8efea8a0a7ddd023ceb459be93074be0f97589b6",
+        "routes": [
+          "formulation"
+        ],
+        "status": "feature-match",
+        "unresolved": [],
+        "candidates": [
+          {
+            "id": "node:LabelVersion",
+            "digest": "sha256:ffacda7f447f33258c0da8fb9db41f3577aea170f27f66260f5b1a87a115a32e",
+            "path": "nodes/LabelVersion.md",
+            "summary": "Purpose: one version of what a package's label (or a menu item's declaration) states — the panel, serving definition, directions with min/max daily servings, warnings, allergens, seals and the declar…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "task:ingest-product-label",
+            "digest": "sha256:564f1a196af2d3788cdbe6a5eecc677eac3bd6cf3fead466a242a2211b44b291",
+            "path": "tasks/ingest-product-label.md",
+            "summary": "One Product, one ProductVariant, one Package; the observed label content is a LabelVersion attached by a HAS_LABEL_VERSION episode; each label line is a DECLARES_COMPONENT edge to an IngredientMateri…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "edge.structural",
+              "edge.assert",
+              "assertion.literal",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "dom:manufacturing-quality-regulatory-ip",
+            "digest": "sha256:c9989d92f5a49632da48f87c65df3b19ec8e70130eb871d760b271f3a8c0cb6e",
+            "path": "domains/manufacturing-quality-regulatory-ip.md",
+            "summary": "Regulatory records (filings, letters, recalls, inspections, enforcement), legal status episodes, lots, quality results with their stated verdicts, certification listings and patents.",
+            "source": "feature",
+            "proposalFamilies": []
+          },
+          {
+            "id": "node:ProductVariant",
+            "digest": "sha256:fa30f4376bf08970c6e9bb51f3154f81b8a527078e18bd1d819539cfa93046d4",
+            "path": "nodes/ProductVariant.md",
+            "summary": "Purpose: a consumer-distinguishable realization of a Product — strength per unit, dosage form, flavor or jurisdiction (round-0001 Candidate B) — the level a study administers (D3 seam), a lot belongs…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:IngredientMaterial",
+            "digest": "sha256:8ca55553e1f551adbf0d0591b8b05c7a026feeed406f0a81f246459e262f6218",
+            "path": "nodes/IngredientMaterial.md",
+            "summary": "Purpose: the canonical identity of an actual material used as an ingredient or administered in a study — a supplier's grade of one substance, a branded material (NIAGEN: a crystal form of NR chloride…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "node:SourceLocator",
+            "digest": "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314",
+            "path": "nodes/SourceLocator.md",
+            "summary": "Purpose: reproducible selector for the exact span, cell, page region, JSON pointer or media time range of one SourceSnapshot (verification.v1 SourceFragment + selector), the only evidence currency of…",
+            "source": "feature",
+            "proposalFamilies": [
+              "node.upsert"
+            ]
+          },
+          {
+            "id": "rel:HAS_LABEL_VERSION",
+            "digest": "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e",
+            "path": "relationships/HAS_LABEL_VERSION.md",
+            "summary": "asserted; Package -> LabelVersion; episode, exclusive",
+            "source": "lexical",
+            "proposalFamilies": [
+              "state.attach"
+            ]
+          },
+          {
+            "id": "node:Product",
+            "digest": "sha256:951c945afa16c2c2206ff4a6de67394888e56981ac745457763b7ac78a077027",
+            "path": "nodes/Product.md",
+            "summary": "Purpose: the enduring marketed concept behind every variant, package and listing (\"Tru Niagen\", \"AG1\", \"Big Mac\"): what a brand presents, what marketing and target claims are made about (kernel Asser…",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "node:Package",
+            "digest": "sha256:95ccd051d7b62c34965122ec41813faaa03fc321b7501142bf07329c218274a5",
+            "path": "nodes/Package.md",
+            "summary": "Purpose: a sellable package configuration of one variant — container of N units or net quantity, multipack, kit, bundle, or one served portion of a prepared food.",
+            "source": "lexical",
+            "proposalFamilies": [
+              "node.upsert",
+              "identifier.attach"
+            ]
+          },
+          {
+            "id": "dom:products-and-commerce",
+            "digest": "sha256:4fbd608dc83f9b5acfd2a70b3a87db5695531c3be893845eae6afc7e94aa81d8",
+            "path": "domains/products-and-commerce.md",
+            "summary": "The enduring Product, its variants and packages, label versions with their declared component lines, merchant listings and offers with the seller of record.",
+            "source": "lexical",
+            "proposalFamilies": []
+          }
+        ],
+        "joins": [
+          {
+            "id": "rel:HAS_VARIANT",
+            "from": [
+              "Product"
+            ],
+            "to": [
+              "ProductVariant"
+            ],
+            "digest": "sha256:70923f90f3d1661610c7e84839cc00493aeecd30ae1baaa5d75463174a2b5363"
+          },
+          {
+            "id": "rel:HAS_PACKAGE",
+            "from": [
+              "ProductVariant"
+            ],
+            "to": [
+              "Package"
+            ],
+            "digest": "sha256:ffb652154604effee5653d044e4115ba6ee548766fe3125813c0d2196322195a"
+          },
+          {
+            "id": "rel:HAS_LABEL_VERSION",
+            "from": [
+              "Package"
+            ],
+            "to": [
+              "LabelVersion"
+            ],
+            "digest": "sha256:4ea2342b0fc4b49250db84828801835e00883d0c309eb302329eb8ee85708e9e"
+          },
+          {
+            "id": "rel:DECLARES_COMPONENT",
+            "from": [
+              "LabelVersion"
+            ],
+            "to": [
+              "IngredientMaterial",
+              "Constituent",
+              "FoodItem"
+            ],
+            "digest": "sha256:69ed211d18ae6c6f16acbb701ad96f8e20bd950985c18693d2f62e60efe74548"
+          }
+        ],
+        "evidenceRequirements": [
+          "Identify the dated edition and exact label or worked-example locator. Establish the commercial link separately."
+        ],
+        "readPlan": {
+          "endpoint": "/kg/read",
+          "operations": [
+            "resolve",
+            "assertion",
+            "evidence"
+          ],
+          "bindingRef": "default",
+          "requires": [
+            "resolved subject UID",
+            "public source edition and locator"
+          ],
+          "rowCap": 10,
+          "timeoutMs": 4000,
+          "stopOn": [
+            "ambiguous subject",
+            "missing source",
+            "wrong edition or row"
+          ]
+        }
+      }
+    }
+  ],
+  "processCold": [
+    {
+      "feature": "diagnostic",
+      "elapsedMs": 2395.8628,
+      "status": "feature-match"
+    },
+    {
+      "feature": "supplement",
+      "elapsedMs": 1813.4029,
+      "status": "feature-match"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "format": "bks-s4-catalog-patch.v1",
+  "baseRelease": "biotech-schema-v2.3.0",
+  "baseQueryCatalogDigest": "sha256:f1f3ad89c31a2260e43d748994644f1cfb9d9d3b7fb3629b0a06ddcd6911a1d1",
+  "corrections": [
+    {
+      "id": "K/Q-K-15",
+      "decision": "Round-three fixture, pending release",
+      "defect": "Missing values prevent answers to diagnostic price and accuracy questions.",
+      "fix": "Return typed literal fields and qualifiers with each evidence-bearing assertion.",
+      "releasedStatementDigest": "sha256:7173d178598cb84941238c5ae1e3c0feb198f335a831a2e2dd55e04010583af8",
+      "statement": "// @id Q-K-15\n// @param label:string\nMATCH (x:$($label) {uid: $uid})<-[:HAS_SUBJECT]-(a:Assertion)-[:ASSERTED_BY]->(who)\nWHERE a.recordedTo IS NULL\nOPTIONAL MATCH (a)-[:HAS_EVIDENCE {origin: 'DECLARED'}]->(loc:SourceLocator)\n      <-[e:HAS_EVIDENCE {origin: 'VERIFIER_FOUND'}]-(adj:Adjudication)-[:ASSESSES]->(a)\nWHERE adj.recordedTo IS NULL\nWITH a, who, [v IN collect(e.independence) WHERE v IS NOT NULL] AS independence,\n     [v IN collect(e.authority) WHERE v IS NOT NULL] AS authority\n// R-15 / R-80: the authors of an asserting work (D3 AUTHORED_BY on a Publication; D9 APPEARS_IN {AUTHOR} on a MediaWork)\nCALL (who) {\n  OPTIONAL MATCH (au:Assertion {predicate: 'AUTHORED_BY'})-[:HAS_SUBJECT]->(who)\n  WHERE au.recordedTo IS NULL AND au.status <> 'REJECTED'\n  OPTIONAL MATCH (au)-[:HAS_OBJECT]->(byline)\n  OPTIONAL MATCH (person:Person)-[ap:APPEARS_IN]->(mw:MediaWork)\n  WHERE mw = who AND ap.appearanceRole = 'AUTHOR' AND ap.recordedTo IS NULL\n  RETURN [w IN collect(DISTINCT byline) + collect(DISTINCT person) WHERE w IS NOT NULL] AS authors\n}\nWITH a, who, independence, authority, authors,\n     CASE WHEN who:Person OR who:Organization THEN [who] ELSE [] END + authors AS holders\n// D7 interest episodes of the asserter and of each author (HOLDS_STAKE, RECEIVES_VALUE_FROM, HOLDS_ROLE; OWNS_BRAND)\nCALL (holders) {\n  UNWIND holders AS h\n  OPTIONAL MATCH (h)-[st:HOLDS_STAKE]->(so:Organization) WHERE st.recordedTo IS NULL\n  OPTIONAL MATCH (h)-[vt:RECEIVES_VALUE_FROM]->(vo:Organization) WHERE vt.recordedTo IS NULL\n  OPTIONAL MATCH (h)-[rl:HOLDS_ROLE]->(ro:Organization) WHERE rl.recordedTo IS NULL\n  OPTIONAL MATCH (h)-[ob:OWNS_BRAND]->(br:Brand) WHERE ob.recordedTo IS NULL\n  WITH h,\n       collect(DISTINCT CASE WHEN st IS NULL THEN null ELSE {holder: h.uid, interest: 'HOLDS_STAKE', counterparty: so.name, kind: st.stakeKind,\n               validFrom: st.validFrom, validTo: st.validTo, assertion: st.assertionUid} END) +\n       collect(DISTINCT CASE WHEN vt IS NULL THEN null ELSE {holder: h.uid, interest: 'RECEIVES_VALUE_FROM', counterparty: vo.name, kind: vt.valueKind,\n               validFrom: vt.validFrom, validTo: vt.validTo, assertion: vt.assertionUid} END) +\n       collect(DISTINCT CASE WHEN rl IS NULL THEN null ELSE {holder: h.uid, interest: 'HOLDS_ROLE', counterparty: ro.name, kind: rl.roleKind,\n               validFrom: rl.validFrom, validTo: rl.validTo, assertion: rl.assertionUid} END) +\n       collect(DISTINCT CASE WHEN ob IS NULL THEN null ELSE {holder: h.uid, interest: 'OWNS_BRAND', counterparty: br.name, kind: null,\n               validFrom: ob.validFrom, validTo: ob.validTo, assertion: ob.assertionUid} END) AS rows\n  UNWIND rows AS row\n  RETURN collect(row) AS interests\n}\nRETURN a.uid AS assertion, a.predicate AS predicate, a.validFrom AS statedAt,\n       a.valueNumber AS valueNumber, a.valueString AS valueString, a.valueBoolean AS valueBoolean,\n       a.unitCode AS unitCode, a.qualifiers AS qualifiers, a.proposition AS proposition,\n       [l IN labels(who) WHERE l <> 'Entity'][0] AS asserterKind, who.uid AS asserterUid, who.name AS asserter,\n       [p IN authors | p.uid] AS authors, independence, authority, interests,\n       size(authority) = 0 AS notYetVerified,\n       size(independence) > 0 AND NOT 'INDEPENDENT' IN independence AS noIndependentSupport,\n       'PROMOTIONAL' IN authority AS restsOnPromotional,\n       size(interests) > 0 AS asserterOrAuthorHasInterest\nORDER BY noIndependentSupport DESC, notYetVerified",
+      "statementDigest": "sha256:5a19d4a0b5e4ecae81ff0c40b486f5a2ad2338ae003959102d83bbd59584bb03",
+      "check": "Isolated Neo4j EXPLAIN and synthetic rows"
+    }
+  ],
+  "proposedTemplates": [
+    {
+      "id": "D7/ORG-INCOMING",
+      "questionIds": [],
+      "statement": "MATCH (org:Organization {uid: $uid})<-[r:INVOLVES|HOLDS_ROLE|SELLER_OF_RECORD]-(subject)\nWHERE r.recordedTo IS NULL\nOPTIONAL MATCH (a:Assertion {uid:r.assertionUid})-[:HAS_EVIDENCE {origin:'DECLARED'}]->(loc:SourceLocator)\nRETURN subject.uid AS subjectUid, subject.name AS subjectName, type(r) AS predicate,\n       r.assertionUid AS assertionUid, r.validFrom AS validFrom, r.validTo AS validTo,\n       a.qualifiers AS qualifiers, collect(DISTINCT loc.uid) AS locatorUids\nORDER BY predicate, subjectUid, assertionUid LIMIT 200",
+      "statementDigest": "sha256:b8063b26730c2b3972755dc886ef54dd1d4847d6d57a7e8d2d5c8415b999b22f",
+      "parameters": {
+        "uid": {
+          "type": "string",
+          "pattern": "^hu:"
+        }
+      },
+      "outputColumns": [
+        "subjectUid",
+        "subjectName",
+        "predicate",
+        "assertionUid",
+        "validFrom",
+        "validTo",
+        "qualifiers",
+        "locatorUids"
+      ],
+      "language": "CYPHER_5",
+      "statementKind": "read",
+      "status": "candidate"
+    },
+    {
+      "id": "D8/SUBSTANCE-STATUS",
+      "questionIds": [],
+      "statement": "MATCH (substance:ChemicalSubstance {uid:$uid})<-[r:STATUS_OF]-(status:LegalStatus)\nWHERE r.recordedTo IS NULL\nOPTIONAL MATCH (a:Assertion {uid:r.assertionUid})-[:HAS_EVIDENCE {origin:'DECLARED'}]->(loc:SourceLocator)\nRETURN status.uid AS statusUid, status.statusKind AS kind, status.statusFamily AS family,\n       status.jurisdiction AS jurisdiction, r.validFrom AS validFrom, r.validTo AS validTo,\n       r.assertionUid AS assertionUid, collect(DISTINCT loc.uid) AS locatorUids\nORDER BY validFrom, statusUid, assertionUid LIMIT 200",
+      "statementDigest": "sha256:96560baf403df5bb3b244ac65c78d63c4d7d530ea47a959df77eb9f5d4464f8a",
+      "parameters": {
+        "uid": {
+          "type": "string",
+          "pattern": "^hu:"
+        }
+      },
+      "outputColumns": [
+        "statusUid",
+        "kind",
+        "family",
+        "jurisdiction",
+        "validFrom",
+        "validTo",
+        "assertionUid",
+        "locatorUids"
+      ],
+      "language": "CYPHER_5",
+      "statementKind": "read",
+      "status": "candidate"
+    }
+  ]
+}

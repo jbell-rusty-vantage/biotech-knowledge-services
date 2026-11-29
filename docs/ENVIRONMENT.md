@@ -58,11 +58,18 @@ are no longer read anywhere.
 | `BKS_BIOTECH_DB_PROJECT_REF` | no | executor startup (`apps/executor/src/index.ts`, `mcp.ts` via `assertBiotechDbPlane`) | no plane check |
 | `BKS_BIOTECH_DB_URL` | no | product BFF (issuer fallback `<url>/auth/v1`); `SupabaseStorageObjectStore.fromEnv` (library; no process wires it yet) | BFF needs `BFF_SESSION_ISSUER`; Storage custody unavailable |
 | `BKS_BIOTECH_DB_PUBLISHABLE_KEY` | no | nothing (declared) | no effect |
-| `BKS_BIOTECH_DB_SECRET_KEY` | yes | `SupabaseStorageObjectStore.fromEnv` (library) | Storage custody refuses `BKS_AUTHORITY_UNAVAILABLE` |
+| `BKS_BIOTECH_DB_SECRET_KEY` | yes | `SupabaseStorageObjectStore.fromEnv` (library); `bks-intake` uploads to bucket `source-intake` | Storage custody refuses `BKS_AUTHORITY_UNAVAILABLE` |
 | `BKS_BIOTECH_DB_JWKS_URL` | no | product BFF session verification | BFF refuses to start |
-| `BKS_BIOTECH_DB_ADMIN_DSN` | yes | never by a fixed name: pass the NAME to `scripts/install-biotech.mjs --pg-admin-dsn-env`, or as `database_url_env` of a target file | installers refuse `TARGET_DSN_MISSING` |
+| `BKS_BIOTECH_DB_ADMIN_DSN` | yes | installers only by the NAME passed to `scripts/install-biotech.mjs --pg-admin-dsn-env` or `database_url_env`; `bks-intake` (packages/source-intake) by this fixed name | installers refuse `TARGET_DSN_MISSING`; `bks-intake` refuses to start |
 | `BKS_BIOTECH_DB_VERIFICATION_DSN` | yes | executor dispatch consumer and official-read fallback; `bks admission consume`; installer presence check | dispatch module not advertised; official reads hold (`authority_unavailable`) |
 | `BKS_BIOTECH_DB_VERIFICATION_READ_DSN` | yes | executor official reads (read-intent v3) | falls back to `BKS_BIOTECH_DB_VERIFICATION_DSN` |
+| `BKS_INTAKE_BUCKET` / `_DATA_DIR` / `_USER_AGENT` / `_POLITENESS_MS` / `_YTDLP` | no | `bks-intake` (packages/source-intake) | defaults: `source-intake`, `runs/source-intake`, generic client name, 750 ms, `uvx yt-dlp` |
+| `BKS_INTAKE_YOUTUBE_API_KEY` | yes | the `youtube-channel` adapter; copy of `.secrets/tools.env` | YouTube streams cannot be listed |
+| `BKS_INTAKE_MEDIA_BUCKET` / `BKS_INTAKE_PACKAGE_BUCKET` | no | publish stage / mission packages | defaults `media-streams` / `mission-packages` (private buckets on biotech-db Storage) |
+| `BKS_INTAKE_APIFY_API_KEY` / `BKS_INTAKE_APIFY_BUDGET_USD` | yes / no | the captions stage (provider `apify`); copy in `.secrets/tools.env` | paid transcripts unavailable; the ledger caps total spend at 25 USD |
+| `BKS_INTAKE_API_TOKEN` | yes | `apps/intake-api` (and the studio in mission-control-web, server-side) | the API refuses to start |
+| `BKS_INTAKE_API_PORT` / `BKS_INTAKE_API_HOST` | no | `apps/intake-api` | defaults 3210 / 127.0.0.1 |
+| `BKS_INTAKE_ANTHROPIC_API_KEY` | yes | `bks-intake derive` when `ANTHROPIC_API_KEY` is unset | derive cannot call the model |
 | `BKS_BIOTECH_GRAPH_INSTANCE_ID` | no | nothing (declared) | no effect |
 | `BKS_BIOTECH_GRAPH_URI` | no | `neo4jConfigFromEnv` (executor, MCP, CLI), GraphQL API, installers, `scripts/ops`, `scripts/migration` | executor serves without a graph; GraphQL API refuses to start |
 | `BKS_BIOTECH_GRAPH_USERNAME` / `_PASSWORD` | password | same as the URI; GraphQL API only as a warned fallback | executor/CLI cannot connect |

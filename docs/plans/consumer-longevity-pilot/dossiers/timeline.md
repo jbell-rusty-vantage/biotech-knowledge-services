@@ -1,0 +1,13 @@
+# Timeline · Mitopure
+
+<a id="start"></a>
+
+The two controlled trials distinguish a change in selected muscle measures from success on the prespecified primary tests. In 66 adults aged 65–90, 1,000 mg urolithin A daily for four months did not significantly improve six-minute walk distance or maximal ATP production versus placebo. Secondary endurance measures improved. A second four-month study in middle-aged adults found strength improvements and no significant change in the primary peak-power outcome. Muscle-related activity is plausible within these populations. Survival and generalized reversal of aging were not established. [Older-adult trial](https://pubmed.ncbi.nlm.nih.gov/35050355/) · [Middle-aged trial](https://pubmed.ncbi.nlm.nih.gov/35584623/)
+
+**Edition and process.** NIH label 325596, entered November 22, 2024, lists Amazentis SA in its contacts without specifying a contact role. Two vegan softgels supply 500 mg of Mitopure urolithin A, the only named active. Fat, saturated fat, calories and sodium are separately disclosed nutrition lines. The current US product concurs on dose and vegan dosage form. The label omits a product-version code. [NIH label](https://api.ods.od.nih.gov/dsld/v9/label/325596) · [Vegan softgels](https://www.timeline.com/products/mitopure-softgels-vegan)
+
+The worked patent example places 250 mg urolithin A in a softgel fill with lecithin, medium-chain triglycerides and glycerol monostearate. The 830 mg fill is distinct from the 270 mg shell, whose ingredients include gelatin. Example 3 expressly identifies a softgel made as in Example 2 for the clinical study described there. The vendor has not established that this shell or manufacturing record belongs to the current vegan retail edition. The word *Mitopure* and a matching amount per capsule do not identify a lot. [US11969408B2, Examples 2 and 3](https://patents.google.com/patent/US11969408B2/en)
+
+**Census and cases.** Nineteen linked US supplement, sample, bundle, accessory and skincare listings appear in the captured catalog pages. These include softgels, powder, gummies and distinct topical products. The focused case-report search returned one unrelated clinical report. No product-edition case report was verified. [Supplement shop](https://www.timeline.com/shop) · [Skincare shop](https://www.timeline.com/skincare/shop) · [Catalog](offers.csv) · [Source inventory](sources.json)
+
+**Codex review of Eve.** The full patent and label establish the shell mismatch. The label's contact field cannot establish Amazentis's manufacturing role by itself. The human-study doses, endpoints and trial identities remain separate from the retail label. [Membership rows](members.csv) · [Original Eve result fingerprints](../eve/mission-results.json)

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "eve-agent-contract.v1",
+  "id": "evidence-tru-row-review-v1",
+  "title": "Independent review of the archived TruAge recommendation",
+  "objective": "Recover the exact source page and row for the vendor's recommendation and review the limits of that evidence.",
+  "successCriteria": ["The reviewer invokes search_evidence_chunks, returns the source span and identifies the correct marker and page.", "The answer distinguishes attribution from treatment efficacy."],
+  "instructions": "Call agent_1 once. Give it the question: In the archived TruDiagnostic report, which HbA1c row mentions dihydroberberine and what does that passage establish? Tell it to use the local search tool first. Wait for its reply, then save review.json containing the returned source, page, row, ranked chunk ID, ambiguity, efficacy judgment and any failures. No external research or sandbox. Finish.",
+  "model": {"id":"openai/gpt-6.1-terra","route":"direct-openai","reasoning":"low"},
+  "tools": ["save_artifact"],
+  "subagents": [{
+    "kind":"local-slot", "name":"reviewer", "description":"Verifies the vendor's HbA1c row against retrieved evidence.",
+    "instructions":"Your FIRST action must invoke search_evidence_chunks with query HbA1c dihydroberberine recommendations. Inspect the actual returned candidate spans, marker and page. Return the original ranked chunk ID and rank, the correct row, page and evidence limits. Flag a repeated phrase in the wrong row if it appears. Do not use other tools, web search or a sandbox.",
+    "model":{"id":"anthropic/claude-sonnet-5.5","route":"direct-anthropic","reasoning":"low"},
+    "tools":["search_evidence_chunks"]
+  }],
+  "budget":{"maxCostUsd":0.3,"maxNewInputTokens":35000},
+  "outputs":[{"name":"review.json","description":"Independent reviewer passage recovery and scoped decision."}]
+}
