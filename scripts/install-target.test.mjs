@@ -11,7 +11,7 @@
 //                                                                       throwaway database: applied, current, conflict,
 //                                                                       rotation with retire
 // Never a remote host: both URIs must be loopback.
-//   BKS_TEST_MC_ROOT=<MC checkout>   the Mission Control checkout to test against (default ../../platform/mission-control;
+//   BKS_TEST_MC_ROOT=<MC checkout>   the Mission Control checkout to test against (default ../../platform/agentic-mission-control;
 //                                    a worktree holding a release before it is merged); passed as --mc-root.
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
@@ -31,9 +31,9 @@ import {
 import { COMPONENT_LOGIN_REFUSED, COMPONENT_SET_ROLES, KS_COMPONENT_PIN, PINS, componentCli, main, planComponentGrants, sealKey, sealKeyOptions, checkSealKeyInputs, scrubOutput } from "./install-biotech.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const mcRoot = resolve(process.env.BKS_TEST_MC_ROOT ?? join(ROOT, "..", "..", "platform", "mission-control"));
+const mcRoot = resolve(process.env.BKS_TEST_MC_ROOT ?? join(ROOT, "..", "..", "platform", "agentic-mission-control"));
 const mcRootArgs = process.env.BKS_TEST_MC_ROOT ? ["--mc-root", mcRoot] : [];
-const ksCli = resolve(ROOT, "..", "..", "platform", "knowledge-services", "packages", "knowledge-db-contract", "dist", "cli.js");
+const ksCli = resolve(ROOT, "..", "..", "platform", "agent-knowledge-services", "packages", "knowledge-db-contract", "dist", "cli.js");
 const missionDb = join(mcRoot, ".venv", process.platform === "win32" ? "Scripts/mission-db.exe" : "bin/mission-db");
 const scratch = join(ROOT, ".scratch", "sprint-oc", "test-install-target");
 const refusal = (code) => (error) => { assert.ok(error instanceof Refused, String(error)); assert.equal(error.code, code); return true; };
@@ -246,7 +246,7 @@ describe("pins", () => {
   });
   it("the KS pin is one line and matches the component at --ks-root (default: the KS main checkout)", { skip: !existsSync(ksCli) && "KS dist not built" }, () => {
     assert.deepEqual(Object.keys(KS_COMPONENT_PIN), ["version", "digest"]);
-    assert.equal(componentCli(resolve(ROOT, "..", "..", "platform", "knowledge-services")), ksCli);
+    assert.equal(componentCli(resolve(ROOT, "..", "..", "platform", "agent-knowledge-services")), ksCli);
     const manifest = JSON.parse(spawnSync(process.execPath, [ksCli, "manifest"], { encoding: "utf8" }).stdout.replace(/^[^{]*/, ""));
     assert.equal(manifest.component_version, KS_COMPONENT_PIN.version, "update KS_COMPONENT_PIN when --ks-root moves to a new release");
     assert.equal(manifest.component_digest, KS_COMPONENT_PIN.digest);
@@ -374,7 +374,7 @@ describe("CLI refusals before any connection", () => {
 
 // ------------------------------------------------------------------------------------------- seal-key (W1 D25)
 const SEAL_ADMIN = process.env.INSTALL_SEAL_PG_ADMIN_DSN;
-const sealKsRoot = resolve(process.env.BKS_TEST_KS_ROOT ?? join(ROOT, "..", "..", "platform", "knowledge-services"));
+const sealKsRoot = resolve(process.env.BKS_TEST_KS_ROOT ?? join(ROOT, "..", "..", "platform", "agent-knowledge-services"));
 const sealKsReady = existsSync(join(sealKsRoot, "packages", "knowledge-db-contract", "dist", "cli.js"));
 function sealPem(dir, name) {
   const path = join(dir, name);
@@ -852,7 +852,7 @@ describe("real PostgreSQL: component-grants for a non-superuser admin login (OVE
 // The remotes run KS 2.4.0; the pin is 2.5.0. A copy of this installer that differs only in the KS pin line installs
 // 2.4.0 (component tree from KS history); the real installer then upgrades in place and repeats. Without a local
 // graph each run stops after the mission-control step (the graph is not part of this proof).
-const KS_ROOT = resolve(ROOT, "..", "..", "platform", "knowledge-services");
+const KS_ROOT = resolve(ROOT, "..", "..", "platform", "agent-knowledge-services");
 const KS_240 = { rev: "b45adf5", version: "2.4.0", digest: "sha256:309a8c9b8ac792a9f9cf1d6b9ff1070bba763f6c7113750847680d4c9c5c64c7" };
 const ksHistory = spawnSync("git", ["-C", KS_ROOT, "cat-file", "-e", `${KS_240.rev}^{commit}`]).status === 0;
 // The component tree at `rev`, byte for byte from git objects (no tar: portable on Windows).

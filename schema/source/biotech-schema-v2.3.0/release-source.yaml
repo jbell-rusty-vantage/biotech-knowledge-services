@@ -1,0 +1,85 @@
+# Release source configuration (read by scripts/release/generate.mjs).
+# Authored in biotech-knowledge-services schema/source/biotech-schema-v2.3.0 (R-BC1, owner approval 2026-11-23; parent v2.2.0, R-SV11).
+format: bks-release-source.v1
+releaseId: biotech-schema-v2.3.0
+version: 2.3.0
+createdAt: "2026-11-23T00:00:00.000Z"
+description: "Minor release of biotech-schema-v2.2.0 (R-BC1, owner approval 2026-11-23 of docs/plans/bio-computation-2026-11/PROPOSAL.md phase P1): new module D14 computational biology (ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult; ten relationship types including the SUPPORT-gated DESIGNED_WITH_MODEL bridge from D1/D2/D5), twenty-two predicates, sixteen qualifiers, seven requested identifier schemes (disabled until a capture route is exercised), identity rules ID-17..ID-22, projection rules PR-12..PR-15, nine forbidden implications, and additive enum values in K, D2, D7 and D13. No existing label, relationship type, field or enum value is removed or changed."
+parentRelease:
+  releaseId: biotech-schema-v2.2.0
+  schemaDigest: sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576
+  contentTreeDigest: sha256:4f6b35af801894420068a91acab33dbf8c95dab6f1d5bbad31447b7bc0504673
+  schemaReleaseDigest: sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74
+releaseNotes:
+  - "D14 (new module): ModelVersion (family as familyKey, the D4 AlgorithmVersion precedent), DataAssetVersion, BenchmarkVersion, EvaluationResult; relationship types DEVELOPED_BY, DERIVED_FROM_MODEL, BUILT_ON_MODEL (episode), TRAINED_ON, DATA_PROVIDED_BY, MODEL_DISTRIBUTED_BY (episode), EVALUATES_ON (structural), RESULT_OF_MODEL, RESULT_ON_BENCHMARK and DESIGNED_WITH_MODEL (projectionGate SUPPORT, required qualifier contributionStage=), declared on ModelVersion with direction IN so D1, D2 and D5 spend no field"
+  - "predicates: ten authorizing entries for the D14 typed edges plus USES_MODEL, IMPLEMENTS_MODEL, ORGANIZES_BENCHMARK (assertion-only) and TERMS_STATED, PARAMETER_COUNT, TRAINING_COMPUTE_STATED, BIOSAFETY_MEASURE_STATED, HIT_RATE_CLAIMED, BUSINESS_MODEL_STATED, VALUATION_AMOUNT, DEAL_AMOUNT, CONTEXT_OF_USE_STATED (literal)"
+  - "qualifiers: developerRole=, derivationKind=, dataRole=, contributionMode=, providerRole=, contributionStage=, component=, termsClass=, countBasis:, precision=, assayKind:, targetCount:, denominatorText:, thresholdText:, businessModel=, valuationBasis="
+  - "identifier schemes (requested, writeStatus disabled per ID-02): HUGGINGFACE_REPO, GITHUB_REPO, ARXIV, SWHID, BIOIMAGE_IO, CELLXGENE_COLLECTION, SEQUENCE_DIGEST; executor normalization rules lower-v1, arxiv-v1 and sequence-digest-v1 added in packages/kg-ops"
+  - "additive enum values: kernel AssessmentKind AI_CONTRIBUTION; D2 MolecularEntityKind DESIGNED_PROTEIN; D7 OrganizationKind TECHNOLOGY_OR_AI_DEVELOPER, COMPUTE_OR_CLOUD_PROVIDER; D13 EventKind MODEL_RELEASE, DATA_RELEASE; D13 EventRole LICENSOR, LICENSEE, COMPUTE_PROVIDER, DATA_CONTRIBUTOR, MODEL_PROVIDER"
+  - "rules: identity ID-17..ID-22, projection PR-12..PR-15 and notReported for ModelVersion / DataAssetVersion, temporal rows for the ten D14 types; workspace domain computational-biology"
+  - "query-catalog/explain.json: inherited unchanged from biotech-schema-v2.2.0 (no query source changed); Q-D14 templates are not in this release and need EXPLAIN evidence on a disposable Neo4j before they are added"
+  - "deferred to P2 (proposal section 8): ComputeSystem and compute predicates, D8 regulatory record kinds, the ai-native-discovery frontier (decision BC-D5), Patent CONCERNS to MolecularEntity"
+metricsBaseline:
+  nodeTypes: 73
+  relationshipTypes: 116
+forbiddenImplications:
+  - premise: DESIGNED_WITH_MODEL
+    conclusion: HAS_APPROVED_INDICATION
+    why: computational origin is never evidence of benefit or approval (R-BC1, PR-14)
+  - premise: INVOLVES
+    conclusion: DESIGNED_WITH_MODEL
+    why: taking part in a deal with an AI company says nothing about how a molecule was found (R-BC1, PR-14)
+  - premise: HOLDS_STAKE
+    conclusion: DEVELOPED_BY
+    why: an investor is not a developer; investor, compute supplier, co-developer and distributor are distinct roles (R-BC1)
+  - premise: HOLDS_STAKE
+    conclusion: MODEL_DISTRIBUTED_BY
+    why: a stake never implies distribution (R-BC1)
+  - premise: DATA_PROVIDED_BY
+    conclusion: DEVELOPED_BY
+    why: contributing data, including to a federated model, is not building the model (R-BC1)
+  - premise: TRAINED_ON
+    conclusion: TERMS_STATED
+    why: training use never establishes a licence to the data (R-BC1)
+  - premise: DERIVED_FROM_MODEL
+    conclusion: TERMS_STATED
+    why: terms are never inherited along model lineage (ID-18)
+  - premise: RESULT_OF_MODEL
+    conclusion: HIT_RATE_CLAIMED
+    why: an in-silico benchmark result is never a wet-lab or clinical result (R-BC1)
+  - premise: USES_MODEL
+    conclusion: DESIGNED_WITH_MODEL
+    why: using a model is not evidence that a molecule was designed with it (R-BC1, PR-14)
+catalogCapabilityGates:
+  OD-44: vectors.native
+catalogPatch: query-catalog/sources/s4/catalog-patch.json
+questionStatus: query-catalog/sources/s4/question-status.json
+excludedFromFrozenDigestSet: {}
+provenance:
+  sourceRepository: biotech-knowledge-services
+  sourcePath: schema/source/biotech-schema-v2.3.0
+  bksCommit: c55d07ac8e3829aaaefa88c24621253fa8c59e82
+  bksCommitRule: "base commit of biotech-knowledge-services when this source tree was authored (fixed here so generation stays deterministic); the tree was uncommitted at creation, so the release identity is the content-tree digest (sourceRevision.dirtySnapshotDigest)"
+  initializedFrom:
+    releaseId: biotech-schema-v2.2.0
+    path: schema/source/biotech-schema-v2.2.0
+    schemaReleaseDigest: sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74
+decisionLedger:
+  source: biotech-knowledge-services schema/source/biotech-schema-v2.3.0/decisions/DECISIONS.md
+  input: "v2.0.2 decisions/DECISIONS.md (160-entry v2 closeout ledger) plus the appended release decisions R-SV10, R-SV11 and R-BC1"
+additionalInputs:
+  legacyMap:
+    path: schema/program/final/migration/legacy-map.yaml
+    sha256: a78218f983379eaefd25bf1ed8952b41f01af693b6d4f0ac1267b3f84568f32b
+    author: S8 (migration / qualification)
+    note: "carried from v2.0.2 (migration/legacy-map.yaml, hosted verbatim); its target block still names an earlier release and a ${SCHEMA_RELEASE_DIGEST} placeholder: the binding authority is this release.json"
+  s4CatalogPatch:
+    source: docs/plans/schema-v2-service-release/reports/S4-catalog-patch.json
+    path: query-catalog/sources/s4/catalog-patch.json
+    sha256: ce344c25afce43559acdb8b00e7e24d5dd752395069aff5833a626f51f7bb95c
+    author: S4 (native reads)
+  s4QuestionStatus:
+    source: docs/plans/schema-v2-service-release/reports/S4-question-status.json
+    path: query-catalog/sources/s4/question-status.json
+    sha256: 83e72d55c6e9668e57b8a25a75daf09b6fa89684b6a5a9cf63e17207961613bd
+    author: S4 (native reads)

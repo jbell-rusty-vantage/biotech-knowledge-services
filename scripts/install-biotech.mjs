@@ -556,7 +556,7 @@ async function graphClient(neo4j) {
 // graph content and KsReleaseMarker. Receipt (JSON + .txt summary) and step journal are written in `finally`.
 export async function wipe(argv) {
   const dryRun = argv.includes("--dry-run");
-  const mcRoot = resolve(option(argv, "mc-root") ?? join(ROOT, "..", "..", "platform", "mission-control"));
+  const mcRoot = resolve(option(argv, "mc-root") ?? join(ROOT, "..", "..", "platform", "agentic-mission-control"));
   const schemas = selectSchemas(option(argv, "schemas"));
   const evidenceDir = resolve(option(argv, "evidence-dir") ?? join(DEFAULT_EVIDENCE, "wipe"));
   assertIgnored(ROOT, evidenceDir);
@@ -663,7 +663,7 @@ export async function main(argv = process.argv.slice(2)) {
   if (!remoteMode && (option(argv, "target") || option(argv, "confirm-target") || option(argv, "confirm-graph"))) {
     throw new Refused("REMOTE_REINSTALL_FLAG_REQUIRED", "--target/--confirm-target/--confirm-graph install only with --remote-reinstall");
   }
-  const mcRoot = resolve(option(argv, "mc-root") ?? join(ROOT, "..", "..", "platform", "mission-control"));
+  const mcRoot = resolve(option(argv, "mc-root") ?? join(ROOT, "..", "..", "platform", "agentic-mission-control"));
   const uri = option(argv, "neo4j-uri") ?? "";
   let pg;
   let remote = null;
@@ -696,7 +696,7 @@ export async function main(argv = process.argv.slice(2)) {
   const ctx = {
     pg, remote, createDatabase: argv.includes("--create-database"), componentInstallationId, mcInstallationId, componentLogin,
     neo4j: { uri, host: graphHostName, user: option(argv, "neo4j-user") ?? "neo4j", passwordEnv: option(argv, "neo4j-password-env") },
-    ksRoot: resolve(option(argv, "ks-root") ?? join(ROOT, "..", "..", "platform", "knowledge-services")),
+    ksRoot: resolve(option(argv, "ks-root") ?? join(ROOT, "..", "..", "platform", "agent-knowledge-services")),
     // --ks-component-root: the KS CLI's --component-root (default: the component inside --ks-root); the pin still applies.
     ksComponentArgs: option(argv, "ks-component-root") ? ["--component-root", resolve(option(argv, "ks-component-root"))] : [],
     mcRoot, mcLock: resolve(option(argv, "mc-lock") ?? join(mcRoot, PINS.missionControl.lockPath)),

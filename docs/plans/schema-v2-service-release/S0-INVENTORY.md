@@ -14,8 +14,8 @@ Lead-authored, read-only inventory. Sanitized: no secret values, no raw producti
 | Generated workspace | `workspace/` 1,394 files at fingerprint `sha256:72282103...`, rendererVersion 0.1.0, built from v1 |
 | BKS commit | `main` @ `431c8a7c287ee3d914843390a080dbfbe949acdc`; dirty: `README.md`, `docs/deployment/graphql-api.md` (pre-existing, preserved), untracked `docs/plans/` (this packet) |
 | biotech-meta | `main` @ `638aef572383062401b341802adcf01521136ff7`, clean; `docs/schema/` holds the v1 proposal, `catalog/schema.yaml`, `neo4j/*.cypher`, `ontology-lab/`; no AGENTS.md in that repository |
-| platform/knowledge-services | `main` @ `28c44222...`, heavily dirty (user work in progress; untouched by this release) plus 5 retained maintenance worktrees |
-| platform/mission-control | `main` @ `2d20f62f...`, heavily dirty (user work in progress; untouched by this release) |
+| platform/agent-knowledge-services | `main` @ `28c44222...`, heavily dirty (user work in progress; untouched by this release) plus 5 retained maintenance worktrees |
+| platform/agentic-mission-control | `main` @ `2d20f62f...`, heavily dirty (user work in progress; untouched by this release) |
 | pnpm lockfile | present; dependency identity is recorded by S1 release qualification |
 
 ## 2. Repository build/test baseline (run 2026-10-11)

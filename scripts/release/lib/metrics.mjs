@@ -9,9 +9,11 @@
  * one-type exception against the original 14 (OD-46).
  */
 const KERNEL_MEANING = ["ASSESSES", "DERIVED_FROM", "MENTIONS", "RENDITION_OF"];
-const BASELINE = { nodeTypes: 69, relationshipTypes: 106, pairsCollapsed: 181, pairsExpanded: 848, widestUnion: 5 };
+const BASE = { nodeTypes: 69, relationshipTypes: 106, pairsCollapsed: 181, pairsExpanded: 848, widestUnion: 5 };
 
-export function buildMetrics({ model, manifest }) {
+export function buildMetrics({ model, manifest, baseline: override = null }) {
+  // v2.3.0+: a release that adds types states its own baseline (release-source.yaml metricsBaseline); older releases keep the constant.
+  const BASELINE = { ...BASE, ...(override ?? {}) };
   const order = manifest.modules.map((m) => m.id);
   const perModule = Object.fromEntries(order.map((m) => [m, { nodeTypes: 0, relationshipTypes: 0, pairsCollapsed: 0, pairsExpanded: 0 }]));
   for (const n of model.nodes.values()) perModule[n.module].nodeTypes++;

@@ -54,6 +54,7 @@ const MODULE_OWNERS = {
   D4: "diagnostics, biomarkers and measurement", D5: "interventions, protocols and safety", D6: "consumer products and commerce", D7: "organizations, people and money",
   D8: "manufacturing, quality, regulation and IP", D9: "sources, media and discourse", D10: "derived knowledge: associations, insights, reports, recommendations",
   D11: "bio-medical tooling action space", D12: "food and nutrition", D13: "frontiers, breakthroughs and events",
+  D14: "computational biology: models, data assets and evaluations",
 };
 
 export async function generate(releaseDir, options = {}) {
@@ -98,7 +99,7 @@ export async function generate(releaseDir, options = {}) {
   const corrections = existsSync(resolve(releaseDir, "reports/corrections.json")) ? JSON.parse(read("reports/corrections.json")) : { predicateDispositions: [] };
 
   // 3. Validation params (FU-08).
-  const params = buildValidationParams({ model, nodeRegister, relRegister, predicates, identifierSchemes, schemaDigest, releaseId, operational });
+  const params = buildValidationParams({ model, nodeRegister, relRegister, predicates, identifierSchemes, schemaDigest, releaseId, operational, extraImplications: cfg?.forbiddenImplications ?? [] });
   problems.push(...params.problems.map((p) => `params: ${p}`));
   const paramsText = prettyJson(params.params);
   out.set("validation/validation-params.json", paramsText);
@@ -134,7 +135,7 @@ export async function generate(releaseDir, options = {}) {
   out.set("query-catalog/catalog.json", catalog.text);
 
   // 6. Reports.
-  const metrics = buildMetrics({ model, manifest });
+  const metrics = buildMetrics({ model, manifest, baseline: cfg?.metricsBaseline ?? null });
   problems.push(...metrics.problems.map((p) => `metrics: ${p}`));
   out.set("reports/metrics.json", prettyJson(metrics.metrics));
   const predReport = buildPredicateReport({ predicates, corrections, model, releaseId });

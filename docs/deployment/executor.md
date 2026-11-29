@@ -14,7 +14,7 @@ read service (`/kg/read`, `/kg/read/cypher`), the schema workspace routes (`/sch
 
 Release state: the repository pins `biotech-schema-v2.2.0` (2026-10-25). The Sprint OC W0 disposable reinstall installed
 the v2.2.0 DDL and `KsReleaseMarker` on Aura `8032ec07` on 2026-10-28
-([W0 release bundle](../../../../platform/mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md);
+([W0 release bundle](../../../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md);
 not re-verified live), so the deployed v2.0.2 executor no longer matches that graph's release marker. The next deploy is
 a new build of the release chosen in the schema discussion; the Fly configuration below is the reviewed target.
 

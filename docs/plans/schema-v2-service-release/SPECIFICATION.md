@@ -13,7 +13,7 @@ Status: selected implementation direction, 2026-10-11. MUST denotes release requ
 | Mission Control | Mission/run/attempt lifecycle, capability bindings, grants, budgets, immutable artifact references, effect dispatch and reconciliation, acceptance | Graph mutation semantics or scientific truth |
 | Product application/BFF | User sessions, entitlements, saved work, screen composition, consumer operation selection | Direct canonical ingestion or service credentials shipped to clients |
 
-Keep `platform/knowledge-services/packages/knowledge-db` and its AI Engineer database bindings intact while extracting interfaces. Build the Neo4j adapter here. A common operation can preserve an opaque, versioned native payload; it does not need backend-equivalent internals. Cross-repository integration uses published HTTP/SDK/MCP/CLI contracts. No Mission Control kernel import may reach this repository or branch on `biotech`.
+Keep `platform/agent-knowledge-services/packages/knowledge-db` and its AI Engineer database bindings intact while extracting interfaces. Build the Neo4j adapter here. A common operation can preserve an opaque, versioned native payload; it does not need backend-equivalent internals. Cross-repository integration uses published HTTP/SDK/MCP/CLI contracts. No Mission Control kernel import may reach this repository or branch on `biotech`.
 
 ```mermaid
 flowchart LR
