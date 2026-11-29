@@ -30,7 +30,7 @@ export function executorOpsOf(mutations) {
   return { ops: [...ops].sort(), policy: text, stated: true };
 }
 
-export function buildValidationParams({ model, nodeRegister, relRegister, predicates, identifierSchemes, schemaDigest, releaseId = RELEASE_ID, operational = null }) {
+export function buildValidationParams({ model, nodeRegister, relRegister, predicates, identifierSchemes, schemaDigest, releaseId = RELEASE_ID, operational = null, extraImplications = [] }) {
   const problems = [];
   const nodeNames = new Set(model.nodes.keys());
   // uid tokens and executor permissions from the node register (every current node gets a token: FU-08)
@@ -82,6 +82,8 @@ export function buildValidationParams({ model, nodeRegister, relRegister, predic
     ["LISTING_FOR", "SELLER_OF_RECORD", "hosting a listing never implies being the seller of record (pinned HOSTS_LISTING -> SELLS_PRODUCT)"],
     ["MEASURED_CONTENT_IN_PRODUCT", "DECLARES_COMPONENT", "a lab measurement never becomes a label declaration (FX-05)"],
     ["LICENSED_TO", "STATUS_OF", "licence validity never implies market presence or approval status (MD-D8-02, MD-D10-05)"],
+    // v2.3.0+: release-declared pairs (release-source.yaml forbiddenImplications: [{premise, conclusion, why}]).
+    ...extraImplications.map((x) => [x.premise, x.conclusion, x.why]),
   ].filter(([a, b, why]) => {
     const ok = v2Names.has(a) && v2Names.has(b);
     if (!ok) problems.push(`implication pair ${a} -> ${b} names a non-v2 name (${why})`);
