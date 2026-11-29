@@ -3610,6 +3610,81 @@
                         "properties": {
                           "target": {
                             "type": "string",
+                            "const": "document-chunk"
+                          },
+                          "snapshotRef": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$"
+                          },
+                          "snapshotHash": {
+                            "type": "string",
+                            "pattern": "^sha256:[0-9a-f]{64}$"
+                          },
+                          "textVersionHash": {
+                            "type": "string",
+                            "pattern": "^sha256:[0-9a-f]{64}$"
+                          },
+                          "textBasis": {
+                            "type": "string",
+                            "pattern": "^[A-Z][A-Z0-9_]*$"
+                          },
+                          "extractorVersion": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "normalizationVersion": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "chunkerVersion": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "chunkIndex": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 9007199254740991
+                          },
+                          "startOffset": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 9007199254740991
+                          },
+                          "endOffset": {
+                            "type": "integer",
+                            "exclusiveMinimum": 0,
+                            "maximum": 9007199254740991
+                          },
+                          "text": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 24000
+                          }
+                        },
+                        "required": [
+                          "target",
+                          "snapshotRef",
+                          "snapshotHash",
+                          "textVersionHash",
+                          "textBasis",
+                          "extractorVersion",
+                          "normalizationVersion",
+                          "chunkerVersion",
+                          "chunkIndex",
+                          "startOffset",
+                          "endOffset",
+                          "text"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "target": {
+                            "type": "string",
                             "const": "derived-edge"
                           },
                           "relationshipType": {
