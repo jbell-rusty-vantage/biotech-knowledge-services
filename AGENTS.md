@@ -1,37 +1,47 @@
-# AGENTS.md — biotech-knowledge-services
+# Biotech Knowledge Services
 
-Use [private BellLabs GitHub Issues](https://github.com/jbell-rusty-vantage/belllabs-design/issues) for internal work. Search by `biotech/biotech-knowledge-services` or use a known issue number in `jbell-rusty-vantage/belllabs-design`. Keep private issue text out of public repositories.
+## What it is and the plan in force
 
-Knowledge services for the BellLabs biotech knowledge graph: schema workspace, deterministic read/ingest executor, GraphQL API, agent skills. Read [README.md](README.md) and [service navigation](docs/NAVIGATION.md) for current ownership, APIs and retrieval; this file is the working contract for agents editing the repo.
+BKS owns the Biotech graph schema, generated workspace, deterministic graph operations and consumer API. [PIN.json](schema/pinned/PIN.json) and the [workspace manifest](workspace/manifest.json) declare **biotech-schema-v2.4.0**. Match the full `schemaReleaseDigest`. The pin records a dirty authoring directory at 87e2c3c. Commit 9c8e77c published the source, pin and workspace together.
 
-## Ground rules
+For current work use [private BellLabs Issues](https://github.com/jbell-rusty-vantage/belllabs-design/issues). In BellLabs Design, the December 12 Biotech plan points to **U52** for version reconciliation. Check the live assignment before claiming work. Keep private issue contents out of this public repository.
 
-Sprint V's [minimal repository/database map](../../platform/agentic-mission-control/docs/specs/archive/provider-consolidation-2026-10/sprint-v/START-HERE.md) (archived) distinguishes Aura domain data, Fly services, app Supabase and runtime persistence; read it before selecting a migration or test target.
+## Run
 
-- `pnpm`, never npm/yarn. Node ≥ 22. Build with `pnpm build` (tsc project references); test with `pnpm test` (unit) and `BKS_INTEGRATION=1 … pnpm test` (needs `scripts/neo4j-test.sh up`).
-- `schema/pinned/*` is the pinned release bundle (`PIN.json` format `bks-pin.v2` plus `release/**`), byte-verified on every load by `loadRelease()`. Never edit it by hand. Owner decision 2026-10-24 (Sprint V SV-D10) makes this repository the schema author. Source trees `schema/source/biotech-schema-v2.1.0/` (initialized from the verified v2.0.2 inputs), `schema/source/biotech-schema-v2.2.0/`, `schema/source/biotech-schema-v2.3.0/` and `schema/source/biotech-schema-v2.4.0/` exist. **v2.4.0 is pinned** (2026-12-02, Jensen D3 trial evidence). Use the [agent access routes](docs/NAVIGATION.md#agent-access-to-neo4j) for workspace, MCP, direct Neo4j and optional GraphQL interaction. At the last recorded check, production Aura `8032ec07` carried the v2.3.0 `KsReleaseMarker` (graph-only re-stamp from v2.2.0 by `scripts/graph-restamp.mjs` on 2026-11-23, after a backup export); a local executor and GraphQL API built from v2.3.0 returned `/readyz` 200 against it on 2026-11-28 (read-only check). The earlier v2.2.0 graph DDL and `KsReleaseMarker` were installed on disposable Biotech Aura `8032ec07` by the Sprint OC W0 reinstall on 2026-10-28 (installer `graph-release` `applied`, per `../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md`); not re-verified live since and not qualified. The Fly services still run v2.0.2. To change the schema, copy it to a new `schema/source/<release>/` and follow `schema/source/README.md`. Use a new major version if incompatible. Generate/verify through `scripts/release/*.mjs`, then `pnpm schema:pin -- --release schema/source/<release>`. Update provenance to this authoring source; the absent historical `biotech-meta` is not a blocker or a current edit destination.
-- `workspace/` is generated. Sidecars ("workspace inputs") are authored in the selected source release's `workspace-inputs/` (see `schema/sidecars/README.md`); change them there or change the renderer, re-pin, then `pnpm workspace:build`; `pnpm workspace:verify` must pass before committing. Sidecar references are validated against the release IR at build time.
-- Contracts live in `packages/contracts` and are versioned by `schemaVersion` strings; a breaking change is a new version string plus a JSON Schema export (`pnpm contracts:json-schema`) and a Python model update.
-- Trusted planning/compilation owns proposals-to-Cypher: v2 is `packages/kg-ops/src/write/`, while `plan.ts` is the retained v1 path. Select contracts by the endpoint version. Keep it pure with respect to time (`now` injected) and deterministic: same intent + same graph state → same plan digest.
-- The apply executor writes in one transaction under the `KsIntentMarker`; never add a second write transaction to the apply path except the failed-marker record.
-- Never commit secrets or PHI. `.env` is ignored; `.env.example` lists every variable; credential names and their readers are in `config/env.registry.yaml` and `docs/ENVIRONMENT.md` (only `BKS_BIOTECH_DB_*` / `BKS_BIOTECH_GRAPH_*`, no older aliases).
-- This repository is public: [`jbell-rusty-vantage/biotech-knowledge-services`](https://github.com/jbell-rusty-vantage/biotech-knowledge-services), `main` only; history starts at a clean-slate root commit, so commit IDs cited in older documents do not resolve ([repository history](docs/REPOSITORY-HISTORY.md)). Keep `.scratch/`, `runs/` and custody evidence out of Git.
-- **Fly deploy is on hold (owner, 2026-11-07)** pending the schema change discussion and seed research: no deploy, redeploy or Fly secret change until the owner lifts it. Resume steps and the per-app secret set/unset list are at the top of `docs/ENVIRONMENT.md`.
-- Do not commit or push unless the user asks.
+From this root use Node 22+ and pnpm 11.15.1 ([package.json](package.json)). Start with a clean environment, integration disabled (`BKS_INTEGRATION=0`), no test URIs, release or workspace overrides, and no credentials.
 
-## Where things are
+| Task | Offline command or boundary |
+|---|---|
+| Up | No services needed. In a fresh clone with a populated pnpm cache, use `pnpm install --offline --ignore-scripts --frozen-lockfile` then `pnpm build`. Stop on missing dependencies. |
+| Run | `node packages/schema-workspace/dist/cli.js manifest` shows identities and counts. |
+| Status | `node packages/schema-workspace/dist/cli.js doctor --json` checks workspace files and the checkout pin. An unconfigured semantic index may skip. |
+| Check | `pnpm build` then `pnpm test` then `pnpm workspace:verify`. The last compares the tracked workspace with a fresh in-memory render. CI also runs `pnpm client:pack-check` in a temporary consumer. |
+| Live | Graph ping, disposable stack startup, integration tests, executor and API startup need separate target checks and authority. Keep them out of the offline walk. |
 
-- Parser/IR: `packages/schema-workspace/src/parse.ts`, `ir.ts`. Renderer: `render.ts`. Schema map (one deterministic Markdown file: node-edge-node, properties, growth tables): `map.ts`, `pnpm schema:map`. Executable size report: `scripts/schema-size.mjs` over a `print-schema` output. Search: `search.ts`. Slices: `slice.ts`. Sidecar loader/validator: `sidecars.ts`. CLI: `cli.ts` (`bks-schema`).
-- Read executor: `packages/kg-ops/src/read.ts`; resolver: `resolve.ts`; planner: `plan.ts`; apply/receipts: `apply.ts`; Cypher guard: `cypher.ts`; operations runner: `operations.ts`; CLI: `cli.ts` (`bks`).
-- Consumer GraphQL: `apps/graphql-api/src/main.ts`, projection and persisted-operation registry; reference product/user-session BFF: `apps/product-bff/src/main.ts`; typed client: `packages/graphql-client`. Current v2 consumer GraphQL mutations are unsupported. Executor HTTP: `apps/executor/src/index.ts`; MCP: `apps/executor/src/mcp.ts`.
-- Skills: `.agents/skills/*/SKILL.md`. Vendored upstream Neo4j skills (`neo4j-*-skill`, 29, MIT, unmodified; see `.agents/skills/_vendor-neo4j/README.md`): use `neo4j-modeling-skill` / `neo4j-cypher-skill` / `neo4j-vector-index-skill` / `neo4j-import-skill` for schema and tooling work. Examples: `examples/`. Eval harness: `evals/baseline-comparison/`.
-- Current schema state: `schema/pinned/PIN.json`, then README "Current pin and historical observations" (deployment evidence and its limits), `docs/plans/schema-v2-service-release/STATUS.md` (SV-11 section) and `INTERFACES.md`. Current program work (Sprint OC W1, Biotech provenance mirror) is routed from `../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/NEXT-SESSION.md`. The rest of `docs/plans/schema-v2-service-release/` is the dated 2026-10-11/12 v2.0.2 release record, not current state; dated deployment/Git statements require fresh verification. Historical schema program (plan, kickoff briefs, packets, decisions): `schema/program/`; `PLAN.md` first. Generated files there (`schema-map.md`, `size-report.md`) are regenerated, never edited. The agent-team run: `schema/program/fast-track/` (directive, packet contract, team, synthesis, kickoff prompts); packet scripts `scripts/packet-skeleton.mjs`, `scripts/packet-check.mjs`, `scripts/assemble-schema.mjs`; `bks-schema map --sdl <file>` maps any SDL.
-- Decisions: `docs/architecture/000*.md`. Deployment: `docs/deployment/executor.md`, `docs/deployment/graphql-api.md` (deploy on hold, see above); Fly.io operations: `.agents/skills/fly-ops/SKILL.md` (its secret names predate the env rename; `docs/ENVIRONMENT.md` wins), always via `bash scripts/fly.sh` (token `FLY_API_TOKEN` from `.env`, never printed).
+## Database and stack
 
-## Validation before handing off
+Neo4j uses `BKS_BIOTECH_GRAPH_*`. Biotech Postgres/Supabase uses `BKS_BIOTECH_DB_*`, including separate verification logins. Check [environment and target rules](docs/ENVIRONMENT.md) before use. Preserve both local login files and all registered graphs. **Fly deploy, redeploy and secret changes remain on owner hold** since 2026-11-07.
 
-```bash
-pnpm build && pnpm test
-pnpm workspace:verify
-bash scripts/neo4j-test.sh up && BKS_INTEGRATION=1 NEO4J_TEST_URI=neo4j://localhost:7690 NEO4J_TEST_PASSWORD=bks-test-password pnpm exec vitest run --project kg-ops
-```
+[Historical observations](README.md#current-pin-and-historical-observations) record Aura 8032ec07 at v2.3.0 on November 23, local v2.3.0 readiness on November 28 and Fly v2.0.2 on October 12. Current deployment is unobserved here. Require fresh target-specific executor description, graph marker and DDL evidence before assuming a match.
+
+## Find
+
+[Features, implementation and tests](features/README.md) · [Service navigation](docs/NAVIGATION.md) · [Generated workspace](workspace/START_HERE.md) · [Skill routing](.agents/skills/skill-routing.json).
+
+## Read
+
+[Schema ownership](schema/source/README.md) · [Deterministic execution](docs/architecture/0003-intent-artifacts-and-deterministic-execution.md) · [Shared boundary](docs/architecture/0005-shared-boundary-and-mission-control-adapter.md) · [Versioned interfaces](docs/plans/schema-v2-service-release/INTERFACES.md). Compare dated documents with current code.
+
+## Neighbours
+
+In the BellLabs workspace, shared Knowledge Services owns verification and the Biotech graph binding. Mission Control owns orchestration and deployment targets. The Biotech Postgres contract is a separate wrapper. The BKS installer's legacy MC 1.9.0 inputs are missing from the current MC checkout. Treat installation as blocked.
+
+## Rules
+
+- Never hand-edit [the pin](schema/pinned/), [generated cards](workspace/) or released inputs. For an approved change use a new source release and its workspace inputs. Incompatible schema changes require a major version.
+- Version breaking contracts, JSON Schema exports and Python models together. Keep time injected and planning deterministic. Preserve admission, witness checks, one apply transaction under the intent marker and the separate failed-marker exception. Consumer GraphQL mutations are unsupported.
+- Keep secrets, PHI, local runs, scratch and custody evidence out of Git. Preserve pilot fixtures. Commit and push only when requested, to main after checks.
+
+## History
+
+[Schema program](schema/program/), earlier [source releases](schema/source/), [dated release records](docs/plans/schema-v2-service-release/) and [pilot software](docs/plans/consumer-longevity-pilot/) are retained evidence. [Repository history](docs/REPOSITORY-HISTORY.md) explains older unresolved hashes.

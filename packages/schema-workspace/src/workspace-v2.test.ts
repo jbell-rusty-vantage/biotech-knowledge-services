@@ -491,9 +491,37 @@ describe("doctor and evaluation hooks", () => {
     const r = await doctor(wsDir);
     delete process.env.BKS_DOCTOR_SECRET_PROBE;
     expect(r.ok, JSON.stringify(r.checks.filter((c) => c.status === "fail"))).toBe(true);
+    expect(r.checks).toContainEqual(expect.objectContaining({ id: "pinned-release", status: "pass" }));
     expect(JSON.stringify(r)).not.toContain("do-not-print-me");
     const mismatch = await doctor(wsDir, { expectRelease: `sha256:${"0".repeat(64)}` });
     expect(mismatch.ok).toBe(false);
+  });
+
+  it("distinguishes a broken pin from an explicit standalone check and redacts errors", async () => {
+    const loadPinned = vi.fn(() => { throw new Error("sensitive parser text"); });
+    const failed = await doctor(wsDir, { loadPinned });
+    expect(failed.ok).toBe(false);
+    expect(failed.checks).toContainEqual(expect.objectContaining({ id: "pinned-release", status: "fail" }));
+    expect(JSON.stringify(failed)).not.toContain("sensitive parser text");
+    const standalone = await doctor(wsDir, { pinned: false, loadPinned, expectFingerprint: ws.manifest.workspaceFingerprint });
+    expect(standalone.ok).toBe(true);
+    expect(loadPinned).toHaveBeenCalledTimes(1);
+  });
+
+  it("refuses unexpected fingerprints in both offline CLI checks", async () => {
+    const { main } = await import("./cli.js");
+    const args = ["--dir", wsDir, "--expect-fingerprint", `sha256:${"0".repeat(64)}`, "--json"];
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    try {
+      expect(await main(["doctor", ...args])).toBe(3);
+      expect(JSON.parse(log.mock.calls[0]![0]).checks).toContainEqual(expect.objectContaining({ id: "expected-fingerprint", status: "fail" }));
+      expect(await main(["verify", ...args])).toBe(3);
+      expect(JSON.parse(error.mock.calls[0]![0]).code).toBe("RELEASE_MISMATCH");
+    } finally {
+      log.mockRestore();
+      error.mockRestore();
+    }
   });
 
   it("scores Recall@10 and exact-ID hits deterministically against gold card ids", async () => {

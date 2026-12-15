@@ -3,12 +3,13 @@
  * Checks: supported versions, on-disk integrity against the manifest inventory, index <-> card agreement (paths,
  * card digests recomputed from front matter + body), zero broken links, query catalog digest, release binding
  * (expected digest and, when available, the pinned release), and the semantic generation placeholder.
- * Output carries paths, ids and digests only; it never reads or prints environment values.
+ * Report pin failures by code only. Do not include raw parser errors or environment values.
  */
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parseCard, verifyCardDigest } from "./card.js";
+import { loadRelease, pinnedRoot, ReleaseError } from "./release.js";
 import { linksOf, RENDERER_VERSION } from "./render.js";
 import { LOOKUP_KINDS, WORKSPACE_FORMAT_V2 } from "./schema-contracts.js";
 import { notConfiguredRetriever, type SemanticRetriever } from "./semantic/retriever.js";
@@ -33,6 +34,7 @@ export interface DoctorReport {
 
 export interface DoctorOptions {
   expectRelease?: string;
+  expectFingerprint?: string;
   /** Compare against the pinned release (loadRelease). Default true; set false for an offline bundle without schema/pinned. */
   pinned?: boolean;
   retriever?: SemanticRetriever;
@@ -108,13 +110,22 @@ export async function doctor(dir: string, options: DoctorOptions = {}): Promise<
   if (options.expectRelease) {
     checks.push(options.expectRelease === ws.manifest.release.schemaReleaseDigest ? { id: "expected-release", status: "pass", summary: "workspace is bound to the expected schemaReleaseDigest" } : { id: "expected-release", status: "fail", summary: "workspace is bound to a different release (BKS_RELEASE_MISMATCH)", details: { expected: options.expectRelease, actual: ws.manifest.release.schemaReleaseDigest } });
   }
+  if (options.expectFingerprint) {
+    checks.push(options.expectFingerprint === ws.manifest.workspaceFingerprint
+      ? { id: "expected-fingerprint", status: "pass", summary: "workspace fingerprint matches" }
+      : { id: "expected-fingerprint", status: "fail", summary: "workspace fingerprint differs (BKS_RELEASE_MISMATCH)", details: { expected: options.expectFingerprint, actual: ws.manifest.workspaceFingerprint } });
+  }
   if (options.pinned !== false) {
     try {
       const pinned = (options.loadPinned ?? defaultPinned)();
-      const same = pinned.schemaReleaseDigest === ws.manifest.release.schemaReleaseDigest && pinned.schemaDigest === ws.manifest.release.schemaDigest;
+      const same = pinned.releaseId === ws.manifest.release.releaseId && pinned.schemaReleaseDigest === ws.manifest.release.schemaReleaseDigest && pinned.schemaDigest === ws.manifest.release.schemaDigest;
       checks.push(same ? { id: "pinned-release", status: "pass", summary: `matches the pinned release ${pinned.releaseId}` } : { id: "pinned-release", status: "fail", summary: `workspace was rendered from a different release than the pin (${pinned.releaseId}); rebuild with pnpm workspace:build`, details: { pinned: pinned.schemaReleaseDigest, workspace: ws.manifest.release.schemaReleaseDigest } });
     } catch (error) {
-      checks.push({ id: "pinned-release", status: "skip", summary: "pinned release not available here (offline bundle); integrity was checked against the manifest only", details: { code: (error as { code?: string }).code ?? "UNAVAILABLE" } });
+      checks.push({
+        id: "pinned-release", status: "fail",
+        summary: "cannot verify schema/pinned against its release files. Check the checkout or use --no-pinned only for a standalone workspace.",
+        details: { code: error instanceof ReleaseError ? error.code : "RELEASE_INVALID" },
+      });
     }
   }
 
@@ -134,7 +145,8 @@ export async function doctor(dir: string, options: DoctorOptions = {}): Promise<
 }
 
 function defaultPinned(): { schemaReleaseDigest: string; schemaDigest: string; releaseId: string } {
-  const pinPath = resolve(new URL("../../../schema/pinned/PIN.json", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
-  const pin = JSON.parse(readFileSync(pinPath, "utf8")) as { schemaReleaseDigest: string; schemaDigest: string; releaseId: string };
-  return { schemaReleaseDigest: pin.schemaReleaseDigest, schemaDigest: pin.schemaDigest, releaseId: pin.releaseId };
+  // Diagnose the checkout, independent of runtime overrides and any cached load.
+  const release = loadRelease({ dir: pinnedRoot(), cache: false });
+  if (!release.pin) throw new ReleaseError("RELEASE_MISSING", "PIN.json required");
+  return release.pin;
 }

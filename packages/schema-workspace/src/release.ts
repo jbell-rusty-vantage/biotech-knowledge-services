@@ -11,6 +11,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parse as parseYaml } from "yaml";
 import { canonicalJson } from "@bks/contracts";
 import type { OperationalNames, SchemaIR, ValidationParams } from "./ir.js";
@@ -165,7 +166,7 @@ function listFiles(dir: string, base = dir): string[] {
 
 function repoRootDir(): string {
   // packages/schema-workspace/src|dist -> repo root
-  return resolve(new URL("../../..", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
+  return fileURLToPath(new URL("../../../", import.meta.url));
 }
 
 export const pinnedRoot = (): string => resolve(repoRootDir(), "schema", "pinned");
@@ -248,6 +249,7 @@ function verifyAndLoad(dir: string, source: "pinned" | "override"): ReleaseBundl
   }
   // 2. The pin and the manifest agree file by file; identities match their files.
   if (pin) {
+    if (pin.releaseId !== manifest.releaseId) tampered.push("PIN.json releaseId != release.json releaseId");
     for (const [p, e] of Object.entries(listed)) if (!pin.files[p] || pin.files[p]!.sha256 !== e.sha256 || pin.files[p]!.bytes !== e.bytes) tampered.push(`PIN.json and release.json disagree on ${p}`);
     for (const p of Object.keys(pin.files)) if (p !== "release.json" && !(p in listed)) tampered.push(`PIN.json lists ${p}, release.json does not`);
   }

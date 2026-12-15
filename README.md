@@ -1,6 +1,6 @@
 # BellLabs Biotech Knowledge Services
 
-Biotech-owned services around the BellLabs Neo4j knowledge graph. Repository: public [`jbell-rusty-vantage/biotech-knowledge-services`](https://github.com/jbell-rusty-vantage/biotech-knowledge-services), `main` only; history starts at a clean-slate root commit ([repository history](docs/REPOSITORY-HISTORY.md)). **Fly deploy is on hold (owner, 2026-11-07)** pending the schema change discussion and seed research; see [ENVIRONMENT.md](docs/ENVIRONMENT.md). Start with [service navigation](docs/NAVIGATION.md) for contracts, product APIs, skill discovery and the distinction from shared platform Knowledge Services. Local source and pin verified 2026-10-15; deployment state was not queried. Two core capabilities:
+Biotech-owned services around the BellLabs Neo4j knowledge graph. Repository: public [`jbell-rusty-vantage/biotech-knowledge-services`](https://github.com/jbell-rusty-vantage/biotech-knowledge-services), `main` only; history starts at a clean-slate root commit ([repository history](docs/REPOSITORY-HISTORY.md)). **Fly deploy is on hold (owner, 2026-11-07)** pending the schema change discussion and seed research; see [ENVIRONMENT.md](docs/ENVIRONMENT.md). Start with [service navigation](docs/NAVIGATION.md) for contracts, product APIs, skill discovery and the distinction from shared platform Knowledge Services. Use [the offline guide](AGENTS.md#run) and [features and tests](features/README.md) to check this checkout. Deployment state is unobserved here. Two core capabilities:
 
 1. **Schema workspace** (`packages/schema-workspace`): the pinned `@neo4j/graphql` SDL (pinned release `biotech-schema-v2.4.0`: 73 node types, 116 relationship types) parsed into an IR and materialized as a progressive-disclosure tree an agent can search and drill into, plus scoped slices.
 2. **Knowledge-graph operations** (`packages/kg-ops`): bounded read intents, identity resolution, and a deterministic ingestion executor (intent → plan → apply → receipt) with the kernel rules of the catalog enforced, next to guarded ad hoc Cypher tools used as the baseline for comparison.
@@ -12,7 +12,7 @@ Around them: versioned contracts (`packages/contracts`, with JSON Schema exports
 | Path | What |
 |---|---|
 | `schema/pinned/` | Byte-verified v2 release bundle identified by `PIN.json`; SDL, DDL, query catalog, registers, workspace inputs and compatibility decisions. |
-| `schema/program/` | Historical schema program (plan, generated maps, packets, interviews and decisions); current v2 release record is `docs/plans/schema-v2-service-release/`. Start at `schema/program/PLAN.md`; the agent-team run is `schema/program/fast-track/` (`KICKOFF.md` has the prompts). |
+| `schema/program/` | Historical schema program (plan, generated maps, packets, interviews and decisions); dated v2 release record is `docs/plans/schema-v2-service-release/`. Start at `schema/program/PLAN.md`; the agent-team run is `schema/program/fast-track/` (`KICKOFF.md` has the prompts). |
 | `schema/sidecars/` | Pointer-only guide to upstream authored release workspace inputs and their pinned copy. |
 | `workspace/` | Generated v2 cards, `START_HERE.md`, `INDEX.md`, `manifest.json` and `search/index.jsonl`. Rebuild with `pnpm workspace:build`; verify drift with `pnpm workspace:verify`. |
 | `packages/contracts` | Zod contracts: read intent/snapshot, ingestion intent/plan/receipt, Cypher request/result, workspace manifest. `pnpm contracts:json-schema` exports JSON Schema. |
@@ -31,13 +31,16 @@ Around them: versioned contracts (`packages/contracts`, with JSON Schema exports
 Schema commands below are local discovery. The `packages/kg-ops/dist/cli.js` examples retain the v1 CLI workflow; for current v2 executor ingestion use the dedicated skill and release interfaces linked below. Apply commands require the intended target and explicit task authorization.
 
 ```bash
-pnpm install && pnpm build          # builds every package (tsc project references)
-pnpm workspace:build                 # materializes ./workspace from the verified pinned release and its workspace inputs
+pnpm install --frozen-lockfile && pnpm build
+pnpm workspace:verify                # compare existing files without regenerating
+node packages/schema-workspace/dist/cli.js doctor --json
 node packages/schema-workspace/dist/cli.js search "supplement label per serving"
 node packages/schema-workspace/dist/cli.js get task:ingest-product-label
-pnpm schema:map                      # node-edge-node map of the pinned SDL -> schema/program/schema-map.md
+```
 
-cp .env.example .env                 # BKS_BIOTECH_GRAPH_URI / _USERNAME / _PASSWORD (docs/ENVIRONMENT.md)
+The following retained commands can access or modify graph data. They are outside offline setup. Verify authorization, target and release first. Preserve existing environment files.
+
+```bash
 node packages/kg-ops/dist/cli.js ping
 node packages/kg-ops/dist/cli.js kg read examples/read-intent.example.json
 node packages/kg-ops/dist/cli.js kg plan examples/ingestion-intent.example.json --out runs/plan.json
@@ -56,7 +59,9 @@ Executor: `pnpm --filter @bks/executor dev` (HTTP on 4020) or register `apps/exe
 
 ## Root installer, remote reinstall and wipe
 
-`scripts/install-biotech.mjs` (Sprint V SV-17) installs, in order and idempotently, the pinned KS
+> **Blocked with the current Mission Control checkout.** Its legacy 1.9.0 lock and release root are absent. The following is a historical interface record. Do not run it, bypass checks or substitute other versions.
+
+`scripts/install-biotech.mjs` (Sprint V SV-17) expects, in order, the pinned KS
 `knowledge_verification` component (application `biotech`, binding `biotech-graph`), the Mission Control common
 release (1.9.0, Sprint OC target lock `sprint-oc/release/locks-190`, explicit release root `--mc-release-root`; an
 installed 1.8.0 upgrades in place by applying 0066 and 0067 only), the graph release
@@ -183,7 +188,7 @@ Kernel rules the executor enforces: every asserted edge is authorized by one Ass
 
 ## Current pin and historical observations
 
-`schema/pinned/PIN.json` and `workspace/manifest.json` bind release `biotech-schema-v2.4.0` (2026-12-02), authored in `schema/source/biotech-schema-v2.4.0/`. The Jensen trial review added three D3 enum values. [Agent access routes](docs/NAVIGATION.md#agent-access-to-neo4j). At the last recorded check, production Aura `8032ec07` carried the v2.3.0 `KsReleaseMarker` (graph-only re-stamp from v2.2.0 by `scripts/graph-restamp.mjs` on 2026-11-23, after a backup export); a local executor and GraphQL API built from v2.3.0 returned `/readyz` 200 against it on 2026-11-28 (read-only check). Earlier history: the Sprint OC W0 disposable remote reinstall (OVE-168) recorded the installer `graph-release` step `applied` (release DDL + `KsReleaseMarker`) for v2.2.0 on Biotech Aura `8032ec07` on 2026-10-28 (fresh-install run 05:11:51Z), then `current` on the repeat and upgrade runs ([W0 release bundle](../../platform/agentic-mission-control/docs/specs/provider-consolidation-2026-10/sprint-oc/release/RELEASE-BUNDLE.md), "Biotech graph schema" pin row and the install-receipt table; receipts in this repository's ignored `.scratch/sprint-oc/evidence/install-state/`). That is installer evidence on a disposable target, not qualification, and it has not been re-verified live since; read the graph's `KsReleaseMarker` before relying on it. Services: the Fly GraphQL API and executor were last released at `biotech-schema-v2.0.2` (2026-10-12) and have no v2.2.0 redeploy record. v2.1.0 was never installed. Read the dated v2 release record ([STATUS](docs/plans/schema-v2-service-release/STATUS.md), [VALIDATION](docs/plans/schema-v2-service-release/VALIDATION.md), [RELEASE-MANIFEST](docs/plans/schema-v2-service-release/RELEASE-MANIFEST.md)) for implementation evidence. The historical upstream schema home `../biotech-meta` is absent and is not an edit destination. The following v1 observations are preserved as history, not current release or deployment status.
+`schema/pinned/PIN.json` and `workspace/manifest.json` bind release `biotech-schema-v2.4.0` (2026-12-02), authored in `schema/source/biotech-schema-v2.4.0/`. The Jensen trial review added three D3 enum values. [Agent access routes](docs/NAVIGATION.md#agent-access-to-neo4j). At the last recorded check, production Aura `8032ec07` carried the v2.3.0 `KsReleaseMarker` (graph-only re-stamp from v2.2.0 by `scripts/graph-restamp.mjs` on 2026-11-23, after a backup export); a local executor and GraphQL API built from v2.3.0 returned `/readyz` 200 against it on 2026-11-28 (read-only check). Earlier history: the Sprint OC W0 disposable remote reinstall (OVE-168) recorded the installer `graph-release` step `applied` (release DDL + `KsReleaseMarker`) for v2.2.0 on Biotech Aura `8032ec07` on 2026-10-28 (fresh-install run 05:11:51Z), then `current` on the repeat and upgrade runs (historical W0 release bundle, "Biotech graph schema" pin row and the install-receipt table; receipts in this repository's ignored `.scratch/sprint-oc/evidence/install-state/`). That is installer evidence on a disposable target, not qualification, and it has not been re-verified live since; read the graph's `KsReleaseMarker` before relying on it. Services: the Fly GraphQL API and executor were last released at `biotech-schema-v2.0.2` (2026-10-12) and have no v2.2.0 redeploy record. v2.1.0 was never installed. Read the dated v2 release record ([STATUS](docs/plans/schema-v2-service-release/STATUS.md), [VALIDATION](docs/plans/schema-v2-service-release/VALIDATION.md), [RELEASE-MANIFEST](docs/plans/schema-v2-service-release/RELEASE-MANIFEST.md)) for implementation evidence. The historical upstream schema home `../biotech-meta` is absent and is not an edit destination. The following v1 observations are preserved as history, not current release or deployment status.
 
 ### V1 observations (2026-10-07 to 2026-10-10)
 

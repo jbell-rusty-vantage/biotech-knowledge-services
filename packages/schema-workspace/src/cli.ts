@@ -27,7 +27,7 @@ const HELP = `bks-schema ${RENDERER_VERSION} — schema workspace commands (bks-
 
   build [--out <dir>] [--generated-at <iso>]     render the pinned release into the workspace (staged, atomic)
   verify [--dir <dir>]                           hash every on-disk file vs the manifest inventory + clean rerender compare
-  doctor [--json] [--no-pinned]                  integrity, versions, card digests, links, catalog, release binding, semantic status
+  doctor [--json] [--no-pinned]                  integrity, links, catalog and verified checkout pin (omit pin check only for standalone bundles)
   manifest                                       release identities, fingerprint, counts, limits
   search "<words>" [--mode lexical|semantic|hybrid|structured|structured-hybrid] [--expand paths [--base-limit N]] [--kind k] [--module D6] [--domain d] [--limit 10] [--json]
   find [--kind node] [--module D6] [--property uid] [--executor-op create|node.upsert] [--class asserted]
@@ -82,6 +82,10 @@ export async function main(argv: string[] = process.argv.slice(2)): Promise<numb
   const json = flag(rest, "--json");
   const open = (): Workspace => openWorkspace(dir, { ...(arg(rest, "--expect-release") ? { expectRelease: arg(rest, "--expect-release") } : {}), ...(arg(rest, "--expect-fingerprint") ? { expectFingerprint: arg(rest, "--expect-fingerprint") } : {}) });
   try {
+    for (const option of ["--expect-release", "--expect-fingerprint"]) {
+      const value = arg(rest, option);
+      if (flag(rest, option) && (!value || value.startsWith("--"))) throw new UsageError(`${option} requires a digest`);
+    }
     switch (command) {
       case "build": {
         const result = build(arg(rest, "--generated-at"));
@@ -90,6 +94,7 @@ export async function main(argv: string[] = process.argv.slice(2)): Promise<numb
         return 0;
       }
       case "verify": {
+        if (flag(rest, "--expect-release") || flag(rest, "--expect-fingerprint")) open();
         const report = verifyWorkspace(dir);
         print(report);
         return report.ok ? 0 : 1;
@@ -101,13 +106,20 @@ export async function main(argv: string[] = process.argv.slice(2)): Promise<numb
         } catch {
           retriever = undefined;
         }
-        const report = await doctor(dir, { ...(arg(rest, "--expect-release") ? { expectRelease: arg(rest, "--expect-release") } : {}), pinned: !flag(rest, "--no-pinned"), ...(retriever ? { retriever } : {}) });
+        const expectRelease = arg(rest, "--expect-release");
+        const expectFingerprint = arg(rest, "--expect-fingerprint");
+        const report = await doctor(dir, {
+          ...(expectRelease ? { expectRelease } : {}),
+          ...(expectFingerprint ? { expectFingerprint } : {}),
+          pinned: !flag(rest, "--no-pinned"),
+          ...(retriever ? { retriever } : {}),
+        });
         if (json) print(report);
         else {
           console.log(`${report.ok ? "ok" : "FAIL"} ${report.dir} ${report.releaseId ?? ""} ${report.workspaceFingerprint ?? ""}`);
           for (const c of report.checks) console.log(`  ${c.status.padEnd(4)} ${c.id.padEnd(16)} ${c.summary}`);
         }
-        const mismatch = report.checks.some((c) => c.id === "expected-release" && c.status === "fail");
+        const mismatch = report.checks.some((c) => (c.id === "expected-release" || c.id === "expected-fingerprint") && c.status === "fail");
         return report.ok ? 0 : mismatch ? 3 : 1;
       }
       case "manifest": {

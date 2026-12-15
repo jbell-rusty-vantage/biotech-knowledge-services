@@ -66,6 +66,14 @@ describe("pinned release bundle", () => {
     expect(String((err.details.problems as string[])[0])).toContain("sdl/modules/D6.graphql");
   });
 
+  it("refuses a different release label even if all frozen bytes still match", () => {
+    const dir = tmp("bks pin label ");
+    cpSync(pinnedDir, dir, { recursive: true });
+    writeFileSync(join(dir, "PIN.json"), JSON.stringify({ ...bundle.pin, releaseId: "wrong-release" }));
+    const error = expectReleaseError(() => loadRelease({ dir, cache: false }), "RELEASE_TAMPERED");
+    expect(error.details.problems).toContain("PIN.json releaseId != release.json releaseId");
+  });
+
   it("detects an unlisted file and a tampered release.json", () => {
     const dir = tmp("bks-pin-unlisted-");
     cpSync(pinnedDir, dir, { recursive: true });

@@ -1,8 +1,20 @@
 # Environment (database and graph variables)
 
+## Offline checkout
+
+Follow [the Run table](../AGENTS.md#run) without application credentials. Build first. The built [schema CLI](../packages/schema-workspace/src/cli.ts) resolves `--dir` before `BKS_WORKSPACE_DIR` and defaults to the repository workspace. For checkout verification leave both overrides unset.
+
+- `doctor --json` verifies the local pin and release files independently of `BKS_SCHEMA_RELEASE_DIR`. Only `--no-pinned` explicitly omits this check for standalone workspace bundles. An invalid checkout pin fails. A semantic skip means the optional generation is absent. [Semantic configuration](../packages/schema-workspace/src/semantic/env.ts) has its own environment lookup. Leave `BKS_SEMANTIC_ENABLED=false` for offline use.
+- `verify` re-renders in memory from the [release loader](../packages/schema-workspace/src/release.ts). A nonempty `BKS_SCHEMA_RELEASE_DIR` explicitly selects a different release directory with no fallback. Both checks accept `--expect-release` (full schema release digest) and `--expect-fingerprint` (workspace fingerprint). A mismatch with either expectation exits 3. Check the selected files and overrides before any regeneration.
+- `BKS_INTEGRATION=1` opts into service tests. Keep it disabled in an offline shell. [DB plane checks](../packages/kg-ops/src/db-plane.ts) depend on a configured `BKS_BIOTECH_DB_PROJECT_REF` and exempt loopback. A passing guard cannot identify a registered store or authorize changes.
+
+## Deployment hold
+
+The historic resume sequence below depends on missing legacy MC installer inputs. Reconcile those inputs and obtain owner clearance first.
+
 > **Fly deploy on hold (owner, 2026-11-07).** Do not deploy, redeploy or change Fly secrets until the owner closes the
 > upcoming Biotech schema change discussion (what changes and how it will work) and the seed research has been run to
-> populate the graph. The running Fly apps were deployed on 2026-10-12 (`biotech-schema-v2.0.2`) and still hold the
+> populate the graph. The 2026-10-12 Fly deployment record (`biotech-schema-v2.0.2`) predates the rename. It lists the
 > **old** secret names (`NEO4J_*`, and `BKS_VERIFICATION_*DSN` where set); images built from this repository read only
 > the `BKS_BIOTECH_*` names below, so a deploy without the secret changes in
 > [Before the next Fly deploy](#before-the-next-fly-deploy) breaks them (the GraphQL API refuses to start; the executor
@@ -27,17 +39,17 @@
 >    rename must stay possible.
 > 8. Record the deployment (release, image digests, secret names) in the deployment docs.
 
-Names only; no values appear in this repository. The source of truth is [`config/env.registry.yaml`](../config/env.registry.yaml)
+Names only; no values appear in this repository. The database and graph registry is [`config/env.registry.yaml`](../config/env.registry.yaml)
 (one entry per variable, with its readers as `file:line`); the database/graph block at the top of
 [`.env.example`](../.env.example) mirrors it. Every Biotech credential uses the `BKS_BIOTECH_DB_*` (Supabase/PostgreSQL)
 or `BKS_BIOTECH_GRAPH_*` (Neo4j Aura) prefix. There are no aliases: `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`,
 `NEO4J_DATABASE`, `NEO4J_READER_*`, `NEO4J_AURA_*`, `SUPABASE_*`, `BKS_VERIFICATION_DSN` and `BKS_VERIFICATION_READ_DSN`
-are no longer read anywhere.
+are not supported replacements for the current service credentials.
 
 ## Where values come from
 
-- Local runs: copy `.env.example` to the git-ignored `.env` in this repository root. The executor and the `bks` CLI load
-  it through `load-env.ts` (`BKS_ENV_FILE` names another file, `BKS_NO_ENV_FILE=1` loads none; only the path is
+- Local runs: preserve existing local logins. Use `.env.example` as a reference for a new, git-ignored `.env`. The executor and the `bks` CLI load
+  the file in the process working directory through `load-env.ts` (`BKS_ENV_FILE` names another file, `BKS_NO_ENV_FILE=1` loads none; only the path is
   printed). Fill values from the BellLabs secret files, adding the `BKS_` prefix to each name:
   - `BellLabs/.secrets/biotech-db.env`: `BIOTECH_DB_<X>` becomes `BKS_BIOTECH_DB_<X>` (project ref, URL, keys, JWKS URL,
     admin DSN).
