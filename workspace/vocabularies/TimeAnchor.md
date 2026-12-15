@@ -2,11 +2,11 @@
 id: "enum:TimeAnchor"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L108-L122"]
 aliases: ["time anchor"]
 capabilities: ["get"]
-cardDigest: "sha256:7d063fdb3169aa5bb52760a0d7d7bdd284fd18561f8eaf4449d8dba98e210826"
+cardDigest: "sha256:3426e90cd6c2f1719524b8f9ee38dfa6a472dfdf70028b79245640b2f19cdcda"
 ---
 # Enum TimeAnchor
 

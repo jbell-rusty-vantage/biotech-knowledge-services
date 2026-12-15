@@ -2,11 +2,11 @@
 id: "rel:HAS_IDENTIFIER"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_IDENTIFIER","release:rules/temporal-rules.yaml#HAS_IDENTIFIER","release:sdl/modules/kernel.graphql#L1255-L1279 (Identifier)"]
 aliases: ["has identifier"]
 capabilities: ["get","neighbors","slice","find","propose:identifier.attach","pattern"]
-cardDigest: "sha256:32dcb18aafde13b9d45f04fa472098f02490fe6df77e2e89f461faa94e353916"
+cardDigest: "sha256:1ba85e2c64e90b4c8e320088d944e978c721abf4d7a66316cec85cdfb3aed5aa"
 ---
 # Relationship HAS_IDENTIFIER
 

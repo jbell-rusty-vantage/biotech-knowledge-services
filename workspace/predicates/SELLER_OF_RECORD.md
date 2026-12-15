@@ -2,11 +2,11 @@
 id: "pred:SELLER_OF_RECORD"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SELLER_OF_RECORD"]
 aliases: ["seller of record"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:fb7707aa1f896cab65c53a3374df7f7e4d9dd1a601a93ca6abee875e06a8b048"
+cardDigest: "sha256:c06f543cc357d02ebcde0fc39809f191e668558209063aed313ce78418ec69af"
 ---
 # Predicate SELLER_OF_RECORD
 

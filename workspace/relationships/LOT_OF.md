@@ -2,11 +2,11 @@
 id: "rel:LOT_OF"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#LOT_OF","release:rules/temporal-rules.yaml#LOT_OF","release:sdl/modules/D8.graphql#L495-L516 (Lot)"]
 aliases: ["lot of"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:21ff19f5aea33ffe69b1b7341f595a986b9103f24d76dd0effb11e4b262cf427"
+cardDigest: "sha256:3bca72ba9f7f95f26d3e141e2c6b9bb52cfa4109537bfb03263a3e7aea4b035d"
 ---
 # Relationship LOT_OF
 

@@ -2,11 +2,11 @@
 id: "vocab:predicates"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml"]
 aliases: ["predicates","predicates"]
 capabilities: ["get"]
-cardDigest: "sha256:409b3ff92dd8d56f4524755bd40bfdbdf8b2640b4ec040903348f90b9900258f"
+cardDigest: "sha256:598a70154ea48758a2f08bf571c4744f06da93401335415a82847bd610b9bd01"
 ---
 # Vocabulary predicates
 

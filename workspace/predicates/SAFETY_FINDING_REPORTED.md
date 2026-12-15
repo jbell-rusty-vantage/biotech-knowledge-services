@@ -2,11 +2,11 @@
 id: "pred:SAFETY_FINDING_REPORTED"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SAFETY_FINDING_REPORTED"]
 aliases: ["safety finding reported"]
 capabilities: ["get"]
-cardDigest: "sha256:dad0d5451172a6d0c52d534bdfeb5ae8a16acb898e25ba9e1a936ae016265944"
+cardDigest: "sha256:73c31c0d52b640d921b55d0293e3cd7255a7ef0cdc00551c2ce816d637f9fef2"
 ---
 # Predicate SAFETY_FINDING_REPORTED
 

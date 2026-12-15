@@ -2,11 +2,11 @@
 id: "asmt:SAFETY_SIGNAL"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#SAFETY_SIGNAL"]
 aliases: ["safety signal","d10.signal-interpretation","d4.interference-risk","d4.measurement-error-recall","d4.unauthorized-measurement","d5.hepatotoxicity","d5.interaction-risk","d5.regulatory-restriction","d5.safety-signal","d5.surveillance-trend","d5.threshold-harm","d6.recalled-product-harm"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:2821cd54b83c825237338e7ff3ed1098935d6c9fdddd72307cf80ad0f8ede103"
+cardDigest: "sha256:c4c7104cabc9ef65850409a66085f9383768c7b977873ff608e984ca8934438d"
 ---
 # Assessment kind SAFETY_SIGNAL
 

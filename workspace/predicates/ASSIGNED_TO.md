@@ -2,11 +2,11 @@
 id: "pred:ASSIGNED_TO"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#ASSIGNED_TO"]
 aliases: ["assigned to"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:ba1824109d3f47e3953c9843501e1859e68c4658166a732756325c3043bfb38c"
+cardDigest: "sha256:ccc9935c553e58b71243221146d160cdcf67425622726aa71d42a7dc6b3609ba"
 ---
 # Predicate ASSIGNED_TO
 

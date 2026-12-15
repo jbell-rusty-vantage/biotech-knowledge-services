@@ -2,11 +2,11 @@
 id: "enum:NutrientKind"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L159-L166"]
 aliases: ["nutrient kind"]
 capabilities: ["get"]
-cardDigest: "sha256:88852b704ea8f533b233a1e964e73a1cbfc33932fe56224142b86b039b2e89eb"
+cardDigest: "sha256:a27c0890995bd8faa2cab17d0d22f93edfff6fc1a6e6c3473c82de7036b2c593"
 ---
 # Enum NutrientKind
 

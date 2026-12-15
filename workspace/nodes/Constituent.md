@@ -2,11 +2,11 @@
 id: "node:Constituent"
 kind: "node"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L364-L381","release:registers/node-register.yaml#Constituent","release:workspace-inputs/identity-rules.yaml#Constituent"]
 aliases: ["constituent","node:Nutrient","Nutrient"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:981b0a598eb42c86ff4dbe62799152c18d426082ebfd1719e37476e21e80e5b4"
+cardDigest: "sha256:3276809a84b7766ed073f93fb6f9347306f16ff1a82eb36525ade0386f47ee42"
 ---
 # Constituent
 

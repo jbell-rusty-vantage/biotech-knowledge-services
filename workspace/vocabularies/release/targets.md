@@ -2,11 +2,11 @@
 id: "vocab:targets"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/targets.yaml"]
 aliases: ["targets","targets"]
 capabilities: ["get"]
-cardDigest: "sha256:a5340819b91f36b7c024bbeb3b8c52fbd543dda1588b5edac7edc9a2e1f559a4"
+cardDigest: "sha256:6cc2fca6f0b832f8ebd20c4cdd2807a0d461dacad06f4860daa92cab23852bbc"
 ---
 # Vocabulary targets
 

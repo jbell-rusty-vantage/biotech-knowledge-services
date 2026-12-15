@@ -2,11 +2,11 @@
 id: "pred:HIT_RATE_CLAIMED"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HIT_RATE_CLAIMED"]
 aliases: ["hit rate claimed"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:07de45eb60a19ab6f5a13219f62dd387f295aa0241081aa0dd9dfaa723fcc0d7"
+cardDigest: "sha256:4229695fba2dc4c250fae22de9961a4f5e57b7ccd011e192744441907b56aea1"
 ---
 # Predicate HIT_RATE_CLAIMED
 

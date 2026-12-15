@@ -2,11 +2,11 @@
 id: "pred:PREPARED_WITH"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PREPARED_WITH"]
 aliases: ["prepared with"]
 capabilities: ["get"]
-cardDigest: "sha256:95f15a6764cd6bb3dd675dbe95211ff3fe61bddd985f3629907af5070b6a2225"
+cardDigest: "sha256:39a1dcf88f0e27e3b38fbd61a5b85f25e50ffe9d0dd8694fbc04047452274a81"
 ---
 # Predicate PREPARED_WITH
 

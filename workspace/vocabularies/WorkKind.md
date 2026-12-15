@@ -2,11 +2,11 @@
 id: "enum:WorkKind"
 kind: "enum"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D9.graphql#L66-L82"]
 aliases: ["work kind"]
 capabilities: ["get"]
-cardDigest: "sha256:cc0f6ed7a7f2e0bd516972b5bc171fa8eaf99da1b192c65209acf5a614152d18"
+cardDigest: "sha256:949ca00263915e9ebf2a040809e552ed9b92b1ef77af6afe505fd827e918fd95"
 ---
 # Enum WorkKind
 

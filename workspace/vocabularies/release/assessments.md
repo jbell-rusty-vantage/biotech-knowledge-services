@@ -2,11 +2,11 @@
 id: "vocab:assessments"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml"]
 aliases: ["assessments","assessments"]
 capabilities: ["get"]
-cardDigest: "sha256:d5f4d996d517ce5f8f77c658bcbdb836380290ef438c5cba97b924ceb676b6ae"
+cardDigest: "sha256:bbb76f623525ad5fc0eee4e9dc243b88680f6bf9181b3fa84b9f0e407f45c047"
 ---
 # Vocabulary assessments
 

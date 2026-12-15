@@ -2,11 +2,11 @@
 id: "pred:ADDRESSED_TO"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#ADDRESSED_TO"]
 aliases: ["addressed to"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:abcd0d7329c30d3a782c875bd543a1dd1d0160d20bc2c4c13487062de7509a87"
+cardDigest: "sha256:f80ff88985bed3121cb8a3e900ea6e3a56523c2ec55f5f3dd91519c202253252"
 ---
 # Predicate ADDRESSED_TO
 

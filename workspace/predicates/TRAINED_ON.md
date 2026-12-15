@@ -2,11 +2,11 @@
 id: "pred:TRAINED_ON"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#TRAINED_ON"]
 aliases: ["trained on"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:ac2d3774e4655ba960961d5ecf4b1d64e118a2158cc4fa70d2d5f256773150af"
+cardDigest: "sha256:f51c41314f6fa6c4ed9b3fd6041216d61ca4b8b2c9fe653aa5849f2d83c22f5f"
 ---
 # Predicate TRAINED_ON
 

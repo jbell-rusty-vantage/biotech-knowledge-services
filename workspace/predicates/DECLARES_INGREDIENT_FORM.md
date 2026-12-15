@@ -2,11 +2,11 @@
 id: "pred:DECLARES_INGREDIENT_FORM"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECLARES_INGREDIENT_FORM"]
 aliases: ["declares ingredient form"]
 capabilities: ["get"]
-cardDigest: "sha256:0d14404fe30b029e85a4c40545af8c212da6ed7cbc28480f8012328b2359fc8d"
+cardDigest: "sha256:9a5b7119bbd9894c1e23dd4e3b4b9706e83c8e19cdb526fc952bd54666d810eb"
 ---
 # Predicate DECLARES_INGREDIENT_FORM
 

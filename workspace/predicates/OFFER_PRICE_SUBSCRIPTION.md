@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_SUBSCRIPTION"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_SUBSCRIPTION"]
 aliases: ["offer price subscription"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:05d2dc1a88d53608f6dd14d9cc5ba0e07ba16047a69547fb89d733f83b927ec9"
+cardDigest: "sha256:72ac75dad0391d6c6a0664d6cf58fc6e8641321998bebc6b667f06b3827343c9"
 ---
 # Predicate OFFER_PRICE_SUBSCRIPTION
 

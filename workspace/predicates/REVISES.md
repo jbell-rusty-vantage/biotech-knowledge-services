@@ -2,11 +2,11 @@
 id: "pred:REVISES"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REVISES"]
 aliases: ["revises"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:64bf29d2a36d712f732c8fc033a6917ceeeb36184d96c08c91ce2c2defce98c5"
+cardDigest: "sha256:0e0ebd802791eaeb24a5766747100b34678ea62a67e0317537c1c8453d43a9b7"
 ---
 # Predicate REVISES
 

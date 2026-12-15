@@ -2,11 +2,11 @@
 id: "node:Award"
 kind: "node"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L438-L475","release:registers/node-register.yaml#Award","release:workspace-inputs/identity-rules.yaml#Award"]
 aliases: ["award"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:d4fff49bf8a01d2819ad04d6ce99389b3480797244958860aa3c0f471bcd746e"
+cardDigest: "sha256:15e01fd35d684d843acfc38ad24f27004ff58cfd27af17217b99db2e4765c7b7"
 ---
 # Award
 

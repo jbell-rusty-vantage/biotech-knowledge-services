@@ -2,11 +2,11 @@
 id: "pred:CONTEXT_OF_USE_STATED"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTEXT_OF_USE_STATED"]
 aliases: ["context of use stated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2087a6556c4403e4e2d6267a3982d860eb60260c2c94899795f7f2391590d5c1"
+cardDigest: "sha256:b32e97391308d7d7731e8ad4325088308fc99b6f460f1b1d244c9dcd09d7f306"
 ---
 # Predicate CONTEXT_OF_USE_STATED
 

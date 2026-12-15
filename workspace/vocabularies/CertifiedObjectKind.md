@@ -2,11 +2,11 @@
 id: "enum:CertifiedObjectKind"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L299-L306"]
 aliases: ["certified object kind"]
 capabilities: ["get"]
-cardDigest: "sha256:225625f540e1377ca0abdc6cec388fb9c95bf9e98d6fa4fc03ebc85ceb9c5ee4"
+cardDigest: "sha256:41de8f1fc495e09f5886d0350c93c50106fde107a41d35784d0fedf4258cb024"
 ---
 # Enum CertifiedObjectKind
 

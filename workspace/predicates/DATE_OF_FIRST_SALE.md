@@ -2,11 +2,11 @@
 id: "pred:DATE_OF_FIRST_SALE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DATE_OF_FIRST_SALE"]
 aliases: ["date of first sale"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f5e6ed07edf956372c1f8dcd5263568a34d92593f1c2f1b6a669be9cd37fa2dc"
+cardDigest: "sha256:8ca3695b069e002cb64223fcb3306e12ffb9a51eb284c5537c93ad7f96b5cc50"
 ---
 # Predicate DATE_OF_FIRST_SALE
 

@@ -2,11 +2,11 @@
 id: "enum:ModelArtifactKind"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L234-L245"]
 aliases: ["model artifact kind"]
 capabilities: ["get"]
-cardDigest: "sha256:31eecc677b2f33a1f9e4d76ab95e9a3289b0f13a696d75ea8f90c54d082685ff"
+cardDigest: "sha256:3c683b9645b27219141701fd42f36cf921ef24c443fe679c40841c8ad0be1816"
 ---
 # Enum ModelArtifactKind
 

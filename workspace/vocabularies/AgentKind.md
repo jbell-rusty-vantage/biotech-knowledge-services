@@ -2,11 +2,11 @@
 id: "enum:AgentKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L444-L451"]
 aliases: ["agent kind"]
 capabilities: ["get"]
-cardDigest: "sha256:0bf3de94a468193e81a8f9ec197bf1f3410a163f2aea45c275e3b8cb2f9cf434"
+cardDigest: "sha256:081dd4db39e53aff6e208da37cbda591ace49567c913401c310a0ee8f95ee675"
 ---
 # Enum AgentKind
 

@@ -2,11 +2,11 @@
 id: "pred:INVESTOR_COUNT"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INVESTOR_COUNT"]
 aliases: ["investor count"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:73c67c3dc67f36684f203bf343f31d00d00f5af9403df26786fe559c3ab75753"
+cardDigest: "sha256:a72bf33ac2820918cd29963e46282642e4245c7cc4eb15c2a389c824fccb435d"
 ---
 # Predicate INVESTOR_COUNT
 

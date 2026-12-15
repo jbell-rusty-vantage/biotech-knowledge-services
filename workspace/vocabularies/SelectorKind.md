@@ -2,11 +2,11 @@
 id: "enum:SelectorKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L387-L401"]
 aliases: ["selector kind"]
 capabilities: ["get"]
-cardDigest: "sha256:787c25a596b87bd200c6b671b5d30dbb667b502ef4d4c4e460d12ef43d975184"
+cardDigest: "sha256:da370e95105a96fe679d1ac0a798ec3b8816626629f83009be5633384dda05ed"
 ---
 # Enum SelectorKind
 

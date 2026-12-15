@@ -2,11 +2,11 @@
 id: "rel:ASSERTED_BY"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#ASSERTED_BY","release:rules/temporal-rules.yaml#ASSERTED_BY","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)"]
 aliases: ["asserted by"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:4b2c2e69fa1466a68928f31f4ff01d8309a08ca1f1d6a376b6d3a4a8f1cb1925"
+cardDigest: "sha256:078223f5873393f8ca540f4f5e4da75f00bcca8f83737788aca8509bfd3d4bba"
 ---
 # Relationship ASSERTED_BY
 

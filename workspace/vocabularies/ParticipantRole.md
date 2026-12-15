@@ -2,11 +2,11 @@
 id: "enum:ParticipantRole"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L61-L68"]
 aliases: ["participant role"]
 capabilities: ["get"]
-cardDigest: "sha256:df4a18891b0081bbfceea35c3289b82ddc0e1e2a3d14096b736dadfdaef2b2c1"
+cardDigest: "sha256:2a0bfa55912c85a69d56f4563aba346dd35c441f02f344fb070b1975f1d981d9"
 ---
 # Enum ParticipantRole
 

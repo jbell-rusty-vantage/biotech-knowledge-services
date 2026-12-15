@@ -2,11 +2,11 @@
 id: "pred:FINANCING_AMOUNT_SOLD"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#FINANCING_AMOUNT_SOLD"]
 aliases: ["financing amount sold"]
 capabilities: ["get"]
-cardDigest: "sha256:b0290543f2365f1d4368c1f563e604d69b805a7b7f5d54d1d7475b1586f9d6b0"
+cardDigest: "sha256:527841727fe02afd0e3f7c977251e53b923efdc0bce8d48158d8526bc9147dd2"
 ---
 # Predicate FINANCING_AMOUNT_SOLD
 

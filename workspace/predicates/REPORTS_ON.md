@@ -2,11 +2,11 @@
 id: "pred:REPORTS_ON"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_ON"]
 aliases: ["reports on"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:ec7efa4fd8c421d8b14dac856c3279c7768f91be8b77b72943ea84b43b703aa5"
+cardDigest: "sha256:908ef142c9465224237f454ba4c33907d6a48ed37fd22c7cda9f4b69ee3e2260"
 ---
 # Predicate REPORTS_ON
 

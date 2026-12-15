@@ -2,11 +2,11 @@
 id: "pattern:K/CQ-AX-04"
 kind: "pattern"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#K/CQ-AX-04"]
 aliases: ["k/cq-ax-04","CQ-AX-04"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:671fde0f264f0ff8b7ae81578e0793237e19dd2b77a611b801f4aa8aeda988fd"
+cardDigest: "sha256:4cfa8d2d228e549e8da71e17f564f4f54682cacdf4676150750e4739c72e6cd4"
 ---
 # Pattern K/CQ-AX-04
 

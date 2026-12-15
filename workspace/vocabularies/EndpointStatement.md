@@ -2,11 +2,11 @@
 id: "enum:EndpointStatement"
 kind: "enum"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D13.graphql#L100-L105"]
 aliases: ["endpoint statement"]
 capabilities: ["get"]
-cardDigest: "sha256:73c9a7dee65a26eec1c2a383ccb6781f353a073d63900ed5c52d7a80ee4ca473"
+cardDigest: "sha256:136c6647965fcadb89c632895f09c28cef0248224d52cf2aa591ca53ab878373"
 ---
 # Enum EndpointStatement
 

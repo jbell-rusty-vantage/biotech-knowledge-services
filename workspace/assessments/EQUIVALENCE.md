@@ -2,11 +2,11 @@
 id: "asmt:EQUIVALENCE"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#EQUIVALENCE"]
 aliases: ["equivalence","d1.identity-level.*","d12.food-equivalence","d4.algorithm-equivalence","d6.identifier-equivalence","d6.listing-to-package","d6.package-identity","d6.study-material-match","k.claim-relation"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:6ff4679f8be956e37e044b5f313270e146f54dba221f79c5dd6fadf2800c1efd"
+cardDigest: "sha256:9f44a461e42b45c6cf89320ec043868628abf552d68157db88ae29b7d6d4c400"
 ---
 # Assessment kind EQUIVALENCE
 

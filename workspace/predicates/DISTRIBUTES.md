@@ -2,11 +2,11 @@
 id: "pred:DISTRIBUTES"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISTRIBUTES"]
 aliases: ["distributes","OFFERS_FOR_SALE","offers for sale"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:a3a4416e71b5e2b525f4d0c8e5b4874ca3d28f6b2d4c36911598c57bd42f24bf"
+cardDigest: "sha256:add2a07deadceeb3e39b1960412e590c961a25734474dfe17ce0e257d21dfe21"
 ---
 # Predicate DISTRIBUTES
 

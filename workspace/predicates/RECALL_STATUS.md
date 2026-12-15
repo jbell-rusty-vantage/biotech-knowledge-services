@@ -2,11 +2,11 @@
 id: "pred:RECALL_STATUS"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECALL_STATUS"]
 aliases: ["recall status"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2a176d6260dcd7daae53003540a50da8b304716fd07f49584bbb46cda5c0d5c8"
+cardDigest: "sha256:82c98ca84514241526b3164f1c2be13d501b1df89a548af3567d091ca40532b0"
 ---
 # Predicate RECALL_STATUS
 

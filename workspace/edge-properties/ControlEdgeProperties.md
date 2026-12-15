@@ -2,11 +2,11 @@
 id: "edge:ControlEdgeProperties"
 kind: "edge-properties"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L114-L128"]
 aliases: ["control edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:a12312ba8cb53e24bd05a2c29137c8cf47eebd2137ac6bf86f4b6967e5d1b566"
+cardDigest: "sha256:0ee668db8f5b4ac21823c6e9809a3062ef39156a549c055ceeff1505fc932180"
 ---
 # Edge properties ControlEdgeProperties
 

@@ -2,11 +2,11 @@
 id: "node:Frontier"
 kind: "node"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D13.graphql#L346-L380","release:registers/node-register.yaml#Frontier","release:workspace-inputs/identity-rules.yaml#Frontier"]
 aliases: ["frontier"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:34ae834079a0b5496e202a3079149aeb84cdc9df7c4f399bda98720e423e15d6"
+cardDigest: "sha256:dbf56aee6eed99be0d6a8069c2767c1d34b7810a937f1fdf8358a6049d52c901"
 ---
 # Frontier
 

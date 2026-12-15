@@ -2,11 +2,11 @@
 id: "enum:AdjudicationDecision"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L329-L333"]
 aliases: ["adjudication decision"]
 capabilities: ["get"]
-cardDigest: "sha256:d0f3a5b519909066bd3ef20284d2bb33e52a3205d08a1f4b55e35cc5ae93baec"
+cardDigest: "sha256:fba31772630651cc39d4fdd281055b8a09537823adbe4f107511d562b3ce84ec"
 ---
 # Enum AdjudicationDecision
 

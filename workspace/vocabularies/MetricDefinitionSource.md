@@ -2,11 +2,11 @@
 id: "enum:MetricDefinitionSource"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L89-L94"]
 aliases: ["metric definition source"]
 capabilities: ["get"]
-cardDigest: "sha256:ae8f140dc6321e2e83721e0afe4b19e3019b3f0e188ea1bf15440474b9b35591"
+cardDigest: "sha256:a221592ac09a157bf3ac04d9a73b8535675db6c9958b9a2e8a4ad70478da81ef"
 ---
 # Enum MetricDefinitionSource
 

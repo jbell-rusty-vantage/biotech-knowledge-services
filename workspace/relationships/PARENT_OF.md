@@ -2,11 +2,11 @@
 id: "rel:PARENT_OF"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#PARENT_OF","release:rules/temporal-rules.yaml#PARENT_OF","release:sdl/modules/D7.graphql#L312-L344 (Organization)"]
 aliases: ["parent of"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:126b774f62bda070c6094cbb035197c8fb1c490cfb7212c8bc53655fce7efb0c"
+cardDigest: "sha256:2d2b0c46d7ce55708ecbf72412b7f41fcbe0f543f875cafed5037475d1289c8c"
 ---
 # Relationship PARENT_OF
 

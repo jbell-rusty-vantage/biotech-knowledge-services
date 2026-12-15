@@ -2,11 +2,11 @@
 id: "enum:FoodVariantKind"
 kind: "enum"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L87-L95"]
 aliases: ["food variant kind"]
 capabilities: ["get"]
-cardDigest: "sha256:74cc84ac2231171e5734860a239306b522af593b3131066859c63b83a08d083c"
+cardDigest: "sha256:97bbbbeb1c4edcc05f05e15308c657708a550e7aba015903f3e0f309e8053cf5"
 ---
 # Enum FoodVariantKind
 

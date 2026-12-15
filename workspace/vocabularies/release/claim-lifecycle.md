@@ -2,11 +2,11 @@
 id: "vocab:claim-lifecycle"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/claim-lifecycle.yaml"]
 aliases: ["claim-lifecycle","claim lifecycle"]
 capabilities: ["get"]
-cardDigest: "sha256:d428f487f81036a7131934d9a5ff9ec4f8256355d9d977592ffbd5b0d933b4fc"
+cardDigest: "sha256:2a15a2cba6790f63464c3371fb4edada5400ab4341a336de451f41ddcd3d553b"
 ---
 # Vocabulary claim-lifecycle
 

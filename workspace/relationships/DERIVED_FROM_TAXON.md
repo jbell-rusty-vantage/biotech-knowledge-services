@@ -2,11 +2,11 @@
 id: "rel:DERIVED_FROM_TAXON"
 kind: "relationship"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DERIVED_FROM_TAXON","release:rules/temporal-rules.yaml#DERIVED_FROM_TAXON","release:sdl/modules/D1.graphql#L305-L350 (IngredientMaterial)"]
 aliases: ["derived from taxon","rel:HAS_STRAIN","HAS_STRAIN"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:7603e1e87f27926b15ff30b3ea4a08929ea1b36ee967bd75d651edf73b7b7eda"
+cardDigest: "sha256:14a4964bb470c14ea81ab084c0c4bfd99d323d2778908dd66be973a2f32cab34"
 ---
 # Relationship DERIVED_FROM_TAXON
 

@@ -2,11 +2,11 @@
 id: "enum:MechanismKind"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L40-L49"]
 aliases: ["mechanism kind"]
 capabilities: ["get"]
-cardDigest: "sha256:32dc20b11b8a20639436ee1b6ff328597df501461930f5cae780e254e3f0e582"
+cardDigest: "sha256:a0c568dd5b0b180073e25702ee1e3eba22410116116dad8fad61537ebd270779"
 ---
 # Enum MechanismKind
 

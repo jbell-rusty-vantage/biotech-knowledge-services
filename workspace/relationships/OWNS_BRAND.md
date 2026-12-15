@@ -2,11 +2,11 @@
 id: "rel:OWNS_BRAND"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#OWNS_BRAND","release:rules/temporal-rules.yaml#OWNS_BRAND","release:sdl/modules/D7.graphql#L406-L423 (Brand)"]
 aliases: ["owns brand"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:d0eb8babad60db9c9c10b260d7e7e95e2654da2eef47fe17422af05f08095329"
+cardDigest: "sha256:73a5c17f3555a296bdf838af979a48f6808dfac5c45305619a8828473ef8b058"
 ---
 # Relationship OWNS_BRAND
 

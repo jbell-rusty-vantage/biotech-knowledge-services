@@ -2,11 +2,11 @@
 id: "enum:RecallClass"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L167-L172"]
 aliases: ["recall class"]
 capabilities: ["get"]
-cardDigest: "sha256:a508dbefde3bab0124ae78e5f51480b209079fadab1f757d7bd2f5abd1146ce8"
+cardDigest: "sha256:9e56d106aaf3f1fdddc2380e946569f93055ede2a666adbdd0936bececab1e90"
 ---
 # Enum RecallClass
 

@@ -2,11 +2,11 @@
 id: "enum:AmountBasis"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L208-L226"]
 aliases: ["amount basis"]
 capabilities: ["get"]
-cardDigest: "sha256:129ea044d832d1a39c2aef38886055dd92044a44eb2104afc6d7d969a214a462"
+cardDigest: "sha256:9254260fbbf0fd95b6cf02d5bdfceee26cc276120a473e87679711fc3baf39a9"
 ---
 # Enum AmountBasis
 

@@ -2,11 +2,11 @@
 id: "pred:PROSPECTIVE_REGISTRATION_FLAG"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PROSPECTIVE_REGISTRATION_FLAG"]
 aliases: ["prospective registration flag"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:58438ca7eb3155ef3004bd240de2344c382b0ad18dd88c81f63eadeef786a5c0"
+cardDigest: "sha256:c6b782a071e5b07a8214a7e2485408b50f82ba185de8eab3fd1f9399bd85f46b"
 ---
 # Predicate PROSPECTIVE_REGISTRATION_FLAG
 

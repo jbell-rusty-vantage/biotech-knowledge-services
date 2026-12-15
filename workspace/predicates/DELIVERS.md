@@ -2,11 +2,11 @@
 id: "pred:DELIVERS"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DELIVERS"]
 aliases: ["delivers"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:1fab8f4611986c3471ced69e0de013fdde326649ba88521c58da2cbdc1628926"
+cardDigest: "sha256:c31dc36bd195ac636f8df7a94b0dd21f4f113c185e811b754b85940ad7551239"
 ---
 # Predicate DELIVERS
 

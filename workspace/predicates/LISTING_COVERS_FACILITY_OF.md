@@ -2,11 +2,11 @@
 id: "pred:LISTING_COVERS_FACILITY_OF"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#LISTING_COVERS_FACILITY_OF"]
 aliases: ["listing covers facility of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:2fb703f23a1892b7875cc98fed5ce5022a2db96c3e261394c6e7c6863da63ef3"
+cardDigest: "sha256:46f0e09d7db8a97ca9407f9abe045542436ef8f05c5af9aa37c7fe1f3d4d2614"
 ---
 # Predicate LISTING_COVERS_FACILITY_OF
 

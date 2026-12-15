@@ -2,11 +2,11 @@
 id: "enum:ReferenceIntervalKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L232-L237"]
 aliases: ["reference interval kind"]
 capabilities: ["get"]
-cardDigest: "sha256:80f535c29c28a32d186cf3889efb14d94d1299a7a684195913b8bd0cd0a703e6"
+cardDigest: "sha256:67fbd42077ca7f127444c984037bee9a01ad69be643185167414781e114d7cf7"
 ---
 # Enum ReferenceIntervalKind
 

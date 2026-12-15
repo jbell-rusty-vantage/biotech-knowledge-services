@@ -2,11 +2,11 @@
 id: "pred:QUALITY_RESULT_FOR"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#QUALITY_RESULT_FOR"]
 aliases: ["quality result for"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:4f7d27ef34023426faf9a1ce63d2e7d919568ce3e1a17b6c824ea7eea3efebf2"
+cardDigest: "sha256:fac3505342ff03ef1713c593e9ece889f0e471dc78e5e4ace704e3c79b095c61"
 ---
 # Predicate QUALITY_RESULT_FOR
 

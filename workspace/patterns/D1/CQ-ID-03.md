@@ -2,11 +2,11 @@
 id: "pattern:D1/CQ-ID-03"
 kind: "pattern"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#D1/CQ-ID-03"]
 aliases: ["d1/cq-id-03","CQ-ID-03"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:f264ef7583707da300c4a5f16845ebdc844c5d6879006dfa98017ffeaf993b58"
+cardDigest: "sha256:5999680597ba89ebdd56469af4c76624e676a2cfa6ad0c50645415d13e0214f3"
 ---
 # Pattern D1/CQ-ID-03
 

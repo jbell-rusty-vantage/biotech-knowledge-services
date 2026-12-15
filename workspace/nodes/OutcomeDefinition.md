@@ -2,11 +2,11 @@
 id: "node:OutcomeDefinition"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L707-L734","release:registers/node-register.yaml#OutcomeDefinition","release:workspace-inputs/identity-rules.yaml#OutcomeDefinition"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L713-L740","release:registers/node-register.yaml#OutcomeDefinition","release:workspace-inputs/identity-rules.yaml#OutcomeDefinition"]
 aliases: ["outcome definition","outcome-definition","outcomedefinition"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:e979157ce5ed36479a447ec273b2a3baac7ad8d571c7fe4c19f9ddd07a9ff1f8"
+cardDigest: "sha256:69bf64aa9e5d9430688b764567ddbb40b6ff171e149ec84fc8b0b9ebac3984e8"
 ---
 # OutcomeDefinition
 
@@ -33,33 +33,33 @@ Purpose: one outcome measure at one timepoint with one declared priority (the sa
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L711 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L712 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L717 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L718 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Measure title as first stated. | D3.graphql:L714 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L716 |
-| `outcomeKey` | `String!` | yes | create+update | Normalized measure + timepoint; equal across sources and versions for the same measure. | D3.graphql:L720 |
-| `priority` | [OutcomePriority](../vocabularies/OutcomePriority.md) | yes | create+update |  | D3.graphql:L721 |
-| `measureKind` | [MeasureKind](../vocabularies/MeasureKind.md) | yes | create+update |  | D3.graphql:L722 |
-| `timepoint` | `String` |  | create+update | Timepoint or time frame as stated ('20 weeks', 'median 4.7 years'). | D3.graphql:L724 |
-| `description` | `String` |  | create+update |  | D3.graphql:L725 |
+| `name` | `String` |  | create+update | Measure title as first stated. | D3.graphql:L720 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L722 |
+| `outcomeKey` | `String!` | yes | create+update | Normalized measure + timepoint; equal across sources and versions for the same measure. | D3.graphql:L726 |
+| `priority` | [OutcomePriority](../vocabularies/OutcomePriority.md) | yes | create+update |  | D3.graphql:L727 |
+| `measureKind` | [MeasureKind](../vocabularies/MeasureKind.md) | yes | create+update |  | D3.graphql:L728 |
+| `timepoint` | `String` |  | create+update | Timepoint or time frame as stated ('20 weeks', 'median 4.7 years'). | D3.graphql:L730 |
+| `description` | `String` |  | create+update |  | D3.graphql:L731 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L717 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L718 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L723 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L724 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L715 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L721 |
 
 ## Outgoing relationships (8)
 
@@ -149,6 +149,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L707-L734`
+- `release:sdl/modules/D3.graphql#L713-L740`
 - `release:registers/node-register.yaml#OutcomeDefinition`
 - `release:workspace-inputs/identity-rules.yaml#OutcomeDefinition`

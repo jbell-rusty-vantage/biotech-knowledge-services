@@ -2,11 +2,11 @@
 id: "rel:HAS_REGISTRATION_VERSION"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_REGISTRATION_VERSION","release:rules/temporal-rules.yaml#HAS_REGISTRATION_VERSION","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_REGISTRATION_VERSION","release:rules/temporal-rules.yaml#HAS_REGISTRATION_VERSION","release:sdl/modules/D3.graphql#L432-L484 (Study)"]
 aliases: ["has registration version","rel:REGISTERED_AS","REGISTERED_AS"]
 capabilities: ["get","neighbors","slice","find","propose:state.attach"]
-cardDigest: "sha256:c5a5d6d8ba79cc26670cd91cb6e22a53d7e1370971fd8c36455a74870a87294f"
+cardDigest: "sha256:e7ab10c3feed05b0451c3e8024f8608a9df2b62986bb9c49c66ff9ada3157bb9"
 ---
 # Relationship HAS_REGISTRATION_VERSION
 
@@ -73,4 +73,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_REGISTRATION_VERSION`
 - `release:rules/temporal-rules.yaml#HAS_REGISTRATION_VERSION`
-- `release:sdl/modules/D3.graphql#L426-L478 (Study)`
+- `release:sdl/modules/D3.graphql#L432-L484 (Study)`

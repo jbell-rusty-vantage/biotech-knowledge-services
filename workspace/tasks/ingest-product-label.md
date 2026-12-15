@@ -2,11 +2,11 @@
 id: "task:ingest-product-label"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#ingest-product-label"]
 aliases: ["ingest-product-label","ingest product label"]
 capabilities: ["get","slice","propose:node.upsert","propose:edge.structural","propose:edge.assert","propose:assertion.literal","propose:identifier.attach"]
-cardDigest: "sha256:564f1a196af2d3788cdbe6a5eecc677eac3bd6cf3fead466a242a2211b44b291"
+cardDigest: "sha256:b748c678c48666bb9a5466a716588be0c7e9a3992db4817a1397968a5da2d15c"
 ---
 # Task: Ingest a product label (supplement facts) as a label version with its component lines
 

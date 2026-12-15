@@ -2,11 +2,11 @@
 id: "pred:REPORTED_COUNTERFEIT"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTED_COUNTERFEIT"]
 aliases: ["reported counterfeit"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:cb91b9260178a4abf3425e3aaee8dbdb3d350e68ee5778be464494eb47c184ee"
+cardDigest: "sha256:82b45bccf1a65b72dd0f16c1eb3042920697ef8986de9b7d0d4f0e2bc2c1482d"
 ---
 # Predicate REPORTED_COUNTERFEIT
 

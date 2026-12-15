@@ -2,11 +2,11 @@
 id: "asmt:QUALITY"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#QUALITY"]
 aliases: ["quality","d1.identity-granularity","d3.evidence-strength","d4.change-detectability","d7.disclosure-coverage","d8.coa-classification","d8.gmp-signal","d8.spec-conformance","d9.capture-error","d9.dose-statement-risk","d9.source-internal-inconsistency"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:9a5b8ca6ef47cb37e000381f47e69eb870e86d82ee1bd0f345970d76f9d6931d"
+cardDigest: "sha256:2416e8036edf5df054f5c8e5b5af9079634f205fc7f45b5a32274119d7fcf17f"
 ---
 # Assessment kind QUALITY
 

@@ -2,11 +2,11 @@
 id: "enum:SpecPeriod"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L265-L270"]
 aliases: ["spec period"]
 capabilities: ["get"]
-cardDigest: "sha256:1829de1bf0db2bf20caad773898a2536c24ef6289adeaaea135358420420c2c5"
+cardDigest: "sha256:c51473af98162418dce4a6d42fbbe0487047ef8442bb5db2d782021fc3df3ffd"
 ---
 # Enum SpecPeriod
 

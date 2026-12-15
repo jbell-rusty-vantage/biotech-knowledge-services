@@ -2,11 +2,11 @@
 id: "union:PatternComponentTarget"
 kind: "union"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L140-L140"]
 aliases: ["pattern component target"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:3c930269bcdfbf17a3cd577f861f15c974bdf86506e79f158304fb0e0641124d"
+cardDigest: "sha256:f27636dd937ace04917c4fbfc55b2d743f2a38739a97893cbd304b6e9c541e9d"
 ---
 # Union PatternComponentTarget
 

@@ -2,11 +2,11 @@
 id: "pred:CHARACTERIZES_INCIDENCE"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CHARACTERIZES_INCIDENCE"]
 aliases: ["characterizes incidence","REPORTS_ADVERSE_EVENT_RATE","reports adverse event rate"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:077a8acf88463527f6baefb00f8e411c4bfc676696133bd8964b25df83b9e1d8"
+cardDigest: "sha256:1e1ef0e9c15374c059dc89ed3685314229088fcaa2ddf2dcad283d5167f9601b"
 ---
 # Predicate CHARACTERIZES_INCIDENCE
 

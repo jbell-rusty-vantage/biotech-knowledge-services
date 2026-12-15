@@ -2,11 +2,11 @@
 id: "edge:AppearanceEdgeProperties"
 kind: "edge-properties"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D9.graphql#L143-L150"]
 aliases: ["appearance edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:e038ca49e9fe5dc09da6f4e6c684a3d2dbf092a0820fb4c16575477e283e14a8"
+cardDigest: "sha256:75b1d21fd5a93858cf3804a4b2e845ee3e90f5831ce13bc4a7936e762f106ae3"
 ---
 # Edge properties AppearanceEdgeProperties
 

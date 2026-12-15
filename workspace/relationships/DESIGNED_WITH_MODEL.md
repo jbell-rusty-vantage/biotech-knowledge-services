@@ -2,11 +2,11 @@
 id: "rel:DESIGNED_WITH_MODEL"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DESIGNED_WITH_MODEL","release:rules/temporal-rules.yaml#DESIGNED_WITH_MODEL","release:sdl/modules/D14.graphql#L34-L107 (ModelVersion)"]
 aliases: ["designed with model"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:7eb2e9842e60d8275cb1ee86d1def4cbd1052a2c6aa83bcb00222dc42e0a017d"
+cardDigest: "sha256:02cc672c7a733d4c911a431f04b25be8a1fb1a0642af44883f9b034fc29b978b"
 ---
 # Relationship DESIGNED_WITH_MODEL
 

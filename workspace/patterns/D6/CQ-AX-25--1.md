@@ -2,11 +2,11 @@
 id: "pattern:D6/CQ-AX-25#1"
 kind: "pattern"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#D6/CQ-AX-25#1"]
 aliases: ["d6/cq-ax-25#1","CQ-AX-25"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:259edca6b78a5f1070da1e66167261533d0853f81a84c5174d3ecd7ed7776658"
+cardDigest: "sha256:5cac82aeb9af462026dc1032f909568f6f6e9d16df09573cd278aeb67a850bc5"
 ---
 # Pattern D6/CQ-AX-25#1
 

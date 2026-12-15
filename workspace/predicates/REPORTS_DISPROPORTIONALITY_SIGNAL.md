@@ -2,11 +2,11 @@
 id: "pred:REPORTS_DISPROPORTIONALITY_SIGNAL"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_DISPROPORTIONALITY_SIGNAL"]
 aliases: ["reports disproportionality signal"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c91726b015330c634b4448868f85b3d88cebcbe9aa9c39035c8b522001bf8d32"
+cardDigest: "sha256:b760d675c5348c8c8c0d5db10719285d47c668d2801d3c28036ac2f2d8307e6b"
 ---
 # Predicate REPORTS_DISPROPORTIONALITY_SIGNAL
 

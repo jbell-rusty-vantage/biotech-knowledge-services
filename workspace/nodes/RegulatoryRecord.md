@@ -2,11 +2,11 @@
 id: "node:RegulatoryRecord"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L372-L439","release:registers/node-register.yaml#RegulatoryRecord","release:workspace-inputs/identity-rules.yaml#RegulatoryRecord"]
 aliases: ["regulatory record","reg-record","regulatoryrecord","node:RegulatoryInspection","node:RegulatoryPathwayVersion","node:RegulatoryResponse","node:RegulatorySubmission","RegulatoryInspection","RegulatoryPathwayVersion","RegulatoryResponse","RegulatorySubmission"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:d77be24e654871c554e1a1dc2b6b4b985e944bb6c48812afacb39f45444781eb"
+cardDigest: "sha256:03cbb47a5de84b9d3b441b68be8ddb9066b4cb6006d1db7f7a3eb18d7301d7d9"
 ---
 # RegulatoryRecord
 

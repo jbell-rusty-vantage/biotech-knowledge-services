@@ -2,11 +2,11 @@
 id: "union:OutcomeMeasureTarget"
 kind: "union"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L401-L401"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L407-L407"]
 aliases: ["outcome measure target"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:81017d29f97f4fbaae767cb161d7bc3299b27d85ff8ea08ba73750163158b5a8"
+cardDigest: "sha256:4a28afb27251f53425d27d6eb61bcf73d862be6663b23b44e16bac10087c6890"
 ---
 # Union OutcomeMeasureTarget
 

@@ -2,11 +2,11 @@
 id: "rel:PARENT_TAXON"
 kind: "relationship"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#PARENT_TAXON","release:rules/temporal-rules.yaml#PARENT_TAXON","release:sdl/modules/D1.graphql#L396-L417 (Taxon)"]
 aliases: ["parent taxon","rel:STRAIN_OF","STRAIN_OF"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:41bbd366d83916c30fa05e853bb11ef7934a620161f5ae9c1299edd5221d6461"
+cardDigest: "sha256:8f91cef6e6a97f2ae80c69cd4168a7e669a274ba267692695dc3f5eb718e553e"
 ---
 # Relationship PARENT_TAXON
 

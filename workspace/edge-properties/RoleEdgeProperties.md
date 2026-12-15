@@ -2,11 +2,11 @@
 id: "edge:RoleEdgeProperties"
 kind: "edge-properties"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L44-L57"]
 aliases: ["role edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:b321c8d71b9ddf31289075b649145f2de832fffbf4b35f982718a17ed601e8e1"
+cardDigest: "sha256:96d29b2565aa9d81f0334bcff3bb109f11b78f65e163ae489a083389177e2770"
 ---
 # Edge properties RoleEdgeProperties
 

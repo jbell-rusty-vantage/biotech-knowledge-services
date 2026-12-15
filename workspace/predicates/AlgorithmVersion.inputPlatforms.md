@@ -2,11 +2,11 @@
 id: "pred:AlgorithmVersion.inputPlatforms"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#AlgorithmVersion.inputPlatforms"]
 aliases: ["algorithmversion.inputplatforms"]
 capabilities: ["get"]
-cardDigest: "sha256:0cdf10057c21489e17390f06118bad0665bd5dfd6034442bafdb0935ddc1f4da"
+cardDigest: "sha256:d224d00cdecae9e5f5f20e97246e2af8113f55cd4ca5e4fd641185240a5a15d0"
 ---
 # Predicate AlgorithmVersion.inputPlatforms
 

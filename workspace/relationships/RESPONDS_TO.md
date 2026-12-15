@@ -2,11 +2,11 @@
 id: "rel:RESPONDS_TO"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#RESPONDS_TO","release:rules/temporal-rules.yaml#RESPONDS_TO","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["responds to"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:34d6397e0f2eee6ebae7d8f28669b239a5c85e5b3f2ba7fab93c2f40e33d4188"
+cardDigest: "sha256:ede8e5a38651ccb6bf1471794bb402e84e26979cdfbc811aa9bf2e7c787edec4"
 ---
 # Relationship RESPONDS_TO
 

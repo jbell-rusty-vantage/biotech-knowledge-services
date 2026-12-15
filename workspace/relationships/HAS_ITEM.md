@@ -2,11 +2,11 @@
 id: "rel:HAS_ITEM"
 kind: "relationship"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_ITEM","release:rules/temporal-rules.yaml#HAS_ITEM","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
 aliases: ["has item"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:ed1c8b089d794f88e103854afb6094c6e8307fe38dd649ff686fa4488c853618"
+cardDigest: "sha256:e5734d3e46910db7a50e5b2d4f4523fcebb5f6685b565be037871f6632c66874"
 ---
 # Relationship HAS_ITEM
 

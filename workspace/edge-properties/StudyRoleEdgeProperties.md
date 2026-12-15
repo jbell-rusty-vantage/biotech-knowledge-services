@@ -2,11 +2,11 @@
 id: "edge:StudyRoleEdgeProperties"
 kind: "edge-properties"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L354-L367"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L360-L373"]
 aliases: ["study role edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:4531fa281fb91cdf1d23086c9ac95dc1824649d5666a6e2830f9c8b81d89bea2"
+cardDigest: "sha256:9b4f259b5ec1e10df10789610ae33cc00ff850e0f065b465c5d2f29d58063e08"
 ---
 # Edge properties StudyRoleEdgeProperties
 
@@ -23,18 +23,18 @@ HAS_STUDY_ROLE episode: AssertedEdgeProperties fields verbatim (bitemporal, one 
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `relationshipUid` | `String!` | yes | create+update |  | D3.graphql:L355 |
-| `assertionUid` | `String!` | yes | create+update |  | D3.graphql:L356 |
-| `validFrom` | `DateTime` |  | create+update |  | D3.graphql:L357 |
-| `validTo` | `DateTime` |  | create+update |  | D3.graphql:L358 |
-| `validFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L359 |
-| `validToPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L360 |
-| `validFromBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) | yes | create+update |  | D3.graphql:L361 |
-| `validToBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) | yes | create+update |  | D3.graphql:L362 |
-| `recordedFrom` | `DateTime!` | yes | create+update |  | D3.graphql:L363 |
-| `recordedTo` | `DateTime` |  | create+update |  | D3.graphql:L364 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L365 |
-| `roleKind` | [StudyRoleKind](../vocabularies/StudyRoleKind.md) | yes | create+update |  | D3.graphql:L366 |
+| `relationshipUid` | `String!` | yes | create+update |  | D3.graphql:L361 |
+| `assertionUid` | `String!` | yes | create+update |  | D3.graphql:L362 |
+| `validFrom` | `DateTime` |  | create+update |  | D3.graphql:L363 |
+| `validTo` | `DateTime` |  | create+update |  | D3.graphql:L364 |
+| `validFromPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L365 |
+| `validToPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L366 |
+| `validFromBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) | yes | create+update |  | D3.graphql:L367 |
+| `validToBasis` | [ValidTimeBasis](../vocabularies/ValidTimeBasis.md) | yes | create+update |  | D3.graphql:L368 |
+| `recordedFrom` | `DateTime!` | yes | create+update |  | D3.graphql:L369 |
+| `recordedTo` | `DateTime` |  | create+update |  | D3.graphql:L370 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L371 |
+| `roleKind` | [StudyRoleKind](../vocabularies/StudyRoleKind.md) | yes | create+update |  | D3.graphql:L372 |
 
 ## Declared on (1 fields)
 
@@ -42,4 +42,4 @@ HAS_STUDY_ROLE episode: AssertedEdgeProperties fields verbatim (bitemporal, one 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L354-L367`
+- `release:sdl/modules/D3.graphql#L360-L373`

@@ -198,6 +198,8 @@ enum SexScope {
 
 "Priority one source declares for an outcome (registry version or publication)."
 enum OutcomePriority {
+  "The available evidence does not establish this source's declared priority for this outcome."
+  UNDETERMINED
   PRIMARY
   SECONDARY
   OTHER_PRESPECIFIED
@@ -238,6 +240,8 @@ enum StudyResultKind {
 
 "Confirmatory status of an analysis as the stating source declares it."
 enum AnalysisKind {
+  "The available evidence does not establish this source's confirmatory classification. This value does not assert a post hoc or exploratory analysis."
+  UNDETERMINED
   PRIMARY_PRESPECIFIED
   SECONDARY_PRESPECIFIED
   SUBGROUP_PRESPECIFIED
@@ -247,6 +251,8 @@ enum AnalysisKind {
 }
 
 enum ComparisonKind {
+  "A change over time across treatment arms as reported by the source. The reference is a timepoint, without a designated comparator arm."
+  TIME_EFFECT_ACROSS_ARMS
   BETWEEN_ARM
   WITHIN_ARM_CHANGE
   ARM_DESCRIPTIVE
@@ -723,7 +729,7 @@ type OutcomeDefinition implements Entity & Subjectable
   "Timepoint or time frame as stated ('20 weeks', 'median 4.7 years')."
   timepoint: String
   description: String @filterable(byValue: false) @sortable(byValue: false)
-  """class: asserted; cardinality: one_or_more (each registration version and publication declaring this measure at this priority); questions: CQ-ST-04, CQ-ST-05, Q-D3-16."""
+  """class: asserted; cardinality: one_or_more (records stating the measure and, when established, its priority; UNDETERMINED records support the measure only); questions: CQ-ST-04, CQ-ST-05, Q-D3-16."""
   statedIn: [StatingRecord!]!
     @relationship(type: "STATED_IN", direction: OUT, properties: "AssertedRecordedProperties", nestedOperations: [CONNECT], aggregate: false)
     @filterable(byValue: true, byAggregate: false)
@@ -800,7 +806,7 @@ type StudyResult implements Entity & Subjectable
   outcome: [OutcomeDefinition!]!
     @relationship(type: "RESULT_FOR", direction: OUT, properties: "StructuralEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
     @filterable(byValue: true, byAggregate: false)
-  """class: structural; cardinality: one_or_more (one arm for descriptive and within-arm results, two or more for comparisons; the reference arm is comparatorArmKey); nestedOperations [CONNECT] by design: binds arms HAS_ARM already created; questions: CQ-ST-06, Q-D3-01, Q-D3-04."""
+  """class: structural; cardinality: one_or_more (one arm for descriptive and within-arm results, two or more for between-arm or across-arm time comparisons; comparatorArmKey identifies the reference arm of BETWEEN_ARM only); nestedOperations [CONNECT] by design: binds arms HAS_ARM already created; questions: CQ-ST-06, Q-D3-01, Q-D3-04."""
   arms: [StudyArm!]!
     @relationship(type: "RESULT_FOR_ARM", direction: OUT, properties: "StructuralEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
     @filterable(byValue: true, byAggregate: false)

@@ -2,11 +2,11 @@
 id: "rel:RENDITION_OF"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#RENDITION_OF","release:rules/temporal-rules.yaml#RENDITION_OF","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)","release:sdl/modules/D3.graphql#L831-L868 (Publication)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#RENDITION_OF","release:rules/temporal-rules.yaml#RENDITION_OF","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)","release:sdl/modules/D3.graphql#L837-L874 (Publication)"]
 aliases: ["rendition of","rel:HAS_MEDIA_VARIANT","rel:IN_RENDITION","HAS_MEDIA_VARIANT","IN_RENDITION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:7f96a2b4a965019d2a9f1ca82f0057d4655860ac00de1fae801221b893150d9e"
+cardDigest: "sha256:d4ec17f8aa9c342640a2b45f7c35db2efff5d50086a1dc566201448ba8fca256"
 ---
 # Relationship RENDITION_OF
 
@@ -94,4 +94,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 - `release:registers/relationship-register.yaml#RENDITION_OF`
 - `release:rules/temporal-rules.yaml#RENDITION_OF`
 - `release:sdl/modules/D9.graphql#L233-L283 (MediaWork)`
-- `release:sdl/modules/D3.graphql#L831-L868 (Publication)`
+- `release:sdl/modules/D3.graphql#L837-L874 (Publication)`

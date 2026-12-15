@@ -2,11 +2,11 @@
 id: "pred:LICENCE_TERMS_AMENDED"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#LICENCE_TERMS_AMENDED"]
 aliases: ["licence terms amended"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:d4b169d368729843231e57996583c53355f59c10696a5c0ed2e8b2810b8698c9"
+cardDigest: "sha256:02ea2d910567797203a65ea358c515b499481dfe7ae9c73d21fed1720cd4a5a4"
 ---
 # Predicate LICENCE_TERMS_AMENDED
 

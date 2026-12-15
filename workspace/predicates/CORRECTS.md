@@ -2,11 +2,11 @@
 id: "pred:CORRECTS"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CORRECTS"]
 aliases: ["corrects"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:231e9f4c4aec7e08e9616902de0fb7759a1115d6164d5e26996607cb859d5be7"
+cardDigest: "sha256:58be6043e4596c08c591aa0fdcfb1b8aafc81d35f9a460f02173c22d8866a58a"
 ---
 # Predicate CORRECTS
 

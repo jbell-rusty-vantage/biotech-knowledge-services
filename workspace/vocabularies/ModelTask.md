@@ -2,11 +2,11 @@
 id: "enum:ModelTask"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L267-L285"]
 aliases: ["model task"]
 capabilities: ["get"]
-cardDigest: "sha256:5acac64077af736b9450fafde3ae1e60bb866cd27a4a6d6ff7092a4af6351613"
+cardDigest: "sha256:68fb3014119e51ca6bcc404eb739ad5bb1b9bd84b2db364b6fe1aa8e79a80942"
 ---
 # Enum ModelTask
 

@@ -2,11 +2,11 @@
 id: "union:LotOfTarget"
 kind: "union"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L342-L342"]
 aliases: ["lot of target"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:f0d65f591b894707941cb2483af63b7b7286807132e5324881096bc420039ba8"
+cardDigest: "sha256:faf44b9f67b62c328a4dc893284eb3ca09faa96c26d2b31511075f3ef7742967"
 ---
 # Union LotOfTarget
 

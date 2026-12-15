@@ -2,11 +2,11 @@
 id: "edge:DerivedEdgeProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L99-L108"]
 aliases: ["derived edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:555e76741cfe04250d67a9dc42a6bd0a77b82f8e2af6c21630fbe2959412de37"
+cardDigest: "sha256:ea635f2620b908ada210d2ebcfb79a26bfbdbdf842c66537304f75725f5d978f"
 ---
 # Edge properties DerivedEdgeProperties
 

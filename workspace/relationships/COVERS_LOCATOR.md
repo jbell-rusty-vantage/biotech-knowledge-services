@@ -2,11 +2,11 @@
 id: "rel:COVERS_LOCATOR"
 kind: "relationship"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#COVERS_LOCATOR","release:rules/temporal-rules.yaml#COVERS_LOCATOR","release:sdl/modules/D9.graphql#L298-L354 (Chunk)"]
 aliases: ["covers locator","rel:LOCATOR_IN_TEXT_VERSION","rel:RESOLVES_TO_CHUNK","LOCATOR_IN_TEXT_VERSION","RESOLVES_TO_CHUNK"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:a55afffb99a81fe867b037a9947815572028098c1c3e2315f2ab50d795ed843b"
+cardDigest: "sha256:3a4d4a88a58ebe0040d5da50840c5ffd01e47051ffb1e38a5063d42e3db07cb1"
 ---
 # Relationship COVERS_LOCATOR
 

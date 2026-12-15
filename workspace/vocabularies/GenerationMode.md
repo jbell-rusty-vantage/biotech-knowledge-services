@@ -2,11 +2,11 @@
 id: "enum:GenerationMode"
 kind: "enum"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D9.graphql#L95-L100"]
 aliases: ["generation mode"]
 capabilities: ["get"]
-cardDigest: "sha256:740e924cd3e32c86ade937ac6e8f5f933ed9ed776ff0e3694f5248750063075c"
+cardDigest: "sha256:e0c77e2f8d20b0c5e6bba06a8c81599ff9ba13c2c4fece9240e7ce149f9fd3c1"
 ---
 # Enum GenerationMode
 

@@ -2,11 +2,11 @@
 id: "node:ProtocolEdition"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L353-L382","release:registers/node-register.yaml#ProtocolEdition","release:workspace-inputs/identity-rules.yaml#ProtocolEdition"]
 aliases: ["protocol edition","protocol-edition","protocoledition"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:24f04983e12309e40d4ddc8b12f2d9e5f1c878e63a16cec9f20c5c9b8b6730a3"
+cardDigest: "sha256:6ff8928a91f357025a77b960055c28a540569ae53ebd2016a705fbda7482727c"
 ---
 # ProtocolEdition
 

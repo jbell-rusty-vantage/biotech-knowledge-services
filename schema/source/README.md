@@ -6,7 +6,8 @@ Authored Biotech graph schema releases. Owner decision SV-D10 (2026-10-24, Sprin
 | --- | --- |
 | `biotech-schema-v2.1.0/` | Published. Initialized from the verified pinned v2.0.2 inputs; the copied inputs regenerate v2.0.2's content-tree digest exactly. |
 | `biotech-schema-v2.2.0/` | Published (Sprint V SV-11, R-SV11): ReportKind STUDY_APPRAISAL, useDecisionDigest, KsIntentMarker dispatch lookup indexes. Operational DDL can be declared in `rules/operational-names.yaml` (`ddl:`). |
-| `biotech-schema-v2.3.0/` | Current source (R-BC1): module D14 computational biology (ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult), additive over v2.2.0. Pinned in `schema/pinned/` (2026-11-23). |
+| `biotech-schema-v2.3.0/` | Published (R-BC1): module D14 computational biology (ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult), additive over v2.2.0. Pinned 2026-11-23. |
+| `biotech-schema-v2.4.0/` | Current pin (2026-12-02). D3 trial evidence adds two undetermined classifications and a time effect across arms. [Jensen review and replay](../../docs/plans/consumer-longevity-pilot/canonical-jensen/schema-review/README.md) |
 
 ## What is authored, what is generated
 
@@ -31,6 +32,12 @@ Authored Biotech graph schema releases. Owner decision SV-D10 (2026-10-24, Sprin
 - `release.json`
 
 Never edit these by hand.
+
+## Feeding research back into the schema
+
+Record the reader's question, source snapshot and locator, release digest, expected answer, and the first stage that lost the distinction. Reproduce it using the current task cards, writer or consumer read. A missing observation belongs in the evidence record. An existing type that an agent failed to find points to navigation. An admissible fact the API cannot return points to the projection or query.
+
+For a model gap, attach a small fixture that exposes it. Compare the pinned behavior with a candidate built from the authored release. Include an existing valid example and an invalid example alongside the failing case. Record compatibility, affected queries, who reviews the proposed meaning, and whether the evidence has reached offline planning, admitted graph write, or consumer readback. A chosen change then follows the release procedure below. The Jensen register and candidate replay show how a single paper exposed two uncertain classifications and two distinct contrasts in the same figure. [Worked research review](../../docs/plans/consumer-longevity-pilot/canonical-jensen/schema-review/README.md)
 
 ## Changing the schema
 

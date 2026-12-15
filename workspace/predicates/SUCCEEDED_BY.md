@@ -2,11 +2,11 @@
 id: "pred:SUCCEEDED_BY"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SUCCEEDED_BY"]
 aliases: ["succeeded by"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:58881f005a6c9a2dda2ea1c34c5192c1cb056fb768449a4e120e82c6da4fb02b"
+cardDigest: "sha256:1ba1a887e629613aec91e5e39ea9c5e56c5c64436aa6207f7753879ba660a12c"
 ---
 # Predicate SUCCEEDED_BY
 

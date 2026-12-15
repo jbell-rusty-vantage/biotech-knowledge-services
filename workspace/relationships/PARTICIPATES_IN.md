@@ -2,11 +2,11 @@
 id: "rel:PARTICIPATES_IN"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#PARTICIPATES_IN","release:rules/temporal-rules.yaml#PARTICIPATES_IN","release:sdl/modules/D2.graphql#L257-L290 (Mechanism)","release:sdl/modules/D2.graphql#L302-L325 (MolecularEntity)"]
 aliases: ["participates in"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:d98c5f51464b50fa5c2a404786a605871a51775c611dcf49cb1b8a2ad634c253"
+cardDigest: "sha256:28a7ee109946e10dfe0a4e396e3f6670fd0e5a0725fcb7ec9f992e8c717cf1f5"
 ---
 # Relationship PARTICIPATES_IN
 

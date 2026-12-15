@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_ONE_TIME"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_ONE_TIME"]
 aliases: ["offer price one time"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:23d9efca48ead4c39e72645f0cb9c7d90cb795ce0813d5c2f02b092515a39728"
+cardDigest: "sha256:9a85fa2c0d85d8871a29b85a972ce818426e36cee7ec3e556afea578575ab276"
 ---
 # Predicate OFFER_PRICE_ONE_TIME
 

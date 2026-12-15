@@ -1,6 +1,6 @@
 # INDEX — every node type and relationship type
 
-One line each. Node: **Type** · uid token · module · summary. Relationship: **TYPE** · class · temporal · endpoints. Release biotech-schema-v2.3.0.
+One line each. Node: **Type** · uid token · module · summary. Relationship: **TYPE** · class · temporal · endpoints. Release biotech-schema-v2.4.0.
 
 ## Modules (15)
 

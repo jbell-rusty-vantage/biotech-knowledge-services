@@ -2,11 +2,11 @@
 id: "enum:StakeBand"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L206-L214"]
 aliases: ["stake band"]
 capabilities: ["get"]
-cardDigest: "sha256:2a929a9449fe176282fe54b71554777fb3ca9cfb33370c13f155bd11729a10c1"
+cardDigest: "sha256:e7a3d502f70b89af530a0a344310986a7155a44f1d7b565c23f76425ec605f0b"
 ---
 # Enum StakeBand
 

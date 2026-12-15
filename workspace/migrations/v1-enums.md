@@ -2,15 +2,15 @@
 id: "migration:v1-enums"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:migration/v1-map.yaml#enums"]
 aliases: ["v1-enums","v1 enums"]
 capabilities: ["get"]
-cardDigest: "sha256:b4c5b31ad675a771a671fbe2c57184dbf37e5e5c5a00db66a7963579cad1903f"
+cardDigest: "sha256:1fbb2ef6f8a92a8072667ada0d92e8807ae9c559326a6f276cd85332333afd2c"
 ---
 # v1 enums
 
-Navigation only: how a v1-proposal name maps to release biotech-schema-v2.3.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
+Navigation only: how a v1-proposal name maps to release biotech-schema-v2.4.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
 
 | v1 | disposition | v2 | ruling | note |
 | --- | --- | --- | --- | --- |

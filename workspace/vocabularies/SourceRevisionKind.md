@@ -2,11 +2,11 @@
 id: "enum:SourceRevisionKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L421-L430"]
 aliases: ["source revision kind"]
 capabilities: ["get"]
-cardDigest: "sha256:13ad5db9c027efa121412d2693cfecfdc5e48119ef6cd8163f2ee173ce5d534f"
+cardDigest: "sha256:22002625ad6579bce72da72fce5f089008fcb7a90bed57b75d8a5a2564900a79"
 ---
 # Enum SourceRevisionKind
 

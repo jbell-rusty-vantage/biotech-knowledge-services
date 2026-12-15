@@ -2,11 +2,11 @@
 id: "pred:REDUCES_RISK_OF"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REDUCES_RISK_OF"]
 aliases: ["reduces risk of"]
 capabilities: ["get"]
-cardDigest: "sha256:77258fccdd5bf6e5c260887579ca47db1c8e57e47179b6067f14f7125cb3da1a"
+cardDigest: "sha256:425e2f50bede2ebd9662e12511bf1d2befcbb3be51160307f4fefd48aefeed8a"
 ---
 # Predicate REDUCES_RISK_OF
 

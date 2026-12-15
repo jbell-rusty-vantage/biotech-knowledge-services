@@ -2,11 +2,11 @@
 id: "rel:DEVELOPED_BY"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DEVELOPED_BY","release:rules/temporal-rules.yaml#DEVELOPED_BY","release:sdl/modules/D14.graphql#L34-L107 (ModelVersion)"]
 aliases: ["developed by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:20271a8b888e3d9fa406c53ee85f808d31151788f08fb3c94b04a236854a6af9"
+cardDigest: "sha256:0e352328c3a82fa143f8336c2fb54c273d4a987a2df16be83b9a1b470fcc1419"
 ---
 # Relationship DEVELOPED_BY
 

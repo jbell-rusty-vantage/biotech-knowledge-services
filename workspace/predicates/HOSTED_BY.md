@@ -2,11 +2,11 @@
 id: "pred:HOSTED_BY"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HOSTED_BY"]
 aliases: ["hosted by"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:8c2714c5673b772c1a0837f64760b99912a57f74ad2df9d82860df29ed5d4b01"
+cardDigest: "sha256:b7853777e93e056e9713574ac428b97f2148fcdb9e49c2ce42246d1886435373"
 ---
 # Predicate HOSTED_BY
 

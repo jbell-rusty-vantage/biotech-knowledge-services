@@ -2,11 +2,11 @@
 id: "pred:LISTING_FOR"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#LISTING_FOR"]
 aliases: ["listing for"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:7d424ca574733040588620ba07c43c229cbd389f01ea930ffd83cf61d5bb0463"
+cardDigest: "sha256:0c2a3cf884cf7ba24a6ec4f5ce5023ffc94d5c832916e0901e628e7aaa581f79"
 ---
 # Predicate LISTING_FOR
 

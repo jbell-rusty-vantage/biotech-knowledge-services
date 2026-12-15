@@ -23,7 +23,7 @@ export const DEFAULT_RELEASE_DIR = resolve(BIOTECH_META_ROOT, "docs", "schema", 
 export const SOURCE_ROOT = resolve(BKS_ROOT, "schema", "source");
 /** Current authored release (default --release of generate/verify/apply-ddl/explain-catalog). DEFAULT_RELEASE_DIR and
  * RELEASE_ID above stay the historical v2.0.0 defaults of promote.mjs and bootstrap-workspace-inputs.mjs. */
-export const CURRENT_RELEASE_ID = "biotech-schema-v2.1.0";
+export const CURRENT_RELEASE_ID = JSON.parse(readFileSync(resolve(BKS_ROOT, "schema", "pinned", "PIN.json"), "utf8")).releaseId;
 export const CURRENT_RELEASE_DIR = resolve(SOURCE_ROOT, CURRENT_RELEASE_ID);
 /** Frozen release clock (createdAt). Never `new Date()` in a generator. */
 export const RELEASE_CREATED_AT = "2026-10-11T00:00:00.000Z";

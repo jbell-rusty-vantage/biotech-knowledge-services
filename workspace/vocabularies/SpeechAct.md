@@ -2,11 +2,11 @@
 id: "enum:SpeechAct"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L250-L258"]
 aliases: ["speech act"]
 capabilities: ["get"]
-cardDigest: "sha256:e244334b01ab03151096e15d5c4f95a9d580f0a04bf1ea4c9725b2d9f561db8b"
+cardDigest: "sha256:7981befefec7f76fadf75ea6972e5a5cf99deb87218e849318c05096a3cbebd3"
 ---
 # Enum SpeechAct
 

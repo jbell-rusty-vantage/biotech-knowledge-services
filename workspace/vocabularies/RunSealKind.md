@@ -2,11 +2,11 @@
 id: "enum:RunSealKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L519-L523"]
 aliases: ["run seal kind"]
 capabilities: ["get"]
-cardDigest: "sha256:4a21cbb8f0c981a0d08050e381ee2516b53caeb8fa46caacb147c4aa304e3e22"
+cardDigest: "sha256:e24a419ea38c5b49432bf21a9fed4e33f3e0b0e18e923659e3771ae61f1d557b"
 ---
 # Enum RunSealKind
 

@@ -2,11 +2,11 @@
 id: "pred:HAS_CLAIM_CONDITION"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_CLAIM_CONDITION"]
 aliases: ["has claim condition"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:9d5dbb7cd60d958cb3ecd5db6b774154faad2ca5674ba4e61d569ffc8d011ed7"
+cardDigest: "sha256:0e9db68cfe10b206d69126d27e5ec0e58e75e3632b7e5194cf03178b2c74a6ea"
 ---
 # Predicate HAS_CLAIM_CONDITION
 

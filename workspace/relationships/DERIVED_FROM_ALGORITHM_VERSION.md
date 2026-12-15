@@ -2,11 +2,11 @@
 id: "rel:DERIVED_FROM_ALGORITHM_VERSION"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DERIVED_FROM_ALGORITHM_VERSION","release:rules/temporal-rules.yaml#DERIVED_FROM_ALGORITHM_VERSION","release:sdl/modules/D4.graphql#L475-L520 (AlgorithmVersion)"]
 aliases: ["derived from algorithm version"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:8c8d44eeb6809459d4f948ba73a7e963f31edca342ec6e96bb67057323bee910"
+cardDigest: "sha256:7bc4c8fb4f506093ae43b1b921819bd6f488909b25f7bbbd0ac120912fa89d4b"
 ---
 # Relationship DERIVED_FROM_ALGORITHM_VERSION
 

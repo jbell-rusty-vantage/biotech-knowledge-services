@@ -2,11 +2,11 @@
 id: "pred:MEASURES_ANALYTE"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEASURES_ANALYTE"]
 aliases: ["measures analyte"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:df14648fc6d0f62eaff46e76c76ab834bd2259f7b8020d88bc03b3ea952e98df"
+cardDigest: "sha256:a926e77d20fa2d9eddc3be3718c03b4ac5e72ff74e86ac8a6e90391333148d86"
 ---
 # Predicate MEASURES_ANALYTE
 

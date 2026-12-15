@@ -2,11 +2,11 @@
 id: "node:Source"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L548-L572","release:registers/node-register.yaml#Source","release:workspace-inputs/identity-rules.yaml#Source"]
 aliases: ["source","node:CertificateOfAnalysis","node:Document","node:LotTestSummary","node:MediaVariant","CertificateOfAnalysis","Document","LotTestSummary","MediaVariant"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:b3d0c6c50049bb605d9b38e79760c69ac13ebe7d308ede6223b737b3b57acf59"
+cardDigest: "sha256:aef8fdd0cfbc28864bbd7594700216c6eb75d5de68bbeb230a5665eec358eaba"
 ---
 # Source
 

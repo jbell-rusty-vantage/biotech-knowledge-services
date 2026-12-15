@@ -2,11 +2,11 @@
 id: "pred:OFFERS_FOR_SALE"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFERS_FOR_SALE"]
 aliases: ["offers for sale"]
 capabilities: ["get"]
-cardDigest: "sha256:cce1a74acdcbf2faf6f27f43f21a994a28cab3691f2fa9711864b67470534d67"
+cardDigest: "sha256:09dbb12e3a762ec05eab52e0c74cda328f6f9fb463b918b67d545433254a3c2a"
 ---
 # Predicate OFFERS_FOR_SALE
 

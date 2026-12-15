@@ -2,11 +2,11 @@
 id: "rel:ASSOCIATES"
 kind: "relationship"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#ASSOCIATES","release:rules/temporal-rules.yaml#ASSOCIATES","release:sdl/modules/D10.graphql#L271-L314 (Association)"]
 aliases: ["associates"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:3d98a190eeb6903a7e080e85e4ff5364da17bb7521c6e2e2fcdcf4e691c1954c"
+cardDigest: "sha256:a7d8ce2ae98eda55c23190a83e17b44727daf11ed3e98e1d537ad80087fb1363"
 ---
 # Relationship ASSOCIATES
 

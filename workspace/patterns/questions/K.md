@@ -2,11 +2,11 @@
 id: "qset:K"
 kind: "question-set"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#questions"]
 aliases: ["questions k"]
 capabilities: ["get","pattern"]
-cardDigest: "sha256:d72097a26bd2e08e235fa6f4a8ed22b349b69621b75f44c433320bed7faa40bf"
+cardDigest: "sha256:2d32614dfd691a0e9d38a1d139cfe52deed20a0a96bc1dc0beb67cd46a33798b"
 ---
 # Questions of module K (35)
 

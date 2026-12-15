@@ -2,11 +2,11 @@
 id: "node:Product"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L272-L297","release:registers/node-register.yaml#Product","release:workspace-inputs/identity-rules.yaml#Product"]
 aliases: ["product"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:951c945afa16c2c2206ff4a6de67394888e56981ac745457763b7ac78a077027"
+cardDigest: "sha256:761f18254a8a52b57d262bbf27a0bdedf698237edbbb2eeab2400b4b1fa4847d"
 ---
 # Product
 

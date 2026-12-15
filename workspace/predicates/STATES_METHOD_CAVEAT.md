@@ -2,11 +2,11 @@
 id: "pred:STATES_METHOD_CAVEAT"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATES_METHOD_CAVEAT"]
 aliases: ["states method caveat","STATES_METHOD_MAY_CHANGE","states method may change"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:e3e854add6c7ffa93d5adebd178d2a7c6700552b9336eb031490ffb6480396fd"
+cardDigest: "sha256:7fc0b63f02706a608e2e39b7d0ff8965d7dedae56d24a3a08039502b0a89b0b0"
 ---
 # Predicate STATES_METHOD_CAVEAT
 

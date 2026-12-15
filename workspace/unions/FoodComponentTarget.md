@@ -2,11 +2,11 @@
 id: "union:FoodComponentTarget"
 kind: "union"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L143-L143"]
 aliases: ["food component target"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:5903b0c361caa0fb957509d93401d5fb4bad8be0a7c5bea7aabd30a20a5ea981"
+cardDigest: "sha256:84e46109990a47e3a0c34d261a97a3f9a9a956bc83dff28a11b2e3e5e2d0e3d1"
 ---
 # Union FoodComponentTarget
 

@@ -31,7 +31,7 @@
 - [AllocationKind](AllocationKind.md) (4) — RANDOMIZED, NON_RANDOMIZED, NOT_APPLICABLE, NOT_REPORTED
 - [AmountBasis](AmountBasis.md) (16) — Basis of a stated amount.
 - [AmountReferent](AmountReferent.md) (6) — What entity the declared amount refers to (CQ-PF-01).
-- [AnalysisKind](AnalysisKind.md) (6) — Confirmatory status of an analysis as the stating source declares it.
+- [AnalysisKind](AnalysisKind.md) (7) — Confirmatory status of an analysis as the stating source declares it.
 - [AnalysisSetKind](AnalysisSetKind.md) (7) — INTENTION_TO_TREAT, MODIFIED_INTENTION_TO_TREAT, PER_PROTOCOL, SAFETY_SET, COMPLETERS, OTHER
 - [AppearanceRole](AppearanceRole.md) (9) — Role of a person in a media work (APPEARS_IN).
 - [ArchitectureFamily](ArchitectureFamily.md) (10) — Coarse architecture family; the exact description is architectureText.
@@ -60,7 +60,7 @@
 - [ClaimLifecycleState](ClaimLifecycleState.md) (6) — Projection cache of where a Claim is in the scientific loop; authority is its Assessments and Reports.
 - [ClaimType](ClaimType.md) (14) — verification.v1 ClaimTypeSchema.
 - [CollectionMode](CollectionMode.md) (9) — How the specimen is collected.
-- [ComparisonKind](ComparisonKind.md) (3) — BETWEEN_ARM, WITHIN_ARM_CHANGE, ARM_DESCRIPTIVE
+- [ComparisonKind](ComparisonKind.md) (4) — TIME_EFFECT_ACROSS_ARMS, BETWEEN_ARM, WITHIN_ARM_CHANGE, ARM_DESCRIPTIVE
 - [CompartmentKind](CompartmentKind.md) (9) — Kind of compartment measured (replaces the pinned AnatomicalContext and Organ nodes; exact term in compartmentOntologyId).
 - [ComponentLineRole](ComponentLineRole.md) (9) — Role of one declared composition line (absorbs the pinned DeclarationKind values that are composition rows).
 - [ComponentRole](ComponentRole.md) (6) — Role of one administered component inside an arm.
@@ -141,7 +141,7 @@
 - [OrganizationStatus](OrganizationStatus.md) (5) — Registry or self-declared status of an organization record; the dated history is in Assertions (predicate ORGANIZATION_STATUS).
 - [OrgRoleKind](OrgRoleKind.md) (12) — Normalized role kind on HOLDS_ROLE (source codes such as Sinclair's F/A/B, SEC 'Director' / 'Executive Officer' / 'Promoter', ICMJE items m…
 - [OutcomeKind](OutcomeKind.md) (6) — Kind of Outcome concept (study-independent endpoint concept; study-specific measures are D3 OutcomeDefinitions).
-- [OutcomePriority](OutcomePriority.md) (6) — Priority one source declares for an outcome (registry version or publication).
+- [OutcomePriority](OutcomePriority.md) (7) — Priority one source declares for an outcome (registry version or publication).
 - [OwnershipBasis](OwnershipBasis.md) (4) — Ownership basis as the source states it.
 - [PackageKind](PackageKind.md) (6) — How a sellable package is composed.
 - [PanelKind](PanelKind.md) (7) — Which regulated or declared panel the label version is.

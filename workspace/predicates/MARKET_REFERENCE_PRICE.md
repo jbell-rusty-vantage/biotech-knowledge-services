@@ -2,11 +2,11 @@
 id: "pred:MARKET_REFERENCE_PRICE"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MARKET_REFERENCE_PRICE"]
 aliases: ["market reference price"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:bd9110a10e152e1466f2fbe49f01fe4a070c103aab84943541975e30ef1afb07"
+cardDigest: "sha256:a82232caf82c5de5e3c78a32764bfb472e42f67f6652d9f2e8a19551d8e032bd"
 ---
 # Predicate MARKET_REFERENCE_PRICE
 

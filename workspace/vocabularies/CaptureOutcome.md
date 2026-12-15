@@ -2,11 +2,11 @@
 id: "enum:CaptureOutcome"
 kind: "enum"
 module: "D11"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D11.graphql#L28-L33"]
 aliases: ["capture outcome"]
 capabilities: ["get"]
-cardDigest: "sha256:483010fad4d55353cd7ecc8f17916a168be64aa8ce05d795412b9e6526584676"
+cardDigest: "sha256:aa05f379cda9fbcd292351039792f8e9dd3e89fd9b698a5989aab4d4409b64d0"
 ---
 # Enum CaptureOutcome
 

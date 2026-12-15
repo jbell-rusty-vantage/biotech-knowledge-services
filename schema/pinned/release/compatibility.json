@@ -60,7 +60,8 @@
     "lead: DDL phases, MEASURES assertionUid exception, vector-gated templates (2026-10-12)",
     "R-SV10 / SV-D10 (2026-10-24): additive nullable verification/report binding fields; minor version",
     "R-SV11 / SV-11 (2026-10-25): ReportKind STUDY_APPRAISAL, useDecisionDigest, KsIntentMarker dispatch lookup indexes; minor version",
-    "R-BC1 (2026-11-23): module D14 computational biology (four labels, ten relationship types) and additive enum values; minor version"
+    "R-BC1 (2026-11-23): module D14 computational biology (four labels, ten relationship types) and additive enum values; minor version",
+    "R-JD3-01 (2026-12-02): three additive clinical reporting enum values in D3."
   ],
   "executorReconciliation": {
     "adopted": [
@@ -230,10 +231,10 @@
     ]
   },
   "parentRelease": {
-    "contentTreeDigest": "sha256:4f6b35af801894420068a91acab33dbf8c95dab6f1d5bbad31447b7bc0504673",
-    "releaseId": "biotech-schema-v2.2.0",
-    "schemaDigest": "sha256:de8ab942f3b2fac85011938adcddd75244bc9b5e7c53df07ebc7490b888f6576",
-    "schemaReleaseDigest": "sha256:2df9d3bc0548b92d317fc27ee1e3283fb6326a15709f199457423b6d9b025a74"
+    "contentTreeDigest": "sha256:73a243bce02e7f80921e569f557c231230f1495e3bb739d228864c957ba1745b",
+    "releaseId": "biotech-schema-v2.3.0",
+    "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
+    "schemaReleaseDigest": "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
   },
   "queryCatalog": {
     "counts": {
@@ -269,14 +270,14 @@
   },
   "readCompatibility": {
     "changeClass": "minor-additive",
-    "ddlDelta": "v2.3.0 against v2.2.0: uid uniqueness constraints for the four D14 labels and relationship-property indexes for the D14 relationship types, all generated from the SDL and idempotent (IF NOT EXISTS); no existing statement changed; ddl.json otherwise differs only in its release binding (releaseId, schemaDigest)",
-    "rule": "biotech-schema-v2.3.0 adds module D14 (labels ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult and ten relationship types, of which DEVELOPED_BY, DATA_PROVIDED_BY, MODEL_DISTRIBUTED_BY and DESIGNED_WITH_MODEL touch existing labels) and additive enum values on kernel AssessmentKind, D2 MolecularEntityKind, D7 OrganizationKind and D13 EventKind / EventRole. No existing label, relationship type, required field, field type or enum value of v2.2.0 is removed or changed. Readers bound to v2.2.0 keep working against a graph installed at v2.3.0 except that they do not see D14 records and must accept the new output enum values where they switch exhaustively (GraphQL clients treat a new output enum value as dangerous, not breaking). Writers and the migrator require an exact schemaReleaseDigest match with the installed KsReleaseMarker, so a v2.2.0 writer refuses a v2.3.0 graph and a release upgrade re-stamps the marker. An incompatible change would require biotech-schema-v3.0.0.",
+    "ddlDelta": "The physical DDL statement lists are identical to v2.3.0. Only release identities change in the bound DDL artifact.",
+    "rule": "v2.3.0 data remains representable. Consumers switching exhaustively on D3 OutcomePriority, AnalysisKind or ComparisonKind must accept the additions. Writers and the migrator require an exact digest match with KsReleaseMarker. Rebind dependent services to the installed graph release.",
     "schemaDigestEqualToParent": false,
     "schemaReleaseDigestRule": "always differs from the parent release (release.json content differs); readers accept either release when its schemaDigest equals theirs and its operational names are a superset; writers require an exact schemaReleaseDigest match",
     "sdlBytesChanged": true
   },
-  "releaseId": "biotech-schema-v2.3.0",
-  "schemaDigest": "sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb",
+  "releaseId": "biotech-schema-v2.4.0",
+  "schemaDigest": "sha256:00c40c26d5db16398dd00d1a4350082a7f58f98f09c68e4bbd002cdcff20f641",
   "supportedMatrix": {
     "apoc": "APOC Core (required: DateTime projection in @neo4j/graphql reads); APOC Extended not required",
     "cypher": "Cypher 5 (a CYPHER 5 prefix is allowed; CYPHER 25 is not used)",

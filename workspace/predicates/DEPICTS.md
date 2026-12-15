@@ -2,11 +2,11 @@
 id: "pred:DEPICTS"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DEPICTS"]
 aliases: ["depicts"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:13582224f6f59175c6f5780d0ece5e78a8cbc726dc50d880962c9e982bbb45ba"
+cardDigest: "sha256:5555409733d5c7570661840e685a0b90665f8f2c8ce678d1cd955db7c3dc7e22"
 ---
 # Predicate DEPICTS
 

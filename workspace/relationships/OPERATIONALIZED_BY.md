@@ -2,11 +2,11 @@
 id: "rel:OPERATIONALIZED_BY"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#OPERATIONALIZED_BY","release:rules/temporal-rules.yaml#OPERATIONALIZED_BY","release:sdl/modules/D5.graphql#L241-L269 (Target)"]
 aliases: ["operationalized by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:d9383b9d480b74e6876761a7870d4660b417cbc64aa72c101fc268f59700d503"
+cardDigest: "sha256:738c7e2567231507b09a9630d89055b72280a054982532454666c166a388b21a"
 ---
 # Relationship OPERATIONALIZED_BY
 

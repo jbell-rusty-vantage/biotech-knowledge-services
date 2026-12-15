@@ -2,11 +2,11 @@
 id: "enum:ActivityKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L433-L441"]
 aliases: ["activity kind"]
 capabilities: ["get"]
-cardDigest: "sha256:22ef9140fb1cca1a610013c9be180f774f61208ba1013daea84250323b43a4cf"
+cardDigest: "sha256:d7972663885df04eee6ae36cce565c4b3240d37575a518e418beba3b934781dd"
 ---
 # Enum ActivityKind
 

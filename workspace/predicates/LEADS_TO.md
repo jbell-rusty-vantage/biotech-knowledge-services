@@ -2,11 +2,11 @@
 id: "pred:LEADS_TO"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#LEADS_TO"]
 aliases: ["leads to"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:9c7983bed2d70f11c8aef3d36919964f2e6f76800808f216d053329bbf29084d"
+cardDigest: "sha256:b5d32e812c4e3199c7895a2cc811e406d2dc22ed244df160a0b4b5e3efaca23f"
 ---
 # Predicate LEADS_TO
 

@@ -2,11 +2,11 @@
 id: "pred:DOCUMENT_DATE_INCONSISTENT"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DOCUMENT_DATE_INCONSISTENT"]
 aliases: ["document date inconsistent"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:b92a0d643de4d6220baa93dfd94acb1a500235d35f79a1647ebd736d8a4b3819"
+cardDigest: "sha256:67efa204424b38ebb9dcb7e96e6f4f267dc81f9844117b95a6a5a0e0c6bd75bc"
 ---
 # Predicate DOCUMENT_DATE_INCONSISTENT
 

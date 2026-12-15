@@ -2,11 +2,11 @@
 id: "enum:WeightsAccess"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L302-L310"]
 aliases: ["weights access"]
 capabilities: ["get"]
-cardDigest: "sha256:c5e2c415e5dda314241a5c9b63529819a2c8d0b803ac3e11c416503fbd6452fc"
+cardDigest: "sha256:d109dd15a2497561dcb765742c839d07c436bc1dcadb101f56f9350ba176bccc"
 ---
 # Enum WeightsAccess
 

@@ -2,11 +2,11 @@
 id: "node:QualityResult"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L531-L588","release:registers/node-register.yaml#QualityResult","release:workspace-inputs/identity-rules.yaml#QualityResult"]
 aliases: ["quality result","quality-result","qualityresult","node:MeasuredResult","node:PassFailInterpretation","node:SpecificationCriterion","node:TestExecution","node:TestMethod","node:TestSample","MeasuredResult","PassFailInterpretation","SpecificationCriterion","TestExecution","TestMethod","TestSample"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:d57c821a9921c91b68d42b94554159f79b1513d757f92471dec2921ef587feda"
+cardDigest: "sha256:e834469bfedf0b4e9362187c53d6f09382caf169313af28313c4f9a5a98d4b51"
 ---
 # QualityResult
 

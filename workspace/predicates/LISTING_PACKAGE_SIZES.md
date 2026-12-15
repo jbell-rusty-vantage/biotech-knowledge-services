@@ -2,11 +2,11 @@
 id: "pred:LISTING_PACKAGE_SIZES"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#LISTING_PACKAGE_SIZES"]
 aliases: ["listing package sizes"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c969d42b15d2bf4cdfcbbbaa3eec706b8b7a3a47787455a3df6802c5bd602b8b"
+cardDigest: "sha256:4949c2bd6ebc7ddd68b92e2102d33d1296ac2dcbcb1dc5293abc87057310fe55"
 ---
 # Predicate LISTING_PACKAGE_SIZES
 

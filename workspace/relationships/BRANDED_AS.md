@@ -2,11 +2,11 @@
 id: "rel:BRANDED_AS"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#BRANDED_AS","release:rules/temporal-rules.yaml#BRANDED_AS","release:sdl/modules/D6.graphql#L272-L297 (Product)"]
 aliases: ["branded as"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:897d598847d195b9c81f65a28ceb8ea67f1895a4c711335cfd1eead9481a2c15"
+cardDigest: "sha256:24cd1a986084ea0ab297161f7ea5dc6d6010d971cc1d7926c57305b5d9937244"
 ---
 # Relationship BRANDED_AS
 

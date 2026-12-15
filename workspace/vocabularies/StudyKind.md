@@ -2,11 +2,11 @@
 id: "enum:StudyKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D3.graphql#L48-L62"]
 aliases: ["study kind"]
 capabilities: ["get"]
-cardDigest: "sha256:d89b28cef0400589e155c3e3c9ab41351002583f359b5898bdbb261ae5169ea5"
+cardDigest: "sha256:539e63a8acfdc13eece0aae57e0f719cc6e28854b64bb28000fc4d7038df95c2"
 ---
 # Enum StudyKind
 

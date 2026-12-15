@@ -2,11 +2,11 @@
 id: "rel:AFFECTS_MECHANISM"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#AFFECTS_MECHANISM","release:rules/temporal-rules.yaml#AFFECTS_MECHANISM","release:sdl/modules/D2.graphql#L257-L290 (Mechanism)"]
 aliases: ["affects mechanism"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:f9358ea884d22341cce78e91c17e2ffbd981822831254e7f008d9de237df6db2"
+cardDigest: "sha256:b912f6c40c8033c36294b32977f66a7db3800e794a1a592961502a442b1291a5"
 ---
 # Relationship AFFECTS_MECHANISM
 

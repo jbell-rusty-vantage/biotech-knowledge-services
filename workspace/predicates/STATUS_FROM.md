@@ -2,11 +2,11 @@
 id: "pred:STATUS_FROM"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATUS_FROM"]
 aliases: ["status from"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:f57cdb5c404dd752267009bd1f716d61421a91590f41a619e2f39a46069ce5d7"
+cardDigest: "sha256:080999d8d654fd3ecd284ceabc1dd31dfcde585e1fa53171e35b59294e6a66c2"
 ---
 # Predicate STATUS_FROM
 

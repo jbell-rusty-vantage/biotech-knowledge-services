@@ -2,11 +2,11 @@
 id: "task:ingest-organization-profile"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#ingest-organization-profile"]
 aliases: ["ingest-organization-profile","ingest organization profile"]
 capabilities: ["get","slice","propose:node.upsert","propose:identifier.attach","propose:edge.assert","propose:assertion.literal"]
-cardDigest: "sha256:7ddb951dceba67ecb7eca0cd4225059bc04b3aecaf75b34e5fe439e67d80c8cd"
+cardDigest: "sha256:0c5d9ed95ccd584e3653ef4273cdf50f06c9611534d872f0dc4ca9a9aaa95713"
 ---
 # Task: Ingest an organization profile (roles, stakes, brands, control)
 

@@ -2,11 +2,11 @@
 id: "rel:ADDRESSED_TO"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#ADDRESSED_TO","release:rules/temporal-rules.yaml#ADDRESSED_TO","release:sdl/modules/D8.graphql#L372-L439 (RegulatoryRecord)"]
 aliases: ["addressed to","rel:SUBMITTED_BY","SUBMITTED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:42742ddfb29cf3a6d8fe16d4acf7fcdb8240874eb922bbd0b0e0d6c775c47040"
+cardDigest: "sha256:4ea10591ff77a11e0eae34efb87a46dd1f3e2ed7114be8564adc0f6f9d137863"
 ---
 # Relationship ADDRESSED_TO
 

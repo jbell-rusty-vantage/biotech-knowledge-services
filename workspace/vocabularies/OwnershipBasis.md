@@ -2,11 +2,11 @@
 id: "enum:OwnershipBasis"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L217-L222"]
 aliases: ["ownership basis"]
 capabilities: ["get"]
-cardDigest: "sha256:f947e03067fee016e5afdf3d45a498af46972e52e5a9b50e9cd8b0c3f7bd31f9"
+cardDigest: "sha256:e296dfda90484ff2fc340dbe61e26f7de074733e781136a956542012536e2312"
 ---
 # Enum OwnershipBasis
 

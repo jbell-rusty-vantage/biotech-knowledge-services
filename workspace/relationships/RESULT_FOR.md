@@ -2,11 +2,11 @@
 id: "rel:RESULT_FOR"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#RESULT_FOR","release:rules/temporal-rules.yaml#RESULT_FOR","release:sdl/modules/D3.graphql#L752-L811 (StudyResult)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#RESULT_FOR","release:rules/temporal-rules.yaml#RESULT_FOR","release:sdl/modules/D3.graphql#L758-L817 (StudyResult)"]
 aliases: ["result for"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:b852eae41b1aa3a8e4334b77e696bc2e980d683b32caa0af3bd000e7004d4d4e"
+cardDigest: "sha256:ac930c89b5ae5d41ab816a92fe221097a634e223b4a11331eb078b9c3aa0159a"
 ---
 # Relationship RESULT_FOR
 
@@ -73,4 +73,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#RESULT_FOR`
 - `release:rules/temporal-rules.yaml#RESULT_FOR`
-- `release:sdl/modules/D3.graphql#L752-L811 (StudyResult)`
+- `release:sdl/modules/D3.graphql#L758-L817 (StudyResult)`

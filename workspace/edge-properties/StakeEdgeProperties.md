@@ -2,11 +2,11 @@
 id: "edge:StakeEdgeProperties"
 kind: "edge-properties"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L67-L85"]
 aliases: ["stake edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:f51dbfe28181e23da3946b4a5c27632b228f3b5061bab8e0f9066abe86c599a7"
+cardDigest: "sha256:5bc5fc23e49583497ea9a35daefa3c9734a8dea3d923ede7558fcc248a9d4879"
 ---
 # Edge properties StakeEdgeProperties
 

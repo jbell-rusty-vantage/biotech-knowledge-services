@@ -2,11 +2,11 @@
 id: "enum:StudyRoleKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L328-L340"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L334-L346"]
 aliases: ["study role kind"]
 capabilities: ["get"]
-cardDigest: "sha256:5ad9f157db4e9180a7a9e292cca0f877e93b4e029c2c06311e4167c071e3da58"
+cardDigest: "sha256:fbd9af5fdbf5d61fc4434d7ea6fd5daed399624cdf629c9a0d8e451a04e70984"
 ---
 # Enum StudyRoleKind
 

@@ -2,11 +2,11 @@
 id: "enum:ReviewAction"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L160-L166"]
 aliases: ["review action"]
 capabilities: ["get"]
-cardDigest: "sha256:11bad2704e36fda791f8bbaecbca769d770fd6e828c25c04164a409442acbbe6"
+cardDigest: "sha256:cec09b5ffd591bc966e38687f4fc96f17e8cbf24b8338a42b2d02bf202849903"
 ---
 # Enum ReviewAction
 

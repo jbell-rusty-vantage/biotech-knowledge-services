@@ -2,11 +2,11 @@
 id: "node:Report"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L1050-L1126","release:registers/node-register.yaml#Report","release:workspace-inputs/identity-rules.yaml#Report"]
 aliases: ["report","node:AnswerRecord","node:NarrativeArc","AnswerRecord","NarrativeArc"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:bf5ec2c5f3ef5cbaff3afb30ef2d52c6f70ac6891adf56e69cf0ba6cb67baa77"
+cardDigest: "sha256:18573c63d6e681167926d31b5512860301ae6fcee2b19245dc5d6fee4fd842fe"
 ---
 # Report
 

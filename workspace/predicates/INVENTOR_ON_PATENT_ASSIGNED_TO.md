@@ -2,11 +2,11 @@
 id: "pred:INVENTOR_ON_PATENT_ASSIGNED_TO"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INVENTOR_ON_PATENT_ASSIGNED_TO"]
 aliases: ["inventor on patent assigned to"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:d115c4ea8b229107d816fbee17afcdaab4fe0028f5b2f1ea018cae9bd58825d9"
+cardDigest: "sha256:855e50f1bf83c097b6ec2aa2c51d10c66fc19f5083fb1e9df3760a13df5dd977"
 ---
 # Predicate INVENTOR_ON_PATENT_ASSIGNED_TO
 

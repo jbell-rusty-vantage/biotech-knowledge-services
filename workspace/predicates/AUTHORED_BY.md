@@ -2,11 +2,11 @@
 id: "pred:AUTHORED_BY"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#AUTHORED_BY"]
 aliases: ["authored by","AUTHORED","PROTOCOL_AUTHORED_BY","authored","protocol authored by"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:9eb58ad833fa89c74dca82dc7b92156ae191bdbe1d812afca74d536b22dd5b09"
+cardDigest: "sha256:215038607739e7e1de35f53423dc9ec0c64b163beb04cb8a531e565d1430bd5d"
 ---
 # Predicate AUTHORED_BY
 

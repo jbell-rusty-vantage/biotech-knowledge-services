@@ -2,11 +2,11 @@
 id: "rel:HAS_COMPONENT"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_COMPONENT","release:rules/temporal-rules.yaml#HAS_COMPONENT","release:sdl/modules/D3.graphql#L569-L595 (StudyArm)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_COMPONENT","release:rules/temporal-rules.yaml#HAS_COMPONENT","release:sdl/modules/D3.graphql#L575-L601 (StudyArm)"]
 aliases: ["has component","rel:ASSIGNS_INTERVENTION","rel:HAS_INTERVENTION_COMPONENT","ASSIGNS_INTERVENTION","HAS_INTERVENTION_COMPONENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:b052288c40dc1707ce66b8c204e6b037d5aa6e4ff07d1ad5923042b1b4b05b31"
+cardDigest: "sha256:c33398c4c596defdd83719d823507b728011b27797063c6809cd68e69bcc0927"
 ---
 # Relationship HAS_COMPONENT
 
@@ -74,4 +74,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_COMPONENT`
 - `release:rules/temporal-rules.yaml#HAS_COMPONENT`
-- `release:sdl/modules/D3.graphql#L569-L595 (StudyArm)`
+- `release:sdl/modules/D3.graphql#L575-L601 (StudyArm)`

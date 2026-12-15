@@ -2,11 +2,11 @@
 id: "pred:RECOMMENDS_FOR"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECOMMENDS_FOR"]
 aliases: ["recommends for"]
 capabilities: ["get"]
-cardDigest: "sha256:1c262765c829998498ba33b0a38848e33b2a8a08bec0e62af57ef4674c0a457d"
+cardDigest: "sha256:4263612a0df322ec4037162dd599bd87c521eb48d9d90128adbaebcc70349781"
 ---
 # Predicate RECOMMENDS_FOR
 

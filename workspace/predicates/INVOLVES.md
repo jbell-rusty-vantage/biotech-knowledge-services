@@ -2,11 +2,11 @@
 id: "pred:INVOLVES"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INVOLVES"]
 aliases: ["involves"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:bc66aa082fedc9b1f984c105ff83e9932e686f40f7a052347ce5e49b81548955"
+cardDigest: "sha256:a8c8d04707ccb1c4711384366b12e9136fe83c8e778426ba2ceea07684a10414"
 ---
 # Predicate INVOLVES
 

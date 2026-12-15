@@ -2,11 +2,11 @@
 id: "enum:SplitKind"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L363-L372"]
 aliases: ["split kind"]
 capabilities: ["get"]
-cardDigest: "sha256:f5c7ef239d9016fd50acc737362ef251faae6325671078020bfa3e8875c09365"
+cardDigest: "sha256:afe08fc3525b5dfc4b5eb2ef355bf0d3198e7c7d3b6150b80ebea8ef97dcfab9"
 ---
 # Enum SplitKind
 

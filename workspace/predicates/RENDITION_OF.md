@@ -2,11 +2,11 @@
 id: "pred:RENDITION_OF"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RENDITION_OF"]
 aliases: ["rendition of"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:aa30966765b99b15d2833988ce16888a92f6dc6597dc4f7664ab954917e7b4f2"
+cardDigest: "sha256:7d48104772ae82ed00fedc1dcabaea30d15906d7c7258e7f0b4c7a23c78e4821"
 ---
 # Predicate RENDITION_OF
 

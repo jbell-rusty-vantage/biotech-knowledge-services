@@ -2,11 +2,11 @@
 id: "pred:HAS_GLYCEMIC_INDEX"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_GLYCEMIC_INDEX"]
 aliases: ["has glycemic index"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:b3247388e1c667c4d46014041253a303dc8f1c977920d9dc28de225d4c4f23ad"
+cardDigest: "sha256:66825997c2494f9fbff6d55ae544fb2672500945be3c51d3626c38c9cc88d277"
 ---
 # Predicate HAS_GLYCEMIC_INDEX
 

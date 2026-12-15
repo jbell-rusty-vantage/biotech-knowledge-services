@@ -2,11 +2,11 @@
 id: "enum:ConstraintLevel"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L174-L189"]
 aliases: ["constraint level"]
 capabilities: ["get"]
-cardDigest: "sha256:e60699e720b337db31294da5ce32e5761cdda630595551f8a541bd987f17cc91"
+cardDigest: "sha256:3cd977d386fe6ea001275e7b1ba78a08e5bd0454f85387776eec5485eb037b85"
 ---
 # Enum ConstraintLevel
 

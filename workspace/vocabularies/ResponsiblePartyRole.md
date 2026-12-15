@@ -2,11 +2,11 @@
 id: "enum:ResponsiblePartyRole"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L168-L176"]
 aliases: ["responsible party role"]
 capabilities: ["get"]
-cardDigest: "sha256:4e8cf1ba816322d0688dddc3cb90666bb2a7c35c11810c1a5d35c2d5fcff47c4"
+cardDigest: "sha256:934136bda8688d520bc147e7129563fb047caa778c46114a495aee385ad78b41"
 ---
 # Enum ResponsiblePartyRole
 

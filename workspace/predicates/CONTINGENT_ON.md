@@ -2,11 +2,11 @@
 id: "pred:CONTINGENT_ON"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTINGENT_ON"]
 aliases: ["contingent on"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:9ade1c074d273cfe6d4b6ea2173eaf2f0e6e619941d7483f975fbeda28862cde"
+cardDigest: "sha256:5fc2f507f4768d8d9e9ba90f55b2ab2a52a55cdb4f4ae56a241452d22c021698"
 ---
 # Predicate CONTINGENT_ON
 

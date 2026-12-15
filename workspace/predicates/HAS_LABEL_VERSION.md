@@ -2,11 +2,11 @@
 id: "pred:HAS_LABEL_VERSION"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_LABEL_VERSION"]
 aliases: ["has label version"]
 capabilities: ["get","neighbors","propose:state.attach"]
-cardDigest: "sha256:fd4469c617b349dc092140f8bfc9a1985c2a0515c5a5d9960681286124502487"
+cardDigest: "sha256:bb9ea796367cf5b6af4d57bf6b44efdbd099f7669541d474e0c131bb147c085b"
 ---
 # Predicate HAS_LABEL_VERSION
 

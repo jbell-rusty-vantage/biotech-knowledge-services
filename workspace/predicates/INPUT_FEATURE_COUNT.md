@@ -2,11 +2,11 @@
 id: "pred:INPUT_FEATURE_COUNT"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INPUT_FEATURE_COUNT"]
 aliases: ["input feature count","AlgorithmVersion.inputFeatureCount","algorithmversion.inputfeaturecount"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:71404140f11e1b6850a3ba27a7e13a1b5324e1d50505c5bd67051725e77e5737"
+cardDigest: "sha256:93bfa000bf2b2018333aa11aada13c0d50bef3658f8bb366027c28f4dc296db4"
 ---
 # Predicate INPUT_FEATURE_COUNT
 

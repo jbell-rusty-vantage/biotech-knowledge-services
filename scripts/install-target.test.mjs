@@ -256,8 +256,9 @@ describe("pins", () => {
     assert.throws(() => componentCli(empty), refusal("TOOL_MISSING"));
     rmSync(empty, { recursive: true, force: true });
   });
-  it("ships biotech-schema-v2.3.0 for the graph release", () => {
-    assert.equal(PINS.bks.releaseId, "biotech-schema-v2.3.0");
+  it("ships the repository graph pin and matching DDL", () => {
+    const pin = JSON.parse(readFileSync(join(ROOT, "schema/pinned/PIN.json"), "utf8"));
+    assert.deepEqual(PINS.bks, { releaseId: pin.releaseId, schemaReleaseDigest: pin.schemaReleaseDigest, ddlDigest: pin.ddlDigest });
   });
 });
 
@@ -590,7 +591,7 @@ describe(`real installer in remote-reinstall mode${withGraph ? " with the local 
         const graph = receipt.steps.find((s) => s.step === "graph");
         assert.equal(graph.status, "would-delete");
         assert.equal(graph.labels.Compound, 1);
-        assert.ok(graph.markersBefore.includes("biotech-schema-v2.3.0"));
+        assert.ok(graph.markersBefore.includes(PINS.bks.releaseId));
       }
       assert.match(readFileSync(receipt.summaryPath, "utf8"), /lock_timeout: 5 s/);
       for (const s of ["knowledge_verification", "capability_search", "mission_control"]) assert.ok(await schemaPresent(s), s);
@@ -683,7 +684,7 @@ describe(`real installer in remote-reinstall mode${withGraph ? " with the local 
       assert.equal(fresh.body.changed, true);
       assert.ok(fresh.body.steps.includes("graph-release:applied"));
       const markers = await graphSession("MATCH (m:KsReleaseMarker) RETURN m.releaseId AS releaseId");
-      assert.deepEqual(markers.map((m) => m.releaseId), ["biotech-schema-v2.3.0"]);
+      assert.deepEqual(markers.map((m) => m.releaseId), [PINS.bks.releaseId]);
       const receipt = JSON.parse(readFileSync(join(dir, "install-3", "install-receipt.json"), "utf8"));
       assert.equal(receipt.target.postgres.identity.status, "evidence");
       assert.equal(receipt.pins.missionControl.version, "1.9.0");

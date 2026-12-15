@@ -2,11 +2,11 @@
 id: "pred:ADMINISTERED_AMOUNT"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#ADMINISTERED_AMOUNT"]
 aliases: ["administered amount"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:41eed51e3a798648a48491d7709d09d2e287b2e3ed708cdc13a046ed0efa640f"
+cardDigest: "sha256:bf57c2f488dd991f11847886cbf1a7beec7f53ea1ae445cba739bef3fcb5d2f2"
 ---
 # Predicate ADMINISTERED_AMOUNT
 

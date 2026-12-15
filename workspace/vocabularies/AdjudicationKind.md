@@ -2,11 +2,11 @@
 id: "enum:AdjudicationKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L305-L308"]
 aliases: ["adjudication kind"]
 capabilities: ["get"]
-cardDigest: "sha256:464195d7363bc270caa75a4b8d42e0a5f4201bedfd5a8b59ba824c669840e4c4"
+cardDigest: "sha256:203f7fe48b68b32316f895038dde08afdd37efba4d86fdc14831b36b6dc19c22"
 ---
 # Enum AdjudicationKind
 

@@ -2,11 +2,11 @@
 id: "pred:MOLECULAR_FORMULA"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MOLECULAR_FORMULA"]
 aliases: ["molecular formula"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:f58c4d09e0b5e7af7bcd41d2a1d46ad261a9a3abda209b37c965d8e72147fc88"
+cardDigest: "sha256:a2efc2486df730e23da4a6558f5ad62127f5aec431a03889fd1e0c3b55860d8f"
 ---
 # Predicate MOLECULAR_FORMULA
 

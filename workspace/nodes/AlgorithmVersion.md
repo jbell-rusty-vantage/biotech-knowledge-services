@@ -2,11 +2,11 @@
 id: "node:AlgorithmVersion"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L475-L520","release:registers/node-register.yaml#AlgorithmVersion","release:workspace-inputs/identity-rules.yaml#AlgorithmVersion"]
 aliases: ["algorithm version","algorithm-version","algorithmversion","node:Algorithm","node:FirmwareVersion","Algorithm","FirmwareVersion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:18bc0c2da4525b6e2248d1b3f6f2f35586689019d16fb40048f1b8896a77c18e"
+cardDigest: "sha256:9c8f705e447f65c03d8ed2c12ac87184d901ffef6128555e44c1694b07bd62f0"
 ---
 # AlgorithmVersion
 

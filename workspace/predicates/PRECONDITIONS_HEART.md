@@ -2,11 +2,11 @@
 id: "pred:PRECONDITIONS_HEART"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PRECONDITIONS_HEART"]
 aliases: ["preconditions heart"]
 capabilities: ["get"]
-cardDigest: "sha256:285d9f1d4f57bf8a09f9c5c563e4c590e801fa32437046a021a117564bbcd70b"
+cardDigest: "sha256:9d010ead85f8078d860af7c65c444e84981ea2054e2c757ada1201cdae627589"
 ---
 # Predicate PRECONDITIONS_HEART
 

@@ -2,11 +2,11 @@
 id: "pred:INDEXED_AS_PUBLICATION_TYPE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INDEXED_AS_PUBLICATION_TYPE"]
 aliases: ["indexed as publication type"]
 capabilities: ["get"]
-cardDigest: "sha256:bf90b00e65ab1b87f5f72d252d5ec6fa73dcc4ef3d40cac2d459d49122e3d843"
+cardDigest: "sha256:7fa66508d6cd63be17e7a653e9671a4960bf98a95321c1bb9f409dcb33b96f69"
 ---
 # Predicate INDEXED_AS_PUBLICATION_TYPE
 

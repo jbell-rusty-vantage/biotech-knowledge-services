@@ -2,11 +2,11 @@
 id: "rel:HAS_SNAPSHOT"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_SNAPSHOT","release:rules/temporal-rules.yaml#HAS_SNAPSHOT","release:sdl/modules/kernel.graphql#L548-L572 (Source)","release:sdl/modules/kernel.graphql#L582-L624 (SourceSnapshot)"]
 aliases: ["has snapshot","rel:PRIOR_SNAPSHOT","rel:RESULTING_SNAPSHOT","rel:REVISES_SOURCE","PRIOR_SNAPSHOT","RESULTING_SNAPSHOT","REVISES_SOURCE"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:6bb7db6460a3b13c76c9b22ef382ae4c52150f09996ffb9cd2b8ba4f45765bb9"
+cardDigest: "sha256:55f29d8fe06851d86df1b4dfc6962cf3ee217a37fd085c8283c7e21c5002e1ec"
 ---
 # Relationship HAS_SNAPSHOT
 

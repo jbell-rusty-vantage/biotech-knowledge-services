@@ -2,11 +2,11 @@
 id: "node:Target"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L241-L269","release:registers/node-register.yaml#Target","release:workspace-inputs/identity-rules.yaml#Target"]
 aliases: ["target","node:FunctionalGoal","FunctionalGoal"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:7ab94fbab95cf574a34a662fd3ed2f4800d901d26c40053917ccd98efffcad03"
+cardDigest: "sha256:49cfe244d7b308c7fc218dc156c3a9371d9423d10e9f506a965d4f4997db59c3"
 ---
 # Target
 

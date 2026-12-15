@@ -2,11 +2,11 @@
 id: "pattern:D3/CQ-EV-05#2"
 kind: "pattern"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#D3/CQ-EV-05#2"]
 aliases: ["d3/cq-ev-05#2","CQ-EV-05"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:f1e00b95a03d90f509d0f6c151ca56fb131c4accf3b96aa31ba9c6971b5e007a"
+cardDigest: "sha256:4740bfcf3794b8e35674b66219d8cae2dfbae5837742924cc5447c9faacbd40b"
 ---
 # Pattern D3/CQ-EV-05#2
 

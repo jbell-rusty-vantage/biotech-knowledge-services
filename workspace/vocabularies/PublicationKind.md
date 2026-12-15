@@ -2,11 +2,11 @@
 id: "enum:PublicationKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L312-L325"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L318-L331"]
 aliases: ["publication kind"]
 capabilities: ["get"]
-cardDigest: "sha256:1fea11cbfce3c91f100eadbe5be29debba5f6b6c6afd4386edc141abc3d69015"
+cardDigest: "sha256:68e29d99000d5c4e428adcdee9cdf4702be951a12ffcdc0f084a82ba1387e153"
 ---
 # Enum PublicationKind
 

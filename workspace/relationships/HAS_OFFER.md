@@ -2,11 +2,11 @@
 id: "rel:HAS_OFFER"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_OFFER","release:rules/temporal-rules.yaml#HAS_OFFER","release:sdl/modules/D6.graphql#L444-L475 (MerchantListing)"]
 aliases: ["has offer","rel:LISTS","LISTS"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:97f6fa7759413f5a6f6eb8729392ef40f62fa9988b6752a994352b2142ebff4e"
+cardDigest: "sha256:7a2ec4f08c6a6cae9da8e8c4a8307f26dc738a332039e9d95afe27fc414c81a9"
 ---
 # Relationship HAS_OFFER
 

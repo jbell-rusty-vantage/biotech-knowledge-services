@@ -2,11 +2,11 @@
 id: "pred:NAMES_RESPONSIBLE_PARTY"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#NAMES_RESPONSIBLE_PARTY"]
 aliases: ["names responsible party"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:41407ab1a9edde79c38ef5e0b4e46f0eb94c36e1e2dd3f6ab8f1a17522722f02"
+cardDigest: "sha256:1827b0ef1740e72cddb78837a61d88636638c7359fd15984e0b33e189068077d"
 ---
 # Predicate NAMES_RESPONSIBLE_PARTY
 

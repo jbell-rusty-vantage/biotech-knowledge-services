@@ -2,11 +2,11 @@
 id: "pred:EVENT_ABOUT"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#EVENT_ABOUT"]
 aliases: ["event about"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:964bafe20e276a6d1a1800655fc38c333f2c26651cdee8aaa530e222e107cb51"
+cardDigest: "sha256:4a870ac10226ee686b91cb784964790b3038e0dfb130f05aa51f607bf28e0fb4"
 ---
 # Predicate EVENT_ABOUT
 

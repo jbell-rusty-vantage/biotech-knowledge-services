@@ -2,11 +2,11 @@
 id: "pred:BUSINESS_MODEL_STATED"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#BUSINESS_MODEL_STATED"]
 aliases: ["business model stated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:8edff95aff546193e579e8246604ae1404ee6ea32640a8ba2adf2e6d2e0a3881"
+cardDigest: "sha256:03993df17a50c61b146f5682b202336d38946794627c84864f0383be2c44134c"
 ---
 # Predicate BUSINESS_MODEL_STATED
 

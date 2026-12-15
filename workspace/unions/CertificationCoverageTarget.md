@@ -2,11 +2,11 @@
 id: "union:CertificationCoverageTarget"
 kind: "union"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L352-L352"]
 aliases: ["certification coverage target"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:eb259c40c2e50cef3cf06a7ed7c659bf32665ca9706ac29662375fc4a5f1414c"
+cardDigest: "sha256:aa7a0d914c5e9c25d7eb0e260115c3d0cfc9d4a651aa076e04dc4da829775ee7"
 ---
 # Union CertificationCoverageTarget
 

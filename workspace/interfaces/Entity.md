@@ -2,11 +2,11 @@
 id: "iface:Entity"
 kind: "interface"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L34-L42"]
 aliases: ["entity"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:7a1964c2727b5438c7af5685a0897862943b9af5fa8c29ad9bdb1f84de62190d"
+cardDigest: "sha256:e31a171c6ea5d1c9ea69b6e733b1ecd8b38619e736f0b254dbeeb355645ea802"
 ---
 # Interface Entity
 

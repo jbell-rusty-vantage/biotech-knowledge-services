@@ -2,11 +2,11 @@
 id: "enum:PrivacyClass"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L179-L182"]
 aliases: ["privacy class"]
 capabilities: ["get"]
-cardDigest: "sha256:2597057ef43c6114874df91c7c98e744c20d40744a42ee13e355cfa016346f77"
+cardDigest: "sha256:acff171998a49c4b03edf3cc502d4b86dfc2aa31b61979ab884ad42cf3f6a0d3"
 ---
 # Enum PrivacyClass
 

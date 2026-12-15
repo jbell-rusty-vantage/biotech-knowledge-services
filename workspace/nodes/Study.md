@@ -2,11 +2,11 @@
 id: "node:Study"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L426-L478","release:registers/node-register.yaml#Study","release:workspace-inputs/identity-rules.yaml#Study"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L432-L484","release:registers/node-register.yaml#Study","release:workspace-inputs/identity-rules.yaml#Study"]
 aliases: ["study","node:Dataset","node:TrialRegistration","Dataset","TrialRegistration"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:f6201fdf486f09f835954fbac6a01b29a8fecc6e3843b99f849799c86b4c39ad"
+cardDigest: "sha256:06a60d799df74facab0deca060dc284aa758a510276b641c65a4dd8c54d1a857"
 ---
 # Study
 
@@ -33,38 +33,38 @@ Purpose: one investigation (trial, cohort, preclinical experiment, systematic re
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L430 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L431 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L436 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L437 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D3.graphql:L432 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L434 |
-| `studyKind` | [StudyKind](../vocabularies/StudyKind.md) | yes | create+update | Design (filter: Q-D3-04 ranking, Q-D3-06 preclinical, CQ-ST-07). | D3.graphql:L438 |
-| `acronym` | `String` |  | create+update |  | D3.graphql:L439 |
-| `phase` | [TrialPhase](../vocabularies/TrialPhase.md)[] |  | create+update | Projection cache: phase of the latest registry version (Q-D3-10). | D3.graphql:L441 |
-| `overallStatus` | [RegistryStatus](../vocabularies/RegistryStatus.md) |  | create+update | Projection cache: status of the latest registry version (Q-D3-02, Q-D3-10, Q-D3-18). | D3.graphql:L443 |
-| `primaryCompletionDate` | `DateTime` |  | create+update | Projection cache: expected or actual primary completion of the latest version (Q-D3-02, Q-D3-10). | D3.graphql:L445 |
-| `primaryCompletionDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L446 |
-| `resultsPosted` | `Boolean` |  | create+update | Projection cache: true when the latest registry version has posted results (Q-D3-02). | D3.graphql:L448 |
-| `projectionOfRegistrationVersionUid` | `String` |  | create+update | uid of the RegistrationVersion the cache was projected from. | D3.graphql:L450 |
-| `projectionMethodVersion` | `String` |  | create+update | Method version of the projection cache (directive rule 8). | D3.graphql:L452 |
-| `projectionDerivedAt` | `DateTime` |  | create+update |  | D3.graphql:L453 |
+| `name` | `String` |  | create+update |  | D3.graphql:L438 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L440 |
+| `studyKind` | [StudyKind](../vocabularies/StudyKind.md) | yes | create+update | Design (filter: Q-D3-04 ranking, Q-D3-06 preclinical, CQ-ST-07). | D3.graphql:L444 |
+| `acronym` | `String` |  | create+update |  | D3.graphql:L445 |
+| `phase` | [TrialPhase](../vocabularies/TrialPhase.md)[] |  | create+update | Projection cache: phase of the latest registry version (Q-D3-10). | D3.graphql:L447 |
+| `overallStatus` | [RegistryStatus](../vocabularies/RegistryStatus.md) |  | create+update | Projection cache: status of the latest registry version (Q-D3-02, Q-D3-10, Q-D3-18). | D3.graphql:L449 |
+| `primaryCompletionDate` | `DateTime` |  | create+update | Projection cache: expected or actual primary completion of the latest version (Q-D3-02, Q-D3-10). | D3.graphql:L451 |
+| `primaryCompletionDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L452 |
+| `resultsPosted` | `Boolean` |  | create+update | Projection cache: true when the latest registry version has posted results (Q-D3-02). | D3.graphql:L454 |
+| `projectionOfRegistrationVersionUid` | `String` |  | create+update | uid of the RegistrationVersion the cache was projected from. | D3.graphql:L456 |
+| `projectionMethodVersion` | `String` |  | create+update | Method version of the projection cache (directive rule 8). | D3.graphql:L458 |
+| `projectionDerivedAt` | `DateTime` |  | create+update |  | D3.graphql:L459 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L435 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L436 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L441 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L442 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L433 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L439 |
 
 ## Outgoing relationships (11)
 
@@ -175,6 +175,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L426-L478`
+- `release:sdl/modules/D3.graphql#L432-L484`
 - `release:registers/node-register.yaml#Study`
 - `release:workspace-inputs/identity-rules.yaml#Study`

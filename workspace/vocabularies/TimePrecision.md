@@ -2,11 +2,11 @@
 id: "enum:TimePrecision"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L185-L192"]
 aliases: ["time precision"]
 capabilities: ["get"]
-cardDigest: "sha256:177e1c672d563a443c0b0e68d0923ae374a22aa01b97d3f7caf9c465dbc896d2"
+cardDigest: "sha256:4ed4db7abd72701268533682022aeabf5427c106fc08661cc41f0d77b00ca4da"
 ---
 # Enum TimePrecision
 

@@ -2,11 +2,11 @@
 id: "pred:IS_MOST_ADVANCED_AGING_TEST"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#IS_MOST_ADVANCED_AGING_TEST"]
 aliases: ["is most advanced aging test"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:8a5b9b8c991005ca6437721b9a720e50eb3b6e85237a93d2851db3fc4e8bad61"
+cardDigest: "sha256:68ce3730ad6ca5e9ca1327daeafd679114958e0b88c9bd1fdf56dcfddfc82950"
 ---
 # Predicate IS_MOST_ADVANCED_AGING_TEST
 

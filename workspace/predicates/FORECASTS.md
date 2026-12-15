@@ -2,11 +2,11 @@
 id: "pred:FORECASTS"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#FORECASTS"]
 aliases: ["forecasts"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:b49e816f8bc0d5929b50f12e5039ba78577c5853e048483cc937956b1ae89842"
+cardDigest: "sha256:face4d95eb46e4811e12579330e6955b98fa6f92c1563f2da764a41c814e046f"
 ---
 # Predicate FORECASTS
 

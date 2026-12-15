@@ -2,11 +2,11 @@
 id: "pred:PERFORMED_WITH_VERSION"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PERFORMED_WITH_VERSION"]
 aliases: ["performed with version"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:603dacc4a55f05c778e5200b6b81defbb6fd07d0aa0aad3e07a802139757ac64"
+cardDigest: "sha256:0e7cf206c224cecabd797bc28169d6f7e6b5c54308552a5e922ba9cc392f8742"
 ---
 # Predicate PERFORMED_WITH_VERSION
 

@@ -2,11 +2,11 @@
 id: "enum:LegalStatusFamily"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L217-L221"]
 aliases: ["legal status family"]
 capabilities: ["get"]
-cardDigest: "sha256:8b9c618c90fedd38c0fbd920460979bd11020751b85214381db5764b2af8da1b"
+cardDigest: "sha256:e92145202b599713e045bd6ff7cecf13e917f8d0203fe8f5257013558c183505"
 ---
 # Enum LegalStatusFamily
 

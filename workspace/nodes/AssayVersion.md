@@ -2,11 +2,11 @@
 id: "node:AssayVersion"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L431-L463","release:registers/node-register.yaml#AssayVersion","release:workspace-inputs/identity-rules.yaml#AssayVersion"]
 aliases: ["assay version","assay-version","assayversion","node:MeasurementMethod","node:ReferenceSystem","node:Specimen","node:TechnologyPlatform","MeasurementMethod","ReferenceSystem","Specimen","TechnologyPlatform"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:132eae4fba3e376b613a774380ee44880b74de9818a70fb143efb9cd408b0d0a"
+cardDigest: "sha256:cf932c4ae52fe1627709556e5ecfa1701a7f11f7c8ef88564937253efd6de6ef"
 ---
 # AssayVersion
 

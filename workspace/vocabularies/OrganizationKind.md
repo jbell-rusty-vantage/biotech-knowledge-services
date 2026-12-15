@@ -2,11 +2,11 @@
 id: "enum:OrganizationKind"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L148-L168"]
 aliases: ["organization kind"]
 capabilities: ["get"]
-cardDigest: "sha256:f2110dd03920afedad5bc684bf2f836c534b8b7918aa200659bdb7dd1b150b5b"
+cardDigest: "sha256:d87581227ae2e0518d6f4a816c1c7d99f9416932dff17489695f2037363eb03d"
 ---
 # Enum OrganizationKind
 

@@ -2,11 +2,11 @@
 id: "pred:RESULT_ON_BENCHMARK"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RESULT_ON_BENCHMARK"]
 aliases: ["result on benchmark"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:8f1d6587134509eebe9a194b9251634e8a02a98b4555b11d2280834fa6352fcd"
+cardDigest: "sha256:9e54af4a8706882db6c9d51a8ee2fe9b53447c191b218b9b711e46ee5bdfe456"
 ---
 # Predicate RESULT_ON_BENCHMARK
 

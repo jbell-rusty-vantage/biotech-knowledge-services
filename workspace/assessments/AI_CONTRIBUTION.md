@@ -2,11 +2,11 @@
 id: "asmt:AI_CONTRIBUTION"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#AI_CONTRIBUTION"]
 aliases: ["ai contribution"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:2c066cc97e4086b938475a611c390faaa4064ede2d999125c6400a70f9c26cad"
+cardDigest: "sha256:44bfff312dcfcd51c5b16f6114415d93ad1760563a5fc9fa458f69933abb7928"
 ---
 # Assessment kind AI_CONTRIBUTION
 

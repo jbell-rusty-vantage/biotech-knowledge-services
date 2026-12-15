@@ -2,11 +2,11 @@
 id: "enum:FoodCategorySystem"
 kind: "enum"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L111-L120"]
 aliases: ["food category system"]
 capabilities: ["get"]
-cardDigest: "sha256:4feca72407b6b17a601abb58b9b7fe432bf166ed2ce07cadf5780229c0167fcf"
+cardDigest: "sha256:4b250b75dd61e4e540ab8b6a36959a7aafa3bde1c8f3f4ad1c036fabeb1e23ff"
 ---
 # Enum FoodCategorySystem
 

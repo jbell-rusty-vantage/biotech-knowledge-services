@@ -2,11 +2,11 @@
 id: "rel:DERIVED_FROM"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DERIVED_FROM","release:rules/temporal-rules.yaml#DERIVED_FROM","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)","release:sdl/modules/D10.graphql#L271-L314 (Association)","release:sdl/modules/kernel.graphql#L1050-L1126 (Report)","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
 aliases: ["derived from","rel:CITES_ASSERTION","rel:CITES_ASSESSMENT","rel:CONSIDERS_ASSESSMENT","rel:DERIVED_FROM_ASSERTION","rel:INCLUDES_RESULT","rel:TRIGGERED_BY","CITES_ASSERTION","CITES_ASSESSMENT","CONSIDERS_ASSESSMENT","DERIVED_FROM_ASSERTION","INCLUDES_RESULT","TRIGGERED_BY"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:d7201e5b351a2316bfd52d353717bcb89d5514ddcc7627844ff2f01c97af1ca9"
+cardDigest: "sha256:fc6417a88794666632d44312a0509558b44c32620b8ef4cb66da1ae719462ea9"
 ---
 # Relationship DERIVED_FROM
 

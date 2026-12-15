@@ -2,11 +2,11 @@
 id: "pred:PRICE_SCOPE_STATEMENT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PRICE_SCOPE_STATEMENT"]
 aliases: ["price scope statement"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:9b341548f12e668943864ba8405f490fcc6a0af8005c697db1b566765cc52d49"
+cardDigest: "sha256:a7d79df3f4277e25257edfaf6e4d7589cd9ae3e81462dbbcc09f29a87e00136c"
 ---
 # Predicate PRICE_SCOPE_STATEMENT
 

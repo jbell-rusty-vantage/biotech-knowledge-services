@@ -2,11 +2,11 @@
 id: "node:Activity"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L1147-L1217","release:registers/node-register.yaml#Activity","release:workspace-inputs/identity-rules.yaml#Activity"]
 aliases: ["activity"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:ecd9452af99c9ad598b32b72d6a8a92897d9ce9689e0a86ab77ac36a25db1a14"
+cardDigest: "sha256:ee061712fe6044dff7eaec9db6176d2a4701ffba427f980677ba878721923f7c"
 ---
 # Activity
 

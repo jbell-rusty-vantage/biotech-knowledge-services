@@ -2,11 +2,11 @@
 id: "node:StudyArm"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L569-L595","release:registers/node-register.yaml#StudyArm","release:workspace-inputs/identity-rules.yaml#StudyArm"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L575-L601","release:registers/node-register.yaml#StudyArm","release:workspace-inputs/identity-rules.yaml#StudyArm"]
 aliases: ["study arm","study-arm","studyarm","node:StudyIntervention","StudyIntervention"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:04e2c08f73dfd3ecc44475f2b236217bc019fbe869db56cd6aafd6351ffc61ad"
+cardDigest: "sha256:a850ae7f456d01bc78faa21c39dd2628c81e8a63e65eabe0ffc38b572c88527d"
 ---
 # StudyArm
 
@@ -33,33 +33,33 @@ Purpose: one arm or group of a study as one source states it (registry arms/grou
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L573 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L574 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L579 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L580 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Arm label as stated (e.g. 'Fisetin Treatment Group'). | D3.graphql:L576 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L578 |
-| `armType` | [ArmType](../vocabularies/ArmType.md) |  | create+update |  | D3.graphql:L581 |
-| `armKey` | `String!` | yes | create+update | Normalized label used to match arms across sources (never identity across sources). | D3.graphql:L583 |
-| `plannedSize` | `Int` |  | create+update |  | D3.graphql:L584 |
-| `description` | `String` |  | create+update |  | D3.graphql:L585 |
-| `payloadHash` | `String!` | yes | create+update |  | D3.graphql:L586 |
+| `name` | `String` |  | create+update | Arm label as stated (e.g. 'Fisetin Treatment Group'). | D3.graphql:L582 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L584 |
+| `armType` | [ArmType](../vocabularies/ArmType.md) |  | create+update |  | D3.graphql:L587 |
+| `armKey` | `String!` | yes | create+update | Normalized label used to match arms across sources (never identity across sources). | D3.graphql:L589 |
+| `plannedSize` | `Int` |  | create+update |  | D3.graphql:L590 |
+| `description` | `String` |  | create+update |  | D3.graphql:L591 |
+| `payloadHash` | `String!` | yes | create+update |  | D3.graphql:L592 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L579 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L580 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L585 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L586 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L577 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L583 |
 
 ## Outgoing relationships (5)
 
@@ -147,6 +147,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L569-L595`
+- `release:sdl/modules/D3.graphql#L575-L601`
 - `release:registers/node-register.yaml#StudyArm`
 - `release:workspace-inputs/identity-rules.yaml#StudyArm`

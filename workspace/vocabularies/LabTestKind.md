@@ -2,11 +2,11 @@
 id: "enum:LabTestKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L105-L109"]
 aliases: ["lab test kind"]
 capabilities: ["get"]
-cardDigest: "sha256:2802a5fb0f707864400f8f00a18d3fc3f3864311f49d485d1329bb77230e47b1"
+cardDigest: "sha256:4b14fe9e5d9ad735113b462336ba00de03ba6cfb3ea01d7bfe106d7430241ecb"
 ---
 # Enum LabTestKind
 

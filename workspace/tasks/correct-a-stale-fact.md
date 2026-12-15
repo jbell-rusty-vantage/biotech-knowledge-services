@@ -2,11 +2,11 @@
 id: "task:correct-a-stale-fact"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#correct-a-stale-fact"]
 aliases: ["correct-a-stale-fact","correct a stale fact"]
 capabilities: ["get","slice","propose:edge.close","propose:edge.assert"]
-cardDigest: "sha256:73a781c0685b347ac9fa1d3cbcae090baf309cdebd43e6a5be4002878746ce04"
+cardDigest: "sha256:4be50bfcfc2bdf41f76c57d033913615b533b7c8cc573d32634630125c2a9e13"
 ---
 # Task: Correct or end a fact that is no longer true
 

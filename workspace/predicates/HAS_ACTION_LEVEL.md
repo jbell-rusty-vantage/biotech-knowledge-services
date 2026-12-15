@@ -2,11 +2,11 @@
 id: "pred:HAS_ACTION_LEVEL"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_ACTION_LEVEL"]
 aliases: ["has action level"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:6ce68a399235475c7683df2171dc6619b1e5a5baca5ba2e5dffb7e81745d6056"
+cardDigest: "sha256:4ced1c2626c6234606e5993fb095786da2710ccb2ceea238ed29eeae2105ed77"
 ---
 # Predicate HAS_ACTION_LEVEL
 

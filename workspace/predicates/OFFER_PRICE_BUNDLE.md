@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_BUNDLE"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_BUNDLE"]
 aliases: ["offer price bundle"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:273886e0b287baa7c15bfdcd93a93c631af63a591ba036355271776e10bb99a4"
+cardDigest: "sha256:bfac82173b976128f0c57b8c3438e3054dcebb6d14edf015585d4420e27fae49"
 ---
 # Predicate OFFER_PRICE_BUNDLE
 

@@ -2,11 +2,11 @@
 id: "rel:HAS_EDITION"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_EDITION","release:rules/temporal-rules.yaml#HAS_EDITION","release:sdl/modules/D5.graphql#L321-L339 (Protocol)"]
 aliases: ["has edition","rel:HAS_PROTOCOL_EDITION","HAS_PROTOCOL_EDITION"]
 capabilities: ["get","neighbors","slice","find","propose:state.attach","pattern"]
-cardDigest: "sha256:1e5400c5001f62894ac82f1a52f2889016b1309c34a98003d63f555cbe5fac44"
+cardDigest: "sha256:a61a02df52ab82e6acaa8d777a6fb30fa2cc38591bf9324fbcd66a52bcc25924"
 ---
 # Relationship HAS_EDITION
 

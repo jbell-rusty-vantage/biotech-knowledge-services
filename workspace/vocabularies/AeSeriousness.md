@@ -2,11 +2,11 @@
 id: "enum:AeSeriousness"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L299-L303"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L305-L309"]
 aliases: ["ae seriousness"]
 capabilities: ["get"]
-cardDigest: "sha256:c42515711c929c6a90809f8ad33c340cac4ea3f3bd10646465ddee1d69465510"
+cardDigest: "sha256:69fd6bd5455df711dc7b5b3374b3d86a0ce330b2ab975931bf06687be28d20a6"
 ---
 # Enum AeSeriousness
 

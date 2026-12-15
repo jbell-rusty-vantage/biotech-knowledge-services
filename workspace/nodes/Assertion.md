@@ -2,11 +2,11 @@
 id: "node:Assertion"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L710-L805","release:registers/node-register.yaml#Assertion","release:workspace-inputs/identity-rules.yaml#Assertion"]
 aliases: ["assertion","node:ClaimOccurrence","node:ContraindicationAssertion","node:InteractionAssertion","node:ManufacturingCapability","node:Observation","node:ProtocolResult","node:RelationshipAssertion","ClaimOccurrence","ContraindicationAssertion","InteractionAssertion","ManufacturingCapability","Observation","ProtocolResult","RelationshipAssertion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:702d2f8ca21dfcd88ad545edbbf5bfa3119cafc9d50a70d0260a78dc747396b3"
+cardDigest: "sha256:d2b158f0647902862d31c3cf4686ef28fba1f9c70e71de7f06709a33bbb1c464"
 ---
 # Assertion
 

@@ -2,11 +2,11 @@
 id: "rel:COVERS"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#COVERS","release:rules/temporal-rules.yaml#COVERS","release:sdl/modules/D8.graphql#L598-L633 (CertificationListing)"]
 aliases: ["covers","rel:CERTIFIED_UNDER","rel:CERTIFIES_RESULTS_FOR","rel:HAS_CERTIFICATION_SCOPE","rel:PROGRAM_HAS_LISTING","CERTIFIED_UNDER","CERTIFIES_RESULTS_FOR","HAS_CERTIFICATION_SCOPE","PROGRAM_HAS_LISTING"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:4a96b08fbcdadae9d4122de3440e6995e6d1fab9664f4864e45afc1e7e0871dc"
+cardDigest: "sha256:27dfdc8b9481c0137d385b3967438281bcc53489cc8d3d7d06fcd13a21f527ed"
 ---
 # Relationship COVERS
 

@@ -2,11 +2,11 @@
 id: "node:Taxon"
 kind: "node"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L396-L417","release:registers/node-register.yaml#Taxon","release:workspace-inputs/identity-rules.yaml#Taxon"]
 aliases: ["taxon","node:BotanicalTaxon","node:MicrobialStrain","node:MicrobialTaxon","BotanicalTaxon","MicrobialStrain","MicrobialTaxon"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach"]
-cardDigest: "sha256:1de6214ad76ba89fa4b1acd1c8205caed3ef05dbf899a37aecdaaa3e0fd4293c"
+cardDigest: "sha256:a885dd56d87f814874ad79dfad0cfe9e0639f7820e4d56ef9cd2699994abca2c"
 ---
 # Taxon
 

@@ -2,11 +2,11 @@
 id: "union:MechanismModulator"
 kind: "union"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L238-L238"]
 aliases: ["mechanism modulator"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:d74f4d67232ccfffed164cff6f78d886ed1a0ffcf3eac3bd274ab58ae37e3bea"
+cardDigest: "sha256:69e5001f30c46433a5a8008e5e7629a1b029acb0fc2e2cddb0d79f9646f95adb"
 ---
 # Union MechanismModulator
 

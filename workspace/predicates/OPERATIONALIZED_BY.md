@@ -2,11 +2,11 @@
 id: "pred:OPERATIONALIZED_BY"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OPERATIONALIZED_BY"]
 aliases: ["operationalized by"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:d3201daebc87f6a001ac8d4b0e15f1a27dcc02652d5b8752f6b84d9d20987019"
+cardDigest: "sha256:3aee57ca7500a8ffd04a08e78353657b40551a7888d644f937072757aaf44f3b"
 ---
 # Predicate OPERATIONALIZED_BY
 

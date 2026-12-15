@@ -2,11 +2,11 @@
 id: "pred:CALCULATED_DAILY_MAX_INTAKE"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CALCULATED_DAILY_MAX_INTAKE"]
 aliases: ["calculated daily max intake","MAX_DAILY_SUPPLEMENTAL_AMOUNT","PER_MAX_DAILY_DOSE_AMOUNT","max daily supplemental amount","per max daily dose amount"]
 capabilities: ["get"]
-cardDigest: "sha256:5acf9e94d7d11e2b1f042b859989fe31d4d69563df98039b4320235c2f4ecdb8"
+cardDigest: "sha256:d91db89accb4f42071f8fd20fc8480e9c9b57df9a31b6ab2eb2f86bc3cf31ef8"
 ---
 # Predicate CALCULATED_DAILY_MAX_INTAKE
 

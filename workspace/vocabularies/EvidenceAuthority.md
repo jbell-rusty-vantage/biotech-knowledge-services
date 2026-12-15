@@ -2,11 +2,11 @@
 id: "enum:EvidenceAuthority"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L350-L357"]
 aliases: ["evidence authority"]
 capabilities: ["get"]
-cardDigest: "sha256:531be6b6841ea2175687e9bcfe3956840a47fdbce61dd43da4fa047614e00eb4"
+cardDigest: "sha256:bce99f72e5f98c8fd97646107bfcc076e0f2b22490013d0a2f195a81b4700abd"
 ---
 # Enum EvidenceAuthority
 

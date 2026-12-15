@@ -2,11 +2,11 @@
 id: "enum:BenchmarkKind"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L354-L360"]
 aliases: ["benchmark kind"]
 capabilities: ["get"]
-cardDigest: "sha256:419fc1b04f3115f42c117c3ecbf48f9b230282771057c1c5ee0c8457c64b3660"
+cardDigest: "sha256:7bf082caa8003f62a602da16158ceef50df7828fa89022df96b6036ce13cd93e"
 ---
 # Enum BenchmarkKind
 

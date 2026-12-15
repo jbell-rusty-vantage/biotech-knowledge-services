@@ -2,11 +2,11 @@
 id: "pred:RETAILER_REFORMULATION_STATEMENT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RETAILER_REFORMULATION_STATEMENT"]
 aliases: ["retailer reformulation statement"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c1b35d4435ebc7806471c75c2892ae287149802ab550743d333dfa4a032787d0"
+cardDigest: "sha256:7cf1cb924bf5fb6027836346c4413dd0d56aab400567bc2d4fb90796e8cfbd73"
 ---
 # Predicate RETAILER_REFORMULATION_STATEMENT
 

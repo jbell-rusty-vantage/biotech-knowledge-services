@@ -2,11 +2,11 @@
 id: "rel:WAS_INFORMED_BY"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#WAS_INFORMED_BY","release:rules/temporal-rules.yaml#WAS_INFORMED_BY","release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)"]
 aliases: ["was informed by"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:eda61fff40a1580f851d1ba9a54cfaf194906572a7835f0cd8d0949231a3d81e"
+cardDigest: "sha256:206223d8686a8ffca80747b7b2fd1721003e7d421a13322f1371f2bd809a1800"
 ---
 # Relationship WAS_INFORMED_BY
 

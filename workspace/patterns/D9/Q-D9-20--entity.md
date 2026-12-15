@@ -2,11 +2,11 @@
 id: "pattern:D9/Q-D9-20#entity"
 kind: "pattern"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#D9/Q-D9-20#entity"]
 aliases: ["d9/q-d9-20#entity","Q-D9-20"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:fb550b3e88db44daac9ff8fb4246360b26dfbc798562f9d3cf0c50a640497d22"
+cardDigest: "sha256:afbfca06a172ae34424bace3612fc580931480fd5d68cf9280a918fb051d4999"
 ---
 # Pattern D9/Q-D9-20#entity
 

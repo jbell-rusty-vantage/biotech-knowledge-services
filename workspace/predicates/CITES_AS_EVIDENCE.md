@@ -2,11 +2,11 @@
 id: "pred:CITES_AS_EVIDENCE"
 kind: "predicate"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CITES_AS_EVIDENCE"]
 aliases: ["cites as evidence"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:68a0ea19220acc8da2b3988347457bba0f20947c2cb25d892b13dc0d66d335cd"
+cardDigest: "sha256:1f21687ae84899b8ac6f39ea74d453aa327dca55573db36a68ff793eeda45427"
 ---
 # Predicate CITES_AS_EVIDENCE
 

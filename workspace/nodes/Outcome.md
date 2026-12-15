@@ -2,11 +2,11 @@
 id: "node:Outcome"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L439-L454","release:registers/node-register.yaml#Outcome","release:workspace-inputs/identity-rules.yaml#Outcome"]
 aliases: ["outcome"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach"]
-cardDigest: "sha256:44762ebb5a5a749ea6fff3957bd3952ddd3b78a2096c8bd862339e352c484427"
+cardDigest: "sha256:8832ee86a758ec8fe48498f8aa499af239f6fb3aedbb26235ae1802aa45a4812"
 ---
 # Outcome
 

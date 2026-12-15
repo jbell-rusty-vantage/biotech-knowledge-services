@@ -2,11 +2,11 @@
 id: "enum:TrialPhase"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D3.graphql#L65-L74"]
 aliases: ["trial phase"]
 capabilities: ["get"]
-cardDigest: "sha256:07fb3a55a3d6a60166d4072da5dd8151c3cba50b210cd681f27fce0761c581a0"
+cardDigest: "sha256:4fb8fc0eb653d8d69255d4cbd23e6d1e52de142dc353ba7d630678c5ac4897ad"
 ---
 # Enum TrialPhase
 

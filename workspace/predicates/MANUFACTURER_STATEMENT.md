@@ -2,11 +2,11 @@
 id: "pred:MANUFACTURER_STATEMENT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MANUFACTURER_STATEMENT"]
 aliases: ["manufacturer statement"]
 capabilities: ["get"]
-cardDigest: "sha256:b5c74cbfe9505d1462ce7ea4e8a5bcb3100dc33ce77ee5787ac8789bfe707a67"
+cardDigest: "sha256:af03ba77cf53cbaba8de099d7b5d86e6495fc3d7819b793b3883a85c4a4efa94"
 ---
 # Predicate MANUFACTURER_STATEMENT
 

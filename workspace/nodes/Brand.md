@@ -2,11 +2,11 @@
 id: "node:Brand"
 kind: "node"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L406-L423","release:registers/node-register.yaml#Brand","release:workspace-inputs/identity-rules.yaml#Brand"]
 aliases: ["brand","node:ConsumerBrand","ConsumerBrand"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:e464cd01c4c7bba2fe88c27e1451924fffcdc5b714427fb72ce75ba6f73dd144"
+cardDigest: "sha256:e38a6954abaf70b86e193fc77dde37284c7875b788a2349011a69e87992fcae7"
 ---
 # Brand
 

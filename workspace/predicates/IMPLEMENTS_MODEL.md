@@ -2,11 +2,11 @@
 id: "pred:IMPLEMENTS_MODEL"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#IMPLEMENTS_MODEL"]
 aliases: ["implements model"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:4382b3123032e128d92e318ac3424c273bb9c583c4fff9dcc7ee9f78c98e6a8c"
+cardDigest: "sha256:eda337bcdba84d632aceb191c3dee878e81533f14fdd6b94e65638085c24d8d3"
 ---
 # Predicate IMPLEMENTS_MODEL
 

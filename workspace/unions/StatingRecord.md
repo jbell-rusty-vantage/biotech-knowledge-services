@@ -2,11 +2,11 @@
 id: "union:StatingRecord"
 kind: "union"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L398-L398"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L404-L404"]
 aliases: ["stating record"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:752ab5eaaebe5e605b919185fe4a41ea210a7e33690888b2a2fe73cb239ece2f"
+cardDigest: "sha256:26322463492dba447dfa4959b37b1b3f70abb286b5550599b54f8f69790bbd82"
 ---
 # Union StatingRecord
 

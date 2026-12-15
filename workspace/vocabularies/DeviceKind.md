@@ -2,11 +2,11 @@
 id: "enum:DeviceKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L251-L262"]
 aliases: ["device kind"]
 capabilities: ["get"]
-cardDigest: "sha256:43aca0276c32fe6cf24b0f6341cd05c7cdf5faad9860dfd0c63e857cad698f1c"
+cardDigest: "sha256:96d9c4cb38e93300f8bf6d30c81c8ae1b52c58133e60331571397f9ca35cff2a"
 ---
 # Enum DeviceKind
 

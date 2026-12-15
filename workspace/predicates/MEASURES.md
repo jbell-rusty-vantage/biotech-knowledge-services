@@ -2,11 +2,11 @@
 id: "pred:MEASURES"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEASURES"]
 aliases: ["measures"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:781ea18189d191fd54b49901e05c788ad67ad19c33d9a135eedcbd54c172fab8"
+cardDigest: "sha256:f2f2dd998a1420c425e9c50a7ed00f35863dfa77ad5fd277e78c118aed35bf10"
 ---
 # Predicate MEASURES
 

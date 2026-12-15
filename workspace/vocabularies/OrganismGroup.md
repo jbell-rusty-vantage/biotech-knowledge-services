@@ -2,11 +2,11 @@
 id: "enum:OrganismGroup"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L182-L189"]
 aliases: ["organism group"]
 capabilities: ["get"]
-cardDigest: "sha256:04d7160b71f15dc7c8621d3694fb0b72d1d687ddeb8d557e23198fce45bce166"
+cardDigest: "sha256:4b0b304239a0d3af25ea9f3133786a5d89b149ef0a16225c455d5a561ad0a321"
 ---
 # Enum OrganismGroup
 

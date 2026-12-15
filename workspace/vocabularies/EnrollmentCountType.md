@@ -2,11 +2,11 @@
 id: "enum:EnrollmentCountType"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D3.graphql#L111-L114"]
 aliases: ["enrollment count type"]
 capabilities: ["get"]
-cardDigest: "sha256:febbafb0156e1a98959fdaf7538f084ebea34d7bfb208f02805d4872df472640"
+cardDigest: "sha256:068ba074ffad6d7354f346cd87ba3b1afedc1dfb950c10c5c523556a31d029e3"
 ---
 # Enum EnrollmentCountType
 

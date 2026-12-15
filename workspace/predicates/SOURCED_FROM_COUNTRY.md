@@ -2,11 +2,11 @@
 id: "pred:SOURCED_FROM_COUNTRY"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SOURCED_FROM_COUNTRY"]
 aliases: ["sourced from country"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:718956ba9d1c88c3a0f02116909ed456d0a07fefbe7a8fdb7596757a946725a6"
+cardDigest: "sha256:5bc3e2b1b8431854044a99f0b75830bf08639f7d8b68fac2315c761820f463a1"
 ---
 # Predicate SOURCED_FROM_COUNTRY
 

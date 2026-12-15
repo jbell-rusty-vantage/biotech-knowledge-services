@@ -1,0 +1,99 @@
+format: bks-release-source.v1
+releaseId: biotech-schema-v2.4.0
+version: 2.4.0
+createdAt: 2026-12-02T00:00:00.000Z
+description: D3 clinical-trial reporting supports undetermined outcome priority,
+  undetermined analysis classification and an across-arm time effect.
+parentRelease:
+  releaseId: biotech-schema-v2.3.0
+  schemaDigest: sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb
+  contentTreeDigest: sha256:73a243bce02e7f80921e569f557c231230f1495e3bb739d228864c957ba1745b
+  schemaReleaseDigest: sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1
+releaseNotes:
+  - R-JD3-01 adds UNDETERMINED to OutcomePriority and AnalysisKind for a source
+    whose evidence does not establish the respective classification.
+  - TIME_EFFECT_ACROSS_ARMS on ComparisonKind represents a time effect reported
+    across arms. RESULT_FOR_ARM links the participating arms. comparatorArmKey
+    belongs to BETWEEN_ARM.
+  - STATED_IN on an outcome with undetermined priority attests the reported
+    measure. A later sourced priority produces its own priority-bearing outcome
+    identity.
+  - Treatment-effect query Q-D3-04 retains its BETWEEN_ARM filter. The query
+    sources and physical DDL statements are identical to v2.3.0. Query EXPLAIN
+    evidence is inherited.
+metricsBaseline:
+  nodeTypes: 73
+  relationshipTypes: 116
+forbiddenImplications:
+  - premise: DESIGNED_WITH_MODEL
+    conclusion: HAS_APPROVED_INDICATION
+    why: computational origin is never evidence of benefit or approval (R-BC1,
+      PR-14)
+  - premise: INVOLVES
+    conclusion: DESIGNED_WITH_MODEL
+    why: taking part in a deal with an AI company says nothing about how a molecule
+      was found (R-BC1, PR-14)
+  - premise: HOLDS_STAKE
+    conclusion: DEVELOPED_BY
+    why: an investor is not a developer; investor, compute supplier, co-developer
+      and distributor are distinct roles (R-BC1)
+  - premise: HOLDS_STAKE
+    conclusion: MODEL_DISTRIBUTED_BY
+    why: a stake never implies distribution (R-BC1)
+  - premise: DATA_PROVIDED_BY
+    conclusion: DEVELOPED_BY
+    why: contributing data, including to a federated model, is not building the
+      model (R-BC1)
+  - premise: TRAINED_ON
+    conclusion: TERMS_STATED
+    why: training use never establishes a licence to the data (R-BC1)
+  - premise: DERIVED_FROM_MODEL
+    conclusion: TERMS_STATED
+    why: terms are never inherited along model lineage (ID-18)
+  - premise: RESULT_OF_MODEL
+    conclusion: HIT_RATE_CLAIMED
+    why: an in-silico benchmark result is never a wet-lab or clinical result (R-BC1)
+  - premise: USES_MODEL
+    conclusion: DESIGNED_WITH_MODEL
+    why: using a model is not evidence that a molecule was designed with it (R-BC1,
+      PR-14)
+catalogCapabilityGates:
+  OD-44: vectors.native
+catalogPatch: query-catalog/sources/s4/catalog-patch.json
+questionStatus: query-catalog/sources/s4/question-status.json
+excludedFromFrozenDigestSet: {}
+provenance:
+  sourceRepository: biotech-knowledge-services
+  sourcePath: schema/source/biotech-schema-v2.4.0
+  bksCommit: 87e2c3c58d1b5a8832fabc347bc764d68a47fbee
+  bksCommitRule: base commit of biotech-knowledge-services when this source tree
+    was authored (fixed here so generation stays deterministic); the tree was
+    uncommitted at creation, so the release identity is the content-tree digest
+    (sourceRevision.dirtySnapshotDigest)
+  initializedFrom:
+    releaseId: biotech-schema-v2.3.0
+    path: schema/source/biotech-schema-v2.3.0
+    schemaReleaseDigest: sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1
+decisionLedger:
+  source: biotech-knowledge-services
+    schema/source/biotech-schema-v2.4.0/decisions/DECISIONS.md
+  input: Inherited 160-entry v2 ledger and previous release decisions, plus R-JD3-01.
+additionalInputs:
+  legacyMap:
+    path: schema/program/final/migration/legacy-map.yaml
+    sha256: a78218f983379eaefd25bf1ed8952b41f01af693b6d4f0ac1267b3f84568f32b
+    author: S8 (migration / qualification)
+    note: "carried from v2.0.2 (migration/legacy-map.yaml, hosted verbatim); its
+      target block still names an earlier release and a ${SCHEMA_RELEASE_DIGEST}
+      placeholder: the binding authority is this release.json"
+  s4CatalogPatch:
+    source: docs/plans/schema-v2-service-release/reports/S4-catalog-patch.json
+    path: query-catalog/sources/s4/catalog-patch.json
+    sha256: ce344c25afce43559acdb8b00e7e24d5dd752395069aff5833a626f51f7bb95c
+    author: S4 (native reads)
+  s4QuestionStatus:
+    source: docs/plans/schema-v2-service-release/reports/S4-question-status.json
+    path: query-catalog/sources/s4/question-status.json
+    sha256: 83e72d55c6e9668e57b8a25a75daf09b6fa89684b6a5a9cf63e17207961613bd
+    author: S4 (native reads)
+sdlHeaderReleaseId: biotech-schema-v2.4.0

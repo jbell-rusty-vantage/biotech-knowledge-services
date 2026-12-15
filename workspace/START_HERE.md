@@ -1,12 +1,12 @@
 # BellLabs biotech knowledge schema — agent workspace (v2)
 
-Generated from the pinned release **biotech-schema-v2.3.0** (`schema/pinned/release/sdl/assembled.graphql`).
+Generated from the pinned release **biotech-schema-v2.4.0** (`schema/pinned/release/sdl/assembled.graphql`).
 
 | identity | value |
 | --- | --- |
-| schemaDigest | `sha256:96ba58962162b22ae1369afc3109ab808f9f7416eae973d6fa750181a70ecdeb` |
-| schemaReleaseDigest | `sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1` |
-| queryCatalogDigest | `sha256:f1f3ad89c31a2260e43d748994644f1cfb9d9d3b7fb3629b0a06ddcd6911a1d1` |
+| schemaDigest | `sha256:00c40c26d5db16398dd00d1a4350082a7f58f98f09c68e4bbd002cdcff20f641` |
+| schemaReleaseDigest | `sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3` |
+| queryCatalogDigest | `sha256:01b9630656adfb72ab9094db7380d4ad495e3b93b67563e9cdf9c646868e241c` |
 | workspaceFingerprint | see `manifest.json` (`bks-schema manifest`) |
 
 73 node types, 116 relationship types, 395 predicates, 16 assessment kinds, 205 enums, 15 modules (K, D1–D13), 12 domains, 157 query templates for 454 questions.

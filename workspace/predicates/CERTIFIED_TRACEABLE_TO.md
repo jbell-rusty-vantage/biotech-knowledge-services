@@ -2,11 +2,11 @@
 id: "pred:CERTIFIED_TRACEABLE_TO"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CERTIFIED_TRACEABLE_TO"]
 aliases: ["certified traceable to"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:d4c6391cca73a39ffc2e2de967f0d3662991cb63ae40fed0db4acf31ed4c954f"
+cardDigest: "sha256:d6e803ef3e38569e2bdac1d1bb04e8097d24f8247b9a87a2a06e14fa9d52dfe0"
 ---
 # Predicate CERTIFIED_TRACEABLE_TO
 

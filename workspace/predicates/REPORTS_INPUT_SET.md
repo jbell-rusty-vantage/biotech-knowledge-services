@@ -2,11 +2,11 @@
 id: "pred:REPORTS_INPUT_SET"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_INPUT_SET"]
 aliases: ["reports input set"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:541b62e40b3d5b3af38831bfddce5d24cbb4ab7bcd1afc1c07bb5f6c73ac827a"
+cardDigest: "sha256:2616476e95b598c89f175c85e1fd55700a0c3c3897d29c06dba0ce11093565e5"
 ---
 # Predicate REPORTS_INPUT_SET
 

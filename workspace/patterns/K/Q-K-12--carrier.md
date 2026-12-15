@@ -2,11 +2,11 @@
 id: "pattern:K/Q-K-12#carrier"
 kind: "pattern"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#K/Q-K-12#carrier"]
 aliases: ["k/q-k-12#carrier","Q-K-12"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:aeeebf1e11d23f8cf15ee45dfd4d44505daddfa51bef600ec7aa5d78b52db450"
+cardDigest: "sha256:f113892188b27d2d54dfd24b2032d356bdc50f4357976e6031507d99b88844c4"
 ---
 # Pattern K/Q-K-12#carrier
 

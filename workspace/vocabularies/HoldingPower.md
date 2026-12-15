@@ -2,11 +2,11 @@
 id: "enum:HoldingPower"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L225-L230"]
 aliases: ["holding power"]
 capabilities: ["get"]
-cardDigest: "sha256:45b45f6ab70b350b2a68c170f61c2ca18c6ba93b639caf4b3afb84a459a7c756"
+cardDigest: "sha256:f0b4c14559e567cf9b1c1832f54ce9df0cc201ce2206aba5e6ea128f121aba1e"
 ---
 # Enum HoldingPower
 

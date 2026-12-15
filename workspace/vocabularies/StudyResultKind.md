@@ -2,11 +2,11 @@
 id: "enum:StudyResultKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L222-L237"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L224-L239"]
 aliases: ["study result kind"]
 capabilities: ["get"]
-cardDigest: "sha256:2429285ca43742c4c4ae7ffaf843dbc73dab9feedbf2af9635060db8c946fa6d"
+cardDigest: "sha256:e7496ea256a76c7f1ae82ea5db692d23653955939ababf32fc37b69decc2ea8c"
 ---
 # Enum StudyResultKind
 

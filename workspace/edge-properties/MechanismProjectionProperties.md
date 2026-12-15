@@ -2,11 +2,11 @@
 id: "edge:MechanismProjectionProperties"
 kind: "edge-properties"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L214-L231"]
 aliases: ["mechanism projection properties"]
 capabilities: ["get"]
-cardDigest: "sha256:930b26e3f7e59431119d5d2c0749773884bfa7a5a2898df50bf2f70a6db5cfef"
+cardDigest: "sha256:8bd69d13152f18860751a19fac90eb181a8a40f8e5901162adadf138a4bfd40e"
 ---
 # Edge properties MechanismProjectionProperties
 

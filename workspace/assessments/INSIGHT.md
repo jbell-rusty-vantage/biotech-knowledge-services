@@ -2,11 +2,11 @@
 id: "asmt:INSIGHT"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#INSIGHT"]
 aliases: ["insight","d13.breakthrough-judgment","d13.event-impact","d13.hypothesis-disconfirmation","d13.press-language-check","d7.undisclosed-tie-lead"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:c2e6a5c13b729a39d3913ff3d73b0e03727580be044e6a44f577e09954b49059"
+cardDigest: "sha256:4d0d7b8fee56c88d4ace19201cc43008ce28951121e29029098eceac0808879e"
 ---
 # Assessment kind INSIGHT
 

@@ -2,11 +2,11 @@
 id: "enum:EvidenceRole"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L336-L341"]
 aliases: ["evidence role"]
 capabilities: ["get"]
-cardDigest: "sha256:a7d9c1c2b0c45709928362730f6409146035bfafa54b4aa8e328b13e19820cfe"
+cardDigest: "sha256:191dfb017e6bc41cda791756d4ddf3539f730714423e1d9c476cb46bbe773702"
 ---
 # Enum EvidenceRole
 

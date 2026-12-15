@@ -2,11 +2,11 @@
 id: "node:MechanismEvidenceContext"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L345-L398","release:registers/node-register.yaml#MechanismEvidenceContext","release:workspace-inputs/identity-rules.yaml#MechanismEvidenceContext"]
 aliases: ["mechanism evidence context","mech-context","mechanismevidencecontext","node:AnatomicalContext","node:Organ","node:Species","AnatomicalContext","Organ","Species"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:2d221fb736d10e9edc3f56957941c89be8f344e223a43be4dd7a6bb07b4de6a2"
+cardDigest: "sha256:951845717bd9c2007a6641af1b6437d4b77d3f3f30a167a9521356648fe083d1"
 ---
 # MechanismEvidenceContext
 

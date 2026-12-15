@@ -2,11 +2,11 @@
 id: "pred:CAUSES_ADVERSE_EFFECT"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CAUSES_ADVERSE_EFFECT"]
 aliases: ["causes adverse effect","ASSOCIATED_WITH_ADVERSE_EFFECT","REPORTS_ADVERSE_EXPERIENCE","associated with adverse effect","reports adverse experience"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:5b9ea35277a13cc157cc800031574c1f50c3630c1a8eec51f4df57b860da4467"
+cardDigest: "sha256:a9c4fb807f96c4f358f9c0ad4362f69b1d63cb8160c04229783acff5bdec8dfb"
 ---
 # Predicate CAUSES_ADVERSE_EFFECT
 

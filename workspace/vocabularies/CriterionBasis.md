@@ -2,11 +2,11 @@
 id: "enum:CriterionBasis"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L256-L262"]
 aliases: ["criterion basis"]
 capabilities: ["get"]
-cardDigest: "sha256:cf830ef096844eed25db335b459d2180835ac682317599b8cdbd37c3674a614d"
+cardDigest: "sha256:71fe24fcebecebefd862067380e28cb483d05e3f286f414217cbcac4490fc4c8"
 ---
 # Enum CriterionBasis
 

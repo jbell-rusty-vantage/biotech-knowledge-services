@@ -2,11 +2,11 @@
 id: "pred:HAS_CAPABILITY_STAGE"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_CAPABILITY_STAGE"]
 aliases: ["has capability stage"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:5c9daa49802da03371e40801ff6df3f4be426742b5f4d99f4e5cb95af08a3b84"
+cardDigest: "sha256:1da2c0537bfc8ad61f31c5c5bab04d42b50be2f9e22c84aae74255f9074ed81d"
 ---
 # Predicate HAS_CAPABILITY_STAGE
 

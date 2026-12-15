@@ -2,11 +2,11 @@
 id: "task:interest-conflict-disclosure"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#interest-conflict-disclosure"]
 aliases: ["interest-conflict-disclosure","interest conflict disclosure"]
 capabilities: ["get","slice","propose:edge.assert","propose:assertion.relate","propose:assessment.record"]
-cardDigest: "sha256:92d5c6334c6bf3f08cc099a11ba5ed009a8365acab7525bbe856353535a5b496"
+cardDigest: "sha256:40290434c551a1afac9ae614b35ad473155431338f10c4a5f02620b8ee515671"
 ---
 # Task: Record a financial interest or conflict and its disclosure
 

@@ -2,11 +2,11 @@
 id: "pred:RECOMMENDS_RETEST_INTERVAL"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECOMMENDS_RETEST_INTERVAL"]
 aliases: ["recommends retest interval"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:be8099ac523b6d3dfd011d7e013169a42239b8c839053e5f7c33df4db9416a86"
+cardDigest: "sha256:89b4e98510285b97d85fe642981cbb51a8a1cb70381e9c5220c81e36bb0700cc"
 ---
 # Predicate RECOMMENDS_RETEST_INTERVAL
 

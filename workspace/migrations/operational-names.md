@@ -2,15 +2,15 @@
 id: "migration:operational-names"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:rules/operational-names.yaml"]
 aliases: ["operational names","operational-names"]
 capabilities: ["get"]
-cardDigest: "sha256:dd9f704e0f997420fb6a1003c4972777bc626d355ca74f4e0511fb87bf693226"
+cardDigest: "sha256:bbef702b80b9ec6364b2872be040057aaac828d7ec28e33241d4c2592ad4134a"
 ---
 # Operational names (not domain ontology)
 
-Source: `rules/operational-names.yaml` of release biotech-schema-v2.3.0. Release-known operational names: they are NOT v2 domain ontology and NOT in the SDL. Validators and the planner recognize them (so they are never reported as unknown names nor mistaken for v2 types); the consumer projection excludes them; no ordinary agent write capability exists for them (only the listed writers, under the KsWriteFence). Typed reads, GraphQL and catalog templates never match them.
+Source: `rules/operational-names.yaml` of release biotech-schema-v2.4.0. Release-known operational names: they are NOT v2 domain ontology and NOT in the SDL. Validators and the planner recognize them (so they are never reported as unknown names nor mistaken for v2 types); the consumer projection excludes them; no ordinary agent write capability exists for them (only the listed writers, under the KsWriteFence). Typed reads, GraphQL and catalog templates never match them.
 
 These names never get node or relationship cards: they are not in the SDL, the consumer projection excludes them, typed reads and catalog templates never match them, and no ordinary agent write capability exists for them. Do not use them in an ingestion intent.
 

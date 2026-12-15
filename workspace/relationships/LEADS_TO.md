@@ -2,11 +2,11 @@
 id: "rel:LEADS_TO"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#LEADS_TO","release:rules/temporal-rules.yaml#LEADS_TO","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["leads to","rel:CAUSED_BY","CAUSED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:5430a0b2411f6be8980975c21168831abf5444fb3d922bb699c5e5db1b54fedd"
+cardDigest: "sha256:97d5828951c01ba2558a562f14196ae9838668e089e0f2bdc05e19fa3253e01f"
 ---
 # Relationship LEADS_TO
 

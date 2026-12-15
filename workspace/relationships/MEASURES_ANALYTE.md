@@ -2,11 +2,11 @@
 id: "rel:MEASURES_ANALYTE"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#MEASURES_ANALYTE","release:rules/temporal-rules.yaml#MEASURES_ANALYTE","release:sdl/modules/D8.graphql#L531-L588 (QualityResult)"]
 aliases: ["measures analyte"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:b7d425b2e8b6c3e8d10d993dd92a59c54aa57d5108e06c90959dc520cce30eb8"
+cardDigest: "sha256:7c64b3cf0b72f99f892048e4355bd3d9655bcd4bb0550d7228aacda99486f04d"
 ---
 # Relationship MEASURES_ANALYTE
 

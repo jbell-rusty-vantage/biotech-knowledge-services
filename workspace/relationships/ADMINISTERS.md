@@ -2,11 +2,11 @@
 id: "rel:ADMINISTERS"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#ADMINISTERS","release:rules/temporal-rules.yaml#ADMINISTERS","release:sdl/modules/D3.graphql#L608-L644 (InterventionComponent)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#ADMINISTERS","release:rules/temporal-rules.yaml#ADMINISTERS","release:sdl/modules/D3.graphql#L614-L650 (InterventionComponent)"]
 aliases: ["administers","rel:FOLLOWS_INTERVENTION_DEFINITION","rel:USES_INTERVENTION_DEVICE","rel:USES_INTERVENTION_MATERIAL","FOLLOWS_INTERVENTION_DEFINITION","USES_INTERVENTION_DEVICE","USES_INTERVENTION_MATERIAL"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:fdf967423efdf6501d6c8f95d5d424d3ba18b91ae80ee358dbf38db0d638a874"
+cardDigest: "sha256:f6ce550730b8376286669df237304214be383f39d4aa8eb110c0fff8fa5b8a84"
 ---
 # Relationship ADMINISTERS
 
@@ -79,4 +79,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#ADMINISTERS`
 - `release:rules/temporal-rules.yaml#ADMINISTERS`
-- `release:sdl/modules/D3.graphql#L608-L644 (InterventionComponent)`
+- `release:sdl/modules/D3.graphql#L614-L650 (InterventionComponent)`

@@ -2,11 +2,11 @@
 id: "rel:ASSIGNED_TO"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#ASSIGNED_TO","release:rules/temporal-rules.yaml#ASSIGNED_TO","release:sdl/modules/D8.graphql#L645-L689 (Patent)"]
 aliases: ["assigned to","rel:ASSIGNED_PATENT","ASSIGNED_PATENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:51e835e58119d65268ebd75e1e0d5ba3f825edb18d1a14b2eb55a156576b7508"
+cardDigest: "sha256:03f3bc87d6d7634215350666d1ed0980f4576a9470d2d0de6d7fc4ec5730e3d6"
 ---
 # Relationship ASSIGNED_TO
 

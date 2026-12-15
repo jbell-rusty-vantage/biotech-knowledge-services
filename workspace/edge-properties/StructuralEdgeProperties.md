@@ -2,11 +2,11 @@
 id: "edge:StructuralEdgeProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L114-L117"]
 aliases: ["structural edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:8e53180bdfcc3d3781ed187d442dbe4e3494f40af37b27d2aeb22cc43c175db7"
+cardDigest: "sha256:fa2979f6915853c091f3a771bbc4de7cb70b306c4a9cf8e89a07652f1636a697"
 ---
 # Edge properties StructuralEdgeProperties
 

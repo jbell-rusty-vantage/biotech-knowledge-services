@@ -2,11 +2,11 @@
 id: "node:FoodCategory"
 kind: "node"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L228-L255","release:registers/node-register.yaml#FoodCategory","release:workspace-inputs/identity-rules.yaml#FoodCategory"]
 aliases: ["food category","food-category","foodcategory"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:26e52e8bf4a0b52b1968e2a08ec6af328aad47ee70a06b50a411795915f68dc7"
+cardDigest: "sha256:be6ae6326f6b1299c5432eda12a41fad46e951f2378c802ac9c603e17d6a0225"
 ---
 # FoodCategory
 

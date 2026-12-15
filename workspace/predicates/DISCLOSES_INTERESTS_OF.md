@@ -2,11 +2,11 @@
 id: "pred:DISCLOSES_INTERESTS_OF"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCLOSES_INTERESTS_OF"]
 aliases: ["discloses interests of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:0cfd2de4089adb6abbe4fdb792fac581f74209a5ef54c572839999bb48a5e002"
+cardDigest: "sha256:4a7366aa7180b75d219b91c2008932bbd5c7695eebde8524859db6d5e7aea993"
 ---
 # Predicate DISCLOSES_INTERESTS_OF
 

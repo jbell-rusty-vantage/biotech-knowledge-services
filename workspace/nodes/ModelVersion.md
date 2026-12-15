@@ -2,11 +2,11 @@
 id: "node:ModelVersion"
 kind: "node"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L34-L107","release:registers/node-register.yaml#ModelVersion","release:workspace-inputs/identity-rules.yaml#ModelVersion"]
 aliases: ["model version","model-version","modelversion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:474d1a81895adaab5988c62a2a8e56d73a6b8adf444fb7680920ab7839b13f35"
+cardDigest: "sha256:f1aa7edf453ed2aaa773d86e6d9d71114fcdc2a78a0bb6ea8e04c1925493cd95"
 ---
 # ModelVersion
 

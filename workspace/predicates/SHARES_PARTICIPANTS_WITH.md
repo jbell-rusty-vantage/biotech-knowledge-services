@@ -2,11 +2,11 @@
 id: "pred:SHARES_PARTICIPANTS_WITH"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SHARES_PARTICIPANTS_WITH"]
 aliases: ["shares participants with"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:1de2ccb672cd05221f34c8fc067051406c0d4323b0308fea99c1f73691f417fb"
+cardDigest: "sha256:2c67cf940292290a20d588cd0e7916d23a687c9edbe4dece670da736e34a2b11"
 ---
 # Predicate SHARES_PARTICIPANTS_WITH
 

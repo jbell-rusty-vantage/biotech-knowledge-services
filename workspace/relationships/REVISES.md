@@ -2,11 +2,11 @@
 id: "rel:REVISES"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#REVISES","release:rules/temporal-rules.yaml#REVISES","release:sdl/modules/D3.graphql#L831-L868 (Publication)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#REVISES","release:rules/temporal-rules.yaml#REVISES","release:sdl/modules/D3.graphql#L837-L874 (Publication)"]
 aliases: ["revises","rel:CORRECTS","rel:RETRACTS","CORRECTS","RETRACTS"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:49a140795ca5b7bb4e2513bf8145310ba2d6c6b45fa59a7576150b3c8407e835"
+cardDigest: "sha256:8f997cc324aedeb04f90f8de4021af830245b3b46c522baa7b7017fe47ea4404"
 ---
 # Relationship REVISES
 
@@ -78,4 +78,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#REVISES`
 - `release:rules/temporal-rules.yaml#REVISES`
-- `release:sdl/modules/D3.graphql#L831-L868 (Publication)`
+- `release:sdl/modules/D3.graphql#L837-L874 (Publication)`

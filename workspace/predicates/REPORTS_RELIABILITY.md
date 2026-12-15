@@ -2,11 +2,11 @@
 id: "pred:REPORTS_RELIABILITY"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_RELIABILITY"]
 aliases: ["reports reliability"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:3347901be4515620e9ae4868a514db6201dd6a244c5a4aa33d0296f0dc508ad2"
+cardDigest: "sha256:9ec003d0e0b2d8131c6219b476789321d0bb981207da10a67bb855f1cf4a4be9"
 ---
 # Predicate REPORTS_RELIABILITY
 

@@ -2,11 +2,11 @@
 id: "pred:INCREASES_LEVEL"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INCREASES_LEVEL"]
 aliases: ["increases level"]
 capabilities: ["get"]
-cardDigest: "sha256:d473c414a792703c7160a9e8d9b82accf754d859f4d6d11dc724cf29e612480d"
+cardDigest: "sha256:498373744c97947166d0a0c0d5b2368d0709c3d0a27fa95f5e1973957d3044ea"
 ---
 # Predicate INCREASES_LEVEL
 

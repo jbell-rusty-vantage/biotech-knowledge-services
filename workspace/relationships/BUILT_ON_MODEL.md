@@ -2,11 +2,11 @@
 id: "rel:BUILT_ON_MODEL"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#BUILT_ON_MODEL","release:rules/temporal-rules.yaml#BUILT_ON_MODEL","release:sdl/modules/D14.graphql#L34-L107 (ModelVersion)"]
 aliases: ["built on model"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:e4d9726409935802a4a537a3b61a1c20e4d786bbf6ea3ade863ff4076feca9ff"
+cardDigest: "sha256:871dacb8359966f65ebc111b7da620aa1e11e24d69f29b6982e315ee8a9355f9"
 ---
 # Relationship BUILT_ON_MODEL
 

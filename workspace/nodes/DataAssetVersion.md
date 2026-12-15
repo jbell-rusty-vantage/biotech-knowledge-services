@@ -2,11 +2,11 @@
 id: "node:DataAssetVersion"
 kind: "node"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L117-L147","release:registers/node-register.yaml#DataAssetVersion","release:workspace-inputs/identity-rules.yaml#DataAssetVersion"]
 aliases: ["data asset version","data-asset-version","dataassetversion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach"]
-cardDigest: "sha256:949687873a53a9a4326d2c9de8bb1ed57e4a250b0c04f1c6c97c0379c52dcdba"
+cardDigest: "sha256:2c4474dfba059e0467f7938d1651544d0c962c83afc65f03ccf0e3cb7a7bf176"
 ---
 # DataAssetVersion
 

@@ -2,11 +2,11 @@
 id: "enum:MethodPrinciple"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L133-L147"]
 aliases: ["method principle"]
 capabilities: ["get"]
-cardDigest: "sha256:2aa1ac21d589986f6de3c935445c1cfe208bc19794b6d2993cbcd521f2d77f82"
+cardDigest: "sha256:f9d98281f49c72c9b9a482d83569cc4ba5eb646355a6e678a32a5a477d24b5df"
 ---
 # Enum MethodPrinciple
 

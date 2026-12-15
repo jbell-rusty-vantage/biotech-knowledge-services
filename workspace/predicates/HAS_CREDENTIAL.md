@@ -2,11 +2,11 @@
 id: "pred:HAS_CREDENTIAL"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_CREDENTIAL"]
 aliases: ["has credential"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:26051c66ceca71ae3b6906b409be09b267254f229e6c1917c09631bc417880d0"
+cardDigest: "sha256:4355d00f8bbe09f18c14b99d64ae51039ff6d56cfefae3c7dfe2433973b210fc"
 ---
 # Predicate HAS_CREDENTIAL
 

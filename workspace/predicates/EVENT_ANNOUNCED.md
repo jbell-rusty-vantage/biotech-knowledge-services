@@ -2,11 +2,11 @@
 id: "pred:EVENT_ANNOUNCED"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#EVENT_ANNOUNCED"]
 aliases: ["event announced"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:75c6fe58fe7d03e7be0fcdee84fd302f159f621fec72075d45742cd812054751"
+cardDigest: "sha256:8792d846faefe92bdbb8d4d2374a8880448566c8482c3d4cb1985124c1274f94"
 ---
 # Predicate EVENT_ANNOUNCED
 

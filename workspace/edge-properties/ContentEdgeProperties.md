@@ -2,11 +2,11 @@
 id: "edge:ContentEdgeProperties"
 kind: "edge-properties"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L45-L65"]
 aliases: ["content edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:bf411983a010024f07f648c82a32aabc43eb6d00fef693effdc155c2cb33d8dc"
+cardDigest: "sha256:3ff343200afe83f69b5466ca5d3ea19222be90c7dedad861f7ad6f93711a207f"
 ---
 # Edge properties ContentEdgeProperties
 

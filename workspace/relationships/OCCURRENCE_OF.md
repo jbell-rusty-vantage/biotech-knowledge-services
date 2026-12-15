@@ -2,11 +2,11 @@
 id: "rel:OCCURRENCE_OF"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#OCCURRENCE_OF","release:rules/temporal-rules.yaml#OCCURRENCE_OF","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L887-L935 (Claim)"]
 aliases: ["occurrence of","rel:INSTANCE_OF","INSTANCE_OF"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:05f6283a18880b146f5c34f4fdf72d33ac5a417d399dc3ea3eaf53081617b5b1"
+cardDigest: "sha256:8091a1304c9f26ef736ac1dabc2ba50e07d7ad08cb50776344d8f0435492aa7e"
 ---
 # Relationship OCCURRENCE_OF
 

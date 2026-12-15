@@ -2,11 +2,11 @@
 id: "enum:OrganizationStatus"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L171-L177"]
 aliases: ["organization status"]
 capabilities: ["get"]
-cardDigest: "sha256:d4d29cee30a05f46ea102b6fd5b39a174fcb3612880abde1fc53019db9c35b92"
+cardDigest: "sha256:51ac6cfcc3453ca90849bec99dd809c6a5cb1e3bfc6883a2e64e56e81848c493"
 ---
 # Enum OrganizationStatus
 

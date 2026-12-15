@@ -2,11 +2,11 @@
 id: "node:InterventionComponent"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L608-L644","release:registers/node-register.yaml#InterventionComponent","release:workspace-inputs/identity-rules.yaml#InterventionComponent"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L614-L650","release:registers/node-register.yaml#InterventionComponent","release:workspace-inputs/identity-rules.yaml#InterventionComponent"]
 aliases: ["intervention component","intervention-component","interventioncomponent"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:4cba9c9ec4e0c693a0f1d2176fe5477a4c5feb56bf701bfa4a5beefe4aae97ef"
+cardDigest: "sha256:b93c18bb7b488a1b235586a64b03d1da450705e48731058d50492adc4e70052b"
 ---
 # InterventionComponent
 
@@ -33,43 +33,43 @@ Purpose: one administered thing inside one arm with its dose as stated — amoun
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L612 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L613 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L618 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L619 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D3.graphql:L614 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L616 |
-| `componentRole` | [ComponentRole](../vocabularies/ComponentRole.md) | yes | create+update |  | D3.graphql:L619 |
-| `materialTextVerbatim` | `String!` | yes | create+update | What the source named (e.g. 'Nicotinamide riboside chloride, ChromaDex'). | D3.graphql:L621 |
-| `interventionTypeVerbatim` | `String` |  | create+update | Registry intervention type as stated (DRUG, DIETARY_SUPPLEMENT, DEVICE, BEHAVIORAL, ...). | D3.graphql:L623 |
-| `quantity` | `Float` |  | create+update |  | D3.graphql:L624 |
-| `unitCode` | `String` |  | create+update | UCUM unit of quantity (mg, mg/kg, [ppm]). | D3.graphql:L626 |
-| `quantityBasis` | [AmountBasis](../vocabularies/AmountBasis.md) |  | create+update | D6 enum AmountBasis (owner D6, R-58; e.g. PER_DOSE, PER_DAY, PER_KG_DIET, MEDIUM_CONCENTRATION). | D3.graphql:L628 |
-| `massBasis` | [MassBasis](../vocabularies/MassBasis.md) |  | create+update | D1 enum MassBasis (owner D1; 10-seams.yaml sharedVocabularies). | D3.graphql:L630 |
-| `route` | [AdministrationRoute](../vocabularies/AdministrationRoute.md) |  | create+update |  | D3.graphql:L631 |
-| `dosageForm` | `String` |  | create+update |  | D3.graphql:L632 |
-| `scheduleText` | `String` |  | create+update |  | D3.graphql:L633 |
-| `durationIso` | `String` |  | create+update | ISO 8601 duration of administration (P20W). | D3.graphql:L635 |
-| `verbatimDoseText` | `String` |  | create+update |  | D3.graphql:L636 |
-| `lotCodeVerbatim` | `String` |  | create+update |  | D3.graphql:L637 |
-| `supplierNameVerbatim` | `String` |  | create+update |  | D3.graphql:L638 |
-| `payloadHash` | `String!` | yes | create+update |  | D3.graphql:L639 |
+| `name` | `String` |  | create+update |  | D3.graphql:L620 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L622 |
+| `componentRole` | [ComponentRole](../vocabularies/ComponentRole.md) | yes | create+update |  | D3.graphql:L625 |
+| `materialTextVerbatim` | `String!` | yes | create+update | What the source named (e.g. 'Nicotinamide riboside chloride, ChromaDex'). | D3.graphql:L627 |
+| `interventionTypeVerbatim` | `String` |  | create+update | Registry intervention type as stated (DRUG, DIETARY_SUPPLEMENT, DEVICE, BEHAVIORAL, ...). | D3.graphql:L629 |
+| `quantity` | `Float` |  | create+update |  | D3.graphql:L630 |
+| `unitCode` | `String` |  | create+update | UCUM unit of quantity (mg, mg/kg, [ppm]). | D3.graphql:L632 |
+| `quantityBasis` | [AmountBasis](../vocabularies/AmountBasis.md) |  | create+update | D6 enum AmountBasis (owner D6, R-58; e.g. PER_DOSE, PER_DAY, PER_KG_DIET, MEDIUM_CONCENTRATION). | D3.graphql:L634 |
+| `massBasis` | [MassBasis](../vocabularies/MassBasis.md) |  | create+update | D1 enum MassBasis (owner D1; 10-seams.yaml sharedVocabularies). | D3.graphql:L636 |
+| `route` | [AdministrationRoute](../vocabularies/AdministrationRoute.md) |  | create+update |  | D3.graphql:L637 |
+| `dosageForm` | `String` |  | create+update |  | D3.graphql:L638 |
+| `scheduleText` | `String` |  | create+update |  | D3.graphql:L639 |
+| `durationIso` | `String` |  | create+update | ISO 8601 duration of administration (P20W). | D3.graphql:L641 |
+| `verbatimDoseText` | `String` |  | create+update |  | D3.graphql:L642 |
+| `lotCodeVerbatim` | `String` |  | create+update |  | D3.graphql:L643 |
+| `supplierNameVerbatim` | `String` |  | create+update |  | D3.graphql:L644 |
+| `payloadHash` | `String!` | yes | create+update |  | D3.graphql:L645 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L617 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L618 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L623 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L624 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L615 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L621 |
 
 ## Outgoing relationships (7)
 
@@ -166,6 +166,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L608-L644`
+- `release:sdl/modules/D3.graphql#L614-L650`
 - `release:registers/node-register.yaml#InterventionComponent`
 - `release:workspace-inputs/identity-rules.yaml#InterventionComponent`

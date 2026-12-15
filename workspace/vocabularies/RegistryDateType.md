@@ -2,11 +2,11 @@
 id: "enum:RegistryDateType"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D3.graphql#L116-L119"]
 aliases: ["registry date type"]
 capabilities: ["get"]
-cardDigest: "sha256:75bbd3ae0f0029284f2cd85693db4d5f85a0382b180ea768ab928b8dd930569a"
+cardDigest: "sha256:1b0172cfbf0cc0be4b616b7a1ca32125f804c0ccd439b7690a77a4958659ebdc"
 ---
 # Enum RegistryDateType
 

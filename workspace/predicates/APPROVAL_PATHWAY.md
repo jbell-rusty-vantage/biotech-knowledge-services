@@ -2,11 +2,11 @@
 id: "pred:APPROVAL_PATHWAY"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#APPROVAL_PATHWAY"]
 aliases: ["approval pathway"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2eab82bc45f2325526239aeb458c67e98aa28943a7b7665f0791caa3b7ee07f8"
+cardDigest: "sha256:8b8b39aad9f4ed8ddb795623c80a1b420a5226e46344062b4eacce70fc19ff01"
 ---
 # Predicate APPROVAL_PATHWAY
 

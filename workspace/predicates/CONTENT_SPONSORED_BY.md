@@ -2,11 +2,11 @@
 id: "pred:CONTENT_SPONSORED_BY"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTENT_SPONSORED_BY"]
 aliases: ["content sponsored by"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:3efff4cbaae0ffbf0bf03a219906b417b334baf89c225e875b8c8311f92888b0"
+cardDigest: "sha256:d0c2ee66096dee0a5541f56286c78f0a4e053e22c4472f38e6afc02487b344b2"
 ---
 # Predicate CONTENT_SPONSORED_BY
 

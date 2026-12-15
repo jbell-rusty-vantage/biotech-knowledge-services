@@ -2,11 +2,11 @@
 id: "rel:MEASURES"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#MEASURES","release:rules/temporal-rules.yaml#MEASURES","release:sdl/modules/D3.graphql#L707-L734 (OutcomeDefinition)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#MEASURES","release:rules/temporal-rules.yaml#MEASURES","release:sdl/modules/D3.graphql#L713-L740 (OutcomeDefinition)"]
 aliases: ["measures","rel:MEASURED_BY_METRIC","rel:MEASURES_BIOMARKER","rel:REFERS_TO_OUTCOME","MEASURED_BY_METRIC","MEASURES_BIOMARKER","REFERS_TO_OUTCOME"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:4b105bdb63d29fc1448ae8248a3ec002914347ed08187d4d576208e43fd2c5f2"
+cardDigest: "sha256:5a6ee15cf7a82c87912f9f9bcd477739cc14c297920920c3c7de7c03434717a2"
 ---
 # Relationship MEASURES
 
@@ -79,4 +79,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#MEASURES`
 - `release:rules/temporal-rules.yaml#MEASURES`
-- `release:sdl/modules/D3.graphql#L707-L734 (OutcomeDefinition)`
+- `release:sdl/modules/D3.graphql#L713-L740 (OutcomeDefinition)`

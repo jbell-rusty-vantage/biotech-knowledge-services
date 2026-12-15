@@ -2,11 +2,11 @@
 id: "rel:OBSERVED_IN_CONTEXT"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#OBSERVED_IN_CONTEXT","release:rules/temporal-rules.yaml#OBSERVED_IN_CONTEXT","release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)"]
 aliases: ["observed in context"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:60bd376036d4f50486221d319b4d4ebcf6edd9dd2a7ab879d008f48270168ea0"
+cardDigest: "sha256:c7aca89d5338beefd988d9c200df82296ab28a39a8cdaba75ac5fdeb4410a801"
 ---
 # Relationship OBSERVED_IN_CONTEXT
 

@@ -2,11 +2,11 @@
 id: "pred:DISCLOSES_INTEREST"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCLOSES_INTEREST"]
 aliases: ["discloses interest","COMPETING_INTEREST_STATED","DECLARES_NO_COMPETING_INTEREST","DISCLOSES_AFFILIATE_COMMISSION","DISCLOSES_SUPPORT_FROM","competing interest stated","declares no competing interest","discloses affiliate commission","discloses support from"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:691db65cd476b3388a861f4bbeaf77df6b970f61175c0acda38dd68e51ea6b16"
+cardDigest: "sha256:5df00a412c170fe645469a25df817e977400cb6f22ad24c4f7e46ccfc1e2f4d6"
 ---
 # Predicate DISCLOSES_INTEREST
 

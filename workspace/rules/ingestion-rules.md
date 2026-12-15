@@ -2,11 +2,11 @@
 id: "rule:ingestion-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/ingestion-rules.yaml","release:validation/validation-params.json"]
 aliases: ["ingestion-rules","ingestion rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:5c6eb6c5515f60ff7d05286d9125349802ac907f486e59db8bdb07ef5cc312b5"
+cardDigest: "sha256:17a5e86ace2669b19b9503fbc3f11731916b69cfadece35968385bb31bebc499"
 ---
 # Ingestion rules (enforced by the planner)
 

@@ -2,11 +2,11 @@
 id: "pred:RESULT_OF_MODEL"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RESULT_OF_MODEL"]
 aliases: ["result of model"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:fe1acf28ec2c5638d2e6a23fd00987f0830449aa9466fccb81a022d53159bf46"
+cardDigest: "sha256:3576f8619eb43bc943889042ecc6a14f8c1703e81ff584340658133e9c5d03c0"
 ---
 # Predicate RESULT_OF_MODEL
 

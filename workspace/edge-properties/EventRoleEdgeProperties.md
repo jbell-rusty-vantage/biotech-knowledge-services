@@ -2,11 +2,11 @@
 id: "edge:EventRoleEdgeProperties"
 kind: "edge-properties"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D13.graphql#L184-L191"]
 aliases: ["event role edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:89664f3dfe3da1089ca895ea65af8a378cffdbb7b3c53333a50e58bb435fee99"
+cardDigest: "sha256:6245152d8e925811b53587ee61a32f1cf4adde36f8ef82f2b2195c6754396bfd"
 ---
 # Edge properties EventRoleEdgeProperties
 

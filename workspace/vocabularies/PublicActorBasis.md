@@ -2,11 +2,11 @@
 id: "enum:PublicActorBasis"
 kind: "enum"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D7.graphql#L284-L292"]
 aliases: ["public actor basis"]
 capabilities: ["get"]
-cardDigest: "sha256:091819234b049846c37b92ef9ae12108ccbbdbf08c789985585688d82abe91d7"
+cardDigest: "sha256:97a32b513145de820bd38f30017e475d1584be4213e8bc424ef3950d94a85bd4"
 ---
 # Enum PublicActorBasis
 

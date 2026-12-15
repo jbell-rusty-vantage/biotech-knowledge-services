@@ -2,11 +2,11 @@
 id: "node:Device"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L583-L606","release:registers/node-register.yaml#Device","release:workspace-inputs/identity-rules.yaml#Device"]
 aliases: ["device","node:Modality","node:Sensor","node:ToolOrInstrument","Modality","Sensor","ToolOrInstrument"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:4a25fe5fad472e377099ee9978efb1d00b69092da183500bbd4848893bdfca9b"
+cardDigest: "sha256:a95e826add239611c64f2d2f17ae39994570678f85e1538a783f7d11b48b8d12"
 ---
 # Device
 

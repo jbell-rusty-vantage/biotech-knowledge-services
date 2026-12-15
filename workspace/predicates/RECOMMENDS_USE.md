@@ -2,11 +2,11 @@
 id: "pred:RECOMMENDS_USE"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECOMMENDS_USE"]
 aliases: ["recommends use","ENDORSES_PRODUCT","RECOMMENDS_FOR","endorses product","recommends for"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:f9f941a5f86af309f8ba9a7b8b5547638750f2897464fb6df8f564a084a7abb0"
+cardDigest: "sha256:07bfb3c9eedb7359106e19dbe457f760580720227308ae4885a5df8dc14f60be"
 ---
 # Predicate RECOMMENDS_USE
 

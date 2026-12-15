@@ -2,11 +2,11 @@
 id: "pred:STATES_LIMITATION"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATES_LIMITATION"]
 aliases: ["states limitation"]
 capabilities: ["get"]
-cardDigest: "sha256:26708e9367045d7c41913f37f6b4500e6ca494a7ac9865a64406d64eaf6d4c26"
+cardDigest: "sha256:1578527c6a811bd56f7972f68b035f1dc131aa4d22a0f0ff0f61ceee66ea8c9d"
 ---
 # Predicate STATES_LIMITATION
 

@@ -2,11 +2,11 @@
 id: "node:Agent"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L1225-L1241","release:registers/node-register.yaml#Agent","release:workspace-inputs/identity-rules.yaml#Agent"]
 aliases: ["agent"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:89b07f1e517c15b633fe992802b586714aedd87a383b3fec117cc469e2aac964"
+cardDigest: "sha256:2733d9a7fe6ecda50316156d4d503390f65cdb3aa64a69c74f2259a35c2da525"
 ---
 # Agent
 

@@ -2,11 +2,11 @@
 id: "rel:RESULT_OF_MODEL"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#RESULT_OF_MODEL","release:rules/temporal-rules.yaml#RESULT_OF_MODEL","release:sdl/modules/D14.graphql#L199-L231 (EvaluationResult)"]
 aliases: ["result of model"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:11df85241667b7a65bc66b2843bd48e0672744beea0b3765e4af41dba45915db"
+cardDigest: "sha256:96d18ace9ee11a4bec8b9d9b4d2c9e5b041747b73ce67d58af2b962b9015b8a0"
 ---
 # Relationship RESULT_OF_MODEL
 

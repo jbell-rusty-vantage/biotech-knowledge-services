@@ -2,11 +2,11 @@
 id: "enum:PropertyStatus"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L321-L326"]
 aliases: ["property status"]
 capabilities: ["get"]
-cardDigest: "sha256:91c5a980011a5e44fbb4eee85ba5791699872d1f2d0658b52d5814f820b48295"
+cardDigest: "sha256:d501d9e7becde814ade385415f694a68d22e522d007485744811a2fa4ae5ca2c"
 ---
 # Enum PropertyStatus
 

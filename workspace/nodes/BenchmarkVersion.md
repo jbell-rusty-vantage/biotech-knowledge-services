@@ -2,11 +2,11 @@
 id: "node:BenchmarkVersion"
 kind: "node"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L158-L188","release:registers/node-register.yaml#BenchmarkVersion","release:workspace-inputs/identity-rules.yaml#BenchmarkVersion"]
 aliases: ["benchmark version","benchmark-version","benchmarkversion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:98bbfb8f6150f92f9c30924ef089135b224aa9daf8baaa596a74a182f3fc085f"
+cardDigest: "sha256:99ac0867944c8dba5cd6bb44a4c8f03cccb6b3f78d20db48189f99cd79b83210"
 ---
 # BenchmarkVersion
 

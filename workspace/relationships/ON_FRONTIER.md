@@ -2,11 +2,11 @@
 id: "rel:ON_FRONTIER"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#ON_FRONTIER","release:rules/temporal-rules.yaml#ON_FRONTIER","release:sdl/modules/D13.graphql#L238-L326 (Event)","release:sdl/modules/D13.graphql#L346-L380 (Frontier)"]
 aliases: ["on frontier"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:c41b9fb02a03ee7206944f86ac1bbb95c127a19d391e6e4fc9d79c7bacf542a7"
+cardDigest: "sha256:a8c98f7b449a052a9c4a168289cdd9ea487cbcbe5826c1494da228e7753a2259"
 ---
 # Relationship ON_FRONTIER
 

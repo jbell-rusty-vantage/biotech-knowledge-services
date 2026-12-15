@@ -2,11 +2,11 @@
 id: "rel:DOCUMENTED_BY_RECORD"
 kind: "relationship"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DOCUMENTED_BY_RECORD","release:rules/temporal-rules.yaml#DOCUMENTED_BY_RECORD","release:sdl/modules/D13.graphql#L238-L326 (Event)"]
 aliases: ["documented by record"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:5f539f45c752e8f695657e93bd6e2b9ae0c19b68d2781feb2ec14d2d4784f198"
+cardDigest: "sha256:22f9c107c9f98051232fea49e7a46cc755586db3be30018dedea57f28ca6310c"
 ---
 # Relationship DOCUMENTED_BY_RECORD
 

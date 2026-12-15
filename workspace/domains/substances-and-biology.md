@@ -2,11 +2,11 @@
 id: "dom:substances-and-biology"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#substances-and-biology"]
 aliases: ["substances-and-biology","substances and biology"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:e4cba7c47595fdbfd0a37b768d481da8c678736626e84acf7b1b2ec020fcff53"
+cardDigest: "sha256:e3060a66e3f2d80b766a08c29d2fee92eac07b6cbd3e81feff1872143a88ca51"
 ---
 # Domain: Substances, materials, mechanisms and biology
 

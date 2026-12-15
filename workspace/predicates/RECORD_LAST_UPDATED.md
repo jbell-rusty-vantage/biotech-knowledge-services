@@ -2,11 +2,11 @@
 id: "pred:RECORD_LAST_UPDATED"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RECORD_LAST_UPDATED"]
 aliases: ["record last updated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:8bfaa8547418fdb1346709f7b1f7e7d186e2a727c70296161c6d6e40ecbd1ddd"
+cardDigest: "sha256:3681233f14db352b055b1f9889f025de1fb11ca8ff0c77bc12a8a0a25fec1d0a"
 ---
 # Predicate RECORD_LAST_UPDATED
 

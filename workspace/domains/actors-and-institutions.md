@@ -2,11 +2,11 @@
 id: "dom:actors-and-institutions"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#actors-and-institutions"]
 aliases: ["actors-and-institutions","actors and institutions"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:4f8128df387e2f57262ae1c46f94970649012329e5b7a1a1793bf0283d94f56b"
+cardDigest: "sha256:39c9629b92e27ada3313fda0b72abcf031151d9cf793b47f71f1b9a10c546702"
 ---
 # Domain: Organizations, people and money
 

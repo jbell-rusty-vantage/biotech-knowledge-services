@@ -2,11 +2,11 @@
 id: "vocab:goal-polarity"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/goal-polarity.yaml"]
 aliases: ["goal-polarity","goal polarity"]
 capabilities: ["get"]
-cardDigest: "sha256:7dc9fba06eab3b859f52e4b95dd36969b757b5b2a6adbff1ee53623415e5da32"
+cardDigest: "sha256:ce182641292f4b0a3a8310790b346270e32efcf928477ea478d85b2e89a03992"
 ---
 # Vocabulary goal-polarity
 

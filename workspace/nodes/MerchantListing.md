@@ -2,11 +2,11 @@
 id: "node:MerchantListing"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L444-L475","release:registers/node-register.yaml#MerchantListing","release:workspace-inputs/identity-rules.yaml#MerchantListing"]
 aliases: ["merchant listing","listing","merchantlisting"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:2491f873fc0e92b29ee0fc18fff1e90e1de6d850c4d39f64956ee7a8404bdaf2"
+cardDigest: "sha256:31203365f20d3a6ef368f19d2920c8e9176d44c5f3b7128ddce1c59c5362ada0"
 ---
 # MerchantListing
 

@@ -2,11 +2,11 @@
 id: "rel:ASSESSES"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#ASSESSES","release:rules/temporal-rules.yaml#ASSESSES","release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)","release:sdl/modules/kernel.graphql#L817-L867 (Adjudication)","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)","release:sdl/modules/kernel.graphql#L887-L935 (Claim)","release:sdl/modules/kernel.graphql#L1050-L1126 (Report)","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
 aliases: ["assesses","rel:ABOUT","rel:ASSESSES_EVENT","rel:ASSESSES_SOURCE_AUTHORITY","rel:COMPARES_IDENTITIES","rel:EVALUATES","rel:PROPOSES_MATCH","ABOUT","ASSESSES_EVENT","ASSESSES_SOURCE_AUTHORITY","COMPARES_IDENTITIES","EVALUATES","PROPOSES_MATCH"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:7d9b4c4226efabf3a01204a213b18321bee2acb3693532ee7d8ee793280edddd"
+cardDigest: "sha256:04ecf1b4bf37ed0f758430280c2fdfc2698489272c54d3c2be235586a69e5f2b"
 ---
 # Relationship ASSESSES
 

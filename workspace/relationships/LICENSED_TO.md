@@ -2,11 +2,11 @@
 id: "rel:LICENSED_TO"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#LICENSED_TO","release:rules/temporal-rules.yaml#LICENSED_TO","release:sdl/modules/D8.graphql#L645-L689 (Patent)"]
 aliases: ["licensed to","rel:GRANTS_PATENT_LICENSE","rel:LICENSES_PATENT","GRANTS_PATENT_LICENSE","LICENSES_PATENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:b006ac224d944aec9bdd89ebc42a9ec2460d0d703ab3281e793a07ba5130e251"
+cardDigest: "sha256:279911337c0fcf022be38b57aca1373f139c110c052de8ae0126c04a9220eef6"
 ---
 # Relationship LICENSED_TO
 

@@ -2,11 +2,11 @@
 id: "dom:sources-documents-and-media"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#sources-documents-and-media"]
 aliases: ["sources-documents-and-media","sources documents and media"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:52cbd3e8510f61b2ffe66645874765d1ac63505954ff67dafc03e2214513d873"
+cardDigest: "sha256:074f3cee453ef1156fa8bf43681c26f2917cc8bb5b9b9c24f599fd596015f0c3"
 ---
 # Domain: Sources, media, discourse and capture tooling
 

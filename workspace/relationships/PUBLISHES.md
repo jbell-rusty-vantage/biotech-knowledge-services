@@ -2,11 +2,11 @@
 id: "rel:PUBLISHES"
 kind: "relationship"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#PUBLISHES","release:rules/temporal-rules.yaml#PUBLISHES","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)"]
 aliases: ["publishes","rel:DISTRIBUTES_RENDITION","rel:HAS_EPISODE","rel:HAS_SERIES","rel:ON_PLATFORM","DISTRIBUTES_RENDITION","HAS_EPISODE","HAS_SERIES","ON_PLATFORM"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:aa8ae92ea89469f3701b85640dd16ac7147e1ba354a3666b6220eca0aac0dfcc"
+cardDigest: "sha256:4b9b279afcfec434e9cbf676700ed60cf05a30df635d6d16ca205c022736ed15"
 ---
 # Relationship PUBLISHES
 

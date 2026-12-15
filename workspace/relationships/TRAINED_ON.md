@@ -2,11 +2,11 @@
 id: "rel:TRAINED_ON"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#TRAINED_ON","release:rules/temporal-rules.yaml#TRAINED_ON","release:sdl/modules/D14.graphql#L34-L107 (ModelVersion)"]
 aliases: ["trained on"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:8d71613ef85e1f509ef3e3e766183d31962516fab5802f94a96035cd4a2df096"
+cardDigest: "sha256:c4ef7581ea2aadf45d2fe2db77802c1d62221a771577006ab761652a234e55f1"
 ---
 # Relationship TRAINED_ON
 

@@ -2,11 +2,11 @@
 id: "pred:READOUT_STAGE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#READOUT_STAGE"]
 aliases: ["readout stage"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:841c5c779a152a282e610d5d3badb64b159256387e58b4038f1e49e6f8aa6466"
+cardDigest: "sha256:bed98e9d5ced8a2b9bc8db1922657bbf68f4a28526e4a443b6e340f6f0974dc9"
 ---
 # Predicate READOUT_STAGE
 

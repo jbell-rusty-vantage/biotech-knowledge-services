@@ -2,11 +2,11 @@
 id: "enum:AlgorithmRealization"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L205-L210"]
 aliases: ["algorithm realization"]
 capabilities: ["get"]
-cardDigest: "sha256:781bcc6aeabdbfbf614e632773013a796bf4788af50e09801306e981ac111d2e"
+cardDigest: "sha256:f83b0456242e275f42881d3e2d75bdd3b47d939242b03cbb8f18829c5bd5c4ad"
 ---
 # Enum AlgorithmRealization
 

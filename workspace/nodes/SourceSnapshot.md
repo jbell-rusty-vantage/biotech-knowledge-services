@@ -2,11 +2,11 @@
 id: "node:SourceSnapshot"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L582-L624","release:registers/node-register.yaml#SourceSnapshot","release:workspace-inputs/identity-rules.yaml#SourceSnapshot"]
 aliases: ["source snapshot","snapshot","sourcesnapshot","node:SourceRevisionEvent","SourceRevisionEvent"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:314f61e85a61c59d5f9fdd6f04eac7336ebb0f48acf083efc9524ed00f4dd56e"
+cardDigest: "sha256:9b181ce423a0693a3fa6d07a7e870cc400e2fa9cce88c96a93d8251663cb4fa1"
 ---
 # SourceSnapshot
 

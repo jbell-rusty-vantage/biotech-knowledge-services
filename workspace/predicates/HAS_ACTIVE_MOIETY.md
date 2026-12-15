@@ -2,11 +2,11 @@
 id: "pred:HAS_ACTIVE_MOIETY"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_ACTIVE_MOIETY"]
 aliases: ["has active moiety"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:cad4c53033c0b844f60f12e8336dfbe7e3160ffc4573d9f0ca14ffc79b960cb4"
+cardDigest: "sha256:a3393972234c824f854f2418fe3799bf37fa38a9ba995f5a58eb7d072e46f731"
 ---
 # Predicate HAS_ACTIVE_MOIETY
 

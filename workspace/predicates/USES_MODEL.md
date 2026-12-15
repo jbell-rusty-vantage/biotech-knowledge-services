@@ -2,11 +2,11 @@
 id: "pred:USES_MODEL"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#USES_MODEL"]
 aliases: ["uses model"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:0f5e317a85dfdf56088887fb1bea31ce3ef68794927ad8175451ef4d02479e71"
+cardDigest: "sha256:803df7d6c3912429b65f7d2ef7be980f65d74418a554d56df05f1792fc8f9470"
 ---
 # Predicate USES_MODEL
 

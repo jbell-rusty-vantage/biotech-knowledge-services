@@ -2,11 +2,11 @@
 id: "rel:HAS_SUBJECT"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_SUBJECT","release:rules/temporal-rules.yaml#HAS_SUBJECT","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)"]
 aliases: ["has subject"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:c79649ece81a210a0dd8754ad0aea9ebfd4812bc8fee9f8d3d4b3041307ef039"
+cardDigest: "sha256:65e24abccfe6a44bdd5776fef624907bf87b8fe517a57c474e60daeee1464326"
 ---
 # Relationship HAS_SUBJECT
 

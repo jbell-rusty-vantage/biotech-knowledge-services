@@ -2,11 +2,11 @@
 id: "pred:MEASURED_DELIVERY_FRACTION"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEASURED_DELIVERY_FRACTION"]
 aliases: ["measured delivery fraction"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:eec4444dc8e59b6528f810dd4f13b5da1a011a53ddb9de182531516c8384555a"
+cardDigest: "sha256:59877e9e8dcc1d4978c0a0cfebcf984d4a83e65d234abfd57463909d7c8e4cfd"
 ---
 # Predicate MEASURED_DELIVERY_FRACTION
 

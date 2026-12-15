@@ -2,11 +2,11 @@
 id: "rel:HAS_STUDY_ROLE"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_STUDY_ROLE","release:rules/temporal-rules.yaml#HAS_STUDY_ROLE","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_STUDY_ROLE","release:rules/temporal-rules.yaml#HAS_STUDY_ROLE","release:sdl/modules/D3.graphql#L432-L484 (Study)"]
 aliases: ["has study role","rel:INVESTIGATED_BY","rel:OPERATED_BY","rel:SPONSORED_BY","INVESTIGATED_BY","OPERATED_BY","SPONSORED_BY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:365570c57a91586fc032ab73c8717f8ed8d44620eb4919d6564bac99261e80c1"
+cardDigest: "sha256:270b39d6f560a0a0315bc0d0cba96ae77153102cde1804eb0ef34eb69f398418"
 ---
 # Relationship HAS_STUDY_ROLE
 
@@ -78,4 +78,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_STUDY_ROLE`
 - `release:rules/temporal-rules.yaml#HAS_STUDY_ROLE`
-- `release:sdl/modules/D3.graphql#L426-L478 (Study)`
+- `release:sdl/modules/D3.graphql#L432-L484 (Study)`

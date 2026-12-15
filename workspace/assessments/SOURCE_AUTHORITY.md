@@ -2,11 +2,11 @@
 id: "asmt:SOURCE_AUTHORITY"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#SOURCE_AUTHORITY"]
 aliases: ["source authority"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:db7c0b0f8b0e0200c093fc50e7b2591a38d82804b75f939c2495bedd98037f07"
+cardDigest: "sha256:c3d45d09e997407890d6c4dae270556bd811b36a70496183c8bc64203e20fd6a"
 ---
 # Assessment kind SOURCE_AUTHORITY
 

@@ -2,11 +2,11 @@
 id: "enum:MaterialGrade"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L103-L109"]
 aliases: ["material grade"]
 capabilities: ["get"]
-cardDigest: "sha256:87496da9c38d07982bfe1d35afda99301af71b30701e969a5f01456b64dfd75e"
+cardDigest: "sha256:8e2506fc9e763c07b61a0e5f76ab03d9d93b34a16fff0dea4d5ae7d50f17b8c8"
 ---
 # Enum MaterialGrade
 

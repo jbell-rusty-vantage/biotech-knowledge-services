@@ -2,11 +2,11 @@
 id: "pred:MEASURED_ON_INSTRUMENT"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEASURED_ON_INSTRUMENT"]
 aliases: ["measured on instrument"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c22d711615aeeabdcac772feefe17621467d3f77c9285f5637eedf1d2454e02e"
+cardDigest: "sha256:18061ccb8b05385f8940190a826ba4fcc740ee67d19100f56dcb7cf486791113"
 ---
 # Predicate MEASURED_ON_INSTRUMENT
 

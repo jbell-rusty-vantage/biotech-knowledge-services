@@ -2,11 +2,11 @@
 id: "task:record-price-observation"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#record-price-observation"]
 aliases: ["record-price-observation","record price observation"]
 capabilities: ["get","slice","propose:node.upsert","propose:edge.structural","propose:edge.assert","propose:assertion.literal","propose:identifier.attach"]
-cardDigest: "sha256:82f8ad22389ad7499af6e09d3384f251e45ecd5ab976d1a39a9f3336d8d2679c"
+cardDigest: "sha256:b24feca303fe89b0e6086e91af0880107875ab983b295b7221dedab19654dcdc"
 ---
 # Task: Record an observed price for a listing
 

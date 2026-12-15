@@ -2,11 +2,11 @@
 id: "pred:AWARDED_TO"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#AWARDED_TO"]
 aliases: ["awarded to"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:4ff712dee2a4937f3632f3860d72c1818b842c9d890d37ff822f0452446fd4c4"
+cardDigest: "sha256:d1bdcfdcc462ff0326733da9ad88759fb38e4e26a4554a7b788749af17445cf5"
 ---
 # Predicate AWARDED_TO
 

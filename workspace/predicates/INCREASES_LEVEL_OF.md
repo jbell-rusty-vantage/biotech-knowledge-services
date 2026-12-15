@@ -2,11 +2,11 @@
 id: "pred:INCREASES_LEVEL_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INCREASES_LEVEL_OF"]
 aliases: ["increases level of","INCREASES_LEVEL","increases level"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:772e36014fb85e458f9f2121e0e33f49387ec68c5507dc90bea29499d454a877"
+cardDigest: "sha256:e0f8691b3fa41f1266602a49cee8dc3472159572f986974f2a719fa4cade70f7"
 ---
 # Predicate INCREASES_LEVEL_OF
 

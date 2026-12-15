@@ -2,11 +2,11 @@
 id: "enum:EvidenceOrigin"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L344-L347"]
 aliases: ["evidence origin"]
 capabilities: ["get"]
-cardDigest: "sha256:ef4703866fbdf4354b8ae2a348c5740caf5cc3d0b47e86247523c91d91be5380"
+cardDigest: "sha256:8c259f2df67312d790d5fc43c31442f0e70e7e3156a710c62630e64d661a8e90"
 ---
 # Enum EvidenceOrigin
 

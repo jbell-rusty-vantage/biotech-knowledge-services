@@ -2,11 +2,11 @@
 id: "pred:TERMS_STATED"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#TERMS_STATED"]
 aliases: ["terms stated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:fe55323e3ce5732d578c693a16a7ddbab00c97e7727be95103bd894d4ad99ccd"
+cardDigest: "sha256:c7ce57d9d24e706747d902e204b2f6aab5f49ea78219293c6015ab62b8df0ab6"
 ---
 # Predicate TERMS_STATED
 

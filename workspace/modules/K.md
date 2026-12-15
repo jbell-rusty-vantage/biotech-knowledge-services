@@ -2,11 +2,11 @@
 id: "mod:K"
 kind: "module"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql","release:sdl/assembled.manifest.json"]
 aliases: ["k","frag:k","kernel: evidence, identity, time, lineage","frag:W00","frag:W10","frag:W19","frag:W20","frag:W21","frag:W23"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:0b6b77f70d74863c7019db684db8c6b93fd49409bc935e53f1de63c66bb98516"
+cardDigest: "sha256:61dc5eb0a4e9574f2c620d1354f860fcd5e61481aaf6636cf14462ef54fcc9e9"
 ---
 # Module K: kernel: evidence, identity, time, lineage
 

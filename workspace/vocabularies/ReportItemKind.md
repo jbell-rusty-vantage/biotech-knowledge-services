@@ -2,11 +2,11 @@
 id: "enum:ReportItemKind"
 kind: "enum"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D10.graphql#L50-L53"]
 aliases: ["report item kind"]
 capabilities: ["get"]
-cardDigest: "sha256:5b70a1a3c5f7171738a71ea5d7d44b255b4ba8e8ce8675bc440db9d5f5186be6"
+cardDigest: "sha256:1ed5e89a3598dd43faefb0da1043b3a2cbc61dbb487aede402b991c3e9cb7a22"
 ---
 # Enum ReportItemKind
 

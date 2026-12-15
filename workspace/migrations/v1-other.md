@@ -2,15 +2,15 @@
 id: "migration:v1-other"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:migration/v1-map.yaml#unions","release:migration/v1-map.yaml#interfaces","release:migration/v1-map.yaml#edgePropertyTypes","release:migration/v1-map.yaml#properties"]
 aliases: ["v1-other","v1 unions, interfaces, edge-property types and properties"]
 capabilities: ["get"]
-cardDigest: "sha256:265a936f051ab508ae60534125708deeed9e695934cde3e4bad1f3048ccfd7b1"
+cardDigest: "sha256:e55e77443f56ca3b3f71a9fb4b00892b15d609cd5836722401e0562888235761"
 ---
 # v1 unions, interfaces, edge-property types and properties
 
-Navigation only: how a v1-proposal name maps to release biotech-schema-v2.3.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
+Navigation only: how a v1-proposal name maps to release biotech-schema-v2.4.0. This is never an execution script; data migration is owned by S8. A removed concept points here, never at a silently substituted type. Legend: [README](README.md).
 
 ## Unions
 

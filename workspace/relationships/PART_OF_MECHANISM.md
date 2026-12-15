@@ -2,11 +2,11 @@
 id: "rel:PART_OF_MECHANISM"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#PART_OF_MECHANISM","release:rules/temporal-rules.yaml#PART_OF_MECHANISM","release:sdl/modules/D2.graphql#L257-L290 (Mechanism)"]
 aliases: ["part of mechanism","rel:INVOLVES_PATHWAY","INVOLVES_PATHWAY"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:fe16e1860ba41086da4b4477392883795e22b61faec6f686c1e46ede4f56fa08"
+cardDigest: "sha256:1d03b6800111468caf858aa00f6253943330d305725f000f689582072e08f638"
 ---
 # Relationship PART_OF_MECHANISM
 

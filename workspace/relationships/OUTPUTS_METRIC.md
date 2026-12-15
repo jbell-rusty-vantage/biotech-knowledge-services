@@ -2,11 +2,11 @@
 id: "rel:OUTPUTS_METRIC"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#OUTPUTS_METRIC","release:rules/temporal-rules.yaml#OUTPUTS_METRIC","release:sdl/modules/D4.graphql#L475-L520 (AlgorithmVersion)"]
 aliases: ["outputs metric"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:3b7f65a3f774f494b39b019e78f05b33f16bb6f23ab3bd56252f759ebb73c618"
+cardDigest: "sha256:9d73ac1562fb0784b1b0b5e0c79fb75c611de018ae608094a8d5fdc7df66053b"
 ---
 # Relationship OUTPUTS_METRIC
 

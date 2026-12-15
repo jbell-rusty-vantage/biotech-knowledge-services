@@ -2,11 +2,11 @@
 id: "enum:MetricKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L73-L79"]
 aliases: ["metric kind"]
 capabilities: ["get"]
-cardDigest: "sha256:0d60c97bf2ecbae39e45d10613fc578067d1eeac4f4a5e4aa53d0bbaf46ec7d1"
+cardDigest: "sha256:bf88e81b9690f1bba47ce963ee950e041f9877400b09294fd9aaf5c3a010eca6"
 ---
 # Enum MetricKind
 

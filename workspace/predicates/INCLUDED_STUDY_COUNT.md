@@ -2,11 +2,11 @@
 id: "pred:INCLUDED_STUDY_COUNT"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INCLUDED_STUDY_COUNT"]
 aliases: ["included study count"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2b30e193d616a3761b485c962ed701a4500af2894e8ac4c062c3619de06a23b4"
+cardDigest: "sha256:7bf9bdcc180f411e5569fdfcd918b7c6fd6dbbed1b485b016239b6972fd5bd50"
 ---
 # Predicate INCLUDED_STUDY_COUNT
 

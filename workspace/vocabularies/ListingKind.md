@@ -2,11 +2,11 @@
 id: "enum:ListingKind"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L229-L235"]
 aliases: ["listing kind"]
 capabilities: ["get"]
-cardDigest: "sha256:70f7c58799d77097739defdaa47b217b5a3abf4f62acd1eb75b051abd7d1487c"
+cardDigest: "sha256:009ba522023f6c4753baf608bd13464b57d8e941e682e403bdbfc5e83ebdb190"
 ---
 # Enum ListingKind
 

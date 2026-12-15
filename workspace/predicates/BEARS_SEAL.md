@@ -2,11 +2,11 @@
 id: "pred:BEARS_SEAL"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#BEARS_SEAL"]
 aliases: ["bears seal"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:52489bda269522f16b58474cef25434e34b0dc688f99c75da5f40748956abe04"
+cardDigest: "sha256:0bc98b7cf09dcb80200de853a5c46a88a4bfb4ec10aae82258ee68edf9cd1671"
 ---
 # Predicate BEARS_SEAL
 

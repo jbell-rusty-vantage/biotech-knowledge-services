@@ -2,11 +2,11 @@
 id: "node:DietaryPattern"
 kind: "node"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L278-L309","release:registers/node-register.yaml#DietaryPattern","release:workspace-inputs/identity-rules.yaml#DietaryPattern"]
 aliases: ["dietary pattern","dietary-pattern","dietarypattern","node:Lifestyle","Lifestyle"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach"]
-cardDigest: "sha256:12f4040b4a90580ae876f861efccb40eee284b732a86b3cf9c2f4d821ef4b1bf"
+cardDigest: "sha256:9ea66a9d66e47d2eea251de04aed8de74ad7e2463d8e13cc467112221d49c572"
 ---
 # DietaryPattern
 

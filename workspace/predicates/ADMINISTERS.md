@@ -2,11 +2,11 @@
 id: "pred:ADMINISTERS"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#ADMINISTERS"]
 aliases: ["administers"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:4120a8e64c70d5d120d1968512e9a8df26c09ecc77f824ec5871a7b72f107c83"
+cardDigest: "sha256:775a7c55bd3d5d388fc29fde073a574aeded97f9c3abc66708a83d46f9abd6d4"
 ---
 # Predicate ADMINISTERS
 

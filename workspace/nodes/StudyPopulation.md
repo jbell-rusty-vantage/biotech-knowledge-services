@@ -2,11 +2,11 @@
 id: "node:StudyPopulation"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L656-L688","release:registers/node-register.yaml#StudyPopulation","release:workspace-inputs/identity-rules.yaml#StudyPopulation"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L662-L694","release:registers/node-register.yaml#StudyPopulation","release:workspace-inputs/identity-rules.yaml#StudyPopulation"]
 aliases: ["study population","study-population","studypopulation"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:05c0caccf45eea50feab94de18496ef83cf078e79f31ddfe71299cad3b6c2f8f"
+cardDigest: "sha256:e0a1f8419aad57102804ae292f59a674ee5254a9699c492be0b9a7d7e0b4cee8"
 ---
 # StudyPopulation
 
@@ -33,42 +33,42 @@ Purpose: who was eligible, enrolled, randomized or analyzed, as one source state
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L660 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L661 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L666 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L667 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D3.graphql:L662 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L664 |
-| `populationKind` | [StudyPopulationKind](../vocabularies/StudyPopulationKind.md) | yes | create+update |  | D3.graphql:L667 |
-| `analysisSet` | [AnalysisSetKind](../vocabularies/AnalysisSetKind.md) |  | create+update |  | D3.graphql:L668 |
-| `size` | `Int` |  | create+update |  | D3.graphql:L669 |
-| `sizeText` | `String` |  | create+update |  | D3.graphql:L670 |
-| `sexScope` | [SexScope](../vocabularies/SexScope.md) |  | create+update |  | D3.graphql:L671 |
-| `minAgeYears` | `Float` |  | create+update |  | D3.graphql:L672 |
-| `maxAgeYears` | `Float` |  | create+update |  | D3.graphql:L673 |
-| `ageText` | `String` |  | create+update |  | D3.graphql:L674 |
-| `healthyVolunteers` | `Boolean` |  | create+update |  | D3.graphql:L675 |
-| `ncbiTaxonId` | `String` |  | create+update | NCBI Taxonomy id (9606 human, 10090 mouse). | D3.graphql:L677 |
-| `strainOrLine` | `String` |  | create+update | Strain or line (UM-HET3, C57BL/6J). | D3.graphql:L679 |
-| `eligibilityCriteriaText` | `String` |  | create+update |  | D3.graphql:L680 |
-| `enrichmentText` | `String` |  | create+update | Enrichment as stated (e.g. 'highest tertile of p16 expression'). | D3.graphql:L682 |
-| `payloadHash` | `String!` | yes | create+update |  | D3.graphql:L683 |
+| `name` | `String` |  | create+update |  | D3.graphql:L668 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L670 |
+| `populationKind` | [StudyPopulationKind](../vocabularies/StudyPopulationKind.md) | yes | create+update |  | D3.graphql:L673 |
+| `analysisSet` | [AnalysisSetKind](../vocabularies/AnalysisSetKind.md) |  | create+update |  | D3.graphql:L674 |
+| `size` | `Int` |  | create+update |  | D3.graphql:L675 |
+| `sizeText` | `String` |  | create+update |  | D3.graphql:L676 |
+| `sexScope` | [SexScope](../vocabularies/SexScope.md) |  | create+update |  | D3.graphql:L677 |
+| `minAgeYears` | `Float` |  | create+update |  | D3.graphql:L678 |
+| `maxAgeYears` | `Float` |  | create+update |  | D3.graphql:L679 |
+| `ageText` | `String` |  | create+update |  | D3.graphql:L680 |
+| `healthyVolunteers` | `Boolean` |  | create+update |  | D3.graphql:L681 |
+| `ncbiTaxonId` | `String` |  | create+update | NCBI Taxonomy id (9606 human, 10090 mouse). | D3.graphql:L683 |
+| `strainOrLine` | `String` |  | create+update | Strain or line (UM-HET3, C57BL/6J). | D3.graphql:L685 |
+| `eligibilityCriteriaText` | `String` |  | create+update |  | D3.graphql:L686 |
+| `enrichmentText` | `String` |  | create+update | Enrichment as stated (e.g. 'highest tertile of p16 expression'). | D3.graphql:L688 |
+| `payloadHash` | `String!` | yes | create+update |  | D3.graphql:L689 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L665 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L666 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L671 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L672 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L663 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L669 |
 
 ## Outgoing relationships (4)
 
@@ -150,6 +150,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L656-L688`
+- `release:sdl/modules/D3.graphql#L662-L694`
 - `release:registers/node-register.yaml#StudyPopulation`
 - `release:workspace-inputs/identity-rules.yaml#StudyPopulation`

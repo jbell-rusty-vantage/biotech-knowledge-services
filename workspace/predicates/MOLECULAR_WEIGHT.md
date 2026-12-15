@@ -2,11 +2,11 @@
 id: "pred:MOLECULAR_WEIGHT"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MOLECULAR_WEIGHT"]
 aliases: ["molecular weight"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:3f1594c3350fd27509ae063da248bf0212a4a112ad0ee20a3628153dade0d934"
+cardDigest: "sha256:ac6ca664c2735529be8ebdfb2847687462773b11e80887d10c3089da34b39d0c"
 ---
 # Predicate MOLECULAR_WEIGHT
 

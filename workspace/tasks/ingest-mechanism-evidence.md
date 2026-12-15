@@ -2,11 +2,11 @@
 id: "task:ingest-mechanism-evidence"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#ingest-mechanism-evidence"]
 aliases: ["ingest-mechanism-evidence","ingest mechanism evidence"]
 capabilities: ["get","slice","propose:node.upsert","propose:assertion.relate","propose:edge.structural","propose:assertion.literal"]
-cardDigest: "sha256:113b0b42194c53d9815a56a448b5cf907e2b83fab9a6d11d1250c038a4c68e42"
+cardDigest: "sha256:092003cca8ff85721401d540f75fcb4cae6ae7cf0ddce63923850088c6da8d4a"
 ---
 # Task: Record mechanism evidence (measured vs inferred) for a substance
 

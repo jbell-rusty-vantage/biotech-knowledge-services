@@ -2,11 +2,11 @@
 id: "pred:CITES_CONTENT"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CITES_CONTENT"]
 aliases: ["cites content"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:c419e07664d20dc3d63fd484460d4668e96eb08d7c82822c780f445aa2978771"
+cardDigest: "sha256:3aa24371a4de4267717c4b44cb84cbe1186574d4b4ceb0076e40915b56776de2"
 ---
 # Predicate CITES_CONTENT
 

@@ -2,11 +2,11 @@
 id: "rel:FOOD_CONTAINS"
 kind: "relationship"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#FOOD_CONTAINS","release:rules/temporal-rules.yaml#FOOD_CONTAINS","release:sdl/modules/D12.graphql#L165-L210 (FoodItem)"]
 aliases: ["food contains"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:5a0d27e665b1ef5132a19df71c62e08f7bb4759860708223fd8fe07ea63d4e19"
+cardDigest: "sha256:e38576bc0642c5c7c288700df722d33f0912a375c3b76c0119d2fdc39d5e48fc"
 ---
 # Relationship FOOD_CONTAINS
 

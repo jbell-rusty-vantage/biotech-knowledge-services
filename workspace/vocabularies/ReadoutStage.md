@@ -2,11 +2,11 @@
 id: "enum:ReadoutStage"
 kind: "enum"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D13.graphql#L91-L97"]
 aliases: ["readout stage"]
 capabilities: ["get"]
-cardDigest: "sha256:8338c66c6895e4f0a96f34c62a44e6ff00112aa3fc2a5e33c6c89dd5ccf392c5"
+cardDigest: "sha256:488a988b9a1230eee449c24960b225c8093f401700e78c3720b50266487e92a2"
 ---
 # Enum ReadoutStage
 

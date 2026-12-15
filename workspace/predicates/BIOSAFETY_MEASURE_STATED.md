@@ -2,11 +2,11 @@
 id: "pred:BIOSAFETY_MEASURE_STATED"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#BIOSAFETY_MEASURE_STATED"]
 aliases: ["biosafety measure stated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:d47d10b1f760009b1eeddc541e138581d46942eecbec73d10a38e5ca7f533722"
+cardDigest: "sha256:2f00d37d9eed6b2fea5a397cd641cbc6d4220d310c77b28f3d3b77d5f2d8ce47"
 ---
 # Predicate BIOSAFETY_MEASURE_STATED
 

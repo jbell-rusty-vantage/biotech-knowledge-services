@@ -2,11 +2,11 @@
 id: "rel:DERIVED_FROM_MODEL"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DERIVED_FROM_MODEL","release:rules/temporal-rules.yaml#DERIVED_FROM_MODEL","release:sdl/modules/D14.graphql#L34-L107 (ModelVersion)"]
 aliases: ["derived from model"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:f36fd095535c494345ce3366957cc8ab7e081a2896b3c79e9e2985506ad063d8"
+cardDigest: "sha256:ceec6bc841f929122aed96d6eef79e87f33cca8fe65705d71fa1d5d53068f7c6"
 ---
 # Relationship DERIVED_FROM_MODEL
 

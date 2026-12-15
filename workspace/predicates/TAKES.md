@@ -2,11 +2,11 @@
 id: "pred:TAKES"
 kind: "predicate"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#TAKES"]
 aliases: ["takes"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:75f35195a7c8e8f37a1cabe4112f863644bd80942715dfdc415e29541f1a086f"
+cardDigest: "sha256:3a68252f62383d36f6741ce6c82de0f9ff6182865ef807b4d55126e1d71ba9c1"
 ---
 # Predicate TAKES
 

@@ -2,11 +2,11 @@
 id: "rel:DATA_PROVIDED_BY"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DATA_PROVIDED_BY","release:rules/temporal-rules.yaml#DATA_PROVIDED_BY","release:sdl/modules/D14.graphql#L117-L147 (DataAssetVersion)"]
 aliases: ["data provided by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:818d15b01337eab4a28b065e392a4a78f74e26ea3df4619253b37066c388b32c"
+cardDigest: "sha256:568558b30eb8e140516b92c3ae4abce3de519824627b95d97c517ce085679253"
 ---
 # Relationship DATA_PROVIDED_BY
 

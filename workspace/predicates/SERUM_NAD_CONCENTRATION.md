@@ -2,11 +2,11 @@
 id: "pred:SERUM_NAD_CONCENTRATION"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SERUM_NAD_CONCENTRATION"]
 aliases: ["serum nad concentration"]
 capabilities: ["get"]
-cardDigest: "sha256:e9fd02487bd1ec5464b452476c391e3dd983a19ac0f201104ec64d3f6a649e16"
+cardDigest: "sha256:7a13b2b12ca03ef32e364c8f77b63563663b2558fc6ef3f281b8fb6d18b575df"
 ---
 # Predicate SERUM_NAD_CONCENTRATION
 

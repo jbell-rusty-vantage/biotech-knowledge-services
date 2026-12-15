@@ -2,11 +2,11 @@
 id: "pred:INTERPRETATION_CAVEAT"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INTERPRETATION_CAVEAT"]
 aliases: ["interpretation caveat"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:4c1c2163afea67214ee509d27e5d77a08960a05c69fa53d100d77de849f2ed0c"
+cardDigest: "sha256:1c9b5b928d934231b211da61fb89c772ae3e0187878bd665ac48643fb2554fd2"
 ---
 # Predicate INTERPRETATION_CAVEAT
 

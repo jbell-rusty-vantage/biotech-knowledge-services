@@ -2,11 +2,11 @@
 id: "pred:DISCONTINUATION_SCOPE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DISCONTINUATION_SCOPE"]
 aliases: ["discontinuation scope"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:6402430153986281a244d12cb74046a654b3e3123a2e8f1264e7a45454808a1a"
+cardDigest: "sha256:610915d239ac584bc34792f6e74c13760a743e61136a22bd88aa903259244708"
 ---
 # Predicate DISCONTINUATION_SCOPE
 

@@ -2,11 +2,11 @@
 id: "node:LegalStatus"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L456-L486","release:registers/node-register.yaml#LegalStatus","release:workspace-inputs/identity-rules.yaml#LegalStatus"]
 aliases: ["legal status","legal-status","legalstatus","node:DrugApproval","node:IpRightStatus","node:OrphanDesignation","node:PatentClaim","node:RegulatoryStatus","DrugApproval","IpRightStatus","OrphanDesignation","PatentClaim","RegulatoryStatus"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:a9f7b29ce76021feb1c23022733d6fa9943b0a2e0ff8a96c49c61b4b420e91bc"
+cardDigest: "sha256:4e21d6fcabbd76b8a4e7713f37ddeca08649515491ed3385ec3b1f523f969599"
 ---
 # LegalStatus
 

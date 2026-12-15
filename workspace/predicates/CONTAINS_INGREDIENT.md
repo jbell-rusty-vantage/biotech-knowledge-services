@@ -2,11 +2,11 @@
 id: "pred:CONTAINS_INGREDIENT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTAINS_INGREDIENT"]
 aliases: ["contains ingredient"]
 capabilities: ["get"]
-cardDigest: "sha256:44ff2ac86eb5489d944c338e5ebd5bbf557cb8579a7b0fa7252adc24df4f2de4"
+cardDigest: "sha256:9fbf401ef9f328a0bb5d1e5712248387d655060ba2c8afa6f306b0a71231adaf"
 ---
 # Predicate CONTAINS_INGREDIENT
 

@@ -2,11 +2,11 @@
 id: "enum:RecallStatus"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L175-L180"]
 aliases: ["recall status"]
 capabilities: ["get"]
-cardDigest: "sha256:22753b100488b0d267595c60d354113020fb9d2b79eec99fc0fcea80e535d00d"
+cardDigest: "sha256:a2ab2fa9e23ee84e2ccc24c7d39373dda126f6cc3c3afe56c7d6fb183a05b986"
 ---
 # Enum RecallStatus
 

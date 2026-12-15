@@ -2,11 +2,11 @@
 id: "pred:DECREASES_ACTIVITY_OF"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECREASES_ACTIVITY_OF"]
 aliases: ["decreases activity of"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:f3cc5fae052801e4b906967d6b6e4993a78bfc698faaed2f37a2db4c6e998ebc"
+cardDigest: "sha256:ee1649ea7884b762fd08854e20e7121b1ce74a21323e86f6b235c6a3f9bffd03"
 ---
 # Predicate DECREASES_ACTIVITY_OF
 

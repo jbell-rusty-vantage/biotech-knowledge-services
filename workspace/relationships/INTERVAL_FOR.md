@@ -2,11 +2,11 @@
 id: "rel:INTERVAL_FOR"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#INTERVAL_FOR","release:rules/temporal-rules.yaml#INTERVAL_FOR","release:sdl/modules/D4.graphql#L532-L572 (ReferenceIntervalVersion)"]
 aliases: ["interval for","rel:FOR_ASSAY_VERSION","rel:FOR_METRIC","FOR_ASSAY_VERSION","FOR_METRIC"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:90448f40f6a1dc6fe82ee4b1138d3948bbc0af7c34f32f4779c33a80c089502f"
+cardDigest: "sha256:4a7dcc19c57f297f3dfcd6de18a4699c850e3ebd17c993330d543da34f24a187"
 ---
 # Relationship INTERVAL_FOR
 

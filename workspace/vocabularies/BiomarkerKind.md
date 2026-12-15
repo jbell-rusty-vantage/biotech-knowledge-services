@@ -2,11 +2,11 @@
 id: "enum:BiomarkerKind"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L60-L70"]
 aliases: ["biomarker kind"]
 capabilities: ["get"]
-cardDigest: "sha256:d15c2619f8a438b9903993c680154164b0102c78b67a4200621987047121dc73"
+cardDigest: "sha256:41adc4dfdb9c17c3ca07ae9a613cd339609e6ca2994608eb371fcc0e89ea8bec"
 ---
 # Enum BiomarkerKind
 

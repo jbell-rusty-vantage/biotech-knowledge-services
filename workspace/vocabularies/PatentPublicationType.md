@@ -2,11 +2,11 @@
 id: "enum:PatentPublicationType"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L309-L315"]
 aliases: ["patent publication type"]
 capabilities: ["get"]
-cardDigest: "sha256:86868e977e3b46404e1b40e1a2e18cd74274687cd738b9347384ee812e6e0995"
+cardDigest: "sha256:6183d2d2151e8d95907ae9faae88eb2b19442487fe48a4152c4404898e504768"
 ---
 # Enum PatentPublicationType
 

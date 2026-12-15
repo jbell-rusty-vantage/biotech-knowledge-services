@@ -2,11 +2,11 @@
 id: "asmt:APPLICABILITY"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#APPLICABILITY"]
 aliases: ["applicability","d1.dose-mass-basis","d1.form-transfer","d1.preparation-relevance","d11.quantity-basis","d3.applicability","d3.applicability.dimension","d5.applicability","d6.blend-disclosure-rule","d8.conditions-of-use","d8.licence-coverage"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:6f8b16d1aeefba83d3cbfd1c4a603c2ac767d5880d6df889582074a71a2cefcc"
+cardDigest: "sha256:6198558556306d625ddeae6aac36a2545f90739190a8333563f0c82ac7b6096d"
 ---
 # Assessment kind APPLICABILITY
 

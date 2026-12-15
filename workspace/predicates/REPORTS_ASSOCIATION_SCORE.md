@@ -2,11 +2,11 @@
 id: "pred:REPORTS_ASSOCIATION_SCORE"
 kind: "predicate"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_ASSOCIATION_SCORE"]
 aliases: ["reports association score"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:4f8dfd99c50d864a486b04ed1a7597253edb949a1d3012af745aaf28408d2831"
+cardDigest: "sha256:b4ca17507174785ce1fd571ed85b4abe6724889c21a9dddd76a13db7c1f9783a"
 ---
 # Predicate REPORTS_ASSOCIATION_SCORE
 

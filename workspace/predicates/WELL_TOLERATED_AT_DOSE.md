@@ -2,11 +2,11 @@
 id: "pred:WELL_TOLERATED_AT_DOSE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#WELL_TOLERATED_AT_DOSE"]
 aliases: ["well tolerated at dose"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:8c2124c8658e6e61c566304b5cf63e1c6cbfec72378a56e6d9c7bd2f944504ba"
+cardDigest: "sha256:3bb12d906d2478b245c0412e8d5847cef30d154a47d336b17036b55ba1b328b8"
 ---
 # Predicate WELL_TOLERATED_AT_DOSE
 

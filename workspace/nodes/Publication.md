@@ -2,11 +2,11 @@
 id: "node:Publication"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L831-L868","release:registers/node-register.yaml#Publication","release:workspace-inputs/identity-rules.yaml#Publication"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L837-L874","release:registers/node-register.yaml#Publication","release:workspace-inputs/identity-rules.yaml#Publication"]
 aliases: ["publication","node:ProtocolVersion","ProtocolVersion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:2ea22a6dad8fd3862325415c1a6d85efdd60e1338fceb6a873301c9f615a28c2"
+cardDigest: "sha256:a93113db35adf648e303c39a37f7fd6e5de57f946d6da28e4ad2763f09d7540d"
 ---
 # Publication
 
@@ -33,37 +33,37 @@ Purpose: one scholarly work or one version of it — journal article, preprint v
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L835 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L836 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L841 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L842 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update | Title. | D3.graphql:L838 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L840 |
-| `publicationKind` | [PublicationKind](../vocabularies/PublicationKind.md) | yes | create+update |  | D3.graphql:L843 |
-| `versionLabel` | `String` |  | create+update | Version label (v1…v4 for medRxiv, pub2 for Cochrane). | D3.graphql:L845 |
-| `publishedAt` | `DateTime` |  | create+update |  | D3.graphql:L846 |
-| `publishedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L847 |
-| `venueName` | `String` |  | create+update | Journal or server name as printed: venue name only, no container node (R-71). | D3.graphql:L849 |
-| `citationText` | `String` |  | create+update |  | D3.graphql:L850 |
-| `revisionStatus` | [SourceRevisionKind](../vocabularies/SourceRevisionKind.md) |  | create+update | Read-only projection cache over incoming REVISES and kernel HAS_REVISION_STATUS Assertions (method publication-revision-status/v2), typed by the kern… | D3.graphql:L852 |
-| `revisionStatusDerivedAt` | `DateTime` |  | create+update |  | D3.graphql:L853 |
-| `revisionStatusMethodVersion` | `String` |  | create+update | Method version of the revisionStatus cache (directive rule 8), e.g. publication-revision-status/v2. | D3.graphql:L855 |
+| `name` | `String` |  | create+update | Title. | D3.graphql:L844 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L846 |
+| `publicationKind` | [PublicationKind](../vocabularies/PublicationKind.md) | yes | create+update |  | D3.graphql:L849 |
+| `versionLabel` | `String` |  | create+update | Version label (v1…v4 for medRxiv, pub2 for Cochrane). | D3.graphql:L851 |
+| `publishedAt` | `DateTime` |  | create+update |  | D3.graphql:L852 |
+| `publishedAtPrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L853 |
+| `venueName` | `String` |  | create+update | Journal or server name as printed: venue name only, no container node (R-71). | D3.graphql:L855 |
+| `citationText` | `String` |  | create+update |  | D3.graphql:L856 |
+| `revisionStatus` | [SourceRevisionKind](../vocabularies/SourceRevisionKind.md) |  | create+update | Read-only projection cache over incoming REVISES and kernel HAS_REVISION_STATUS Assertions (method publication-revision-status/v2), typed by the kern… | D3.graphql:L858 |
+| `revisionStatusDerivedAt` | `DateTime` |  | create+update |  | D3.graphql:L859 |
+| `revisionStatusMethodVersion` | `String` |  | create+update | Method version of the revisionStatus cache (directive rule 8), e.g. publication-revision-status/v2. | D3.graphql:L861 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L841 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L842 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L847 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L848 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L839 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L845 |
 
 ## Outgoing relationships (4)
 
@@ -175,6 +175,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L831-L868`
+- `release:sdl/modules/D3.graphql#L837-L874`
 - `release:registers/node-register.yaml#Publication`
 - `release:workspace-inputs/identity-rules.yaml#Publication`

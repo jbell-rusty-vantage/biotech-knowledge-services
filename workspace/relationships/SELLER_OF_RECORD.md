@@ -2,11 +2,11 @@
 id: "rel:SELLER_OF_RECORD"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#SELLER_OF_RECORD","release:rules/temporal-rules.yaml#SELLER_OF_RECORD","release:sdl/modules/D6.graphql#L487-L517 (Offer)"]
 aliases: ["seller of record"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:14631ac73826adf38d91ee6bdefcc0233efbe2f4031f6ef08c8d08a403196b56"
+cardDigest: "sha256:5acf663430bd16821d1c740d9629cc31fb5efa624f88c0b27e37784bb1ee671b"
 ---
 # Relationship SELLER_OF_RECORD
 

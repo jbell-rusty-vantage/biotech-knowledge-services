@@ -2,11 +2,11 @@
 id: "pred:REGISTRY_NOT_MAINTAINED_NOTE"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REGISTRY_NOT_MAINTAINED_NOTE"]
 aliases: ["registry not maintained note"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:2640ee65bc54f061d9d62d2fa1b5113fe8739f41545f9d2b8ac210cbfb1447f0"
+cardDigest: "sha256:07608b83a094f88ca73cbb97974e50c5308a1746a33a48c41362ea11547388d1"
 ---
 # Predicate REGISTRY_NOT_MAINTAINED_NOTE
 

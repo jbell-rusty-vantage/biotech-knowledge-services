@@ -2,11 +2,11 @@
 id: "enum:OrderChannel"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L112-L117"]
 aliases: ["order channel"]
 capabilities: ["get"]
-cardDigest: "sha256:804baaaf0ab90e178015cdb39de54a1a0551123db8de2896284a1468fe0ec1ab"
+cardDigest: "sha256:2b0dc5cb06cb44a22dc26f835516575ec2681659902a1a29ae784dcace2c79a1"
 ---
 # Enum OrderChannel
 

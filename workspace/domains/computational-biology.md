@@ -2,11 +2,11 @@
 id: "dom:computational-biology"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#computational-biology"]
 aliases: ["computational-biology","computational biology"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:0bcdc7ade408c6eb02210009399f93ef4f2fa66bd27e8ceca423486e463a2fe9"
+cardDigest: "sha256:d441d4638232e7e246bee6a69d5e0cfb75255f059e0d582f6eaabe9093501f90"
 ---
 # Domain: Computational biology, AI models and evaluations
 

@@ -2,11 +2,11 @@
 id: "rule:evidence-path"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/assembled.graphql","release:registers/node-register.yaml"]
 aliases: ["evidence-path","evidence path"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:ad2728b9357610d1165d2c8d9f76289af51d26543886aa527b1f70b7e3cec2e3"
+cardDigest: "sha256:797eed0f36879410b76fa4bdffc2fe01cb842d53f4b165a94e059259b30126ed"
 ---
 # Evidence path
 

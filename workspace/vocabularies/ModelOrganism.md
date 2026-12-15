@@ -2,11 +2,11 @@
 id: "enum:ModelOrganism"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L82-L96"]
 aliases: ["model organism"]
 capabilities: ["get"]
-cardDigest: "sha256:c8d637c37cba25d8f04cd9982847570e41321cc17f5f72ef47fddc73bc370d9f"
+cardDigest: "sha256:b3f650f28a5ac2ec321d0bb35aacac5e89a05aa8bb52d3c435f71ed4df0b363d"
 ---
 # Enum ModelOrganism
 

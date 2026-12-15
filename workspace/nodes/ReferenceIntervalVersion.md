@@ -2,11 +2,11 @@
 id: "node:ReferenceIntervalVersion"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L532-L572","release:registers/node-register.yaml#ReferenceIntervalVersion","release:workspace-inputs/identity-rules.yaml#ReferenceIntervalVersion"]
 aliases: ["reference interval version","ri-version","referenceintervalversion","node:ReferenceRange","ReferenceRange"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:b67f4a248bf09ce7a2484f7a4eaf49b9120fb10270436b074beb503d0ded13a8"
+cardDigest: "sha256:4286df6269e23438af84686afbb5a83bc8c3f2b6d07d1a60db9f40b8d73bbec0"
 ---
 # ReferenceIntervalVersion
 

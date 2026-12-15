@@ -2,11 +2,11 @@
 id: "node:Chunk"
 kind: "node"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D9.graphql#L298-L354","release:registers/node-register.yaml#Chunk","release:workspace-inputs/identity-rules.yaml#Chunk"]
 aliases: ["chunk","node:DocumentTextVersion","node:Segmentation","DocumentTextVersion","Segmentation"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:88d2cfcf9d7219f64ebca781ddd4375f4abc52fa3d06e67efa8fef2eb4de9c11"
+cardDigest: "sha256:0b4985b5634af36e7eddee30e98ba150c9e95b1b7b69b83737fd185022fb9014"
 ---
 # Chunk
 

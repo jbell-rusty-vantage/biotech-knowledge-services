@@ -2,11 +2,11 @@
 id: "asmt:BREAKTHROUGH_JUDGMENT"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#BREAKTHROUGH_JUDGMENT"]
 aliases: ["breakthrough judgment"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:0af51fff17ecb0c59f201f9031f9fee08cb7378d752fd79b1293803c50e31166"
+cardDigest: "sha256:ca86daed5b7db2bee368c02fa8e10e7e9093cc0ad45ca2a06da11db92236badb"
 ---
 # Assessment kind BREAKTHROUGH_JUDGMENT
 

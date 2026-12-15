@@ -2,11 +2,11 @@
 id: "pred:DESIGNATION_TYPE"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DESIGNATION_TYPE"]
 aliases: ["designation type"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:1eda3421fca4e018c1f5e8f7eb586873b4beaa282f92f0af86c84673d508702c"
+cardDigest: "sha256:88ebeab8b8ba76bdf2ab2cbab372e8508c953ea6d0f1811daea7c9d42c9a8a3f"
 ---
 # Predicate DESIGNATION_TYPE
 

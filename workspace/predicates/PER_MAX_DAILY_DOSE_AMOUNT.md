@@ -2,11 +2,11 @@
 id: "pred:PER_MAX_DAILY_DOSE_AMOUNT"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PER_MAX_DAILY_DOSE_AMOUNT"]
 aliases: ["per max daily dose amount"]
 capabilities: ["get"]
-cardDigest: "sha256:de579176d9a6be65a0425cfccae3b6c638906d665651029f5b094ce97ae74bd2"
+cardDigest: "sha256:97ec24c365ca60e3735926e439fbcca49e66a59a1bdf7d4e41de0411858b36be"
 ---
 # Predicate PER_MAX_DAILY_DOSE_AMOUNT
 

@@ -2,11 +2,11 @@
 id: "rel:CONTENT_SPONSORED_BY"
 kind: "relationship"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#CONTENT_SPONSORED_BY","release:rules/temporal-rules.yaml#CONTENT_SPONSORED_BY","release:sdl/modules/D9.graphql#L233-L283 (MediaWork)"]
 aliases: ["content sponsored by","rel:SPONSORS_CONTENT","SPONSORS_CONTENT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:40de642fb159656ff1fd64886a38b193f7025acf7761477c795ea14bc37bf753"
+cardDigest: "sha256:342d7d9cdc470944518418f4b4fba6e588fdec1c29589e57bd87ccbb7e777aa2"
 ---
 # Relationship CONTENT_SPONSORED_BY
 

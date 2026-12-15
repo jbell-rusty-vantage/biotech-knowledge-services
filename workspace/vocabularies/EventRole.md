@@ -2,11 +2,11 @@
 id: "enum:EventRole"
 kind: "enum"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D13.graphql#L115-L149"]
 aliases: ["event role"]
 capabilities: ["get"]
-cardDigest: "sha256:7bc7bd61b08884e53207cf90feca6475db54dfce9d43a63cf205a779a1110965"
+cardDigest: "sha256:7af5e692ca5495ab1903fcf771a71594cb98a692c1385e1b1e5b46dedf99a7f4"
 ---
 # Enum EventRole
 

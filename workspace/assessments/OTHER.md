@@ -2,11 +2,11 @@
 id: "asmt:OTHER"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#OTHER"]
 aliases: ["other","d3.dose-translation","d3.endpoint-classification","d3.result-interpretation","d6.authorized-channel","d6.certification-scope","d6.change-kind","d6.max-intake-vs-reference","d6.price-conflict","d6.recall-scope","d9.claim-spread","d9.independence","d9.influence"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:89f60258b00483d1c0b84fbacc2dc72735ef371167e649f7be1ed6297a0d0d2a"
+cardDigest: "sha256:7ebd856cad3d467e659858bb70212f5dd74add185506640a2add16b1454db34c"
 ---
 # Assessment kind OTHER
 

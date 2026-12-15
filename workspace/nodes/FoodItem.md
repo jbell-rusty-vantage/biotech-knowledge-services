@@ -2,11 +2,11 @@
 id: "node:FoodItem"
 kind: "node"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D12.graphql#L165-L210","release:registers/node-register.yaml#FoodItem","release:workspace-inputs/identity-rules.yaml#FoodItem"]
 aliases: ["food item","food","fooditem"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:a4fe8fa6fb2886b305155190b926fac9a532a367be63f087421d36f0bd777201"
+cardDigest: "sha256:a18e6996d0b847dc0a6d2cf913e362b6bef1427177bac86a169c28d363334d4b"
 ---
 # FoodItem
 

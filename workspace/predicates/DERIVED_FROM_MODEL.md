@@ -2,11 +2,11 @@
 id: "pred:DERIVED_FROM_MODEL"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DERIVED_FROM_MODEL"]
 aliases: ["derived from model"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:6697e698ea859366af7028405af5aea0f71b1343c781553a4b260e0861713f9c"
+cardDigest: "sha256:7971b4161a050a8209fc332582208c7477039f012a96e8b4a49aae15082e1fbf"
 ---
 # Predicate DERIVED_FROM_MODEL
 

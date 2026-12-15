@@ -2,11 +2,11 @@
 id: "enum:PolicyOutcome"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L296-L302"]
 aliases: ["policy outcome"]
 capabilities: ["get"]
-cardDigest: "sha256:120c685af085c05da8cce340783e07137dac2412514252903aabc9dc43758e71"
+cardDigest: "sha256:b761e7d49b12d58c6771e987a3a18e74d9658610f5550114e8a03d6b42f0954e"
 ---
 # Enum PolicyOutcome
 

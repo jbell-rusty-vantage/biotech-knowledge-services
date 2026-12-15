@@ -2,11 +2,11 @@
 id: "asmt:RETELLING_FIDELITY"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#RETELLING_FIDELITY"]
 aliases: ["retelling fidelity","d10.fidelity.design-label","d10.fidelity.status","d10.fidelity.unit","d8.regulatory-characterization"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:d49587a29307a3dafbd27f57201e8bcfc933bb58ce3fb7e9700640038a9cf0b5"
+cardDigest: "sha256:7bbdf16b4a1473f03c56f4b63d43065bb03e4f394cafb1c6e5aee0ef66fbda5b"
 ---
 # Assessment kind RETELLING_FIDELITY
 

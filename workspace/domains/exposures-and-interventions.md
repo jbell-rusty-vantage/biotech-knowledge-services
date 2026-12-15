@@ -2,11 +2,11 @@
 id: "dom:exposures-and-interventions"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#exposures-and-interventions"]
 aliases: ["exposures-and-interventions","exposures and interventions"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:a4f11b20f850e79e294de69a1f44d1a8ff7a5288747e094eb6d44ecf62c70c87"
+cardDigest: "sha256:dc9f5f6c74aa7d95fcdf862af0cbaf00d0ec76121408361d60fb4be91a3cacf0"
 ---
 # Domain: Interventions, protocols, safety, food and nutrition
 

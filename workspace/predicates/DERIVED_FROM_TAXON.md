@@ -2,11 +2,11 @@
 id: "pred:DERIVED_FROM_TAXON"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DERIVED_FROM_TAXON"]
 aliases: ["derived from taxon"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:3c2957a5813cf80067223ec78a186212c00631f4efd49d016b4a246fd1927f78"
+cardDigest: "sha256:78ed93769115fdfd5f2bb130a45a1e0b708fa6a104f7cc336fcaa34b32e9ca77"
 ---
 # Predicate DERIVED_FROM_TAXON
 

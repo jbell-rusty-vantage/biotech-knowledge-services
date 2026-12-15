@@ -2,11 +2,11 @@
 id: "node:Claim"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L887-L935","release:registers/node-register.yaml#Claim","release:workspace-inputs/identity-rules.yaml#Claim"]
 aliases: ["claim"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:61b9e0fbde1515675d52dfdafed166208bf378a29297b3d27828b2f1d4b3d4fc"
+cardDigest: "sha256:5a8f175935f45f4e5caf6a198c8f371318a744014886ac527af6c285627478e6"
 ---
 # Claim
 

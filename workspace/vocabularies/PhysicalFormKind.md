@@ -2,11 +2,11 @@
 id: "enum:PhysicalFormKind"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L95-L100"]
 aliases: ["physical form kind"]
 capabilities: ["get"]
-cardDigest: "sha256:23455bba88432324f4812f1894fee8afc79111dfd27ad43bc78b992b9d917b52"
+cardDigest: "sha256:823c3ee6ab35ea70cf84ae66a9c549cc63a6488d924cb3f6f71b2f25998cc6e9"
 ---
 # Enum PhysicalFormKind
 

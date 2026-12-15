@@ -2,11 +2,11 @@
 id: "node:Mechanism"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L257-L290","release:registers/node-register.yaml#Mechanism","release:workspace-inputs/identity-rules.yaml#Mechanism"]
 aliases: ["mechanism","node:Pathway","Pathway"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:1bcca5bff7273435b5241e923de1bce8488bd57abdd497ef486f612fef4c598d"
+cardDigest: "sha256:be9ac63ea5c663115d12c48b962bf14edb44497c8374663eaf0ce0a8ea903dd3"
 ---
 # Mechanism
 

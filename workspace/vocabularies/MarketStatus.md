@@ -2,11 +2,11 @@
 id: "enum:MarketStatus"
 kind: "enum"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L224-L228"]
 aliases: ["market status"]
 capabilities: ["get"]
-cardDigest: "sha256:e7f90371331f9b7e8299cdc9b7d994228c7d938f451bf0cd799b29019f9ae418"
+cardDigest: "sha256:f810f4984acf780a1f6ecd272bc2bf437d6ccc89e7f88cdb3a479941dff919ab"
 ---
 # Enum MarketStatus
 

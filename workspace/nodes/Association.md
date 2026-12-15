@@ -2,11 +2,11 @@
 id: "node:Association"
 kind: "node"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D10.graphql#L271-L314","release:registers/node-register.yaml#Association","release:workspace-inputs/identity-rules.yaml#Association"]
 aliases: ["association"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:b9593799f1fa0f406bb6928f00600efaddaca640832e16d9c9021de441974018"
+cardDigest: "sha256:92c22ce18bece83717fbd2889682cc7736a41db673d9f2d8401b64e6d5f16d30"
 ---
 # Association
 

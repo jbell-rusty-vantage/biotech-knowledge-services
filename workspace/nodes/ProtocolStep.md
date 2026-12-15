@@ -2,11 +2,11 @@
 id: "node:ProtocolStep"
 kind: "node"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L398-L473","release:registers/node-register.yaml#ProtocolStep","release:workspace-inputs/identity-rules.yaml#ProtocolStep"]
 aliases: ["protocol step","protocol-step","protocolstep","node:MeasurementPlan","node:ProtocolAdjustmentRule","MeasurementPlan","ProtocolAdjustmentRule"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:e40af89b3e528231807afbd472bc8b0c09cbacdf209e23c49391baf07f1a81bc"
+cardDigest: "sha256:e574ed30d0e8f9cf580eaa0c101bb9b0a06c79383be482743c23431f3856eac9"
 ---
 # ProtocolStep
 

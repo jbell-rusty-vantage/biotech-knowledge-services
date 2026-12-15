@@ -2,11 +2,11 @@
 id: "enum:ValidTimeBasis"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L195-L201"]
 aliases: ["valid time basis"]
 capabilities: ["get"]
-cardDigest: "sha256:c98dba740df3fcf4939c4eb6879120f9da459007a9e10eb6db8eabc55766c219"
+cardDigest: "sha256:bacdda1efe187185314c0273580e4d0fb4c924b04c8fc6c09ffa61cfec1a968f"
 ---
 # Enum ValidTimeBasis
 

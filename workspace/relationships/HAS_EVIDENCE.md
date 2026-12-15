@@ -2,11 +2,11 @@
 id: "rel:HAS_EVIDENCE"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_EVIDENCE","release:rules/temporal-rules.yaml#HAS_EVIDENCE","release:sdl/modules/kernel.graphql#L817-L867 (Adjudication)","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)","release:sdl/modules/kernel.graphql#L955-L1032 (Assessment)","release:sdl/modules/kernel.graphql#L1050-L1126 (Report)"]
 aliases: ["has evidence","rel:CONTRADICTED_BY","rel:SUPPORTED_BY","rel:SUPPORTED_BY_CHUNK","rel:USES_THRESHOLD_SOURCE","CONTRADICTED_BY","SUPPORTED_BY","SUPPORTED_BY_CHUNK","USES_THRESHOLD_SOURCE"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:d7fe105c65bd6fdbb7eb86a1854594f59ff17780fbc01d1d69cbab9c5ab7ffb7"
+cardDigest: "sha256:87c64972245785c885b9ee93c38809d04eca06042b0abee7067bd292338024fe"
 ---
 # Relationship HAS_EVIDENCE
 

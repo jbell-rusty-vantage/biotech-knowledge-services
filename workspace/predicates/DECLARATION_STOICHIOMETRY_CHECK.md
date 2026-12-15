@@ -2,11 +2,11 @@
 id: "pred:DECLARATION_STOICHIOMETRY_CHECK"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DECLARATION_STOICHIOMETRY_CHECK"]
 aliases: ["declaration stoichiometry check"]
 capabilities: ["get"]
-cardDigest: "sha256:642ded0979799b2abf034c9a015374fa737104632ccbe24f951e084f80585abf"
+cardDigest: "sha256:a9629385c04758bf7e23e57d0f68f0896f44ada52fce760c867dc3111f75f769"
 ---
 # Predicate DECLARATION_STOICHIOMETRY_CHECK
 

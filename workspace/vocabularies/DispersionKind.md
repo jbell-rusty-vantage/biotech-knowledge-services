@@ -2,11 +2,11 @@
 id: "enum:DispersionKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L283-L290"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L289-L296"]
 aliases: ["dispersion kind"]
 capabilities: ["get"]
-cardDigest: "sha256:05cc20ec830c0584a5f2ab79018cbe9f2ec20b33da45368a6f1018dc5069320f"
+cardDigest: "sha256:4b22d0572df8a0f91b28b0b5624e86853d55b532bf1c1742f9d755b3afa2f268"
 ---
 # Enum DispersionKind
 

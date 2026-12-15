@@ -2,11 +2,11 @@
 id: "enum:TargetStatus"
 kind: "enum"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L59-L62"]
 aliases: ["target status"]
 capabilities: ["get"]
-cardDigest: "sha256:a9ff8b76647d29ba0a05692ea050abee0e806a39aed4dde5c96498c0bf0edb10"
+cardDigest: "sha256:99d3ae29457153a63656ec9ebb9952c2deccb0e5f602ad67d0b0a217e05ad71e"
 ---
 # Enum TargetStatus
 

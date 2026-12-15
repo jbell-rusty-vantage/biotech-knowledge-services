@@ -2,11 +2,11 @@
 id: "rel:HAS_OUTCOME"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_OUTCOME","release:rules/temporal-rules.yaml#HAS_OUTCOME","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_OUTCOME","release:rules/temporal-rules.yaml#HAS_OUTCOME","release:sdl/modules/D3.graphql#L432-L484 (Study)"]
 aliases: ["has outcome","rel:DEFINES_OUTCOME","DEFINES_OUTCOME"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:c6088162bb8b2f4ef6fe0c27c399d88348f4ffb8970058e40236ec1a69c668b9"
+cardDigest: "sha256:4bfb7587ca462d9ffd2967786e278f83c8bc730a77da830e8fc82cc88c778240"
 ---
 # Relationship HAS_OUTCOME
 
@@ -71,4 +71,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_OUTCOME`
 - `release:rules/temporal-rules.yaml#HAS_OUTCOME`
-- `release:sdl/modules/D3.graphql#L426-L478 (Study)`
+- `release:sdl/modules/D3.graphql#L432-L484 (Study)`

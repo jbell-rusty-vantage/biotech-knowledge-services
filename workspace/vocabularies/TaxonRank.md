@@ -2,11 +2,11 @@
 id: "enum:TaxonRank"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L169-L179"]
 aliases: ["taxon rank"]
 capabilities: ["get"]
-cardDigest: "sha256:185ca4aa84ec8d415d7978715cc678f9ec1625f4152eb63cb5575fd8b84c2623"
+cardDigest: "sha256:95bed53f947423430aa259822071157cc53cd32291b4b24986c42f8b76c8a489"
 ---
 # Enum TaxonRank
 

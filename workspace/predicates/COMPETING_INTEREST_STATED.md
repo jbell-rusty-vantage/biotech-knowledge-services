@@ -2,11 +2,11 @@
 id: "pred:COMPETING_INTEREST_STATED"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#COMPETING_INTEREST_STATED"]
 aliases: ["competing interest stated"]
 capabilities: ["get"]
-cardDigest: "sha256:b98514c18e200181b4badff79aece4d66fe478a6ddde9d0ef81e8bc142a49edf"
+cardDigest: "sha256:bede4ecc283c4fb919f8aee1f2d20a806ed923bb8322a9f99f341dccf7c0036e"
 ---
 # Predicate COMPETING_INTEREST_STATED
 

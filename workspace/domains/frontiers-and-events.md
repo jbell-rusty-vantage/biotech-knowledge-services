@@ -2,11 +2,11 @@
 id: "dom:frontiers-and-events"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#frontiers-and-events"]
 aliases: ["frontiers-and-events","frontiers and events"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:076e947c682a60021b52e42b53d5f98f13411a2c25d9c6aaef1906c43211f3f3"
+cardDigest: "sha256:99d33986d91ed7f65a5ed507d0079c49122d2ca9eabd97e8d018022bee48874b"
 ---
 # Domain: Frontiers, breakthroughs and events
 

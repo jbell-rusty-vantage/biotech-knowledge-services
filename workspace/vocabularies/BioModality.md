@@ -2,11 +2,11 @@
 id: "enum:BioModality"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L248-L264"]
 aliases: ["bio modality"]
 capabilities: ["get"]
-cardDigest: "sha256:0eabc0c2c49b88e31add36646f0316fee316c603ee29fedc8c09bc974a0d7391"
+cardDigest: "sha256:b8500cb722665963fc192599a7dc9b6d5186e7a17d58e3f7798bd5248b9ab40e"
 ---
 # Enum BioModality
 

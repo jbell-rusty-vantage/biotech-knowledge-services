@@ -2,11 +2,11 @@
 id: "pred:CONDITIONS_CLAIM_USE_ON_MAX_AMOUNT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONDITIONS_CLAIM_USE_ON_MAX_AMOUNT"]
 aliases: ["conditions claim use on max amount"]
 capabilities: ["get"]
-cardDigest: "sha256:2936d7371de694ffe30f53c0e5486657c42357278931e3a495b61e6abc9b6f90"
+cardDigest: "sha256:3e31855a046dca0acdf132dc3ee5575b029c829e87ab96ffb8cdc619cbdf79c2"
 ---
 # Predicate CONDITIONS_CLAIM_USE_ON_MAX_AMOUNT
 

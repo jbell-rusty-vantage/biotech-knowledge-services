@@ -2,11 +2,11 @@
 id: "pred:BRANDED_AS"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#BRANDED_AS"]
 aliases: ["branded as"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:d59e3abe3c4d9f3a4dd6a04a0533c6d4831a97f11274cea929f19dc82f01905d"
+cardDigest: "sha256:907f11934909c9159f15c0c468c8e7f1fa080996d873475fb9d41ba3244bbe96"
 ---
 # Predicate BRANDED_AS
 

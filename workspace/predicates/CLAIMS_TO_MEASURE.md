@@ -2,11 +2,11 @@
 id: "pred:CLAIMS_TO_MEASURE"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CLAIMS_TO_MEASURE"]
 aliases: ["claims to measure"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:7d0537bccd87fb85c643612776ddd698a221778fb318bc5cd33c16c03cea302c"
+cardDigest: "sha256:d68698c4277c7f801882f3238a9417a3ec55e16388b7331245234edd13b9187d"
 ---
 # Predicate CLAIMS_TO_MEASURE
 

@@ -2,11 +2,11 @@
 id: "node:Identifier"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L1255-L1279","release:registers/node-register.yaml#Identifier","release:workspace-inputs/identity-rules.yaml#Identifier"]
 aliases: ["identifier","node:TradeItemIdentifier","TradeItemIdentifier"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:14dddae1d181ba9d668801aa9ffe49bdbda7cde45e4a3d8067a4852a99b54176"
+cardDigest: "sha256:39dc0cd89f914c32a19f19c852d5f01533b6e47aa6a562e7aef6254066e2bd4d"
 ---
 # Identifier
 

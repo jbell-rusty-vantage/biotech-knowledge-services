@@ -2,11 +2,11 @@
 id: "enum:MeasurementPlatform"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L150-L162"]
 aliases: ["measurement platform"]
 capabilities: ["get"]
-cardDigest: "sha256:7a0cea901a983dc17f1e5723079f26c666e3ed01ac54b92c1762bee7236b9a97"
+cardDigest: "sha256:1feb98dd39fee1d81d0389cb413cd2b433a28f15df8eb6c9732116aae377abb1"
 ---
 # Enum MeasurementPlatform
 

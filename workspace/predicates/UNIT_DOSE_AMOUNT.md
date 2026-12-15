@@ -2,11 +2,11 @@
 id: "pred:UNIT_DOSE_AMOUNT"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#UNIT_DOSE_AMOUNT"]
 aliases: ["unit dose amount"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:acd9f4e5ad1c75270103622901ccb827ff2dce448570975d20b02d41d054d488"
+cardDigest: "sha256:47b46fde545f3c3e234a9aaad6c22e82083775184792fd42dd5a4ce1e4e6743e"
 ---
 # Predicate UNIT_DOSE_AMOUNT
 

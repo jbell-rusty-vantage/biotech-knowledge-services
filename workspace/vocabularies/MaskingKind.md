@@ -2,11 +2,11 @@
 id: "enum:MaskingKind"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D3.graphql#L128-L135"]
 aliases: ["masking kind"]
 capabilities: ["get"]
-cardDigest: "sha256:039ba031f0d2a4c3e081390844dcf849a249d1139c98da288ad4a8d1dcd9b054"
+cardDigest: "sha256:b2a76866122a06f97b9f3d16927d09ab0588c82c24680c41910511fb24a96ee5"
 ---
 # Enum MaskingKind
 

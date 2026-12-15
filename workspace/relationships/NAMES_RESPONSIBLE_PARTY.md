@@ -2,11 +2,11 @@
 id: "rel:NAMES_RESPONSIBLE_PARTY"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#NAMES_RESPONSIBLE_PARTY","release:rules/temporal-rules.yaml#NAMES_RESPONSIBLE_PARTY","release:sdl/modules/D6.graphql#L384-L433 (LabelVersion)"]
 aliases: ["names responsible party"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:ee3d96c38527ac645f779bf24568f61ec65e1cc88f8694045808a5298176398e"
+cardDigest: "sha256:489b11f55f7bf8e06441e8a5d1b30afc31bbb0cdd0c8e41e5623255f488b5f21"
 ---
 # Relationship NAMES_RESPONSIBLE_PARTY
 

@@ -2,11 +2,11 @@
 id: "migration:README"
 kind: "migration"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:migration/v1-map.yaml","release:workspace-inputs/aliases.yaml"]
 aliases: ["readme","v1 -> v2 migration navigation"]
 capabilities: ["get"]
-cardDigest: "sha256:a22264c1c106b4a297ee8224b4783d676bf2861fe7fd75ce1d7134ddd461bf07"
+cardDigest: "sha256:8baf76e21f8c29d4291b54e0b03380c9b3ca22aaad3e998f4c7efc8464c571e0"
 ---
 # v1 -> v2 migration navigation
 

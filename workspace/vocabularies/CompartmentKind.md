@@ -2,11 +2,11 @@
 id: "enum:CompartmentKind"
 kind: "enum"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L111-L122"]
 aliases: ["compartment kind"]
 capabilities: ["get"]
-cardDigest: "sha256:61817c916face1a9010576e086ff1e202ea78ccbe3f73de8b2e77ff2abc9328e"
+cardDigest: "sha256:ad22f6eb7cf3860a6fd5e4f12e129dd65a0e7b14df69e4083b8a4607edaeb109"
 ---
 # Enum CompartmentKind
 

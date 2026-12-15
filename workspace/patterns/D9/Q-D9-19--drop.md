@@ -2,11 +2,11 @@
 id: "pattern:D9/Q-D9-19#drop"
 kind: "pattern"
 module: "D9"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#D9/Q-D9-19#drop"]
 aliases: ["d9/q-d9-19#drop","Q-D9-19"]
 capabilities: ["get","pattern","status:unsupported"]
-cardDigest: "sha256:31882789ae4cc1011a7b55ba6be100be04974d19f46a29a2c916c9a74b415aa7"
+cardDigest: "sha256:cac4b2fa526740828ea1494fe1dedbece790574b0ff6d4914386c765eed7d551"
 ---
 # Pattern D9/Q-D9-19#drop
 

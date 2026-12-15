@@ -2,11 +2,11 @@
 id: "pred:USE_CONSTRAINED_IN"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#USE_CONSTRAINED_IN"]
 aliases: ["use constrained in"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:755b10d323e45fd5b232fa35d652aa5f10380a6786af2f1429ad97f87e62658a"
+cardDigest: "sha256:6ba2ae540b4fee737dde92ec0290dcf6c88198c6dbea893d070e8c42a4371c57"
 ---
 # Predicate USE_CONSTRAINED_IN
 

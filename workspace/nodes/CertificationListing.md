@@ -2,11 +2,11 @@
 id: "node:CertificationListing"
 kind: "node"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D8.graphql#L598-L633","release:registers/node-register.yaml#CertificationListing","release:workspace-inputs/identity-rules.yaml#CertificationListing"]
 aliases: ["certification listing","cert-listing","certificationlisting","node:CertificationProgram","node:CertificationScope","CertificationProgram","CertificationScope"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:2146d0b032b60d743f139adc4b9b2886dd1fef7e49535cad31af30b3b2e7bde3"
+cardDigest: "sha256:d9839b056687b93bf98f3c4d6669458a57c1d9ace06b9684c288f501cc4bded2"
 ---
 # CertificationListing
 

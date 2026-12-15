@@ -2,11 +2,11 @@
 id: "pred:CONTAINS_PACKAGE"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CONTAINS_PACKAGE"]
 aliases: ["contains package"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:dc02c503ae152aab9c7e1a8cf4a20e2f5275e0304e6115ce78b37471485539bf"
+cardDigest: "sha256:4adb02d7626ba0b03cfd0038188681c726ede6208379db1b0ae72e32f6789fbc"
 ---
 # Predicate CONTAINS_PACKAGE
 

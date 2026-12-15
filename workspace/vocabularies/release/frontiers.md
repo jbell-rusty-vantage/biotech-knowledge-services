@@ -2,11 +2,11 @@
 id: "vocab:frontiers"
 kind: "vocabulary"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/frontiers.yaml"]
 aliases: ["frontiers","frontiers"]
 capabilities: ["get"]
-cardDigest: "sha256:ddebec6bc72350dec36ab8a9bc2d716c835e2fa0c81d085c1621dcd996d50e0a"
+cardDigest: "sha256:9cd3705402558e58b8778256270c823ca1c045c522755e4879a6ca87ae561b3f"
 ---
 # Vocabulary frontiers
 

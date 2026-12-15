@@ -2,11 +2,11 @@
 id: "pred:DEVELOPED_BY"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DEVELOPED_BY"]
 aliases: ["developed by"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:42340c4bf46f97554462fe7bc6d9f669c72928c8acf2770c4b3ac423c97be722"
+cardDigest: "sha256:aa4a6065f33553d31c044779d2456e8de087f0d20e9ea6980860791384cd71b0"
 ---
 # Predicate DEVELOPED_BY
 

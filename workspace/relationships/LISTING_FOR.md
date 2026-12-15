@@ -2,11 +2,11 @@
 id: "rel:LISTING_FOR"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#LISTING_FOR","release:rules/temporal-rules.yaml#LISTING_FOR","release:sdl/modules/D6.graphql#L444-L475 (MerchantListing)"]
 aliases: ["listing for","rel:LISTS_PRODUCT","LISTS_PRODUCT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:881c9ec01b98a1a6baa55606418df1d48df8043d134a5aa84803a58270f9fb00"
+cardDigest: "sha256:e8f29ea574001c6610ae7cb90d93f4946c3540c8eafd68be29067526c9975cc1"
 ---
 # Relationship LISTING_FOR
 

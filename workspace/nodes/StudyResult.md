@@ -2,11 +2,11 @@
 id: "node:StudyResult"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L752-L811","release:registers/node-register.yaml#StudyResult","release:workspace-inputs/identity-rules.yaml#StudyResult"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L758-L817","release:registers/node-register.yaml#StudyResult","release:workspace-inputs/identity-rules.yaml#StudyResult"]
 aliases: ["study result","study-result","studyresult","node:AdverseEventResult","AdverseEventResult"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:c94e2866d9251dd04ced306cabdfe8b49ce4d7d3825b92704fdd26ac03b7241f"
+cardDigest: "sha256:bca8ac3a25e7207f5ac1737c2b55ea0147e646328aad1090cabd7d4790fc014f"
 ---
 # StudyResult
 
@@ -33,55 +33,55 @@ Purpose: one reported number set for one outcome definition, one arm set, one an
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L756 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L757 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L762 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L763 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D3.graphql:L758 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L760 |
-| `resultKind` | [StudyResultKind](../vocabularies/StudyResultKind.md) | yes | create+update |  | D3.graphql:L763 |
-| `analysisKind` | [AnalysisKind](../vocabularies/AnalysisKind.md) | yes | create+update |  | D3.graphql:L764 |
-| `comparisonKind` | [ComparisonKind](../vocabularies/ComparisonKind.md) | yes | create+update |  | D3.graphql:L765 |
-| `statisticalConclusion` | [StatisticalConclusion](../vocabularies/StatisticalConclusion.md) | yes | create+update |  | D3.graphql:L766 |
-| `direction` | [EstimateDirection](../vocabularies/EstimateDirection.md) |  | create+update | Direction of the point estimate (EstimateDirection: neutral, never benefit / harm). | D3.graphql:L768 |
-| `analysisPopulation` | [AnalysisSetKind](../vocabularies/AnalysisSetKind.md) |  | create+update |  | D3.graphql:L769 |
-| `sampleSize` | `Int` |  | create+update |  | D3.graphql:L770 |
-| `estimate` | `Float` |  | create+update |  | D3.graphql:L771 |
-| `estimateQualifier` | [EstimateQualifier](../vocabularies/EstimateQualifier.md) |  | create+update |  | D3.graphql:L772 |
-| `unitCode` | `String` |  | create+update | UCUM unit of estimate and interval. | D3.graphql:L774 |
-| `dispersionKind` | [DispersionKind](../vocabularies/DispersionKind.md) |  | create+update |  | D3.graphql:L775 |
-| `dispersionValue` | `Float` |  | create+update | SD or SE value when dispersionKind is STANDARD_DEVIATION or STANDARD_ERROR. | D3.graphql:L777 |
-| `intervalLower` | `Float` |  | create+update | Bounds of a CI, IQR or full range (pinned ciLower / ciUpper). | D3.graphql:L779 |
-| `intervalUpper` | `Float` |  | create+update |  | D3.graphql:L780 |
-| `ciLevel` | `Float` |  | create+update | Confidence level of a CI (0.95). | D3.graphql:L782 |
-| `pValue` | `Float` |  | create+update |  | D3.graphql:L783 |
-| `pValueText` | `String` |  | create+update | p as printed ('<0.001', '0.611'). | D3.graphql:L785 |
-| `multiplicityAdjusted` | `Boolean` |  | create+update |  | D3.graphql:L786 |
-| `subgroupLabel` | `String` |  | create+update | Subgroup the result is restricted to, as stated ('female', 'site: UM', 'highest p16 tertile'); null = the whole analysis population (replaces pinned… | D3.graphql:L788 |
-| `comparatorArmKey` | `String` |  | create+update | armKey of the reference arm of a BETWEEN_ARM comparison. | D3.graphql:L790 |
-| `timepointText` | `String` |  | create+update |  | D3.graphql:L791 |
-| `resultText` | `String` |  | create+update | Verbatim result sentence or cell text. | D3.graphql:L793 |
-| `seriousness` | [AeSeriousness](../vocabularies/AeSeriousness.md) |  | create+update |  | D3.graphql:L794 |
-| `participantsAffected` | `Int` |  | create+update |  | D3.graphql:L795 |
-| `participantsAtRisk` | `Int` |  | create+update |  | D3.graphql:L796 |
-| `eventCount` | `Int` |  | create+update |  | D3.graphql:L797 |
-| `collectionMethod` | [AeCollectionMethod](../vocabularies/AeCollectionMethod.md) |  | create+update |  | D3.graphql:L798 |
+| `name` | `String` |  | create+update |  | D3.graphql:L764 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L766 |
+| `resultKind` | [StudyResultKind](../vocabularies/StudyResultKind.md) | yes | create+update |  | D3.graphql:L769 |
+| `analysisKind` | [AnalysisKind](../vocabularies/AnalysisKind.md) | yes | create+update |  | D3.graphql:L770 |
+| `comparisonKind` | [ComparisonKind](../vocabularies/ComparisonKind.md) | yes | create+update |  | D3.graphql:L771 |
+| `statisticalConclusion` | [StatisticalConclusion](../vocabularies/StatisticalConclusion.md) | yes | create+update |  | D3.graphql:L772 |
+| `direction` | [EstimateDirection](../vocabularies/EstimateDirection.md) |  | create+update | Direction of the point estimate (EstimateDirection: neutral, never benefit / harm). | D3.graphql:L774 |
+| `analysisPopulation` | [AnalysisSetKind](../vocabularies/AnalysisSetKind.md) |  | create+update |  | D3.graphql:L775 |
+| `sampleSize` | `Int` |  | create+update |  | D3.graphql:L776 |
+| `estimate` | `Float` |  | create+update |  | D3.graphql:L777 |
+| `estimateQualifier` | [EstimateQualifier](../vocabularies/EstimateQualifier.md) |  | create+update |  | D3.graphql:L778 |
+| `unitCode` | `String` |  | create+update | UCUM unit of estimate and interval. | D3.graphql:L780 |
+| `dispersionKind` | [DispersionKind](../vocabularies/DispersionKind.md) |  | create+update |  | D3.graphql:L781 |
+| `dispersionValue` | `Float` |  | create+update | SD or SE value when dispersionKind is STANDARD_DEVIATION or STANDARD_ERROR. | D3.graphql:L783 |
+| `intervalLower` | `Float` |  | create+update | Bounds of a CI, IQR or full range (pinned ciLower / ciUpper). | D3.graphql:L785 |
+| `intervalUpper` | `Float` |  | create+update |  | D3.graphql:L786 |
+| `ciLevel` | `Float` |  | create+update | Confidence level of a CI (0.95). | D3.graphql:L788 |
+| `pValue` | `Float` |  | create+update |  | D3.graphql:L789 |
+| `pValueText` | `String` |  | create+update | p as printed ('<0.001', '0.611'). | D3.graphql:L791 |
+| `multiplicityAdjusted` | `Boolean` |  | create+update |  | D3.graphql:L792 |
+| `subgroupLabel` | `String` |  | create+update | Subgroup the result is restricted to, as stated ('female', 'site: UM', 'highest p16 tertile'); null = the whole analysis population (replaces pinned… | D3.graphql:L794 |
+| `comparatorArmKey` | `String` |  | create+update | armKey of the reference arm of a BETWEEN_ARM comparison. | D3.graphql:L796 |
+| `timepointText` | `String` |  | create+update |  | D3.graphql:L797 |
+| `resultText` | `String` |  | create+update | Verbatim result sentence or cell text. | D3.graphql:L799 |
+| `seriousness` | [AeSeriousness](../vocabularies/AeSeriousness.md) |  | create+update |  | D3.graphql:L800 |
+| `participantsAffected` | `Int` |  | create+update |  | D3.graphql:L801 |
+| `participantsAtRisk` | `Int` |  | create+update |  | D3.graphql:L802 |
+| `eventCount` | `Int` |  | create+update |  | D3.graphql:L803 |
+| `collectionMethod` | [AeCollectionMethod](../vocabularies/AeCollectionMethod.md) |  | create+update |  | D3.graphql:L804 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L761 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L762 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L767 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L768 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L759 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L765 |
 
 ## Outgoing relationships (6)
 
@@ -168,6 +168,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L752-L811`
+- `release:sdl/modules/D3.graphql#L758-L817`
 - `release:registers/node-register.yaml#StudyResult`
 - `release:workspace-inputs/identity-rules.yaml#StudyResult`

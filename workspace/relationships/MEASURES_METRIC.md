@@ -2,11 +2,11 @@
 id: "rel:MEASURES_METRIC"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#MEASURES_METRIC","release:rules/temporal-rules.yaml#MEASURES_METRIC","release:sdl/modules/D4.graphql#L379-L418 (LabTest)"]
 aliases: ["measures metric"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:8ce35f28d4141140a9794d64addbf177c3a4d53f4855f67208a5859eac0ecfc3"
+cardDigest: "sha256:5fa7629ffc2c37fad7fbb5553f278ee958249000af0c8d4542cbe5f16c97fd6d"
 ---
 # Relationship MEASURES_METRIC
 

@@ -2,11 +2,11 @@
 id: "rel:BLOCKED_BY"
 kind: "relationship"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#BLOCKED_BY","release:rules/temporal-rules.yaml#BLOCKED_BY","release:sdl/modules/D10.graphql#L187-L247 (ReportItem)"]
 aliases: ["blocked by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:173a1ba99f11450f16c3c23f361003674e1820de66646a764e73cb4f78c9dbd2"
+cardDigest: "sha256:1319276eb70699157af8532174d459e090a2b8cae1c9dafba260b54c542f87a6"
 ---
 # Relationship BLOCKED_BY
 

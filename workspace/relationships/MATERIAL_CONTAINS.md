@@ -2,11 +2,11 @@
 id: "rel:MATERIAL_CONTAINS"
 kind: "relationship"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#MATERIAL_CONTAINS","release:rules/temporal-rules.yaml#MATERIAL_CONTAINS","release:sdl/modules/D1.graphql#L305-L350 (IngredientMaterial)"]
 aliases: ["material contains","rel:PROVIDES_CONSTITUENT","rel:QUANTITATIVELY_CONTAINS","PROVIDES_CONSTITUENT","QUANTITATIVELY_CONTAINS"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:694ac83fa4b1416805a8d105b196fc8539947f363f4836e5e4f29f69c6d611a1"
+cardDigest: "sha256:39f4e89b0f4ce854d839cde83eecd0c1de8d5cdeebef8aee1468a5f12fd4e81c"
 ---
 # Relationship MATERIAL_CONTAINS
 

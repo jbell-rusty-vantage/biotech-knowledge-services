@@ -2,11 +2,11 @@
 id: "pred:PHYSICAL_FORM"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PHYSICAL_FORM"]
 aliases: ["physical form"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:9a6f7efd07dd01e142a77d33acb8f68505613104c95089a509a5b9370d1eb882"
+cardDigest: "sha256:a653b3aae9c326a602b0d43d4d703ac2f7e25fa44f3ad31a05cc694dec90dfeb"
 ---
 # Predicate PHYSICAL_FORM
 

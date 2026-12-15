@@ -2,11 +2,11 @@
 id: "edge:MechanismReferenceProperties"
 kind: "edge-properties"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L182-L191"]
 aliases: ["mechanism reference properties"]
 capabilities: ["get"]
-cardDigest: "sha256:6988acdb75dd7fed9043a6f77c53a24e24fce3155f8a826298540a0e1f5b16a9"
+cardDigest: "sha256:73f188b4df71f856fdb3b43d9e9bf3e389468d0f02638c7367c0525c34037428"
 ---
 # Edge properties MechanismReferenceProperties
 

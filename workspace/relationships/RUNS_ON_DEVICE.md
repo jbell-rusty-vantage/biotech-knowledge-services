@@ -2,11 +2,11 @@
 id: "rel:RUNS_ON_DEVICE"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#RUNS_ON_DEVICE","release:rules/temporal-rules.yaml#RUNS_ON_DEVICE","release:sdl/modules/D4.graphql#L475-L520 (AlgorithmVersion)"]
 aliases: ["runs on device","rel:FIRMWARE_VERSION_OF","rel:RUNS_FIRMWARE_VERSION","FIRMWARE_VERSION_OF","RUNS_FIRMWARE_VERSION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:a51a1f10779f2a7a9d5eebbade042a88cda0393c460e8b6d7547238b27ded54d"
+cardDigest: "sha256:30764f8871b0f8ee3422e321aab58db3c5003fa92522f97f4a581b992d9c6240"
 ---
 # Relationship RUNS_ON_DEVICE
 

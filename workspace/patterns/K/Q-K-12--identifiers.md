@@ -2,11 +2,11 @@
 id: "pattern:K/Q-K-12#identifiers"
 kind: "pattern"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:query-catalog/catalog.json#K/Q-K-12#identifiers"]
 aliases: ["k/q-k-12#identifiers","Q-K-12"]
 capabilities: ["get","pattern","read:template"]
-cardDigest: "sha256:2a23961a5bf3e97c8c8ed80930911d1a95a14420704090024bcc280cd48affd0"
+cardDigest: "sha256:fb3a523681f2fddff9b90f37a6c3de2a01e0b10a0806b19dbdf15d17d5398fc3"
 ---
 # Pattern K/Q-K-12#identifiers
 

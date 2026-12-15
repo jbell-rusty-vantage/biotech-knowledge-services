@@ -2,11 +2,11 @@
 id: "pred:HAS_REVISION_STATUS"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_REVISION_STATUS"]
 aliases: ["has revision status"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:296d0a4fe50798d7d44f75b809007c5d883c5ad42172034427b4618ab45e6174"
+cardDigest: "sha256:b5959866b9c0411b7e019014defb55a76c060514a7aa851d2d691c9d78c63e50"
 ---
 # Predicate HAS_REVISION_STATUS
 

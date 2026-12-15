@@ -2,11 +2,11 @@
 id: "rel:DECLARES_COMPONENT"
 kind: "relationship"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#DECLARES_COMPONENT","release:rules/temporal-rules.yaml#DECLARES_COMPONENT","release:sdl/modules/D6.graphql#L384-L433 (LabelVersion)"]
 aliases: ["declares component","rel:DECLARATION_IDENTIFIES_MATERIAL","rel:HAS_INGREDIENT_COMPONENT","rel:USES_MATERIAL","DECLARATION_IDENTIFIES_MATERIAL","HAS_INGREDIENT_COMPONENT","USES_MATERIAL"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:69ed211d18ae6c6f16acbb701ad96f8e20bd950985c18693d2f62e60efe74548"
+cardDigest: "sha256:fd31d2ad9aca59496e4b1cd92e1d4804edee12ff21008579651f2af507ea886b"
 ---
 # Relationship DECLARES_COMPONENT
 

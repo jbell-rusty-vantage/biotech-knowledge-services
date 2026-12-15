@@ -2,11 +2,11 @@
 id: "rel:HAS_ACTIVE_MOIETY"
 kind: "relationship"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_ACTIVE_MOIETY","release:rules/temporal-rules.yaml#HAS_ACTIVE_MOIETY","release:sdl/modules/D1.graphql#L256-L285 (ChemicalSubstance)"]
 aliases: ["has active moiety"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:8d1aeb8d40a93247c1bef24233fef5bca6443af16daf7842c92df5537fe76a51"
+cardDigest: "sha256:4c05750272ab08ed413754f59c052a7c0e3fe0361591dfb6232a8f1615674aa5"
 ---
 # Relationship HAS_ACTIVE_MOIETY
 

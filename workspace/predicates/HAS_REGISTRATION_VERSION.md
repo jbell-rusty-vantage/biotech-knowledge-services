@@ -2,11 +2,11 @@
 id: "pred:HAS_REGISTRATION_VERSION"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_REGISTRATION_VERSION"]
 aliases: ["has registration version"]
 capabilities: ["get","neighbors","propose:state.attach"]
-cardDigest: "sha256:041cbfc50465c67c0686bde1722af781afa674fad9c0428570d21e1438dd0231"
+cardDigest: "sha256:e72e7707c3c612d59f4577fe6ea022968989d6e5eb98f3d07c662dc71a8f32f4"
 ---
 # Predicate HAS_REGISTRATION_VERSION
 

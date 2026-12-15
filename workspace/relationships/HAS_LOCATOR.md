@@ -2,11 +2,11 @@
 id: "rel:HAS_LOCATOR"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_LOCATOR","release:rules/temporal-rules.yaml#HAS_LOCATOR","release:sdl/modules/kernel.graphql#L633-L671 (SourceLocator)"]
 aliases: ["has locator"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:ad0da02aa136ed9ae8ab31af6bc4c00f12816eec719b047b93637f4f13d39c73"
+cardDigest: "sha256:2797edb75b3784dae5cde82b3babf5a87fb4f99efa372b84fcb2747201783fa2"
 ---
 # Relationship HAS_LOCATOR
 

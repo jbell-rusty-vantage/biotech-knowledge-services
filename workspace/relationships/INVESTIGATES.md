@@ -2,11 +2,11 @@
 id: "rel:INVESTIGATES"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#INVESTIGATES","release:rules/temporal-rules.yaml#INVESTIGATES","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#INVESTIGATES","release:rules/temporal-rules.yaml#INVESTIGATES","release:sdl/modules/D3.graphql#L432-L484 (Study)"]
 aliases: ["investigates"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:1465dc34ab267de9e0da4228c837864be65b8d47f5c45a5d0936862d90143de4"
+cardDigest: "sha256:e2f01e229e1a274f743cbb0cc6f35f6d94a4422623ab6b544eb8c484c1214873"
 ---
 # Relationship INVESTIGATES
 
@@ -72,4 +72,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#INVESTIGATES`
 - `release:rules/temporal-rules.yaml#INVESTIGATES`
-- `release:sdl/modules/D3.graphql#L426-L478 (Study)`
+- `release:sdl/modules/D3.graphql#L432-L484 (Study)`

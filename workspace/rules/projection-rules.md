@@ -2,11 +2,11 @@
 id: "rule:projection-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:rules/projection-rules.yaml"]
 aliases: ["projection-rules","projection rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:0f143fa49303cda293c4c81bd0e2dbddb1e1e1607b086bbfce15f29c8f6ffd5f"
+cardDigest: "sha256:65203eb2adc610ae99e86a619e405bf0586f7d47d0647a9786a0782fca43bfc0"
 ---
 # Projection rules
 

@@ -2,11 +2,11 @@
 id: "rel:HAS_POPULATION"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_POPULATION","release:rules/temporal-rules.yaml#HAS_POPULATION","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_POPULATION","release:rules/temporal-rules.yaml#HAS_POPULATION","release:sdl/modules/D3.graphql#L432-L484 (Study)"]
 aliases: ["has population","rel:HAS_ANALYZED_COHORT","rel:HAS_ELIGIBLE_POPULATION","rel:HAS_ENROLLED_COHORT","HAS_ANALYZED_COHORT","HAS_ELIGIBLE_POPULATION","HAS_ENROLLED_COHORT"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:fc3637647d1354f78f2ce2ecae8351c2f22c93b083158c844e2d83f2186007de"
+cardDigest: "sha256:ee152f9966d56320807d85f0561419782192641b297f73e1638af57832d9ad02"
 ---
 # Relationship HAS_POPULATION
 
@@ -74,4 +74,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_POPULATION`
 - `release:rules/temporal-rules.yaml#HAS_POPULATION`
-- `release:sdl/modules/D3.graphql#L426-L478 (Study)`
+- `release:sdl/modules/D3.graphql#L432-L484 (Study)`

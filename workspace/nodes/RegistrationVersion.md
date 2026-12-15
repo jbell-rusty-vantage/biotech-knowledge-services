@@ -2,11 +2,11 @@
 id: "node:RegistrationVersion"
 kind: "node"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L498-L552","release:registers/node-register.yaml#RegistrationVersion","release:workspace-inputs/identity-rules.yaml#RegistrationVersion"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L504-L558","release:registers/node-register.yaml#RegistrationVersion","release:workspace-inputs/identity-rules.yaml#RegistrationVersion"]
 aliases: ["registration version","registration-version","registrationversion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert"]
-cardDigest: "sha256:7f1f3293e11512e4080f536272ba2ee98816d116e218340e64f949ce5ca0c9a6"
+cardDigest: "sha256:cea8cccc0740c7646674d948775f54f49f1b167d239d5740b2dc40ed9e3d1a2f"
 ---
 # RegistrationVersion
 
@@ -33,65 +33,65 @@ Purpose: one version of one registration as a registry stated it at a point in v
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `id` | `ID!` | yes | create+update |  | D3.graphql:L502 |
-| `uid` | `String!` | yes | create+update |  | D3.graphql:L503 |
+| `id` | `ID!` | yes | create+update |  | D3.graphql:L508 |
+| `uid` | `String!` | yes | create+update |  | D3.graphql:L509 |
 
 ### Core
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `name` | `String` |  | create+update |  | D3.graphql:L504 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L506 |
-| `registry` | [RegistryKind](../vocabularies/RegistryKind.md) | yes | create+update |  | D3.graphql:L509 |
-| `registrationId` | `String!` | yes | create+update | Registration number as issued (NCT01038583, ISRCTN83772183). | D3.graphql:L511 |
-| `versionNumber` | `Int` |  | create+update | Registry's own version counter when it has one. | D3.graphql:L513 |
-| `versionDate` | `DateTime` |  | create+update | Date the registry says this version took effect (CTG update posted, ISRCTN amendment date). | D3.graphql:L515 |
-| `versionDatePrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L516 |
-| `populatingMode` | [VersionPopulatingMode](../vocabularies/VersionPopulatingMode.md) | yes | create+update |  | D3.graphql:L517 |
-| `payloadHash` | `String!` | yes | create+update | sha256:<hex> over the normalized version payload. | D3.graphql:L519 |
-| `officialTitle` | `String` |  | create+update |  | D3.graphql:L520 |
-| `acronym` | `String` |  | create+update |  | D3.graphql:L521 |
-| `overallStatus` | [RegistryStatus](../vocabularies/RegistryStatus.md) |  | create+update |  | D3.graphql:L522 |
-| `overallStatusVerbatim` | `String` |  | create+update |  | D3.graphql:L523 |
-| `studyTypeVerbatim` | `String` |  | create+update | Study type as the registry states it (CTG 'OBSERVATIONAL' for ASPREE vs ISRCTN 'Randomized controlled trial'; Q-D3-15). | D3.graphql:L525 |
-| `whyStopped` | `String` |  | create+update |  | D3.graphql:L526 |
-| `enrollmentCount` | `Int` |  | create+update |  | D3.graphql:L527 |
-| `enrollmentCountType` | [EnrollmentCountType](../vocabularies/EnrollmentCountType.md) |  | create+update |  | D3.graphql:L528 |
-| `firstSubmittedDate` | `DateTime` |  | create+update |  | D3.graphql:L529 |
-| `startDate` | `DateTime` |  | create+update |  | D3.graphql:L530 |
-| `startDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L531 |
-| `primaryCompletionDate` | `DateTime` |  | create+update |  | D3.graphql:L532 |
-| `primaryCompletionDatePrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L533 |
-| `primaryCompletionDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L534 |
-| `completionDate` | `DateTime` |  | create+update |  | D3.graphql:L535 |
-| `completionDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L536 |
-| `resultsPosted` | `Boolean` |  | create+update |  | D3.graphql:L537 |
-| `resultsFirstPostedDate` | `DateTime` |  | create+update |  | D3.graphql:L538 |
-| `resultsSubmissionEvents` | `[String!]` |  | create+update | Results submission events as stated (CTG annotation), e.g. RELEASE:2018-03-14, RESET:2018-10-12. | D3.graphql:L540 |
-| `phase` | [TrialPhase](../vocabularies/TrialPhase.md)[] |  | create+update |  | D3.graphql:L541 |
-| `allocation` | [AllocationKind](../vocabularies/AllocationKind.md) |  | create+update |  | D3.graphql:L542 |
-| `masking` | [MaskingKind](../vocabularies/MaskingKind.md) |  | create+update |  | D3.graphql:L543 |
-| `primaryPurpose` | `String` |  | create+update |  | D3.graphql:L544 |
-| `interventionModel` | `String` |  | create+update |  | D3.graphql:L545 |
-| `conditionsVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L546 |
-| `interventionNamesVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L547 |
-| `sponsorNameVerbatim` | `String` |  | create+update |  | D3.graphql:L548 |
-| `collaboratorNamesVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L549 |
-| `funderNamesVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L550 |
-| `siteCountries` | `[String!]` |  | create+update |  | D3.graphql:L551 |
+| `name` | `String` |  | create+update |  | D3.graphql:L510 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L512 |
+| `registry` | [RegistryKind](../vocabularies/RegistryKind.md) | yes | create+update |  | D3.graphql:L515 |
+| `registrationId` | `String!` | yes | create+update | Registration number as issued (NCT01038583, ISRCTN83772183). | D3.graphql:L517 |
+| `versionNumber` | `Int` |  | create+update | Registry's own version counter when it has one. | D3.graphql:L519 |
+| `versionDate` | `DateTime` |  | create+update | Date the registry says this version took effect (CTG update posted, ISRCTN amendment date). | D3.graphql:L521 |
+| `versionDatePrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L522 |
+| `populatingMode` | [VersionPopulatingMode](../vocabularies/VersionPopulatingMode.md) | yes | create+update |  | D3.graphql:L523 |
+| `payloadHash` | `String!` | yes | create+update | sha256:<hex> over the normalized version payload. | D3.graphql:L525 |
+| `officialTitle` | `String` |  | create+update |  | D3.graphql:L526 |
+| `acronym` | `String` |  | create+update |  | D3.graphql:L527 |
+| `overallStatus` | [RegistryStatus](../vocabularies/RegistryStatus.md) |  | create+update |  | D3.graphql:L528 |
+| `overallStatusVerbatim` | `String` |  | create+update |  | D3.graphql:L529 |
+| `studyTypeVerbatim` | `String` |  | create+update | Study type as the registry states it (CTG 'OBSERVATIONAL' for ASPREE vs ISRCTN 'Randomized controlled trial'; Q-D3-15). | D3.graphql:L531 |
+| `whyStopped` | `String` |  | create+update |  | D3.graphql:L532 |
+| `enrollmentCount` | `Int` |  | create+update |  | D3.graphql:L533 |
+| `enrollmentCountType` | [EnrollmentCountType](../vocabularies/EnrollmentCountType.md) |  | create+update |  | D3.graphql:L534 |
+| `firstSubmittedDate` | `DateTime` |  | create+update |  | D3.graphql:L535 |
+| `startDate` | `DateTime` |  | create+update |  | D3.graphql:L536 |
+| `startDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L537 |
+| `primaryCompletionDate` | `DateTime` |  | create+update |  | D3.graphql:L538 |
+| `primaryCompletionDatePrecision` | [TimePrecision](../vocabularies/TimePrecision.md) |  | create+update |  | D3.graphql:L539 |
+| `primaryCompletionDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L540 |
+| `completionDate` | `DateTime` |  | create+update |  | D3.graphql:L541 |
+| `completionDateType` | [RegistryDateType](../vocabularies/RegistryDateType.md) |  | create+update |  | D3.graphql:L542 |
+| `resultsPosted` | `Boolean` |  | create+update |  | D3.graphql:L543 |
+| `resultsFirstPostedDate` | `DateTime` |  | create+update |  | D3.graphql:L544 |
+| `resultsSubmissionEvents` | `[String!]` |  | create+update | Results submission events as stated (CTG annotation), e.g. RELEASE:2018-03-14, RESET:2018-10-12. | D3.graphql:L546 |
+| `phase` | [TrialPhase](../vocabularies/TrialPhase.md)[] |  | create+update |  | D3.graphql:L547 |
+| `allocation` | [AllocationKind](../vocabularies/AllocationKind.md) |  | create+update |  | D3.graphql:L548 |
+| `masking` | [MaskingKind](../vocabularies/MaskingKind.md) |  | create+update |  | D3.graphql:L549 |
+| `primaryPurpose` | `String` |  | create+update |  | D3.graphql:L550 |
+| `interventionModel` | `String` |  | create+update |  | D3.graphql:L551 |
+| `conditionsVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L552 |
+| `interventionNamesVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L553 |
+| `sponsorNameVerbatim` | `String` |  | create+update |  | D3.graphql:L554 |
+| `collaboratorNamesVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L555 |
+| `funderNamesVerbatim` | `[String!]` |  | create+update |  | D3.graphql:L556 |
+| `siteCountries` | `[String!]` |  | create+update |  | D3.graphql:L557 |
 
 ### Temporal
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L507 |
-| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L508 |
+| `createdAt` | `DateTime` |  | create+update |  | D3.graphql:L513 |
+| `updatedAt` | `DateTime` |  | create+update |  | D3.graphql:L514 |
 
 ### Operational
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L505 |
+| `privacyClass` | [PrivacyClass](../vocabularies/PrivacyClass.md) |  | create+update |  | D3.graphql:L511 |
 
 ## Outgoing relationships (2)
 
@@ -176,6 +176,6 @@ Predicates whose registered subject or object type is this type or an interface 
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L498-L552`
+- `release:sdl/modules/D3.graphql#L504-L558`
 - `release:registers/node-register.yaml#RegistrationVersion`
 - `release:workspace-inputs/identity-rules.yaml#RegistrationVersion`

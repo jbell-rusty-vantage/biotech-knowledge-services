@@ -2,11 +2,11 @@
 id: "enum:AssessmentKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L454-L472"]
 aliases: ["assessment kind"]
 capabilities: ["get"]
-cardDigest: "sha256:49035b356777e6a59b90f29e87be89872859d8343ccf50aad56c9a258b0fc940"
+cardDigest: "sha256:d2987b998a37894d4199fe2786994b689724847c43567b50529e19871f361cb4"
 ---
 # Enum AssessmentKind
 

@@ -2,11 +2,11 @@
 id: "rel:HAS_OBJECT"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_OBJECT","release:rules/temporal-rules.yaml#HAS_OBJECT","release:sdl/modules/kernel.graphql#L710-L805 (Assertion)"]
 aliases: ["has object"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:acbf8d23c10706edff93f3da7f13ce51a05b956c964491e2ab2e318349794586"
+cardDigest: "sha256:10b38a3cfcda43726f08db3b5de72cbb3c0fd15f4e07a348c3b633f7b5d1caea"
 ---
 # Relationship HAS_OBJECT
 

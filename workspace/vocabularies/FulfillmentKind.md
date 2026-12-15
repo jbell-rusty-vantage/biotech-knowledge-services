@@ -2,11 +2,11 @@
 id: "enum:FulfillmentKind"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L248-L254"]
 aliases: ["fulfillment kind"]
 capabilities: ["get"]
-cardDigest: "sha256:ef98b8f3c031dabee8efb69d152d9b6d5a4deee9edf23ec1586283b2522b20f5"
+cardDigest: "sha256:946c390a877eb24a114337d45d6ba11487d1b9788dc61b27b7107573156e3e87"
 ---
 # Enum FulfillmentKind
 

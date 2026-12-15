@@ -2,11 +2,11 @@
 id: "rel:HAS_ANALYTE"
 kind: "relationship"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HAS_ANALYTE","release:rules/temporal-rules.yaml#HAS_ANALYTE","release:sdl/modules/D4.graphql#L292-L319 (Biomarker)"]
 aliases: ["has analyte"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:cc561389a61b179111940b91938d5f4ebae0f91dc04f54e39f8c5c51a74ad694"
+cardDigest: "sha256:6cf547815f98d4c88e673cc9aa83e9ec73cd46b7db2fb5a06158fdce4d149b58"
 ---
 # Relationship HAS_ANALYTE
 

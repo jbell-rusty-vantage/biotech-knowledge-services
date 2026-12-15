@@ -2,11 +2,11 @@
 id: "pred:REPORTS_ADVERSE_EXPERIENCE"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTS_ADVERSE_EXPERIENCE"]
 aliases: ["reports adverse experience"]
 capabilities: ["get"]
-cardDigest: "sha256:cf2bd1a4e80794a4fcd0971dd1493e0aaf8be23aabe120dda9b0bd432eb9c7e2"
+cardDigest: "sha256:7a8abd850de208269afebd5eb818cdb2c275eadee817d924553369046e7cde93"
 ---
 # Predicate REPORTS_ADVERSE_EXPERIENCE
 

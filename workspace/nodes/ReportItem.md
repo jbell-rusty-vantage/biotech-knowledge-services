@@ -2,11 +2,11 @@
 id: "node:ReportItem"
 kind: "node"
 module: "D10"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D10.graphql#L187-L247","release:registers/node-register.yaml#ReportItem","release:workspace-inputs/identity-rules.yaml#ReportItem"]
 aliases: ["report item","report-item","reportitem"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:62030d8a057f16fc6363c86c9b6d325dc38fbb8924155c68c39525d8c31e4254"
+cardDigest: "sha256:98d8594206e5d24cae25d798a41624caaca208f250fe558f3818bf076356e4a4"
 ---
 # ReportItem
 

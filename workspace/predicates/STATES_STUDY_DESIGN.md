@@ -2,11 +2,11 @@
 id: "pred:STATES_STUDY_DESIGN"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATES_STUDY_DESIGN"]
 aliases: ["states study design"]
 capabilities: ["get"]
-cardDigest: "sha256:38a75b7fc51be228e0ff0a033ffb348d2efde5845ec326a4ddc221d4111b309c"
+cardDigest: "sha256:0c6b21e98ac5d8c37f3c927a49395c4737afb61c5de3ceaf8d49a61b26f86401"
 ---
 # Predicate STATES_STUDY_DESIGN
 

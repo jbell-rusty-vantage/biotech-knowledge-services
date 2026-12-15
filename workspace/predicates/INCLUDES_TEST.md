@@ -2,11 +2,11 @@
 id: "pred:INCLUDES_TEST"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INCLUDES_TEST"]
 aliases: ["includes test"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:28a9bd7a9038be81af1bc7bc093c6a7243fa4d50b8a58c4a030914b8fb61e7a0"
+cardDigest: "sha256:5303360e7cc11663bca71d3f2984237c808b3fcbdede39e41707124bd1c6753a"
 ---
 # Predicate INCLUDES_TEST
 

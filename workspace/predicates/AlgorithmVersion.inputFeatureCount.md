@@ -2,11 +2,11 @@
 id: "pred:AlgorithmVersion.inputFeatureCount"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#AlgorithmVersion.inputFeatureCount"]
 aliases: ["algorithmversion.inputfeaturecount"]
 capabilities: ["get"]
-cardDigest: "sha256:fb778a1f2486d7fe76abc79eace51d33dd1ba78e740ab220e5cadc02f6e40124"
+cardDigest: "sha256:16d3866270c3aa18d753c138827a8a9efc008d42015f692b106ab6e5dc3052d8"
 ---
 # Predicate AlgorithmVersion.inputFeatureCount
 

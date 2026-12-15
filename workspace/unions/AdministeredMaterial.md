@@ -2,11 +2,11 @@
 id: "union:AdministeredMaterial"
 kind: "union"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L395-L395"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L401-L401"]
 aliases: ["administered material"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:2b1aba0a114e6db0f4fd991bd1ee33aefe7f87c312c5144bcca4f136a74c8921"
+cardDigest: "sha256:c7e5dedb5b90f545c7ad62452666b0ec2e1d32830b93e08b9008644d0cef1f49"
 ---
 # Union AdministeredMaterial
 

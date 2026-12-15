@@ -2,11 +2,11 @@
 id: "pred:QUANTITY"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#QUANTITY"]
 aliases: ["quantity"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:2e6ebf402cd0b80a21c3de300657b16025f657b6ed527ba5e195b9c84d4ebee3"
+cardDigest: "sha256:93ba0d98468090ff3b008578d0ab047493500c36fc22ca37451d6902662cfe48"
 ---
 # Predicate QUANTITY
 

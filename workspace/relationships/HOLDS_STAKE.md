@@ -2,11 +2,11 @@
 id: "rel:HOLDS_STAKE"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HOLDS_STAKE","release:rules/temporal-rules.yaml#HOLDS_STAKE","release:sdl/modules/D7.graphql#L312-L344 (Organization)","release:sdl/modules/D7.graphql#L359-L394 (Person)"]
 aliases: ["holds stake","rel:HOLDS_EQUITY_IN","rel:INVESTED_IN","HOLDS_EQUITY_IN","INVESTED_IN"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:16d6e9344a422eb88d83b74c4269ee8275da85643541885d61022c24ce38098c"
+cardDigest: "sha256:d39d18afbf8b1088de75688a6d4f4df3b1e08610f542beed96556fcc160dc625"
 ---
 # Relationship HOLDS_STAKE
 

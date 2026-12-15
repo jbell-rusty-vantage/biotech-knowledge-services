@@ -2,11 +2,11 @@
 id: "pred:INDICATES_CONDITION"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INDICATES_CONDITION"]
 aliases: ["indicates condition"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:3441ef90ccf0373bae024e5d89ef9629e88b94db2a199e087d93c32b75b24f00"
+cardDigest: "sha256:16a2c762aed239a4724e364b8f9ab9e2a1b1f48b0529d8a3aaa828affe01a957"
 ---
 # Predicate INDICATES_CONDITION
 

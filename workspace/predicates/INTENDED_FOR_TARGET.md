@@ -2,11 +2,11 @@
 id: "pred:INTENDED_FOR_TARGET"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INTENDED_FOR_TARGET"]
 aliases: ["intended for target"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:96688658faa8f38a9e190ac74c33631eefea932373c60ee33f21f477df1c224e"
+cardDigest: "sha256:d15b79d1291d00988ec143d108e97e91ad84c3258cb38784ba0be2363a7e55cc"
 ---
 # Predicate INTENDED_FOR_TARGET
 

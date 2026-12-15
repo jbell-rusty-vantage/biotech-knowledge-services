@@ -2,11 +2,11 @@
 id: "pred:REPORTED_MEASUREMENT_ERROR"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REPORTED_MEASUREMENT_ERROR"]
 aliases: ["reported measurement error"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c11a969f3fbf8b8ed9c175d2582fdec34f37afb5abf795286b24ce94bc3a3576"
+cardDigest: "sha256:70a9735ae2d61cc11c8ec00c7e08510ac1f163ba53e07dca5fdef00ac213199c"
 ---
 # Predicate REPORTED_MEASUREMENT_ERROR
 

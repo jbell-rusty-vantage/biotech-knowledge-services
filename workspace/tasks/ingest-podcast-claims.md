@@ -2,11 +2,11 @@
 id: "task:ingest-podcast-claims"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#ingest-podcast-claims"]
 aliases: ["ingest-podcast-claims","ingest podcast claims"]
 capabilities: ["get","slice","propose:node.upsert","propose:edge.structural","propose:edge.assert","propose:assertion.relate","propose:assertion.literal","propose:mention.stage"]
-cardDigest: "sha256:2c3ea1d77f3703c309a81ab4c3089c6c4ab3529831c79a5c17e925ca96c291c7"
+cardDigest: "sha256:af5a4df3e7c01082f46d890233823ca2dc02871080e56e1687c66f776c067a29"
 ---
 # Task: Ingest claims made in a podcast or video episode
 

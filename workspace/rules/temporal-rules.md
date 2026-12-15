@@ -2,11 +2,11 @@
 id: "rule:temporal-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:rules/temporal-rules.yaml"]
 aliases: ["temporal-rules","temporal rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:2a2fc5364622f94d6d27e1885767ea2ed499e224d7875ad42ade893be8545d53"
+cardDigest: "sha256:aa37d6b37600cc414b87c50f685f5c63e0652803fbe8a2af66764cf70d9870f6"
 ---
 # Temporal rules
 

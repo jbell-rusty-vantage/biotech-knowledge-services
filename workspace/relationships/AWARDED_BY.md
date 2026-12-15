@@ -2,11 +2,11 @@
 id: "rel:AWARDED_BY"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#AWARDED_BY","release:rules/temporal-rules.yaml#AWARDED_BY","release:sdl/modules/D7.graphql#L438-L475 (Award)"]
 aliases: ["awarded by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:320aa00ed84424cd75f6384ffdc0c81cd1c7040c4ff550c2641c75a776046e24"
+cardDigest: "sha256:d0a24961c4dd4c1cde1adbf1141f2d20c2c76a1d750dfef055d858dcadd06843"
 ---
 # Relationship AWARDED_BY
 

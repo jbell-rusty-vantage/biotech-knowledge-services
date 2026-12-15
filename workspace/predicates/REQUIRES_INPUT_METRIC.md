@@ -2,11 +2,11 @@
 id: "pred:REQUIRES_INPUT_METRIC"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#REQUIRES_INPUT_METRIC"]
 aliases: ["requires input metric"]
 capabilities: ["get","neighbors","propose:edge.structural"]
-cardDigest: "sha256:f27b7de310630bd55056d840cd87c321358c1d73954bdab5d2833794600b630f"
+cardDigest: "sha256:70fdb8715b70a6b8581990c763784900ffae685bd472589065ff1530e096d424"
 ---
 # Predicate REQUIRES_INPUT_METRIC
 

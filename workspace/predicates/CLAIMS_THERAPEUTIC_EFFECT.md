@@ -2,11 +2,11 @@
 id: "pred:CLAIMS_THERAPEUTIC_EFFECT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CLAIMS_THERAPEUTIC_EFFECT"]
 aliases: ["claims therapeutic effect"]
 capabilities: ["get"]
-cardDigest: "sha256:af0ba2e0f01154068778c74b5e1463c81d01f21195d18664c7f90f3b0977c8ad"
+cardDigest: "sha256:bad7ec5dad370834bd921e3b235232c22f4ac82f2bda5197d068d48cd6fad42c"
 ---
 # Predicate CLAIMS_THERAPEUTIC_EFFECT
 

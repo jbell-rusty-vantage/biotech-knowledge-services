@@ -2,11 +2,11 @@
 id: "rel:EVALUATES_ON"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#EVALUATES_ON","release:rules/temporal-rules.yaml#EVALUATES_ON","release:sdl/modules/D14.graphql#L158-L188 (BenchmarkVersion)"]
 aliases: ["evaluates on"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:c1b611679483e918fdede81524255666a6b2a5a215c14ccd3978b47f99c8fbf8"
+cardDigest: "sha256:881f334d2092fd9e82632950bd6aa007de0647303435a7c0f56bc28c450b71a5"
 ---
 # Relationship EVALUATES_ON
 

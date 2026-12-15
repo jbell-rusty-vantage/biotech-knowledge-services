@@ -2,11 +2,11 @@
 id: "pred:STATES_REGULATORY_STATUS"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATES_REGULATORY_STATUS"]
 aliases: ["states regulatory status"]
 capabilities: ["get"]
-cardDigest: "sha256:2f0b15353d61264d93e6d934d20ee69db714c905c4a3f258abe235a4b1318de3"
+cardDigest: "sha256:a327c28daa04061337020669b9096a62480ea1202dca4fff33a3254dd47d23f7"
 ---
 # Predicate STATES_REGULATORY_STATUS
 

@@ -2,11 +2,11 @@
 id: "pred:PART_OF_MECHANISM"
 kind: "predicate"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PART_OF_MECHANISM"]
 aliases: ["part of mechanism"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:81415f9e49cc3abfd3f64e42e326203f70bde7f2e8ab4dd7a6df57f8cc608429"
+cardDigest: "sha256:932d6725be4892daa65e144fe1c16044b0506ea4d8de05ee2b53b6ba73253777"
 ---
 # Predicate PART_OF_MECHANISM
 

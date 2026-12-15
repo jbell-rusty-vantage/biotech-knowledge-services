@@ -2,11 +2,11 @@
 id: "pred:ENDORSES_PRODUCT"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#ENDORSES_PRODUCT"]
 aliases: ["endorses product"]
 capabilities: ["get"]
-cardDigest: "sha256:89e3462017f0e56999c7d1a3a7eddf31d2fe8601afac90b2c7970fe0fc7bb28d"
+cardDigest: "sha256:b6dc1404b79bc36d66cc5945a6805ff4a3f4a1c0c27055a539b251dc7fee61d7"
 ---
 # Predicate ENDORSES_PRODUCT
 

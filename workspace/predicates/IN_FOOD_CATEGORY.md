@@ -2,11 +2,11 @@
 id: "pred:IN_FOOD_CATEGORY"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#IN_FOOD_CATEGORY"]
 aliases: ["in food category"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:2e1114af4a198dfa7d94df47361de3c1743dbfcdb11247d201e50272f043918c"
+cardDigest: "sha256:bb95609630a61a0dc00c11701f1ac7fa83c3c13ccdcd6913c8d37ba9523cd5ec"
 ---
 # Predicate IN_FOOD_CATEGORY
 

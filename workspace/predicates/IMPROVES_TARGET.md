@@ -2,11 +2,11 @@
 id: "pred:IMPROVES_TARGET"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#IMPROVES_TARGET"]
 aliases: ["improves target"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:35b151f5d30caf70123ce251aae108daaa3fe0e60b93b12d38f4ca356c87039a"
+cardDigest: "sha256:d1f0a090b117462f7c4271a9bcb497027b13932bf50179fa3396b16eb3c4f25b"
 ---
 # Predicate IMPROVES_TARGET
 

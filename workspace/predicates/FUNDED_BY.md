@@ -2,11 +2,11 @@
 id: "pred:FUNDED_BY"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#FUNDED_BY"]
 aliases: ["funded by","FUNDER_ROLE_STATEMENT","funder role statement"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:e8686a7a22d48f1faaa9312badc077d56b0440abfa3040e36853be46977605b5"
+cardDigest: "sha256:cb0bda95da25b3522df68d1781fde4cdab536e4ecefc1697dc69a09ce6382d93"
 ---
 # Predicate FUNDED_BY
 

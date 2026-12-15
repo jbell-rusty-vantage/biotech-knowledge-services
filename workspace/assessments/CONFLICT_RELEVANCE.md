@@ -2,11 +2,11 @@
 id: "asmt:CONFLICT_RELEVANCE"
 kind: "assessment"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/assessments.yaml#CONFLICT_RELEVANCE"]
 aliases: ["conflict relevance","d4.test-and-sell","d7.conflict-relevance","d8.record-date-conflict"]
 capabilities: ["get","propose:assessment.record"]
-cardDigest: "sha256:c0d75cbb62c85678e3c7a61a8cbed999cdb7c2bb94c01d387228b499b00570f9"
+cardDigest: "sha256:1049d2892daef83e973c6f484927add90b1a7de4a46a008e826878d5f36712da"
 ---
 # Assessment kind CONFLICT_RELEVANCE
 

@@ -2,11 +2,11 @@
 id: "edge:EvidenceEdgeProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L164-L172"]
 aliases: ["evidence edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:380a76d807edb5249b61d29aafc4dd411c5e2eb9939dd784d2d339731091b777"
+cardDigest: "sha256:a2e7c41f6473ccdf5e22ab141711ce5fd7fbea7ba0bfa26ef024a9aadf64a6e4"
 ---
 # Edge properties EvidenceEdgeProperties
 

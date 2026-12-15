@@ -2,11 +2,11 @@
 id: "pred:AUTHORIZES_CHANNEL"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#AUTHORIZES_CHANNEL"]
 aliases: ["authorizes channel"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:6d99bfcb32c9b914800bee68fea585427cb8d18633acbc1aea18d560e1cfc1f1"
+cardDigest: "sha256:76b3fc74599ff508d77fef48d10d4e6d41bddaf5a1dce98a2cb25f47fcc41c8a"
 ---
 # Predicate AUTHORIZES_CHANNEL
 

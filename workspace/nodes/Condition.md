@@ -2,11 +2,11 @@
 id: "node:Condition"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L410-L425","release:registers/node-register.yaml#Condition","release:workspace-inputs/identity-rules.yaml#Condition"]
 aliases: ["condition","node:AdverseEffect","node:RiskFactor","AdverseEffect","RiskFactor"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:18ee69473849b8d6865ae5068f86a7b5ae752fdb0ffb2483a406933bbcf8dce9"
+cardDigest: "sha256:b7698a243432ffbeb36ed4d536aa5cc835fd2ca7b543e302f55fba3d92072d26"
 ---
 # Condition
 

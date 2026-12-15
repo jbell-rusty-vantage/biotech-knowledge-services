@@ -2,11 +2,11 @@
 id: "dom:derived-knowledge-and-reports"
 kind: "domain"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/domains.yaml#derived-knowledge-and-reports"]
 aliases: ["derived-knowledge-and-reports","derived knowledge and reports","dom:access-and-answers"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:e038ff8788aa218971eafeaf25e3367ff4fe71bd5e35f4fb46ba9a6e6d1ef935"
+cardDigest: "sha256:15b9d94789ff291aa548a964d84fb52325c90ee57bcd543610d3516a4968b6f3"
 ---
 # Domain: Derived knowledge, reports, rankings and recommendations
 

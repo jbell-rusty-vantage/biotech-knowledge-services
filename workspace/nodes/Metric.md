@@ -2,11 +2,11 @@
 id: "node:Metric"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L330-L368","release:registers/node-register.yaml#Metric","release:workspace-inputs/identity-rules.yaml#Metric"]
 aliases: ["metric"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:5b7b1a8429bc211b48d0942a3786c923091aae92bfeef0d89364782862ab33c3"
+cardDigest: "sha256:c45272ea4d369441d14db5a6067e126e3e8ce2aeead89132ebfb8f46bc76407d"
 ---
 # Metric
 

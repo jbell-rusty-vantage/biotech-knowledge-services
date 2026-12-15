@@ -2,11 +2,11 @@
 id: "rel:IN_STUDY_ARM"
 kind: "relationship"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#IN_STUDY_ARM","release:rules/temporal-rules.yaml#IN_STUDY_ARM","release:sdl/modules/D2.graphql#L345-L398 (MechanismEvidenceContext)"]
 aliases: ["in study arm"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural"]
-cardDigest: "sha256:258202c767c2a56fae1c024e16844d12ab72d4d4fb218ac37993bde7aaee59b2"
+cardDigest: "sha256:d5c8ae65eca15609c4b086106ea8e948c0fccfe44d22e0e7b950ecd1cc4b70b9"
 ---
 # Relationship IN_STUDY_ARM
 

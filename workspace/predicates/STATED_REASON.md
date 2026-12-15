@@ -2,11 +2,11 @@
 id: "pred:STATED_REASON"
 kind: "predicate"
 module: "D13"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATED_REASON"]
 aliases: ["stated reason"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:69b79c4bbe59aaf11c0ef02a3da5875b583d12a8bc1c942556b650509781bc7b"
+cardDigest: "sha256:0d990f94a9aa3779f3e4ae74c0e3309c4cd52d7559dcff4fa7e063b7ff5be1f2"
 ---
 # Predicate STATED_REASON
 

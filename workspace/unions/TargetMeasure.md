@@ -2,11 +2,11 @@
 id: "union:TargetMeasure"
 kind: "union"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D5.graphql#L221-L221"]
 aliases: ["target measure"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:79e955c80ed3e02e3f9121d63c3930d2ed9cae8ebed2243686c5a8947f70ff37"
+cardDigest: "sha256:b4539a19623dca4dfb420327cc23ec16cbab98e8e27a0127bb922a80d0859861"
 ---
 # Union TargetMeasure
 

@@ -2,11 +2,11 @@
 id: "pred:STATES_METHOD_MAY_CHANGE"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATES_METHOD_MAY_CHANGE"]
 aliases: ["states method may change"]
 capabilities: ["get"]
-cardDigest: "sha256:53e9e7b48c042908e479e17f1dc749642d7abdbf5d215937ea658bd2772d1520"
+cardDigest: "sha256:07e1e7de18472fe8bd0c9cf2f7c8e67434ac69d3e08143e215580c7ecf550145"
 ---
 # Predicate STATES_METHOD_MAY_CHANGE
 

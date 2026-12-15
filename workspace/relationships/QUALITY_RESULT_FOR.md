@@ -2,11 +2,11 @@
 id: "rel:QUALITY_RESULT_FOR"
 kind: "relationship"
 module: "D8"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#QUALITY_RESULT_FOR","release:rules/temporal-rules.yaml#QUALITY_RESULT_FOR","release:sdl/modules/D8.graphql#L531-L588 (QualityResult)"]
 aliases: ["quality result for","rel:INTERPRETS_TESTING_OF","rel:PRODUCED_RESULT","rel:SAMPLE_FROM","rel:SUMMARIZES_TESTING","rel:TESTED_SAMPLE","INTERPRETS_TESTING_OF","PRODUCED_RESULT","SAMPLE_FROM","SUMMARIZES_TESTING","TESTED_SAMPLE"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:f601c8a22082762015d6fbbfdfc71582bd2db269fc2d0ec20a436df3fc6ab993"
+cardDigest: "sha256:b3d03d9fe9d9f36c0ff565e71b23390beacd11be0f738668c326081e145299d8"
 ---
 # Relationship QUALITY_RESULT_FOR
 

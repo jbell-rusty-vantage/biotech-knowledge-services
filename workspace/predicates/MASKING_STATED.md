@@ -2,11 +2,11 @@
 id: "pred:MASKING_STATED"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MASKING_STATED"]
 aliases: ["masking stated"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:a16986de11a12e08c2df913cc5f0e3f7becf072b48d852b3b0407d67d7b8b08d"
+cardDigest: "sha256:7fbef25cbcaaae2b190028a4b4ed594dc4bc85a9c736c977cbc7658f47cfc20d"
 ---
 # Predicate MASKING_STATED
 

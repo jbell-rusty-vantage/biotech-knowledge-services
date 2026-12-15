@@ -2,11 +2,11 @@
 id: "pred:MAX_DAILY_SERVINGS"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MAX_DAILY_SERVINGS"]
 aliases: ["max daily servings"]
 capabilities: ["get","propose:node.upsert"]
-cardDigest: "sha256:58bf7694b4f73eb023a9f336f1624004d7e6ebd3a325c5b27208e8bd5cb434e4"
+cardDigest: "sha256:476158fd2f7a8e0109f682b2d91a17a573614ff480e30db2a2c75ae337d107d4"
 ---
 # Predicate MAX_DAILY_SERVINGS
 

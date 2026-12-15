@@ -2,11 +2,11 @@
 id: "node:Adjudication"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L817-L867","release:registers/node-register.yaml#Adjudication","release:workspace-inputs/identity-rules.yaml#Adjudication"]
 aliases: ["adjudication"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:f579bb1d2299b3a6d68dab5b779f4782e2f98689776e242225076dd4ad4948b5"
+cardDigest: "sha256:19fa48b4071e55aa69f58c8d983535b29b70d4217d3152ed80757df66f2a2dcd"
 ---
 # Adjudication
 

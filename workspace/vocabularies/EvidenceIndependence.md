@@ -2,11 +2,11 @@
 id: "enum:EvidenceIndependence"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L360-L366"]
 aliases: ["evidence independence"]
 capabilities: ["get"]
-cardDigest: "sha256:075d3c98ba5bf5ce9860d56f9427cbb54d0f6b45c89e52fcd938930e9d1e147b"
+cardDigest: "sha256:757def2d3e992c0d77fc2db29a9522d899b3227100e959b44428133b8b88d90e"
 ---
 # Enum EvidenceIndependence
 

@@ -2,11 +2,11 @@
 id: "node:MolecularEntity"
 kind: "node"
 module: "D2"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D2.graphql#L302-L325","release:registers/node-register.yaml#MolecularEntity","release:workspace-inputs/identity-rules.yaml#MolecularEntity"]
 aliases: ["molecular entity","molecular-entity","molecularentity"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:6ba371a5c0c23e674fe6fc172a3cc6273dae4b3fd7e67d516ed395b3f797ee88"
+cardDigest: "sha256:4b45cb51b68e3baa879773f387c684d4df465e75323dacc5725ae711f57a7a9f"
 ---
 # MolecularEntity
 

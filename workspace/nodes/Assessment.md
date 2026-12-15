@@ -2,11 +2,11 @@
 id: "node:Assessment"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L955-L1032","release:registers/node-register.yaml#Assessment","release:workspace-inputs/identity-rules.yaml#Assessment"]
 aliases: ["assessment","node:ApplicabilityDimension","node:ClaimEvidenceAssessment","node:ComparabilityAssessment","node:ConflictRelevanceAssessment","node:EndpointClassification","node:EquivalenceAssessment","node:EventImpactAssessment","node:EvidenceApplicability","node:EvidenceStrengthAssessment","node:EvidenceSynthesis","node:ResolutionHypothesis","node:ResultInterpretation","node:RetellingFidelityAssessment","node:SafetySignal","node:SourceAuthorityAssessment","ApplicabilityDimension","ClaimEvidenceAssessment","ComparabilityAssessment","ConflictRelevanceAssessment","EndpointClassification","EquivalenceAssessment","EventImpactAssessment","EvidenceApplicability","EvidenceStrengthAssessment","EvidenceSynthesis","ResolutionHypothesis","ResultInterpretation","RetellingFidelityAssessment","SafetySignal","SourceAuthorityAssessment"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:376c8f481d3a11a784982db9e74fb2feb6d0c72996732db7f854f207e7e8b29d"
+cardDigest: "sha256:9f3d48fc6957ff6e3bbffe4906ca2573d0540f50bcdb702df1cb992fcad23dc6"
 ---
 # Assessment
 

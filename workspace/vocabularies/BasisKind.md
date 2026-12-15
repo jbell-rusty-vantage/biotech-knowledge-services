@@ -2,11 +2,11 @@
 id: "enum:BasisKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L261-L274"]
 aliases: ["basis kind"]
 capabilities: ["get"]
-cardDigest: "sha256:2ed3e10e5b1be63bef62df36f6e8381ffae8e51495594bfd49bedd0af5df7766"
+cardDigest: "sha256:84bfb5c2a9f5b6a12b836edc5559aee1d5c44c36647fef06d323d87468aade22"
 ---
 # Enum BasisKind
 

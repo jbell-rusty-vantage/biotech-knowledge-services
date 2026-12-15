@@ -2,11 +2,11 @@
 id: "pred:DESIGNED_WITH_MODEL"
 kind: "predicate"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DESIGNED_WITH_MODEL"]
 aliases: ["designed with model"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:db9032e9efa25df8b2274ad0f79d9123a2b67e0b7a9640d3ee8017becb92d4cf"
+cardDigest: "sha256:e92d73e324007aefa94753717ac380a6014727d1df30b8cdca6842af17c3c112"
 ---
 # Predicate DESIGNED_WITH_MODEL
 

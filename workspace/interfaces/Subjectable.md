@@ -2,11 +2,11 @@
 id: "iface:Subjectable"
 kind: "interface"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L58-L61"]
 aliases: ["subjectable"]
 capabilities: ["get","neighbors"]
-cardDigest: "sha256:5c55cb12a3125780f78842265591274f45bd1c4cfa0dfabd7984e6ffeca36bf8"
+cardDigest: "sha256:f6f5bffa02f66c467d69997434af0aa4278994efbf6a4d96e342d3e378a78ddd"
 ---
 # Interface Subjectable
 

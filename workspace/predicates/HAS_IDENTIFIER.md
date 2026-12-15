@@ -2,11 +2,11 @@
 id: "pred:HAS_IDENTIFIER"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_IDENTIFIER"]
 aliases: ["has identifier"]
 capabilities: ["get","neighbors","propose:identifier.attach"]
-cardDigest: "sha256:defa9c4a84e95459bebe2926f8bc8adff7b1b2dba875238bdb97f75953575069"
+cardDigest: "sha256:f2f7e2cac48de3260bee84f1f922b9a6c927ebd03e875b9a1f2ad728d7801097"
 ---
 # Predicate HAS_IDENTIFIER
 

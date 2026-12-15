@@ -2,11 +2,11 @@
 id: "pred:SETS_REFERENCE_RANGE"
 kind: "predicate"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#SETS_REFERENCE_RANGE"]
 aliases: ["sets reference range"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:986f5788c8b8890127865c05ed72911873e16cded4107b4fde46c98c352b6aa8"
+cardDigest: "sha256:68340ef23b420d0d18796736a1b57b7f8a1f037d7ebac313bfe0030c391e032a"
 ---
 # Predicate SETS_REFERENCE_RANGE
 

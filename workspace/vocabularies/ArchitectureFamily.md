@@ -2,11 +2,11 @@
 id: "enum:ArchitectureFamily"
 kind: "enum"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D14.graphql#L288-L299"]
 aliases: ["architecture family"]
 capabilities: ["get"]
-cardDigest: "sha256:04fce184c64b9525079bd7c23faa5bf49d32405e6251114fc1944986062a575c"
+cardDigest: "sha256:a35b202b2e57c76cc65fa8bcf33248700dfe1beb1bb18001547563a4d5acd086"
 ---
 # Enum ArchitectureFamily
 

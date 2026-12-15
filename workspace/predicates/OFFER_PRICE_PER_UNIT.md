@@ -2,11 +2,11 @@
 id: "pred:OFFER_PRICE_PER_UNIT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_PRICE_PER_UNIT"]
 aliases: ["offer price per unit"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:1dcfcf74af89b9bae196f4e947612ba1ec29c47768a2c0195b843445a4d1a8a9"
+cardDigest: "sha256:04ed79c9f65640264ceb42716166cbf0b71870e115e541c8f42d9aee1b604412"
 ---
 # Predicate OFFER_PRICE_PER_UNIT
 

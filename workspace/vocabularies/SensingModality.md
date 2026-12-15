@@ -2,11 +2,11 @@
 id: "enum:SensingModality"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L265-L276"]
 aliases: ["sensing modality"]
 capabilities: ["get"]
-cardDigest: "sha256:2533143600b814aa694b6ad4aa827f856116485c4260cbb802820b6a1780504e"
+cardDigest: "sha256:c39f8b4400ca17dc91415b5ea465d4c59ab13528302ec88e7500e44e84c2c85f"
 ---
 # Enum SensingModality
 

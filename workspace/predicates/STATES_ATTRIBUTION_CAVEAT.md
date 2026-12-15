@@ -2,11 +2,11 @@
 id: "pred:STATES_ATTRIBUTION_CAVEAT"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#STATES_ATTRIBUTION_CAVEAT"]
 aliases: ["states attribution caveat"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:b9fc9d6b3c14999716d8714a7dba56bde440f899b46b4d025b5a53186f82612f"
+cardDigest: "sha256:956d30fb931c417a4e9f109572501be2bf34c7b34ee00d68afb0e204008596dd"
 ---
 # Predicate STATES_ATTRIBUTION_CAVEAT
 

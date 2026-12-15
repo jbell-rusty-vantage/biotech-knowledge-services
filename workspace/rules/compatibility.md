@@ -2,13 +2,13 @@
 id: "rule:compatibility"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:compatibility.json","release:rules/compatibility.yaml"]
 aliases: ["compatibility","capabilities"]
 capabilities: ["get"]
-cardDigest: "sha256:ac5d4781171df1cba9e147af11d3b341c8feecd2348f9e230e6248d1c3838a08"
+cardDigest: "sha256:af3b293e22cab4a8415a3d48ed7b15d7296bd537f61e9951ce0bc3a679872b86"
 ---
-# Compatibility (biotech-schema-v2.3.0)
+# Compatibility (biotech-schema-v2.4.0)
 
 Machine form: `compatibility.json` of the release (human form `COMPATIBILITY.md`). What this release supports, disables or leaves to another authority. A disabled or unsupported capability is not advertised.
 
@@ -45,4 +45,4 @@ Machine form: `compatibility.json` of the release (human form `COMPATIBILITY.md`
 
 ## Read compatibility
 
-{"changeClass":"minor-additive","ddlDelta":"v2.3.0 against v2.2.0: uid uniqueness constraints for the four D14 labels and relationship-property indexes for the D14 relationship types, all generated from the SDL and idempotent (IF NOT EXISTS); no existing statement changed; ddl.json otherwise differs only in its release binding (releaseId, schemaDigest)","rule":"biotech-schema-v2.3.0 adds module D14 (labels ModelVersion, DataAssetVersion, BenchmarkVersion, EvaluationResult and ten relationship types, of which DEVELOPED_BY, DATA_PROVIDED_BY, MODEL_DISTRIBUTED_BY and DESIGNED_WITH_MODEL touch existing labels) and additive enum values on kernel AssessmentKind, D2 MolecularEntityKind, D7 OrganizationKind and D13 EventKind / EventRole. No existing label, relationship type, required field, field type or enum value of v2.2.0 is removed or changed. Readers bound to v2.2.0 keep working against a graph installed at v2.3.0 except that they do not see D14 records and must accept the new output enum values where they switch exhaustively (GraphQL clients treat a new output enum value as dangerous, not breaking). Writers and the migrator require an exact schemaReleaseDigest match with the installed KsReleaseMarker, so a v2.2.0 writer refuses a v2.3.0 graph and a release upgrade re-stamps the marker. An incompatible change would require biotech-schema-v3.0.0.","schemaDigestEqualToParent":false,"schemaReleaseDigestRule":"always differs from the parent release (release.json content differs); r…
+{"changeClass":"minor-additive","ddlDelta":"The physical DDL statement lists are identical to v2.3.0. Only release identities change in the bound DDL artifact.","rule":"v2.3.0 data remains representable. Consumers switching exhaustively on D3 OutcomePriority, AnalysisKind or ComparisonKind must accept the additions. Writers and the migrator require an exact digest match with KsReleaseMarker. Rebind dependent services to the installed graph release.","schemaDigestEqualToParent":false,"schemaReleaseDigestRule":"always differs from the parent release (release.json content differs); readers accept either release when its schemaDigest equals theirs and its operational names are a superset; writers require an exact schemaReleaseDigest match","sdlBytesChanged":true}

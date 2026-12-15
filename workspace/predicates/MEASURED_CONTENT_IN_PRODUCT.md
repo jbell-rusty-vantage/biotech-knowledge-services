@@ -2,11 +2,11 @@
 id: "pred:MEASURED_CONTENT_IN_PRODUCT"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MEASURED_CONTENT_IN_PRODUCT"]
 aliases: ["measured content in product"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:a0d275c6ca524814e6cef75a644aacc66546022c0af8e6106918934874585c23"
+cardDigest: "sha256:24f6c430d6ade3438400a23226f9c90c60525f7cba0427d9d3f2c80b1c022c9d"
 ---
 # Predicate MEASURED_CONTENT_IN_PRODUCT
 

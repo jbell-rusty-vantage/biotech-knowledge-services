@@ -2,11 +2,11 @@
 id: "node:Biomarker"
 kind: "node"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L292-L319","release:registers/node-register.yaml#Biomarker","release:workspace-inputs/identity-rules.yaml#Biomarker"]
 aliases: ["biomarker"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:67c05877428a7fefa9c0e5608cf9e9bfb47ba8fa8e2d1c4f68cf5735102888e1"
+cardDigest: "sha256:d15da5ca7e9bd06ddc44c062748d596f2ce3bb121f84a2a06c3bb3248434062a"
 ---
 # Biomarker
 

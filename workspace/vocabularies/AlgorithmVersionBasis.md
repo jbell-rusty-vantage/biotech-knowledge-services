@@ -2,11 +2,11 @@
 id: "enum:AlgorithmVersionBasis"
 kind: "enum"
 module: "D4"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D4.graphql#L213-L219"]
 aliases: ["algorithm version basis"]
 capabilities: ["get"]
-cardDigest: "sha256:64bb78f9d096f99d13b874125b2c461a649a27a414ad255a768cffe14bcb5a9a"
+cardDigest: "sha256:dc909faedfbb151781fa9108fad8d03a3930b1ea6a4a98914f079a956e2632ec"
 ---
 # Enum AlgorithmVersionBasis
 

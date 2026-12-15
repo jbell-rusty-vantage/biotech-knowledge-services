@@ -2,11 +2,11 @@
 id: "pred:RATES_CLAIM"
 kind: "predicate"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#RATES_CLAIM"]
 aliases: ["rates claim","STATES_REGULATORY_STATUS","states regulatory status"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:4ef9c7f3df7a2c8708bc45161a6f853f033bbed24878717057e6ec0305bdd27d"
+cardDigest: "sha256:b02331eb5de3a143db8eba0cbef10bdf87fa7f88b0e52fd73e1bf10ee5731c83"
 ---
 # Predicate RATES_CLAIM
 

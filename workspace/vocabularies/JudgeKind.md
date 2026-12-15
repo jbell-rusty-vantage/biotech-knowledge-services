@@ -2,11 +2,11 @@
 id: "enum:JudgeKind"
 kind: "enum"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L311-L318"]
 aliases: ["judge kind"]
 capabilities: ["get"]
-cardDigest: "sha256:22c1c3f3b38455a24e56fc13b93a744e0afd24c0220fbfdbbc9341cdba8bc351"
+cardDigest: "sha256:8a33fa72f50e4bae73dde8e54183a453a7e39982d855eb002c39c84be4be31ee"
 ---
 # Enum JudgeKind
 

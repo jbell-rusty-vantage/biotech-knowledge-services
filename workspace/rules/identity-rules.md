@@ -2,11 +2,11 @@
 id: "rule:identity-rules"
 kind: "rule"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:rules/identity-rules.yaml","release:workspace-inputs/identity-rules.yaml","release:vocabularies/identifier-schemes.yaml"]
 aliases: ["identity-rules","identity rules"]
 capabilities: ["get","slice"]
-cardDigest: "sha256:9e708b42d25581f9a65c472ddabc4d2c0fb4d6864e0929a6355d575bbd19cb57"
+cardDigest: "sha256:7ec9f84a6493e9b76fcf16e2c2f0d5139ce5968c020388302b9dd6371dbb7e2b"
 ---
 # Identity rules
 

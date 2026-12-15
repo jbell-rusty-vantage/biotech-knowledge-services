@@ -2,11 +2,11 @@
 id: "pred:FORM_OF"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#FORM_OF"]
 aliases: ["form of"]
 capabilities: ["get"]
-cardDigest: "sha256:284f7e20b41db616a6463213ef1cb13efa26a8be09d5ce1e359002c0554ad34e"
+cardDigest: "sha256:d71067b0e8578d735535d60c58772f7021fafc9e9bd061b25b7e57d49a7ccd55"
 ---
 # Predicate FORM_OF
 

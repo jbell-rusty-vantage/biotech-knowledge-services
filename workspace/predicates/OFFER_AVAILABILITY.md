@@ -2,11 +2,11 @@
 id: "pred:OFFER_AVAILABILITY"
 kind: "predicate"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OFFER_AVAILABILITY"]
 aliases: ["offer availability"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:c8fd95b6e63cd87f77cbad1083e7ce73b68c4a2d7e1286f83cf844d3e891689b"
+cardDigest: "sha256:ec811f61fc004659e2f8f5e348728b072ac89e795bdb8b84f1a02ca56911b2fa"
 ---
 # Predicate OFFER_AVAILABILITY
 

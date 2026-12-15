@@ -2,11 +2,11 @@
 id: "enum:AllergenCode"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L148-L165"]
 aliases: ["allergen code"]
 capabilities: ["get"]
-cardDigest: "sha256:86ed728c524f2e4e66329c5104bf27d79e0b296df8afa155b5373512d0c93675"
+cardDigest: "sha256:0028cbe78bfd92c0fa449a9dd377198045228d8d26fb639bdbe803f67a01e6c1"
 ---
 # Enum AllergenCode
 

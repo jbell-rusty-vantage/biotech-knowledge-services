@@ -2,11 +2,11 @@
 id: "pred:INTERACTS_WITH"
 kind: "predicate"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#INTERACTS_WITH"]
 aliases: ["interacts with"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:52afcacc89a10c556ba32492b3f86c2884518e9d7dc587e674e1b307436d3c5b"
+cardDigest: "sha256:f9c940563fe0c94cbcc8d3b1b0575b51db7d5544c756a0734ce767ce3c7398b2"
 ---
 # Predicate INTERACTS_WITH
 

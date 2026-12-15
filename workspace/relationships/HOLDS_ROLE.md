@@ -2,11 +2,11 @@
 id: "rel:HOLDS_ROLE"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#HOLDS_ROLE","release:rules/temporal-rules.yaml#HOLDS_ROLE","release:sdl/modules/D7.graphql#L359-L394 (Person)"]
 aliases: ["holds role","rel:ADVISES_ORGANIZATION","rel:AFFILIATED_WITH","rel:BOARD_MEMBER_OF","rel:EMPLOYED_BY","rel:FOUNDED_ORGANIZATION","ADVISES_ORGANIZATION","AFFILIATED_WITH","BOARD_MEMBER_OF","EMPLOYED_BY","FOUNDED_ORGANIZATION"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:dfe6e061c62bb1f8b5ee7643df662374690f178087366bd455ca337b39c64ec7"
+cardDigest: "sha256:49c2d8ece7e33d69b8aeffbd72b6ace0011f15bae28083860a05076e3a2cbd2d"
 ---
 # Relationship HOLDS_ROLE
 

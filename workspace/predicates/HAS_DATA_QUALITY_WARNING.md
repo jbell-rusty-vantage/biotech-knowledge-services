@@ -2,11 +2,11 @@
 id: "pred:HAS_DATA_QUALITY_WARNING"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#HAS_DATA_QUALITY_WARNING"]
 aliases: ["has data quality warning"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:1836c419c87c5da5d89df3e9565def3923b25ebd68cface1fbd0bb06b7cd278d"
+cardDigest: "sha256:8cdf7639b769436e01cadfca6d2b3bad937562ce93f609a526ca8fb141873cc7"
 ---
 # Predicate HAS_DATA_QUALITY_WARNING
 

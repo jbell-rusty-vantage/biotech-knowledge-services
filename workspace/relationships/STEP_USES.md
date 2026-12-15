@@ -2,11 +2,11 @@
 id: "rel:STEP_USES"
 kind: "relationship"
 module: "D5"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#STEP_USES","release:rules/temporal-rules.yaml#STEP_USES","release:sdl/modules/D5.graphql#L398-L473 (ProtocolStep)"]
 aliases: ["step uses","rel:EMPLOYS","rel:USES","EMPLOYS","USES"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:6ffa2132660f6207ca4ec0977493d9db3e5ef4059717f2854cbd94472b9f137d"
+cardDigest: "sha256:512427c93b341030606981eae19431d2d2936a9e3ce0269c83b8ba062c86870b"
 ---
 # Relationship STEP_USES
 

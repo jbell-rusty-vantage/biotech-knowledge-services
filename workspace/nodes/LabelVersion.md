@@ -2,11 +2,11 @@
 id: "node:LabelVersion"
 kind: "node"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L384-L433","release:registers/node-register.yaml#LabelVersion","release:workspace-inputs/identity-rules.yaml#LabelVersion"]
 aliases: ["label version","label-version","labelversion","node:FormulationVersion","node:IngredientComponent","node:LabelDeclaration","node:LabelSnapshot","node:ProductSnapshot","node:QuantityDeclaration","node:ServingDefinition","FormulationVersion","IngredientComponent","LabelDeclaration","LabelSnapshot","ProductSnapshot","QuantityDeclaration","ServingDefinition"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","propose:identifier.attach","pattern"]
-cardDigest: "sha256:ffacda7f447f33258c0da8fb9db41f3577aea170f27f66260f5b1a87a115a32e"
+cardDigest: "sha256:f7409b126b638ab2c45ef430af48a7d9b26a48d9464659e5b8d7eb7956c22cb7"
 ---
 # LabelVersion
 

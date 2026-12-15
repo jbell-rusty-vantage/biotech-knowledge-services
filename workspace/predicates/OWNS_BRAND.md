@@ -2,11 +2,11 @@
 id: "pred:OWNS_BRAND"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#OWNS_BRAND"]
 aliases: ["owns brand"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:611f2aace42ed632369acd5250b7a049d165d05151c1afe8787f0a36eea5b8b7"
+cardDigest: "sha256:d2f782deea3abc8d9c0575b5fde8ab3735aa6b9a93722d6c26ca3645a3048d04"
 ---
 # Predicate OWNS_BRAND
 

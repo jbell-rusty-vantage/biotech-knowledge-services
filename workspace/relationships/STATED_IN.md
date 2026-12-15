@@ -2,11 +2,11 @@
 id: "rel:STATED_IN"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#STATED_IN","release:rules/temporal-rules.yaml#STATED_IN","release:sdl/modules/D3.graphql#L707-L734 (OutcomeDefinition)","release:sdl/modules/D3.graphql#L569-L595 (StudyArm)","release:sdl/modules/D3.graphql#L656-L688 (StudyPopulation)","release:sdl/modules/D3.graphql#L752-L811 (StudyResult)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#STATED_IN","release:rules/temporal-rules.yaml#STATED_IN","release:sdl/modules/D3.graphql#L713-L740 (OutcomeDefinition)","release:sdl/modules/D3.graphql#L575-L601 (StudyArm)","release:sdl/modules/D3.graphql#L662-L694 (StudyPopulation)","release:sdl/modules/D3.graphql#L758-L817 (StudyResult)"]
 aliases: ["stated in","rel:DEFINED_IN","DEFINED_IN"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:40a2447b16b74c8a6f040fe3ced78336dba52b71faab763075e889742bf80894"
+cardDigest: "sha256:0c82bb981c9d9636c4ae7499dacc9a8d0780fca750420351e1dbae459c8515fe"
 ---
 # Relationship STATED_IN
 
@@ -81,7 +81,7 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#STATED_IN`
 - `release:rules/temporal-rules.yaml#STATED_IN`
-- `release:sdl/modules/D3.graphql#L707-L734 (OutcomeDefinition)`
-- `release:sdl/modules/D3.graphql#L569-L595 (StudyArm)`
-- `release:sdl/modules/D3.graphql#L656-L688 (StudyPopulation)`
-- `release:sdl/modules/D3.graphql#L752-L811 (StudyResult)`
+- `release:sdl/modules/D3.graphql#L713-L740 (OutcomeDefinition)`
+- `release:sdl/modules/D3.graphql#L575-L601 (StudyArm)`
+- `release:sdl/modules/D3.graphql#L662-L694 (StudyPopulation)`
+- `release:sdl/modules/D3.graphql#L758-L817 (StudyResult)`

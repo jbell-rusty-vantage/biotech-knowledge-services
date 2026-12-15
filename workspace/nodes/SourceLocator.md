@@ -2,11 +2,11 @@
 id: "node:SourceLocator"
 kind: "node"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L633-L671","release:registers/node-register.yaml#SourceLocator","release:workspace-inputs/identity-rules.yaml#SourceLocator"]
 aliases: ["source locator","locator","sourcelocator","node:FigurePanel","node:MediaAnnotation","node:Mention","node:ProductLabelRegion","FigurePanel","MediaAnnotation","Mention","ProductLabelRegion"]
 capabilities: ["get","neighbors","path","slice","find","propose:node.upsert","pattern"]
-cardDigest: "sha256:1959b105385c5d6c67eb42a78834de00ed4f58bf5578fe18595f557fb6dd8314"
+cardDigest: "sha256:5519b3fa69cba9ab80205a27d4b78437241ecdb7a6c199364704df386f224067"
 ---
 # SourceLocator
 

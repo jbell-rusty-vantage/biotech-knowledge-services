@@ -2,11 +2,11 @@
 id: "task:ingest-study-publication"
 kind: "task"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:workspace-inputs/task-routes.yaml#ingest-study-publication"]
 aliases: ["ingest-study-publication","ingest study publication"]
 capabilities: ["get","slice","propose:node.upsert","propose:identifier.attach","propose:edge.assert","propose:edge.structural","propose:assertion.literal"]
-cardDigest: "sha256:aefe18c4c48c4ed233dc9011e5ea4b959d3562cb4368b04a284fec6c35d66580"
+cardDigest: "sha256:80e91661137594b67745e5590ddb982d3bd6fa63b47a3148dd7dfee16ca4edd8"
 ---
 # Task: Ingest a study with its registration versions, intervention material and results
 

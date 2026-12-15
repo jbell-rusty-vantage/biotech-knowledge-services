@@ -237,3 +237,13 @@ These entries are release decisions, not rows of the 160-entry v2 closeout ledge
 - **Generator:** `scripts/release/lib/metrics.mjs` takes the type-count baseline from `release-source.yaml` `metricsBaseline` (older releases keep the 69 / 106 constant and regenerate unchanged); `generate.mjs` knows the D14 module title; `lib/params.mjs` appends release-declared implication pairs. The executor (`packages/kg-ops`) gains identifier normalization rules `lower-v1`, `arxiv-v1` and `sequence-digest-v1`.
 - **Not changed, with reason:** no kernel type or relationship; roles, derivation kinds, data roles and contribution stages are Assertion qualifiers, not edge fields (M11(3)), so one episode per (from, to, type, asserter) holds (R-22). D1, D2 and D5 declare no field: the bridges are declared on `ModelVersion` with direction IN (the D13 `ON_FRONTIER` precedent).
 - **Evidence:** EXPLAIN evidence is inherited from v2.2.0 unchanged because no query source changed; Q-D14 templates are not in this release. No live-database evidence is claimed; DDL is installed only on a disposable Neo4j first.
+
+### R-JD3-01 (biotech-schema-v2.4.0) Jensen trial reporting
+
+Jensen et al., DOI 10.1172/jci.insight.158314, and registration NCT03754842 supply the evidence for review J-01 through J-03. The reviewed package preserves the article SHA-256, exact figure and paragraph locators, and a before/after writer receipt in `docs/plans/consumer-longevity-pilot/canonical-jensen/schema-review/`.
+
+Adopt `OutcomePriority.UNDETERMINED` and `AnalysisKind.UNDETERMINED` when the inspected evidence leaves those classifications unresolved. Evidence of the measure supports an outcome with unresolved priority. Explicit exploratory or prespecified designations still require the corresponding evidence. Outcome priority participates in identity. A subsequently established priority warrants a sourced outcome identity and provenance review.
+
+Adopt `ComparisonKind.TIME_EFFECT_ACROSS_ARMS` for a reported temporal contrast across the participating arms. Use `RESULT_FOR_ARM` for those arms and leave `comparatorArmKey` absent. Jensen Figure 3B also reports a treatment contrast. Encode that as its own record with `BETWEEN_ARM` and the reference arm. `Q-D3-04` selects between-arm treatment contrasts.
+
+The candidate writer rehearsal produced six newly valid subject plans across four contrast probes and two outcomes. Two positive controls and one rejected invalid value retained their dispositions. The complete read and admission paths are qualified separately for each graph binding. No existing record requires conversion. The release introduces no new DDL statement or catalog query.

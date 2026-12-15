@@ -2,11 +2,11 @@
 id: "enum:ProductKind"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L88-L102"]
 aliases: ["product kind"]
 capabilities: ["get"]
-cardDigest: "sha256:4433b2e6c46ee61608d0c3766478ba3b63e5c7384c3fc77ea49f7447b4f6f6f1"
+cardDigest: "sha256:82266371d48c271fc15ef173af287cd4fe7c90fc8fd2b9975199279cedb5babf"
 ---
 # Enum ProductKind
 

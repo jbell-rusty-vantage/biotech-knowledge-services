@@ -337,6 +337,10 @@ enum AmountReferent {
 
 """Confirmatory status of an analysis as the stating source declares it."""
 enum AnalysisKind {
+  """
+  The available evidence does not establish this source's confirmatory classification. This value does not assert a post hoc or exploratory analysis.
+  """
+  UNDETERMINED
   PRIMARY_PRESPECIFIED
   SECONDARY_PRESPECIFIED
   SUBGROUP_PRESPECIFIED
@@ -704,6 +708,10 @@ enum CollectionMode {
 }
 
 enum ComparisonKind {
+  """
+  A change over time across treatment arms as reported by the source. The reference is a timepoint, without a designated comparator arm.
+  """
+  TIME_EFFECT_ACROSS_ARMS
   BETWEEN_ARM
   WITHIN_ARM_CHANGE
   ARM_DESCRIPTIVE
@@ -1973,6 +1981,10 @@ enum OutcomeKind {
 Priority one source declares for an outcome (registry version or publication).
 """
 enum OutcomePriority {
+  """
+  The available evidence does not establish this source's declared priority for this outcome.
+  """
+  UNDETERMINED
   PRIMARY
   SECONDARY
   OTHER_PRESPECIFIED
@@ -8653,7 +8665,7 @@ type OutcomeDefinition implements Entity & Subjectable {
   description: String
 
   """
-  class: asserted; cardinality: one_or_more (each registration version and publication declaring this measure at this priority); questions: CQ-ST-04, CQ-ST-05, Q-D3-16.
+  class: asserted; cardinality: one_or_more (records stating the measure and, when established, its priority; UNDETERMINED records support the measure only); questions: CQ-ST-04, CQ-ST-05, Q-D3-16.
   """
   statedIn(where: StatingRecordWhere, limit: Int, offset: Int): [StatingRecord!]!
   statedInConnection(where: OutcomeDefinitionStatedInConnectionWhere, first: Int, after: String, sort: [OutcomeDefinitionStatedInConnectionSort!]): OutcomeDefinitionStatedInConnection!
@@ -11181,7 +11193,7 @@ type StudyResult implements Entity & Subjectable {
   outcomeConnection(where: StudyResultOutcomeConnectionWhere, first: Int, after: String, sort: [StudyResultOutcomeConnectionSort!]): StudyResultOutcomeConnection!
 
   """
-  class: structural; cardinality: one_or_more (one arm for descriptive and within-arm results, two or more for comparisons; the reference arm is comparatorArmKey); nestedOperations [CONNECT] by design: binds arms HAS_ARM already created; questions: CQ-ST-06, Q-D3-01, Q-D3-04.
+  class: structural; cardinality: one_or_more (one arm for descriptive and within-arm results, two or more for between-arm or across-arm time comparisons; comparatorArmKey identifies the reference arm of BETWEEN_ARM only); nestedOperations [CONNECT] by design: binds arms HAS_ARM already created; questions: CQ-ST-06, Q-D3-01, Q-D3-04.
   """
   arms(where: StudyArmWhere, limit: Int, offset: Int, sort: [StudyArmSort!]): [StudyArm!]!
   armsConnection(where: StudyResultArmsConnectionWhere, first: Int, after: String, sort: [StudyResultArmsConnectionSort!]): StudyResultArmsConnection!

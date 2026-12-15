@@ -2,11 +2,11 @@
 id: "enum:RegistryStatus"
 kind: "enum"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D3.graphql#L92-L103"]
 aliases: ["registry status"]
 capabilities: ["get"]
-cardDigest: "sha256:c6ea7e085b07c802b48006ea6efe2e3cba4b448fce7a317a77827c7fa5005c79"
+cardDigest: "sha256:95542184857a76eebff292e0ab3eb38e56515d1f37dbac18d4e0c8d3ea61ad29"
 ---
 # Enum RegistryStatus
 

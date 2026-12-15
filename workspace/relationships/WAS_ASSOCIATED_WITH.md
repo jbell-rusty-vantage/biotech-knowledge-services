@@ -2,11 +2,11 @@
 id: "rel:WAS_ASSOCIATED_WITH"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#WAS_ASSOCIATED_WITH","release:rules/temporal-rules.yaml#WAS_ASSOCIATED_WITH","release:sdl/modules/kernel.graphql#L1147-L1217 (Activity)"]
 aliases: ["was associated with","rel:ASSESSED_BY","ASSESSED_BY"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:6ccc3a289af6e218ccb8807fec02f0df6121d18d6057fbc3d2f0cb9cd60700a2"
+cardDigest: "sha256:164fdad4885c9cc963c548e52c29781518d7cb3f5c8b6536f323c74db2530ff0"
 ---
 # Relationship WAS_ASSOCIATED_WITH
 

@@ -2,11 +2,11 @@
 id: "rel:MENTIONS"
 kind: "relationship"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#MENTIONS","release:rules/temporal-rules.yaml#MENTIONS","release:sdl/modules/D9.graphql#L298-L354 (Chunk)"]
 aliases: ["mentions","rel:MENTIONS_ENTITY","MENTIONS_ENTITY"]
 capabilities: ["get","neighbors","slice","find","read-only","pattern"]
-cardDigest: "sha256:10b59dd2c2102ca88866c917eb0b8be1ba04dd665d5ed7064ed20eb4d2e535ac"
+cardDigest: "sha256:e339a4a966574d4414abb7446ff3364d26690672898190f4d90aa9bb4f013b8b"
 ---
 # Relationship MENTIONS
 

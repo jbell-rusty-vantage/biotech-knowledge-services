@@ -2,11 +2,11 @@
 id: "enum:ComponentLineRole"
 kind: "enum"
 module: "D6"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D6.graphql#L179-L190"]
 aliases: ["component line role"]
 capabilities: ["get"]
-cardDigest: "sha256:f4862783d0069781459ce12afb7010f46463601beab9cfa5094fb79226ae3b93"
+cardDigest: "sha256:d20f835bb7e902af7b17c91d6b98a79c926a8a6f4f399c34f9d8f0d4766186a3"
 ---
 # Enum ComponentLineRole
 

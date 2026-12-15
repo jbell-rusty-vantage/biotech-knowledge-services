@@ -2,11 +2,11 @@
 id: "edge:AssertedEdgeProperties"
 kind: "edge-properties"
 module: "K"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/kernel.graphql#L79-L91"]
 aliases: ["asserted edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:6aa392e2dfbb42df95eab4ec53feb60cf42f775b1d21c6e1f3b63a3dea0a24c1"
+cardDigest: "sha256:fc4e6d0876ebe90d928961fdf0171b5bf1e831fe37787cddf06c3b9d1bfd3c91"
 ---
 # Edge properties AssertedEdgeProperties
 

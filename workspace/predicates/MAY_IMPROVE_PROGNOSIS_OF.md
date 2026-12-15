@@ -2,11 +2,11 @@
 id: "pred:MAY_IMPROVE_PROGNOSIS_OF"
 kind: "predicate"
 module: null
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#MAY_IMPROVE_PROGNOSIS_OF"]
 aliases: ["may improve prognosis of"]
 capabilities: ["get"]
-cardDigest: "sha256:bd6bd9c7e837cb98b458c53d427dc148e4f23aee3d87cdf219ccf850f517026e"
+cardDigest: "sha256:10e26f2643c52aeaeaa5f97a89e2eccee4f2598bfa11b1705bbf594a41af9933"
 ---
 # Predicate MAY_IMPROVE_PROGNOSIS_OF
 

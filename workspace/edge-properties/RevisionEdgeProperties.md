@@ -2,11 +2,11 @@
 id: "edge:RevisionEdgeProperties"
 kind: "edge-properties"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:sdl/modules/D3.graphql#L381-L388"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:sdl/modules/D3.graphql#L387-L394"]
 aliases: ["revision edge properties"]
 capabilities: ["get"]
-cardDigest: "sha256:cb5d722da3e227a012b1845a7a393c6fc508387176d4d07d83874b26bc759b13"
+cardDigest: "sha256:852361ce2e84b9ecc6c2da604fe3d7ff9ec441c74bbe0049443557034c9cd11e"
 ---
 # Edge properties RevisionEdgeProperties
 
@@ -23,12 +23,12 @@ REVISES episode: AssertedRecordedProperties fields verbatim (no question reads i
 
 | property | type | required | writable | description | source |
 | --- | --- | --- | --- | --- | --- |
-| `relationshipUid` | `String!` | yes | create+update |  | D3.graphql:L382 |
-| `assertionUid` | `String!` | yes | create+update |  | D3.graphql:L383 |
-| `recordedFrom` | `DateTime!` | yes | create+update |  | D3.graphql:L384 |
-| `recordedTo` | `DateTime` |  | create+update |  | D3.graphql:L385 |
-| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L386 |
-| `revisionKind` | [SourceRevisionKind](../vocabularies/SourceRevisionKind.md) | yes | create+update |  | D3.graphql:L387 |
+| `relationshipUid` | `String!` | yes | create+update |  | D3.graphql:L388 |
+| `assertionUid` | `String!` | yes | create+update |  | D3.graphql:L389 |
+| `recordedFrom` | `DateTime!` | yes | create+update |  | D3.graphql:L390 |
+| `recordedTo` | `DateTime` |  | create+update |  | D3.graphql:L391 |
+| `lastWriterRunId` | `String` |  | create+update |  | D3.graphql:L392 |
+| `revisionKind` | [SourceRevisionKind](../vocabularies/SourceRevisionKind.md) | yes | create+update |  | D3.graphql:L393 |
 
 ## Declared on (1 fields)
 
@@ -36,4 +36,4 @@ REVISES episode: AssertedRecordedProperties fields verbatim (no question reads i
 
 ## Source definition
 
-- `release:sdl/modules/D3.graphql#L381-L388`
+- `release:sdl/modules/D3.graphql#L387-L394`

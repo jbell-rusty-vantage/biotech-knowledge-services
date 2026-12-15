@@ -65,7 +65,7 @@ type StudyResult implements Entity & Subjectable
   outcome: [OutcomeDefinition!]!
     @relationship(type: "RESULT_FOR", direction: OUT, properties: "StructuralEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
     @filterable(byValue: true, byAggregate: false)
-  """class: structural; cardinality: one_or_more (one arm for descriptive and within-arm results, two or more for comparisons; the reference arm is comparatorArmKey); nestedOperations [CONNECT] by design: binds arms HAS_ARM already created; questions: CQ-ST-06, Q-D3-01, Q-D3-04."""
+  """class: structural; cardinality: one_or_more (one arm for descriptive and within-arm results, two or more for between-arm or across-arm time comparisons; comparatorArmKey identifies the reference arm of BETWEEN_ARM only); nestedOperations [CONNECT] by design: binds arms HAS_ARM already created; questions: CQ-ST-06, Q-D3-01, Q-D3-04."""
   arms: [StudyArm!]!
     @relationship(type: "RESULT_FOR_ARM", direction: OUT, properties: "StructuralEdgeProperties", nestedOperations: [CONNECT], aggregate: false)
     @filterable(byValue: true, byAggregate: false)

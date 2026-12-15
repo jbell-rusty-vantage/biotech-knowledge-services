@@ -2,11 +2,11 @@
 id: "pred:PREPARATION_CHANGES_CONTENT"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PREPARATION_CHANGES_CONTENT"]
 aliases: ["preparation changes content"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:4ca569f4bf8b134e3b026d2fd3fde8753092df8371a63a37557b879299c2b395"
+cardDigest: "sha256:28f8f8d9b41a5ebb2861e830a3808935b2657e6cd901b97c6ddb2317d741d0cf"
 ---
 # Predicate PREPARATION_CHANGES_CONTENT
 

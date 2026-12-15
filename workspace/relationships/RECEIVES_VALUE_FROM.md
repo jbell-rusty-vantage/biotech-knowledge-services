@@ -2,11 +2,11 @@
 id: "rel:RECEIVES_VALUE_FROM"
 kind: "relationship"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#RECEIVES_VALUE_FROM","release:rules/temporal-rules.yaml#RECEIVES_VALUE_FROM","release:sdl/modules/D7.graphql#L359-L394 (Person)"]
 aliases: ["receives value from","rel:HAS_IP_INTEREST_IN","rel:RECEIVES_COMPENSATION_FROM","HAS_IP_INTEREST_IN","RECEIVES_COMPENSATION_FROM"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert","pattern"]
-cardDigest: "sha256:4a00b00b516158ef3d298ba20286b7a3147dedeaca94c9280e29f3f6506d6625"
+cardDigest: "sha256:0c8ba83afd42306f8a0410c10f65d7ce493b206be4a9d19ec8267b90f34c1b7a"
 ---
 # Relationship RECEIVES_VALUE_FROM
 

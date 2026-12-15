@@ -2,11 +2,11 @@
 id: "pred:DEVELOPS_THERAPY_TARGETING"
 kind: "predicate"
 module: "D7"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#DEVELOPS_THERAPY_TARGETING"]
 aliases: ["develops therapy targeting"]
 capabilities: ["get","neighbors","propose:assertion.relate"]
-cardDigest: "sha256:a86cca08edc8c4b3597a75664675dda5c79344ad1bbac31c82d4876e91877156"
+cardDigest: "sha256:b245954fa392c7f9fc165c6f6b6c3575c7940266157cf7c4ba1bdb1505b1ad96"
 ---
 # Predicate DEVELOPS_THERAPY_TARGETING
 

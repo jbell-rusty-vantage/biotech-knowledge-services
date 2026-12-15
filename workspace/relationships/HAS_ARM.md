@@ -2,11 +2,11 @@
 id: "rel:HAS_ARM"
 kind: "relationship"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
-sourceRefs: ["release:registers/relationship-register.yaml#HAS_ARM","release:rules/temporal-rules.yaml#HAS_ARM","release:sdl/modules/D3.graphql#L426-L478 (Study)"]
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
+sourceRefs: ["release:registers/relationship-register.yaml#HAS_ARM","release:rules/temporal-rules.yaml#HAS_ARM","release:sdl/modules/D3.graphql#L432-L484 (Study)"]
 aliases: ["has arm","rel:LEGACY_EVALUATES","LEGACY_EVALUATES"]
 capabilities: ["get","neighbors","slice","find","propose:edge.structural","pattern"]
-cardDigest: "sha256:0537cdab95e6b3b6878ead5f449d54634d74269e1389edf10514b6c3bbfc83d7"
+cardDigest: "sha256:8e0b3dfd82fa5557241ef4d49c62e849148451259dfd12dea8bd6fa59cbdd1ae"
 ---
 # Relationship HAS_ARM
 
@@ -73,4 +73,4 @@ Interface and union endpoints are not expanded here; expand with `bks-schema nei
 
 - `release:registers/relationship-register.yaml#HAS_ARM`
 - `release:rules/temporal-rules.yaml#HAS_ARM`
-- `release:sdl/modules/D3.graphql#L426-L478 (Study)`
+- `release:sdl/modules/D3.graphql#L432-L484 (Study)`

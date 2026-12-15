@@ -2,11 +2,11 @@
 id: "pred:CLINICALLY_MEANINGFUL"
 kind: "predicate"
 module: "D3"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#CLINICALLY_MEANINGFUL"]
 aliases: ["clinically meaningful"]
 capabilities: ["get","propose:assertion.literal"]
-cardDigest: "sha256:46e9d8f3b359680ebc4df724b74bc18bd95cf6812de0b91e0bbc774f1f0cd6a5"
+cardDigest: "sha256:49f5730b795862c3aad73e62621d1d9367772d4557e6da3c4e721fce4eb8f8f0"
 ---
 # Predicate CLINICALLY_MEANINGFUL
 

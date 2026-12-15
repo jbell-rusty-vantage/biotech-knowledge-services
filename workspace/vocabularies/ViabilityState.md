@@ -2,11 +2,11 @@
 id: "enum:ViabilityState"
 kind: "enum"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:sdl/modules/D1.graphql#L143-L148"]
 aliases: ["viability state"]
 capabilities: ["get"]
-cardDigest: "sha256:62fd0f320e8f7673012f6652ac81be6e6648d89d57565e66963ce213bac33a2b"
+cardDigest: "sha256:d1a33e28050422ddce1a8876a6622bd2f1263e4a90da5651b991b59f8fe49e80"
 ---
 # Enum ViabilityState
 

@@ -2,11 +2,11 @@
 id: "pred:PATTERN_COMPONENT"
 kind: "predicate"
 module: "D12"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PATTERN_COMPONENT"]
 aliases: ["pattern component"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:e4cac9e87d127821acabbe72c54eb671eab7db83cd838397e4713435c90605d8"
+cardDigest: "sha256:6ddb6a011dcf6a2a63cddf5240bbbbcab0b6bb5d24b7e34a37406d6850e02af3"
 ---
 # Predicate PATTERN_COMPONENT
 

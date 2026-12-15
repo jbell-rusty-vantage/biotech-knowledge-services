@@ -2,11 +2,11 @@
 id: "rel:MODEL_DISTRIBUTED_BY"
 kind: "relationship"
 module: "D14"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:registers/relationship-register.yaml#MODEL_DISTRIBUTED_BY","release:rules/temporal-rules.yaml#MODEL_DISTRIBUTED_BY","release:sdl/modules/D14.graphql#L34-L107 (ModelVersion)"]
 aliases: ["model distributed by"]
 capabilities: ["get","neighbors","slice","find","propose:edge.assert"]
-cardDigest: "sha256:26492eb4d861dd9936c8a36a6296616c3ae83739af6c3e548e50ed978e157c96"
+cardDigest: "sha256:d9c0fc409f1d77fd50fe4a7334702827d28e525921a0f2c7c9c58cc3ad6cb686"
 ---
 # Relationship MODEL_DISTRIBUTED_BY
 

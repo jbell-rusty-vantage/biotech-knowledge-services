@@ -2,11 +2,11 @@
 id: "pred:PARENT_TAXON"
 kind: "predicate"
 module: "D1"
-schemaReleaseDigest: "sha256:c8e243f2d0345510db7cacc20b938923d6125d02f2956d10e4513accea04bff1"
+schemaReleaseDigest: "sha256:126973f3f89d765e9acd125d978cd9d69fe5328fe8b957af60866fcab6d330e3"
 sourceRefs: ["release:vocabularies/predicates.yaml#PARENT_TAXON"]
 aliases: ["parent taxon"]
 capabilities: ["get","neighbors","propose:edge.assert"]
-cardDigest: "sha256:0e664c36d6257ca8886ef1dbf723bed227b3a0ea8b0cefab4923a5803f7aac69"
+cardDigest: "sha256:cf1adac2e01eea9c177defe05b6e518d8a9031b0d2a6e6fe5d0e9a8db06a1728"
 ---
 # Predicate PARENT_TAXON
 
