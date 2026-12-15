@@ -1,0 +1,26 @@
+name: bks-canonical-jensen
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7493:7474"
+      - "127.0.0.1:7693:7687"
+    environment:
+      NEO4J_AUTH_FILE: /run/secrets/neo4j_auth
+      NEO4J_server_bolt_advertised__address: "127.0.0.1:7693"
+      NEO4J_server_http_advertised__address: "127.0.0.1:7493"
+      NEO4J_server_memory_heap_initial__size: 192m
+      NEO4J_server_memory_heap_max__size: 384m
+      NEO4J_server_memory_pagecache_size: 192m
+    mem_limit: 1024m
+    volumes:
+      - trial-data:/data
+    secrets:
+      - neo4j_auth
+secrets:
+  neo4j_auth:
+    file: ../../../../.scratch/canonical-jensen/neo4j-auth.txt
+volumes:
+  trial-data:
+

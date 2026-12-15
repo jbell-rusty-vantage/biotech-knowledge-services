@@ -2,6 +2,8 @@
 
 <a id="start"></a>
 
+**Resume the joint reading.** The [December 1 Phase 1 working session](PHASE-1.md) restores the original records and supplements, compares the registry with the paper and opens the first decision about muscle recovery.
+
 Start with the intervention both trials actually randomized: nicotinamide riboside **plus pterostilbene** (NRPT). Follow one claim across two studies. First ask what changed in blood. Then ask whether the same treatment changed muscle chemistry, recruited muscle stem cells, or restored function. Each question requires a different measurement.
 
 | Trial | Open first | What to look for |

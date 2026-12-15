@@ -2,6 +2,8 @@
 
 <a id="start"></a>
 
+**Current continuation.** Start at [John's final trial-family selection](../NEXT-SESSION.md#start). The 44-card queue is ready, and the Jensen engineering fixture has been admitted on v2.4.0. The two-trial experiment below remains available for source inspection.
+
 **November 25 local run.** John’s three reader tasks remain open. Codex completed the two source dossiers, independent review and separate graph readback on disposable revision 36. An identical replay produced no additional changes. Search compares keyword, semantic and hybrid rankings on frozen questions and records misses. The lower-dose day-30 mean change contrast was +10.7 μg/mL (unadjusted 95% Welch interval 4.98 to 16.42). The supplement’s conflicting population counts remain visible. Jensen’s day-eight cell response to injury supplies no evidence of mediation. The lab walkthrough includes the runnable calculation and the placebo-subgroup spatial transcriptomics example. The portable copy was tested in a browser with networking disabled. [Local preview](http://127.0.0.1:14867/inspection/index.html) · [Reader tasks](http://127.0.0.1:14867/inspection/tasks.html) · [Offline preview](../../../../.scratch/paired-eve/gateway-followup/showcase/offline/inspection/index.html)
 
 **Original opening prompt for John**

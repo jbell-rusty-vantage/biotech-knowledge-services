@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "trial-review.proposal.1",
+  "questionVersion": "nrpt-strength-recovery.v1",
+  "coverage": "partial",
+  "study": {
+    "id": "NCT03754842",
+    "identifiers": [
+      "NCT03754842"
+    ],
+    "design": "Randomized parallel placebo-controlled human intervention",
+    "population": "Older adults aged 55–80 after experimental muscle injury",
+    "nRandomized": 32,
+    "cohortId": "NCT03754842.randomized",
+    "reportIds": [
+      "PMID35998039"
+    ]
+  },
+  "sources": [
+    {
+      "id": "PMID35998039",
+      "provider": "PMC",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9675477/fullTextXML",
+      "version": "PMC9675477, captured JATS",
+      "retrievedAt": "2026-12-02T02:07:04.122804Z",
+      "licence": "CC BY 4.0",
+      "access": "public",
+      "sha256": "b76c977301a54044b9e79ffabdba50fc2581947f79a55a6a85227a7352176fb0",
+      "mediaType": "application/xml"
+    },
+    {
+      "id": "figure-4",
+      "provider": "PMC",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9675477.1/jciinsight-7-158314-g192.jpg",
+      "version": "PMC9675477.1",
+      "retrievedAt": "2026-12-02T16:49:20Z",
+      "licence": "CC BY 4.0",
+      "access": "public",
+      "sha256": "23d6164768a02651b9386a1bc67a9b4e2e464d0ed1dfcc86f102aeb7ac94c3bd",
+      "parentId": "PMID35998039",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "locators": [
+    {
+      "id": "caption",
+      "sourceId": "PMID35998039",
+      "kind": "xml_id",
+      "selector": "fig[@id='F4']/caption"
+    },
+    {
+      "id": "strength-panel",
+      "sourceId": "figure-4",
+      "kind": "figure_panel",
+      "selector": "D, lower left, four MVC/RFD plots",
+      "coordinateSystem": "approximate pixels [left,top,right,bottom], origin top-left, deposited JPEG 764×535",
+      "region": [
+        0,
+        182,
+        478,
+        535
+      ],
+      "parentLocatorId": "caption"
+    },
+    {
+      "id": "methods",
+      "sourceId": "PMID35998039",
+      "kind": "text_span",
+      "selector": "Methods, functional test of muscle strength; MVCs and RFD of extension in the knee joint"
+    },
+    {
+      "id": "exposure",
+      "sourceId": "PMID35998039",
+      "kind": "text_span",
+      "selector": "Results, Anthropometrics and activity level, first paragraph"
+    }
+  ],
+  "parts": [
+    {
+      "id": "F4",
+      "locatorId": "caption",
+      "kind": "figure",
+      "disposition": "indexed"
+    },
+    {
+      "id": "F4D",
+      "parentId": "F4",
+      "locatorId": "strength-panel",
+      "kind": "panel",
+      "disposition": "extracted"
+    }
+  ],
+  "arms": [
+    {
+      "id": "nrpt",
+      "label": "NRPT",
+      "components": [
+        {
+          "verbatim": "nicotinamide riboside",
+          "amount": 1000,
+          "unit": "mg",
+          "frequency": "daily"
+        },
+        {
+          "verbatim": "pterostilbene",
+          "amount": 200,
+          "unit": "mg",
+          "frequency": "daily"
+        }
+      ],
+      "sourceLocatorId": "exposure"
+    },
+    {
+      "id": "placebo",
+      "label": "Matched placebo",
+      "components": [
+        {
+          "verbatim": "matched placebo"
+        }
+      ],
+      "sourceLocatorId": "exposure"
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "mvc70",
+      "measure": "Maximum voluntary contraction at 70°",
+      "domain": "function",
+      "priority": "secondary",
+      "tissue": "quadriceps femoris",
+      "assay": "knee-extension dynamometry",
+      "unit": "percent change from time 0, as plotted",
+      "timeOrigin": "time 0 is the injury-day reference",
+      "timeWindow": "repeated follow-up through day 30",
+      "sourceLocatorId": "strength-panel"
+    }
+  ],
+  "results": [
+    {
+      "id": "functional-finding",
+      "definitionId": "mvc70",
+      "armIds": [
+        "nrpt",
+        "placebo"
+      ],
+      "referenceArmId": "placebo",
+      "contrast": "between_arms",
+      "origin": "qualitative",
+      "statistic": "authors' qualitative summary across the MVC and RFD series; no isolated 70° effect size transcribed",
+      "direction": "no supplement effect detected",
+      "nByArm": {
+        "nrpt": 16,
+        "placebo": 15
+      },
+      "population": "Figure 4 B–E caption group sizes; visit-specific denominators unresolved",
+      "window": "post-injury functional series through day 30",
+      "uncertainty": "no numerical between-arm interval extracted",
+      "dependencyGroup": "NCT03754842.function.repeated",
+      "locatorIds": [
+        "strength-panel",
+        "caption",
+        "methods"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "statistic-D",
+      "partId": "F4D",
+      "sourceLocatorIds": [
+        "caption",
+        "strength-panel"
+      ],
+      "origin": "author_report",
+      "field": "dispersion",
+      "value": "arithmetic mean ± SD",
+      "method": "Caption cross-read against Figure 4D",
+      "reviewState": "candidate"
+    }
+  ],
+  "citations": [],
+  "roles": [],
+  "assessments": [
+    {
+      "id": "recovery-reading",
+      "questionVersion": "nrpt-strength-recovery.v1",
+      "scope": "NRPT versus placebo in Jensen's experimental injury setting",
+      "verdict": "no_detected_difference",
+      "interpretation": "The authors detected no strength recovery advantage over observed visits.",
+      "evidenceIds": [
+        "functional-finding"
+      ],
+      "limitations": [
+        "A time-to-recovery contrast and interval are unresolved."
+      ],
+      "reviewer": "Codex, proposal for reader review",
+      "status": "proposed"
+    }
+  ],
+  "holds": [
+    {
+      "subject": "days faster",
+      "reason": "The figure shows repeated measurements. A prespecified time to sustained recovery was not located.",
+      "nextAction": "Inspect protocol/SAP and accessible arm-level data before estimating a speed contrast."
+    }
+  ]
+}
