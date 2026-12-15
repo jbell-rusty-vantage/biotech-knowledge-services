@@ -1,0 +1,21 @@
+# Local release-bound fixture reads. Scope every traversal to the public graph and Jensen's study.
+type Query {
+  jensenStudiedFormulation: [ProductVariant!]! @cypher(statement: """
+    MATCH p = (:Product {uid:'hu:product:elysium-basis'})-[:HAS_VARIANT]->(v:ProductVariant)<-[:ADMINISTERS]-(:InterventionComponent)
+              <-[:HAS_COMPONENT]-(:StudyArm)<-[:HAS_ARM]-(:Study {uid:'hu:study:nct03754842'})
+    WHERE all(n IN nodes(p) WHERE n.privacyClass = 'PUBLIC')
+    RETURN DISTINCT v ORDER BY v.uid LIMIT 2
+  """, columnName: "v")
+
+  jensenArms: [StudyArm!]! @cypher(statement: """
+    MATCH (:Study {uid:'hu:study:nct03754842',privacyClass:'PUBLIC'})-[:HAS_ARM]->(a:StudyArm {privacyClass:'PUBLIC'})
+    RETURN a ORDER BY a.uid LIMIT 4
+  """, columnName: "a")
+
+  jensenPanelLocators: [SourceLocator!]! @cypher(statement: """
+    MATCH (:Study {uid:'hu:study:nct03754842',privacyClass:'PUBLIC'})<-[link:REPORTS_ON]-
+          (p:Publication {uid:'hu:publication:pmid-35998039',privacyClass:'PUBLIC'})
+    MATCH (a:Assertion {uid:link.assertionUid, privacyClass:'PUBLIC'})-[:HAS_EVIDENCE {role:'CONTEXT'}]->(l:SourceLocator {privacyClass:'PUBLIC'})
+    RETURN DISTINCT l ORDER BY l.uid LIMIT 8
+  """, columnName: "l")
+}
