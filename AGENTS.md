@@ -20,6 +20,8 @@ From this root use Node 22+ and pnpm 11.15.1 ([package.json](package.json)). Sta
 
 ## Database and stack
 
+The owner deleted [`bks-executor`](docs/deployment/executor.md) from Vantage on Vercel (reported 2026-12-16). Do not recreate it or deploy it under Overton’s Vercel account unless requested.
+
 Neo4j uses `BKS_BIOTECH_GRAPH_*`. Biotech Postgres/Supabase uses `BKS_BIOTECH_DB_*`, including separate verification logins. Check [environment and target rules](docs/ENVIRONMENT.md) before use. Preserve both local login files and all registered graphs. **Fly deploy, redeploy and secret changes remain on owner hold** since 2026-11-07.
 
 [Historical observations](README.md#current-pin-and-historical-observations) record Aura 8032ec07 at v2.3.0 on November 23, local v2.3.0 readiness on November 28 and Fly v2.0.2 on October 12. Current deployment is unobserved here. Require fresh target-specific executor description, graph marker and DDL evidence before assuming a match.

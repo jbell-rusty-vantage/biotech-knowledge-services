@@ -1,5 +1,7 @@
 # Deploying the native knowledge executor
 
+> **Vercel deployment deferred (2026-12-16).** The owner reported deleting `bks-executor` from Vantage. Treat `bks-executor.vercel.app` as historical and do not send credentials or requests there. Leave the project undeployed, including under Overton’s Vercel account, until the owner requests a new deployment. The separate [Fly hold](../ENVIRONMENT.md) remains in effect.
+
 > **Deploy on hold (owner, 2026-11-07)** pending the Biotech schema change discussion and the seed research. The running
 > app (`bks-biotech-executor`, deployed 2026-10-12 at `biotech-schema-v2.0.2`) still holds the old secret names
 > (`NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, and `BKS_VERIFICATION_*DSN` where set); this repository's images read
